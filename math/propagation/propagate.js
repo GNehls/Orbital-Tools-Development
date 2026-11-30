@@ -60,7 +60,7 @@
                 return { t: tt, r, v, a: [d[3], d[4], d[5]] };
             };
             const first = node(0, sat.r.slice(), sat.v.slice());
-            g = { key, opts, epoch0, node, h: sampleStep(sat.r), forward: [first], backward: [first], failed: { 1: null, [-1]: null } };
+            g = { key, opts, epoch0, node, step: CW.makeStepper(opts), h: sampleStep(sat.r), forward: [first], backward: [first], failed: { 1: null, [-1]: null } };
             grids.set(sat, g);
             return g;
         }
@@ -70,7 +70,7 @@
                 const last = list[list.length - 1];
                 const h = sampleStep(last.r);
                 try {
-                    const res = CW.propagate(last.r, last.v, dir * h, { ...g.opts, epoch: g.epoch0 + last.t * 1000 });
+                    const res = g.step(last.r,last.v,dir*h,g.epoch0+last.t*1000);
                     list.push(g.node(last.t + dir * h, res.r, res.v));
                 } catch (err) {
                     g.failed[dir] = { t: last.t, message: err.message };   // for example, drag brought it down
@@ -80,25 +80,14 @@
         // Quintic Hermite between two samples: matches r, v and the acceleration at both ends. v is
         // the derivative of the same curve, so r and v stay consistent.
         function hermite(n0, n1, tt) {
-            const h = n1.t - n0.t, s = (tt - n0.t) / h;
-            const s2 = s * s, s3 = s2 * s, s4 = s3 * s, s5 = s4 * s;
-            const H = [
-                1 - 10 * s3 + 15 * s4 - 6 * s5, s - 6 * s3 + 8 * s4 - 3 * s5, (s2 - 3 * s3 + 3 * s4 - s5) / 2,
-                (s3 - 2 * s4 + s5) / 2, -4 * s3 + 7 * s4 - 3 * s5, 10 * s3 - 15 * s4 + 6 * s5
-            ];
-            const D = [
-                -30 * s2 + 60 * s3 - 30 * s4, 1 - 18 * s2 + 32 * s3 - 15 * s4, (2 * s - 9 * s2 + 12 * s3 - 5 * s4) / 2,
-                (3 * s2 - 8 * s3 + 5 * s4) / 2, -12 * s2 + 28 * s3 - 15 * s4, 30 * s2 - 60 * s3 + 30 * s4
-            ];
-            const mix = (W, scale) => [0, 1, 2].map((k) => (W[0] * n0.r[k] + W[1] * h * n0.v[k] + W[2] * h * h * n0.a[k]
-                + W[3] * h * h * n1.a[k] + W[4] * h * n1.v[k] + W[5] * n1.r[k]) * scale);
-            return { r: mix(H, 1), v: mix(D, 1 / h) };
+            const {r,v}=OM.canonical.quinticHermite(n0,n1,tt);
+            return {r,v};
         }
         function cowell(sat, dt) {
             const g = gridFor(sat);
             if (Math.abs(dt) <= g.h) {
                 try {
-                    return CW.propagate(sat.r, sat.v, dt, { ...g.opts, epoch: g.epoch0 });
+                    return g.step(sat.r,sat.v,dt,g.epoch0);
                 } catch (err) { /* fall through to the samples, which hold the last good state */ }
             }
             const dir = dt >= 0 ? 1 : -1;

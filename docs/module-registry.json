@@ -188,7 +188,6 @@
       "dependencies": [
         "math/foundations/constants/profiles.mjs",
         "math/foundations/vectors.mjs",
-        "math/frames/frames.mjs",
         "math/time/time.mjs"
       ],
       "tests": [

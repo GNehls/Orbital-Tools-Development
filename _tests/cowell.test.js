@@ -69,7 +69,15 @@ function fixedRun(tab, C, y0r, y0v, dt, steps) {
     const f = Cowell.makeDerivative(C);
     let y = [...y0r, ...y0v];
     const h = dt / steps;
-    for (let k = 0; k < steps; k++) y = Cowell.rkStep(tab, f, k * h, y, h).y;
+    for (let k = 0; k < steps; k++) {
+        const id=T.IDS.find(id=>T.TABLEAUS[id]===tab);
+        if(id)y=Cowell.rkStep(tab,f,k*h,y,h).y;
+        else { // Independent embedded-order test: use the lower weights of the canonical tableau.
+            const stages=[];
+            for(let i=0;i<tab.c.length;i++)stages.push(f((k+tab.c[i])*h,y.map((x,m)=>x+h*tab.a[i].reduce((sum,w,j)=>sum+w*stages[j][m],0))));
+            y=y.map((x,m)=>x+h*tab.b.reduce((sum,w,j)=>sum+w*stages[j][m],0));
+        }
+    }
     return y.slice(0, 3);
 }
 
@@ -78,15 +86,15 @@ check('every table is consistent, and a planted typo is caught', () => {
     const bad = JSON.parse(JSON.stringify(T.TABLEAUS.PD78));
     bad.a[9][4] = -309121744 / 1061227808;          // one digit changed in the denominator
     assert.ok(T.validate(bad).length > 0, 'typo in PD78 a[9][4] not caught');
-    const bad2 = JSON.parse(JSON.stringify(T.TABLEAUS.DP45));
+    const bad2 = JSON.parse(JSON.stringify(T.TABLEAUS.PD78));
     bad2.bHat[2] = 7571 / 16696;
-    assert.ok(T.validate(bad2).length > 0, 'typo in DP45 bHat not caught');
+    assert.ok(T.validate(bad2).length > 0, 'typo in PD78 bHat not caught');
 });
 
 check('solver setting: default PD78, follows the site settings, unknown ids fall back', () => {
     const S = OC.Settings;
     assert.strictEqual(Cowell.getSolver(), 'PD78');
-    assert.deepStrictEqual(Cowell.solverIds(), ['PD78', 'DP45', 'RKF45', 'RK4']);
+    assert.deepStrictEqual(Cowell.solverIds(), ['PD78', 'RK4']);
     S.set({ solver: 'RK4' });
     assert.strictEqual(Cowell.getSolver(), 'RK4');
     S.set({ solver: 'RKF45' });                      // hidden for now: the store keeps the default
@@ -132,12 +140,11 @@ check('each solver matches Kepler over 5 orbits (e = 0.1) with its stated cost',
     below(pd.steps, 400, 'PD78 steps for 5 orbits');
 });
 
-check('slope reuse: DP45 spends 6 new evaluations per step, others reuse after a rejection', () => {
-    const C = WGS, s0 = keplerInPlane(C.mu, 7000, 0.1, 0);
-    const res = Cowell.propagate(s0.r, s0.v, 20000, { constants: C, solver: 'DP45' });
-    assert.strictEqual(res.evals, 1 + 6 * (res.steps + res.rejected));
-    const pd = Cowell.propagate(s0.r, s0.v, 20000, { constants: C, solver: 'PD78' });
-    assert.strictEqual(pd.evals, 13 * pd.steps + 12 * pd.rejected);
+check('retired methods rejected and canonical PD78 stage evaluations counted', () => {
+    const C=WGS,s0=keplerInPlane(C.mu,7000,.1,0);
+    for(const solver of ['DP45','RKF45'])assert.throws(()=>Cowell.propagate(s0.r,s0.v,20000,{constants:C,solver}),/Only RK4 and PD78/);
+    const pd=Cowell.propagate(s0.r,s0.v,20000,{constants:C,solver:'PD78'});
+    assert.strictEqual(pd.evals,13*(pd.steps+pd.rejected));
 });
 
 check('PD78 agrees with the site\'s universal-variable Kepler on 200 random orbits', () => {

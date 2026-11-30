@@ -14,10 +14,10 @@
           "path": "math/elements.js",
           "function": "elementsFromRv",
           "lines": [
-            51,
-            91
+            31,
+            39
           ],
-          "sha256": "c3eb1a7d7a95faa23ee02e5ccd478f629b5396639eb08c9240231b9efa55042d"
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7"
         }
       ],
       "verification": {
@@ -39,10 +39,10 @@
           "path": "math/elements.js",
           "function": "rvFromElements",
           "lines": [
-            35,
-            49
+            27,
+            30
           ],
-          "sha256": "c3eb1a7d7a95faa23ee02e5ccd478f629b5396639eb08c9240231b9efa55042d"
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7"
         }
       ],
       "verification": {
@@ -64,10 +64,10 @@
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            103,
-            139
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -89,28 +89,28 @@
           "path": "math/propagation/kepler.js",
           "function": "c2",
           "lines": [
-            18,
-            27
+            8,
+            8
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         },
         {
           "path": "math/propagation/kepler.js",
           "function": "c3",
           "lines": [
-            29,
-            39
+            9,
+            9
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         },
         {
           "path": "math/propagation/kepler.js",
           "function": "universal",
           "lines": [
-            42,
-            100
+            11,
+            11
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -131,20 +131,19 @@
           "path": "math/propagation/cowell.js",
           "function": "rkStep",
           "lines": [
-            47,
-            71
+            37,
+            43
           ],
-          "sha256": "aac2ead8c1011a5e34d2805b5b2462a6ca364a846ad6be27eec1c153e4dfdeff"
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf"
         },
         {
           "path": "math/propagation/cowell.js",
           "function": "propagate",
           "lines": [
-            92,
-            120
+            60,
+            60
           ],
-          "sha256": "aac2ead8c1011a5e34d2805b5b2462a6ca364a846ad6be27eec1c153e4dfdeff",
-          "declarationLine": 79
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf"
         }
       ],
       "verification": {
@@ -166,29 +165,28 @@
           "path": "math/propagation/cowell.js",
           "function": "rkStep",
           "lines": [
-            47,
-            71
+            37,
+            43
           ],
-          "sha256": "aac2ead8c1011a5e34d2805b5b2462a6ca364a846ad6be27eec1c153e4dfdeff"
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf"
         },
         {
           "path": "math/propagation/cowell.js",
           "function": "propagate",
           "lines": [
-            123,
-            149
+            60,
+            60
           ],
-          "sha256": "aac2ead8c1011a5e34d2805b5b2462a6ca364a846ad6be27eec1c153e4dfdeff",
-          "declarationLine": 79
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf"
         },
         {
-          "path": "math/propagation/solvers.js",
-          "function": "PD78 tableau (constant)",
+          "path": "math/propagation/integrators.mjs",
+          "function": "TABLEAUS",
           "lines": [
-            15,
-            54
+            5,
+            55
           ],
-          "sha256": "69215dbcecd2c55fbb4399ced4c4a927297d504363b840a13d8e2fa6a459aa2f"
+          "sha256": "b9b04f2c6dd68a57ea8b87b9a1e6f42772607e126d79205af8d3a01ed6d2b91e"
         }
       ],
       "verification": {
@@ -210,10 +208,10 @@
           "path": "math/relative-motion/exact.js",
           "function": "basisFromRv",
           "lines": [
-            102,
-            113
+            87,
+            92
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         }
       ],
       "verification": {
@@ -234,28 +232,28 @@
           "path": "math/relative-motion/exact.js",
           "function": "curvilinearFromRect / rectFromCurvilinear",
           "lines": [
-            122,
-            140
+            101,
+            104
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         },
         {
           "path": "math/relative-motion/exact.js",
           "function": "relativeFromRv",
           "lines": [
-            142,
-            151
+            106,
+            111
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         },
         {
           "path": "math/relative-motion/exact.js",
           "function": "chaseRvFromRic",
           "lines": [
-            206,
-            212
+            162,
+            165
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         }
       ],
       "verification": {
@@ -280,7 +278,7 @@
             21,
             25
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -298,10 +296,10 @@
           "path": "math/common.js",
           "function": "dot",
           "lines": [
-            78,
-            78
+            82,
+            89
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -321,7 +319,7 @@
             27,
             31
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -339,10 +337,10 @@
           "path": "math/common.js",
           "function": "cross",
           "lines": [
-            79,
-            83
+            82,
+            89
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -362,7 +360,7 @@
             33,
             37
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -380,10 +378,10 @@
           "path": "math/common.js",
           "function": "norm",
           "lines": [
-            84,
-            84
+            82,
+            89
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -403,7 +401,7 @@
             39,
             46
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -421,10 +419,10 @@
           "path": "math/common.js",
           "function": "unit",
           "lines": [
-            85,
-            85
+            82,
+            89
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Confirmed Error",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -444,7 +442,7 @@
             48,
             52
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         },
         {
           "path": "math/foundations/vectors.mjs",
@@ -453,7 +451,7 @@
             53,
             57
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -471,10 +469,10 @@
           "path": "math/common.js",
           "function": "add / sub",
           "lines": [
-            86,
-            87
+            82,
+            89
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -494,7 +492,7 @@
             59,
             63
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -512,10 +510,10 @@
           "path": "math/common.js",
           "function": "scale",
           "lines": [
-            88,
-            88
+            82,
+            89
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -535,7 +533,7 @@
             70,
             74
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -563,7 +561,7 @@
             76,
             80
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -591,7 +589,7 @@
             82,
             86
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -619,7 +617,7 @@
             88,
             92
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -647,7 +645,7 @@
             93,
             99
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -665,10 +663,10 @@
           "path": "math/common.js",
           "function": "D2R / R2D / TWO_PI",
           "lines": [
-            94,
+            91,
             94
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -688,7 +686,7 @@
             101,
             107
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         },
         {
           "path": "math/foundations/vectors.mjs",
@@ -697,7 +695,7 @@
             118,
             118
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -715,10 +713,10 @@
           "path": "math/common.js",
           "function": "wrap360",
           "lines": [
-            96,
-            99
+            91,
+            94
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Confirmed Error",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -738,7 +736,7 @@
             109,
             117
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         },
         {
           "path": "math/foundations/vectors.mjs",
@@ -747,7 +745,7 @@
             119,
             120
           ],
-          "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
+          "sha256": "4569c9d09d59c5cb10aae40a86edba410a0fd32cf4bdb5ebcaf9ecbef7d1d2de"
         }
       ],
       "verification": {
@@ -765,10 +763,10 @@
           "path": "math/common.js",
           "function": "wrap180 / wrapPi",
           "lines": [
-            101,
-            111
+            91,
+            94
           ],
-          "sha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+          "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3",
           "status": "Confirmed Error",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -876,9 +874,9 @@
           "function": "hermite",
           "lines": [
             82,
-            84
+            85
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97",
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -918,9 +916,9 @@
           "function": "hermite",
           "lines": [
             82,
-            95
+            85
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97",
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -960,9 +958,9 @@
           "function": "hermite",
           "lines": [
             82,
-            95
+            85
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97",
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -1183,7 +1181,7 @@
             17,
             20
           ],
-          "sha256": "31525c295b65070b8dfbaa851092b0673be8fb2fee232b04f17a3bc26b99d6c5"
+          "sha256": "a60299bc4b7925d06108072db3cd0fe56667642577b54e1bad8fbcf159cebbb4"
         }
       ],
       "verification": {
@@ -1193,7 +1191,19 @@
         "status": "Confirmed Correct",
         "remaining": "No leap-second or TT conversion; absolute JD precision limited by binary64."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/time.js",
+          "function": "julianDate",
+          "lines": [
+            29,
+            29
+          ],
+          "sha256": "abe0b9d66cd9849bedfd6ebfcb897ba9df1fcec833987a77374945829055e81b",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "TIM-002",
@@ -1210,7 +1220,7 @@
             23,
             28
           ],
-          "sha256": "31525c295b65070b8dfbaa851092b0673be8fb2fee232b04f17a3bc26b99d6c5"
+          "sha256": "a60299bc4b7925d06108072db3cd0fe56667642577b54e1bad8fbcf159cebbb4"
         }
       ],
       "verification": {
@@ -1220,7 +1230,19 @@
         "status": "Confirmed Correct",
         "remaining": "Time-scale approximation and calendar validity domain documented; extreme epochs unverified."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/time.js",
+          "function": "gmst",
+          "lines": [
+            30,
+            31
+          ],
+          "sha256": "abe0b9d66cd9849bedfd6ebfcb897ba9df1fcec833987a77374945829055e81b",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "TIM-003",
@@ -1237,7 +1259,7 @@
             23,
             32
           ],
-          "sha256": "31525c295b65070b8dfbaa851092b0673be8fb2fee232b04f17a3bc26b99d6c5"
+          "sha256": "a60299bc4b7925d06108072db3cd0fe56667642577b54e1bad8fbcf159cebbb4"
         }
       ],
       "verification": {
@@ -1247,7 +1269,19 @@
         "status": "Confirmed Correct",
         "remaining": "Physical Earth orientation accuracy not independently validated; polynomial provenance and applicability dates require final source review."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/time.js",
+          "function": "gmst",
+          "lines": [
+            30,
+            31
+          ],
+          "sha256": "abe0b9d66cd9849bedfd6ebfcb897ba9df1fcec833987a77374945829055e81b",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "TIM-004",
@@ -1264,7 +1298,7 @@
             23,
             36
           ],
-          "sha256": "31525c295b65070b8dfbaa851092b0673be8fb2fee232b04f17a3bc26b99d6c5"
+          "sha256": "a60299bc4b7925d06108072db3cd0fe56667642577b54e1bad8fbcf159cebbb4"
         }
       ],
       "verification": {
@@ -1346,7 +1380,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "rvFromElements",
+          "lines": [
+            27,
+            30
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "FRM-006",
@@ -1373,7 +1419,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "relativeFromRv",
+          "lines": [
+            106,
+            111
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "FRM-007",
@@ -1400,7 +1458,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "chaseRvFromRic",
+          "lines": [
+            162,
+            165
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "FRM-008",
@@ -1472,7 +1542,19 @@
         "status": "Confirmed Correct",
         "remaining": "Plane conditioning deteriorates near radial motion; tests do not certify all near-singular inputs."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "basisFromRv",
+          "lines": [
+            87,
+            92
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "FRM-010",
@@ -1499,7 +1581,19 @@
         "status": "Confirmed Correct",
         "remaining": "Corrected classic and portable RIC formulas pass the supplied-acceleration regression; full portable integration and broader model validation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "basisFromRv",
+          "lines": [
+            87,
+            92
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "FRM-011",
@@ -1526,7 +1620,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "relativeFromRv",
+          "lines": [
+            106,
+            111
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "FRM-012",
@@ -1553,7 +1659,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "chaseRvFromRic",
+          "lines": [
+            162,
+            165
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-001",
@@ -1580,7 +1698,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "elementsFromRv",
+          "lines": [
+            31,
+            39
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-002",
@@ -1607,7 +1737,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "elementsFromRv",
+          "lines": [
+            31,
+            39
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-003",
@@ -1634,7 +1776,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "elementsFromRv",
+          "lines": [
+            31,
+            39
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-004",
@@ -1661,7 +1815,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "elementsFromRv",
+          "lines": [
+            31,
+            39
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-005",
@@ -1688,7 +1854,19 @@
         "status": "Confirmed Correct",
         "remaining": "Near-zero energy band is an explicit approximation; extreme scales and all near-singular cases remain unverified."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "elementsFromRv",
+          "lines": [
+            31,
+            39
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-006",
@@ -1715,7 +1893,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "elementsFromRv",
+          "lines": [
+            31,
+            39
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-007",
@@ -1742,7 +1932,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "elementsFromRv",
+          "lines": [
+            31,
+            39
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-008",
@@ -1769,7 +1971,19 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "elementsFromRv",
+          "lines": [
+            31,
+            39
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-009",
@@ -1796,7 +2010,29 @@
         "status": "Confirmed Correct",
         "remaining": "Near asymptote, denominator cancellation is ill conditioned; only selected finite states tested."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "rvFromElements",
+          "lines": [
+            27,
+            30
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "coesToRv",
+          "lines": [
+            48,
+            50
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-010",
@@ -1823,7 +2059,29 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "rvFromElements",
+          "lines": [
+            27,
+            30
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "coesToRv",
+          "lines": [
+            48,
+            50
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "COE-011",
@@ -1850,7 +2108,29 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "legacyImplementation": [
+        {
+          "path": "math/elements.js",
+          "function": "rvFromElements",
+          "lines": [
+            27,
+            30
+          ],
+          "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "math/relative-motion/exact.js",
+          "function": "coesToRv",
+          "lines": [
+            48,
+            50
+          ],
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ]
     },
     {
       "id": "FRM-013",
@@ -1902,19 +2182,19 @@
           "path": "math/propagation/kepler.js",
           "function": "universal",
           "lines": [
-            42,
-            50
+            11,
+            11
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         },
         {
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            103,
-            111
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -1949,11 +2229,10 @@
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            111,
-            115
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 103
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2016,19 +2295,19 @@
           "path": "math/propagation/kepler.js",
           "function": "c2",
           "lines": [
-            18,
-            27
+            8,
+            8
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         },
         {
           "path": "math/propagation/kepler.js",
           "function": "c3",
           "lines": [
-            29,
-            39
+            9,
+            9
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2063,19 +2342,19 @@
           "path": "math/propagation/kepler.js",
           "function": "c2",
           "lines": [
-            18,
-            27
+            8,
+            8
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         },
         {
           "path": "math/propagation/kepler.js",
           "function": "c3",
           "lines": [
-            29,
-            39
+            9,
+            9
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2110,21 +2389,19 @@
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            120,
-            131
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 103
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         },
         {
           "path": "math/propagation/kepler.js",
           "function": "universal",
           "lines": [
-            73,
-            83
+            11,
+            11
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 42
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2215,10 +2492,10 @@
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            103,
-            119
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2253,11 +2530,10 @@
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            116,
-            131
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 103
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2292,11 +2568,10 @@
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            132,
-            139
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 103
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2340,21 +2615,19 @@
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            132,
-            139
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 103
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         },
         {
           "path": "math/propagation/kepler.js",
           "function": "universal",
           "lines": [
-            90,
-            99
+            11,
+            11
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 42
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2389,11 +2662,10 @@
           "path": "math/propagation/kepler.js",
           "function": "universal",
           "lines": [
-            73,
-            83
+            11,
+            11
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 42
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2428,11 +2700,10 @@
           "path": "math/propagation/kepler.js",
           "function": "universal",
           "lines": [
-            85,
-            99
+            11,
+            11
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
-          "declarationLine": 42
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2495,10 +2766,10 @@
           "path": "math/propagation/kepler.js",
           "function": "kepler",
           "lines": [
-            103,
-            110
+            12,
+            12
           ],
-          "sha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815"
+          "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
         }
       ],
       "verification": {
@@ -2525,10 +2796,21 @@
             7,
             11
           ],
-          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
+          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeDerivative",
+          "lines": [
+            33,
+            36
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2553,19 +2835,40 @@
             5,
             55
           ],
-          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
+          "sha256": "b9b04f2c6dd68a57ea8b87b9a1e6f42772607e126d79205af8d3a01ed6d2b91e"
         },
         {
           "path": "math/propagation/integrators.mjs",
           "function": "rkStep",
           "lines": [
-            56,
-            71
+            58,
+            77
           ],
-          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
+          "sha256": "b9b04f2c6dd68a57ea8b87b9a1e6f42772607e126d79205af8d3a01ed6d2b91e"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "rkStep",
+          "lines": [
+            37,
+            43
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeStepper",
+          "lines": [
+            51,
+            59
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2590,19 +2893,40 @@
             5,
             55
           ],
-          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
+          "sha256": "b9b04f2c6dd68a57ea8b87b9a1e6f42772607e126d79205af8d3a01ed6d2b91e"
         },
         {
           "path": "math/propagation/integrators.mjs",
           "function": "rkStep",
           "lines": [
-            56,
-            71
+            58,
+            77
           ],
-          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
+          "sha256": "b9b04f2c6dd68a57ea8b87b9a1e6f42772607e126d79205af8d3a01ed6d2b91e"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "rkStep",
+          "lines": [
+            37,
+            43
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeStepper",
+          "lines": [
+            51,
+            59
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2624,22 +2948,43 @@
           "path": "math/propagation/integrators.mjs",
           "function": "errorRatio",
           "lines": [
-            72,
-            76
+            78,
+            82
           ],
-          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
+          "sha256": "b9b04f2c6dd68a57ea8b87b9a1e6f42772607e126d79205af8d3a01ed6d2b91e"
         },
         {
           "path": "math/propagation/cowell.mjs",
-          "function": "propagateCowell",
+          "function": "createCowellStepper",
           "lines": [
-            23,
-            55
+            24,
+            60
           ],
-          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
+          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "rkStep",
+          "lines": [
+            37,
+            43
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeStepper",
+          "lines": [
+            51,
+            59
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2661,22 +3006,43 @@
           "path": "math/propagation/integrators.mjs",
           "function": "stepFactor",
           "lines": [
-            77,
-            81
+            83,
+            87
           ],
-          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
+          "sha256": "b9b04f2c6dd68a57ea8b87b9a1e6f42772607e126d79205af8d3a01ed6d2b91e"
         },
         {
           "path": "math/propagation/cowell.mjs",
-          "function": "propagateCowell",
+          "function": "createCowellStepper",
           "lines": [
-            23,
-            55
+            24,
+            60
           ],
-          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
+          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "rkStep",
+          "lines": [
+            37,
+            43
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeStepper",
+          "lines": [
+            51,
+            59
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2698,13 +3064,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "centralAcceleration",
           "lines": [
-            8,
-            12
+            10,
+            14
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "twoBody",
+          "lines": [
+            38,
+            38
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2726,13 +3103,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "zonalAcceleration",
           "lines": [
-            14,
-            21
+            16,
+            23
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "j2Accel",
+          "lines": [
+            39,
+            39
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2754,13 +3142,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "zonalAcceleration",
           "lines": [
-            14,
-            21
+            16,
+            23
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "j34Accel",
+          "lines": [
+            40,
+            40
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2782,22 +3181,33 @@
           "path": "math/propagation/forces.mjs",
           "function": "sectoralAcceleration",
           "lines": [
-            22,
-            28
+            24,
+            30
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         },
         {
           "path": "math/propagation/forces.mjs",
           "function": "createAcceleration",
           "lines": [
-            77,
-            107
+            79,
+            109
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "j22Accel",
+          "lines": [
+            41,
+            41
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2819,13 +3229,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "atmosphericDensity",
           "lines": [
-            29,
-            34
+            31,
+            36
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "density",
+          "lines": [
+            37,
+            37
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2847,13 +3268,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "dragAcceleration",
           "lines": [
-            35,
-            40
+            37,
+            42
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "dragAccel",
+          "lines": [
+            42,
+            42
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2875,13 +3307,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "thirdBodyAcceleration",
           "lines": [
-            41,
-            49
+            43,
+            51
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "thirdBodyAccel",
+          "lines": [
+            43,
+            43
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2903,13 +3346,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "inCylindricalShadow",
           "lines": [
-            50,
-            54
+            52,
+            56
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "inShadow",
+          "lines": [
+            44,
+            44
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2931,13 +3385,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "radiationAcceleration",
           "lines": [
-            55,
-            60
+            57,
+            62
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "srpAccel",
+          "lines": [
+            45,
+            45
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2959,22 +3424,33 @@
           "path": "math/propagation/forces.mjs",
           "function": "days",
           "lines": [
-            61,
-            61
+            63,
+            63
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         },
         {
           "path": "math/propagation/forces.mjs",
           "function": "approximateSun",
           "lines": [
-            62,
-            67
+            64,
+            69
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/time.js",
+          "function": "sunPosition",
+          "lines": [
+            32,
+            32
+          ],
+          "sha256": "abe0b9d66cd9849bedfd6ebfcb897ba9df1fcec833987a77374945829055e81b",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -2996,22 +3472,33 @@
           "path": "math/propagation/forces.mjs",
           "function": "days",
           "lines": [
-            61,
-            61
+            63,
+            63
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         },
         {
           "path": "math/propagation/forces.mjs",
           "function": "approximateMoon",
           "lines": [
-            68,
-            75
+            70,
+            77
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/time.js",
+          "function": "moonPosition",
+          "lines": [
+            33,
+            33
+          ],
+          "sha256": "abe0b9d66cd9849bedfd6ebfcb897ba9df1fcec833987a77374945829055e81b",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -3033,13 +3520,24 @@
           "path": "math/propagation/forces.mjs",
           "function": "createAcceleration",
           "lines": [
-            77,
-            107
+            79,
+            109
           ],
-          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
+          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/perturbations.js",
+          "function": "makeAcceleration",
+          "lines": [
+            51,
+            71
+          ],
+          "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -3064,10 +3562,21 @@
             12,
             16
           ],
-          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
+          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeStepper",
+          "lines": [
+            51,
+            59
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -3092,10 +3601,21 @@
             17,
             22
           ],
-          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
+          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeStepper",
+          "lines": [
+            51,
+            59
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -3115,15 +3635,26 @@
       "implementation": [
         {
           "path": "math/propagation/cowell.mjs",
-          "function": "propagateCowell",
+          "function": "createCowellStepper",
           "lines": [
-            23,
-            55
+            24,
+            60
           ],
-          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
+          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeStepper",
+          "lines": [
+            51,
+            59
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -3143,15 +3674,26 @@
       "implementation": [
         {
           "path": "math/propagation/cowell.mjs",
-          "function": "propagateCowell",
+          "function": "createCowellStepper",
           "lines": [
-            23,
-            55
+            24,
+            60
           ],
-          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
+          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
         }
       ],
-      "legacyImplementation": [],
+      "legacyImplementation": [
+        {
+          "path": "math/propagation/cowell.js",
+          "function": "makeStepper",
+          "lines": [
+            51,
+            59
+          ],
+          "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf",
+          "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        }
+      ],
       "verification": {
         "tests": [
           "_tests/cowell-integration.test.js"
@@ -3184,10 +3726,10 @@
           "path": "math/propagation/propagate.js",
           "function": "sampleStep",
           "lines": [
-            47,
+            50,
             50
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
         }
       ],
       "verification": {
@@ -3222,10 +3764,10 @@
           "path": "math/propagation/propagate.js",
           "function": "cowell",
           "lines": [
-            97,
-            120
+            86,
+            109
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
         }
       ],
       "verification": {
@@ -3261,9 +3803,9 @@
           "function": "gridFor",
           "lines": [
             51,
-            65
+            66
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
         }
       ],
       "verification": {
@@ -3356,10 +3898,10 @@
           "path": "math/propagation/propagate.js",
           "function": "stateAt",
           "lines": [
-            131,
-            138
+            121,
+            127
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
         }
       ],
       "verification": {
@@ -3432,9 +3974,9 @@
           "function": "hermite",
           "lines": [
             82,
-            96
+            85
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
         }
       ],
       "verification": {
@@ -3459,25 +4001,25 @@
             68,
             79
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
         },
         {
           "path": "math/propagation/propagate.js",
           "function": "cowell",
           "lines": [
-            97,
-            120
+            86,
+            109
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
         },
         {
           "path": "math/propagation/propagate.js",
           "function": "stateAt",
           "lines": [
-            131,
-            138
+            121,
+            127
           ],
-          "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+          "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
         }
       ],
       "verification": {
@@ -3554,10 +4096,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "cwPropagate",
           "lines": [
-            107,
-            119
+            41,
+            41
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -3599,10 +4141,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "stm",
           "lines": [
-            121,
-            130
+            42,
+            42
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         }
       ]
     },
@@ -3635,10 +4177,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "stm",
           "lines": [
-            121,
-            130
+            42,
+            42
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -3680,10 +4222,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "stm",
           "lines": [
-            121,
-            130
+            42,
+            42
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -3725,10 +4267,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "cwPropagate",
           "lines": [
-            107,
-            119
+            41,
+            41
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -3770,10 +4312,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "transferVelocity",
           "lines": [
-            133,
-            149
+            43,
+            43
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -3815,10 +4357,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "transferVelocity",
           "lines": [
-            133,
-            149
+            43,
+            43
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -3860,10 +4402,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "applyBurn",
           "lines": [
-            151,
-            153
+            44,
+            44
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -3905,10 +4447,10 @@
           "path": "math/relative-motion/exact.js",
           "function": "curvilinearFromRect",
           "lines": [
-            122,
-            130
+            101,
+            103
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         }
       ]
     },
@@ -3941,10 +4483,10 @@
           "path": "math/relative-motion/exact.js",
           "function": "curvilinearFromRect",
           "lines": [
-            122,
-            130
+            101,
+            103
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         }
       ]
     },
@@ -3977,10 +4519,10 @@
           "path": "math/relative-motion/exact.js",
           "function": "curvilinearFromRect",
           "lines": [
-            122,
-            130
+            101,
+            103
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         }
       ]
     },
@@ -4013,10 +4555,10 @@
           "path": "math/relative-motion/exact.js",
           "function": "curvilinearFromRect",
           "lines": [
-            122,
-            130
+            101,
+            103
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         }
       ]
     },
@@ -4049,10 +4591,10 @@
           "path": "math/relative-motion/exact.js",
           "function": "rectFromCurvilinear",
           "lines": [
-            131,
-            140
+            104,
+            104
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         }
       ]
     },
@@ -4085,10 +4627,10 @@
           "path": "math/relative-motion/exact.js",
           "function": "rectFromCurvilinear",
           "lines": [
-            131,
-            140
+            104,
+            104
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         }
       ]
     },
@@ -4121,19 +4663,19 @@
           "path": "math/relative-motion/exact.js",
           "function": "relativeFromRv",
           "lines": [
-            142,
-            151
+            106,
+            111
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         },
         {
           "path": "math/relative-motion/exact.js",
           "function": "relativeStateSats",
           "lines": [
-            155,
-            169
+            115,
+            129
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4175,19 +4717,19 @@
           "path": "math/relative-motion/exact.js",
           "function": "chaseSatFromRic",
           "lines": [
-            182,
-            192
+            142,
+            152
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         },
         {
           "path": "math/relative-motion/exact.js",
           "function": "chaseRvFromRic",
           "lines": [
-            206,
-            212
+            162,
+            165
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4229,10 +4771,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "rmoeFromState",
           "lines": [
-            19,
-            30
+            22,
+            25
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4274,10 +4816,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "stateFromRmoe",
           "lines": [
-            32,
-            45
+            26,
+            26
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4319,10 +4861,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "rmoeAt",
           "lines": [
-            63,
-            73
+            28,
+            31
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4364,10 +4906,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "driftRate",
           "lines": [
-            75,
-            81
+            32,
+            32
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4409,10 +4951,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "sampleTrajectory",
           "lines": [
-            184,
-            192
+            50,
+            50
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         }
       ]
     },
@@ -4445,10 +4987,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "nmcLoop",
           "lines": [
-            50,
-            61
+            27,
+            27
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4490,10 +5032,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "timeToAngle",
           "lines": [
-            102,
-            104
+            37,
+            37
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4535,10 +5077,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "rule",
           "lines": [
-            156,
-            162
+            47,
+            47
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         }
       ]
     },
@@ -4574,7 +5116,7 @@
             23,
             27
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -4628,7 +5170,7 @@
             29,
             33
           ],
-          "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+          "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -4859,10 +5401,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "boundaryTable",
           "lines": [
-            83,
-            100
+            33,
+            36
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
@@ -4904,10 +5446,10 @@
           "path": "math/relative-motion/cw.js",
           "function": "classifyMotion",
           "lines": [
-            176,
-            182
+            49,
+            49
           ],
-          "sha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7"
+          "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",

@@ -2,7 +2,7 @@
 // All vector and matrix entries are finite binary64 numbers. Vectors have three components.
 /** Validate a three-vector (ordinary array); return it without mutation. */
 export function vector3(a, name = 'vector') {
-    if (!Array.isArray(a) || a.length !== 3 || ![0, 1, 2].every(i => Number.isFinite(a[i])))
+    if (!Array.isArray(a) || a.length !== 3 || !Number.isFinite(a[0]) || !Number.isFinite(a[1]) || !Number.isFinite(a[2]))
         throw new TypeError(`${name} must be a finite three-vector`);
     return a;
 }
@@ -16,7 +16,7 @@ function result(x) {
     if (!Number.isFinite(x)) throw new RangeError('Nonfinite arithmetic result');
     return x;
 }
-function checked(a) { return a.map(result); }
+function checked(a) { result(a[0]);result(a[1]);result(a[2]);return a; }
 /** Dot product, units of a times units of b. */
 export function dot(a, b) {
     vector3(a); vector3(b);
@@ -33,33 +33,33 @@ export function cross(a, b) {
 export function norm(a) {
     vector3(a);
     // @eq VEC-003 — Equation (3)
-    return result(Math.hypot(...a));
+    return result(Math.hypot(a[0],a[1],a[2]));
 }
 /** Unit direction; zero has no direction. Scaling avoids norm overflow/underflow. */
 export function unit(a) {
     vector3(a);
     // @eq VEC-004 — Equation (4)
-    const m = Math.max(...a.map(Math.abs));
+    const m = Math.max(Math.abs(a[0]),Math.abs(a[1]),Math.abs(a[2]));
     if (m === 0) throw new RangeError('Zero vector has no unit direction');
-    const b = a.map(x => x/m), n = Math.hypot(...b);
-    return b.map(x => x/n);
+    const b = [a[0]/m,a[1]/m,a[2]/m], n = Math.hypot(b[0],b[1],b[2]);
+    return [b[0]/n,b[1]/n,b[2]/n];
 }
 /** Componentwise addition/subtraction (same units). */
 export function add(a, b) {
     vector3(a); vector3(b);
     // @eq VEC-005 — Equation (5)
-    return checked(a.map((x,i) => x+b[i]));
+    return checked([a[0]+b[0],a[1]+b[1],a[2]+b[2]]);
 }
 export function subtract(a, b) {
     vector3(a); vector3(b);
     // @eq VEC-005 — Equation (5)
-    return checked(a.map((x,i) => x-b[i]));
+    return checked([a[0]-b[0],a[1]-b[1],a[2]-b[2]]);
 }
 /** Multiply vector by scalar. */
 export function scale(a, s) {
     vector3(a); finite(s);
     // @eq VEC-006 — Equation (6)
-    return checked(a.map(x => x*s));
+    return checked([a[0]*s,a[1]*s,a[2]*s]);
 }
 function matrix3(A) {
     if (!Array.isArray(A) || A.length !== 3) throw new TypeError('Expected 3 by 3 matrix');

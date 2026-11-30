@@ -21,73 +21,20 @@
     OM.define('elements', ['vec'], function (C, OC, V) {
         const MU = C.mu;
         const D2R = Math.PI / 180, R2D = 180 / Math.PI, TWO_PI = 2 * Math.PI;
-        const { dot, cross, norm } = V;
-        // Below these an orbit counts as circular (e) or equatorial (sin i) for the stand-in angles.
+        const K=OM.canonical;
         const CIRCULAR_E = 1e-10, EQUATORIAL_SIN_I = 1e-10;
-        const wrap360 = (deg) => ((deg % 360) + 360) % 360;
-        // Angle from a to b about the axis h (radians, 0 to 2 pi, in the direction of motion).
-        const angleAbout = (a, b, h) => {
-            const x = dot(a, b), y = dot(cross(a, b), h) / norm(h);
-            const ang = Math.atan2(y, x);
-            return ang < 0 ? ang + TWO_PI : ang;
-        };
-
+        const wrap360=K.wrap360;
         function rvFromElements(el) {
-            const i = el.i * D2R, O = el.raan * D2R, w = el.argp * D2R, nu = el.nu * D2R;
-            const cO = Math.cos(O), sO = Math.sin(O), cw = Math.cos(w), sw = Math.sin(w), ci = Math.cos(i), si = Math.sin(i);
-            const P = [cO * cw - sO * sw * ci, sO * cw + cO * sw * ci, sw * si];
-            const Q = [-cO * sw - sO * cw * ci, -sO * sw + cO * cw * ci, cw * si];
-            const p = Number.isFinite(el.a) ? el.a * (1 - el.e * el.e) : el.p;
-            if (!(p > 0) || !(1 + el.e*Math.cos(nu) > 0)) throw new RangeError('Invalid conic radius or semilatus rectum');
-            const rMag = p / (1 + el.e * Math.cos(nu));
-            const k = Math.sqrt(MU / p);
-            const cn = Math.cos(nu), sn = Math.sin(nu);
-            return {
-                r: [0, 1, 2].map((j) => rMag * (cn * P[j] + sn * Q[j])),
-                v: [0, 1, 2].map((j) => k * (-sn * P[j] + (el.e + cn) * Q[j]))
-            };
+            const p=Number.isFinite(el.a)?el.a*(1-el.e*el.e):el.p;
+            return K.stateFromElements({p,e:el.e,i:el.i*D2R,raan:el.raan*D2R,argp:el.argp*D2R,nu:el.nu*D2R},MU);
         }
-
-        function elementsFromRv(r, v, ref) {
-            const R = norm(r), Vm = norm(v);
-            if (!(R > 0)) throw new RangeError('Undefined elements at zero radius');
-            const h = cross(r, v), H = norm(h);
-            const n = [-h[1], h[0], 0], N = norm(n);
-            const eVec = r.map((x, k) => ((Vm * Vm - MU / R) * x - dot(r, v) * v[k]) / MU);
-            const e = norm(eVec);
-            const energy = Vm * Vm / 2 - MU / R;
-            const parabolic = Math.abs(energy) <= 32*Number.EPSILON*Math.max(Vm*Vm/2,MU/R);
-            const a = parabolic ? Infinity : -MU / (2 * energy);
-            const p = H * H / MU;
-            if (H <= 32*Number.EPSILON*R*Vm) throw new RangeError('Radial state: orbital plane and angles undefined');
-            const i = Math.atan2(N, h[2]) * R2D;
-            const circular = e < CIRCULAR_E;
-            const equatorial = N / H < EQUATORIAL_SIN_I;
-            const xHat = [1, 0, 0];
-            let raan, argp, nu;
-            if (!circular && !equatorial) {
-                raan = angleAbout(xHat, n, [0, 0, 1]) * R2D;   // atan2(n_y, n_x)
-                argp = angleAbout(n, eVec, h) * R2D;
-                nu = angleAbout(eVec, r, h) * R2D;
-            } else if (circular && !equatorial) {
-                raan = angleAbout(xHat, n, [0, 0, 1]) * R2D;
-                argp = 0;
-                nu = angleAbout(n, r, h) * R2D;                   // argument of latitude
-            } else if (!circular && equatorial) {
-                raan = 0;
-                argp = angleAbout(xHat, eVec, h) * R2D;           // longitude of periapsis
-                nu = angleAbout(eVec, r, h) * R2D;
-            } else {
-                raan = 0;
-                argp = 0;
-                nu = angleAbout(xHat, r, h) * R2D;                // true longitude
-            }
-            const el = {
-                a, e, i, raan: wrap360(raan), argp: wrap360(argp), nu: wrap360(nu), p, h: H, energy,
-                kind: (circular ? 'circular' : parabolic ? 'parabolic' : energy > 0 ? 'hyperbolic' : 'elliptical') + (equatorial ? ' equatorial' : ' inclined'),
-                undefinedAngles: { raan: equatorial, argp: circular || equatorial, nu: circular }
-            };
-            if (ref) keepReferenceAngles(el, ref);
+        function elementsFromRv(r,v,ref) {
+            const q=K.elementsFromState(Array.from(r),Array.from(v),MU,{circularTol:CIRCULAR_E,equatorialTol:EQUATORIAL_SIN_I});
+            if(!q.canonical)throw new RangeError('Radial state: orbital plane and angles undefined');
+            const c=q.canonical;
+            const el={a:q.a===null?Infinity:q.a,e:q.e,i:q.i*R2D,raan:wrap360(c.raan*R2D),argp:wrap360(c.argp*R2D),nu:wrap360(c.nu*R2D),p:q.p,h:q.H,energy:q.energy,
+                kind:q.kind+(q.equatorial?' equatorial':' inclined'),undefinedAngles:{raan:q.equatorial,argp:q.circular||q.equatorial,nu:q.circular}};
+            if(ref)keepReferenceAngles(el,ref);
             return el;
         }
 
@@ -122,11 +69,9 @@
         // forces have moved a little off it, it stays steady where the osculating true anomaly of a
         // nearly circular orbit would jump about.
         function angleOnOrbit(r, el) {
-            const O = el.raan * D2R, w = el.argp * D2R, i = el.i * D2R;
-            const cO = Math.cos(O), sO = Math.sin(O), cw = Math.cos(w), sw = Math.sin(w), ci = Math.cos(i), si = Math.sin(i);
-            const P = [cO * cw - sO * sw * ci, sO * cw + cO * sw * ci, sw * si];
-            const Q = [-cO * sw - sO * cw * ci, -sO * sw + cO * cw * ci, cw * si];
-            return wrap360(Math.atan2(dot(r, Q), dot(r, P)) * R2D);
+            const Q=K.pqwToEciMatrix(el.raan*D2R,el.i*D2R,el.argp*D2R);
+            const local=K.matVec(K.transpose(Q),Array.from(r));
+            return wrap360(Math.atan2(local[1],local[0])*R2D);
         }
 
         return { CIRCULAR_E, EQUATORIAL_SIN_I, rvFromElements, elementsFromRv, keepReferenceAngles, angleOnOrbit };

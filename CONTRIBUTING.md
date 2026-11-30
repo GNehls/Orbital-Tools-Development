@@ -1,6 +1,6 @@
 # Contributing mathematical modules
 
-This repository contains the educational tools, their compatibility mathematics, and a portable scientific library. New capabilities should be independent of presentation. The portable API is `math/index.mjs`; the existing website has an established classic-script `OrbitMath` interface, and the practice pages use independent `TestReviewMath` course equations. Do not change tool files or loader order as part of unrelated mathematical development. During the current pre-integration phase the original source is frozen.
+This repository contains the educational tools, their compatibility mathematics, and a portable scientific library. New capabilities should be independent of presentation. The portable API is `math/index.mjs`; the existing website has an established classic-script `OrbitMath` interface, and the practice pages use independent `TestReviewMath` course equations. Do not change tool files or loader order as part of unrelated mathematical development. Core classic adapters now delegate to the canonical library. Rebuild and verify the generated classic representation using the [compatibility guide](math/compatibility/README.md) after any portable module change. Record approved source and test changes in the reviewed hash allowlist.
 
 ## 1. Module boundaries and dependency direction
 

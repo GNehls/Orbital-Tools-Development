@@ -13,6 +13,7 @@ Use the explicit function signatures in the source for the required input fields
 - `cowellDerivative`
 - `dynamicalTime`
 - `periapsisTime`
+- `createCowellStepper(options)`: prepares immutable force/integration configuration; returns a callable `(r,v,dt,epoch,onStep)` for independent arcs without rebuilding the force model.
 - `propagateCowell`
 
 ## Assumptions and limitations

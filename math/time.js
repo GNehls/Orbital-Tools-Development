@@ -25,43 +25,12 @@
             if (Number.isNaN(ms)) throw new Error(`Cannot read the start time "${epoch}"`);
             return ms;
         }
-        const julianDate = (ms) => ms / (T.DAY_S * 1000) + T.JD_UNIX_EPOCH;
-
-        // Greenwich mean sidereal time, radians (IAU 1982, in days and centuries from J2000).
-        function gmst(jd) {
-            const d = jd - T.JD_J2000, c = d / T.DAYS_PER_CENTURY, k = OC.GMST;
-            const deg = k[0] + k[1] * d + k[2] * c * c + k[3] * c * c * c;
-            return (((deg % 360) + 360) % 360) * D2R;
-        }
-
-        // Low-precision Sun (Astronomical Almanac), geocentric equatorial km: about 0.01 deg.
-        function sunPosition(jd, AU = OC.THIRD_BODY.AU) {
-            const s = OC.SUN_SERIES;
-            const n = jd - T.JD_J2000;
-            const L = s.L[0] + s.L[1] * n;
-            const g = (s.g[0] + s.g[1] * n) * D2R;
-            const lambda = (L + s.lon[0] * Math.sin(g) + s.lon[1] * Math.sin(2 * g)) * D2R;
-            const eps = (s.eps[0] + s.eps[1] * n) * D2R;
-            const R = (s.R[0] + s.R[1] * Math.cos(g) + s.R[2] * Math.cos(2 * g)) * AU;
-            return [R * Math.cos(lambda), R * Math.cos(eps) * Math.sin(lambda), R * Math.sin(eps) * Math.sin(lambda)];
-        }
-
-        // Low-precision Moon (Astronomical Almanac), geocentric equatorial km: about 0.3 deg in
-        // longitude, 0.2 deg in latitude.
-        function moonPosition(jd) {
-            const m = OC.MOON_SERIES;
-            const t = (jd - T.JD_J2000) / T.DAYS_PER_CENTURY;
-            const s = (deg) => Math.sin(deg * D2R), c = (deg) => Math.cos(deg * D2R);
-            const sum = (terms, f) => terms.reduce((acc, [amp, phase, rate]) => acc + amp * f(phase + rate * t), 0);
-            const lambda = m.lonBase[0] + m.lonBase[1] * t + sum(m.lonSin, s);
-            const beta = sum(m.latSin, s);
-            const parallax = m.parallaxBase + sum(m.parallaxCos, c);
-            const r = m.parallaxRadius / s(parallax);
-            const l = c(beta) * c(lambda);
-            const mm = m.cosEps * c(beta) * s(lambda) - m.sinEps * s(beta);
-            const n = m.sinEps * c(beta) * s(lambda) + m.cosEps * s(beta);
-            return [r * l, r * mm, r * n];
-        }
+        const K=OM.canonical;
+        const julianDate=ms=>K.julianDate(ms);
+        const fromJD=jd=>(jd-T.JD_UNIX_EPOCH)*T.DAY_S*1000;
+        function gmst(jd){return K.earthRotation(fromJD(jd)).theta;}
+        function sunPosition(jd,AU=OC.THIRD_BODY.AU){return K.approximateSun(fromJD(jd),AU);}
+        function moonPosition(jd){return K.approximateMoon(fromJD(jd));}
         return { LOAD_TIME_MS, toMs, julianDate, gmst, sunPosition, moonPosition };
     });
 })(typeof window !== 'undefined' ? window : globalThis);

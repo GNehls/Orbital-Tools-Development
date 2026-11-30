@@ -38,7 +38,7 @@ The perifocal frame (PQW) is aligned with the orbit. Its origin is the central b
 A=R_z(\Omega)R_x(i)R_z(\omega) \tag{30}
 ```
 
-**Implementation Reference — FRM-005, Equation (30).** `math/frames/frames.mjs::pqwToEciMatrix` (lines 20–23). SciPy intrinsic ZXZ rotation oracle; direct state reconstruction independently checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-005, Equation (30).** `math/frames/frames.mjs::pqwToEciMatrix` (lines 20–23). SciPy intrinsic ZXZ rotation oracle; direct state reconstruction independently checked. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/elements.js::rvFromElements` (lines 27–30).
 
 ### 6.2 Rotation of a state, not just a vector
 
@@ -49,7 +49,7 @@ Let $`Q`$ be a matrix whose rows are the rotating coordinate axes expressed in i
 \mathbf p=Q\mathbf r,\qquad \dot{\mathbf p}=Q\mathbf v-\vec{\varpi}\times\mathbf p \tag{31}
 ```
 
-**Implementation Reference — FRM-006, Equation (31).** `math/frames/frames.mjs::rotatingState` (lines 33–38). Transport term is subtracted; Earth and RIC independent checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-006, Equation (31).** `math/frames/frames.mjs::rotatingState` (lines 33–38). Transport term is subtracted; Earth and RIC independent checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/relative-motion/exact.js::relativeFromRv` (lines 106–111).
 
 The inverse uses the transpose of the rotation matrix. Add the frame-motion term back to the rotating velocity before transforming it to inertial components. If the frames have different origins, first subtract the origin state or add it back as appropriate (Equations 36–37).
 
@@ -58,7 +58,7 @@ The inverse uses the transpose of the rotation matrix. Add the frame-motion term
 \mathbf r=Q^T\mathbf p,\qquad \mathbf v=Q^T(\dot{\mathbf p}+\vec{\varpi}\times\mathbf p) \tag{32}
 ```
 
-**Implementation Reference — FRM-007, Equation (32).** `math/frames/frames.mjs::inertialState` (lines 39–44). Inverse sign verified with independent state references and round trips. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-007, Equation (32).** `math/frames/frames.mjs::inertialState` (lines 39–44). Inverse sign verified with independent state references and round trips. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/relative-motion/exact.js::chaseRvFromRic` (lines 162–165).
 
 ### 6.3 Educational Earth-centered Earth-fixed frame
 
@@ -82,7 +82,7 @@ The radial/in-track/cross-track (RIC) frame follows a target spacecraft. Its ori
 \hat{\mathbf C}^T\end{bmatrix} \tag{34}
 ```
 
-**Implementation Reference — FRM-009, Equation (34).** `math/frames/frames.mjs::ricBasis` (lines 58–66). Normalized cross product and reorthogonalization are equivalent in exact arithmetic; rejects unresolved plane. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-009, Equation (34).** `math/frames/frames.mjs::ricBasis` (lines 58–66). Normalized cross product and reorthogonalization are equivalent in exact arithmetic; rejects unresolved plane. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/relative-motion/exact.js::basisFromRv` (lines 87–92).
 
 As the target moves, the RIC frame rotates. It can also tilt when an acceleration acts out of the orbital plane. Differentiate the radial unit vector to obtain $`\dot{\hat{\mathbf R}}=(H_T/R_T^2)\hat{\mathbf I}`$. Angular momentum changes at the rate $`\dot{\mathbf h}_T=\mathbf r_T\times\mathbf a_T`$. The cross-track acceleration is $`a_C=\hat{\mathbf C}\cdot\mathbf a_T`$. Differentiating the direction of angular momentum gives $`\dot{\hat{\mathbf C}}=-(R_Ta_C/H_T)\hat{\mathbf I}`$. A rotating unit vector changes at the rate given by the cross product of angular velocity and that vector. Comparing these derivatives gives the two components in Equation (35). The in-track speed is $`v_I=H_T/R_T`$, in km/s.
 
@@ -95,7 +95,7 @@ H_T/R_T^2\end{bmatrix}=\begin{bmatrix}a_C/v_I\\
 v_I/R_T\end{bmatrix} \tag{35}
 ```
 
-**Implementation Reference — FRM-010, Equation (35).** `math/frames/frames.mjs::ricFrame` (lines 68–73). Actual target acceleration required; independently differentiated DOP853 two-body and J2 trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-010, Equation (35).** `math/frames/frames.mjs::ricFrame` (lines 68–73). Actual target acceleration required; independently differentiated DOP853 two-body and J2 trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/relative-motion/exact.js::basisFromRv` (lines 87–92).
 
 In two-body motion, the acceleration lies in the orbital plane, so $`a_C=0`$. With an out-of-plane perturbation, the radial-axis rotation is generally nonzero. Let the chase position and velocity be $`\mathbf r_C`$ (km) and $`\mathbf v_C`$ (km/s) at the same time as the target. Subtract the target state, then apply Equation (31). The result is the straight Cartesian relative position $`\vec{\rho}`$ in km and its rate $`\dot{\vec{\rho}}`$ in km/s.
 
@@ -104,13 +104,13 @@ In two-body motion, the acceleration lies in the orbital plane, so $`a_C=0`$. Wi
 \vec{\rho}=Q_{RIC}(\mathbf r_C-\mathbf r_T),\qquad \dot{\vec{\rho}}=Q_{RIC}(\mathbf v_C-\mathbf v_T)-\vec{\varpi}_{RIC}\times\vec{\rho} \tag{36}
 ```
 
-**Implementation Reference — FRM-011, Equation (36).** `math/frames/frames.mjs::relativeRic` (lines 74–78). Delegates to Equation (31); independently generated target/chase states and specified relative rates. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-011, Equation (36).** `math/frames/frames.mjs::relativeRic` (lines 74–78). Delegates to Equation (31); independently generated target/chase states and specified relative rates. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/relative-motion/exact.js::relativeFromRv` (lines 106–111).
 
 <!-- @eq FRM-012 -->
 ```math
 \mathbf r_C=\mathbf r_T+Q_{RIC}^T\vec{\rho},\qquad \mathbf v_C=\mathbf v_T+Q_{RIC}^T(\dot{\vec{\rho}}+\vec{\varpi}_{RIC}\times\vec{\rho}) \tag{37}
 ```
 
-**Implementation Reference — FRM-012, Equation (37).** `math/frames/frames.mjs::chaseFromRic` (lines 79–84). Delegates to Equation (32); independent state comparisons, not only round trips. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-012, Equation (37).** `math/frames/frames.mjs::chaseFromRic` (lines 79–84). Delegates to Equation (32); independent state comparisons, not only round trips. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/relative-motion/exact.js::chaseRvFromRic` (lines 162–165).
 
 [Previous chapter](chapter-05.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-07.md)

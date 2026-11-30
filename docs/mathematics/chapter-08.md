@@ -22,7 +22,7 @@ A&=2-\mathbf u\cdot\mathbf u,\quad \eta=(\mathbf r_0/R_0)\cdot\mathbf u,\quad \t
 \end{aligned}\tag{50}
 ```
 
-**Implementation Reference — KEP-003, Equation (50).** `math/propagation/kepler.mjs::setup` (lines 5–13). Explicit mu, units and energy scaling; independent state and invalid-input checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::universal` (lines 42–50); `math/propagation/kepler.js::kepler` (lines 103–111).
+**Implementation Reference — KEP-003, Equation (50).** `math/propagation/kepler.mjs::setup` (lines 5–13). Explicit mu, units and energy scaling; independent state and invalid-input checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::universal` (lines 11–11); `math/propagation/kepler.js::kepler` (lines 12–12).
 
 For a bound nonradial orbit, after a complete period the position and velocity are unchanged. Let $`n_{*}=A\sqrt A`$ be the dimensionless mean motion, $`n=n_{*}/T_{*}`$ be mean motion in rad/s, and $`P_{*}=2\pi/n_{*}`$ the orbital period divided by $`T_{*}`$. The solver discards whole revolutions using the signed remainder. Call the resulting scaled interval $`t_{*}`$. For unbound or radial motion, do not discard turns. A zero reduced interval returns a copy of the initial state. Very large time values can lose precision before the remainder is taken.
 
@@ -31,7 +31,7 @@ For a bound nonradial orbit, after a complete period the position and velocity a
 P_{*}=\frac{2\pi}{A\sqrt A},\qquad t_{*}=\tau\bmod_{\mathrm{trunc}}P_{*}\quad(A>0)\tag{51}
 ```
 
-**Implementation Reference — KEP-004, Equation (51).** `math/propagation/kepler.mjs::reducedTime` (lines 14–19). Signed time remainder; tests for 1,000 forward and backward revolutions. Legacy uses positive remainder. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 111–115).
+**Implementation Reference — KEP-004, Equation (51).** `math/propagation/kepler.mjs::reducedTime` (lines 14–19). Signed time remainder; tests for 1,000 forward and backward revolutions. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::kepler` (lines 12–12).
 
 ### 8.3 Supporting numerical functions
 
@@ -51,7 +51,7 @@ Universal variables use two dimensionless functions, $`C(z)`$ and $`S(z)`$, call
 C(z)=\sum_{k=0}^{\infty}\frac{(-z)^k}{(2k+2)!},\qquad S(z)=\sum_{k=0}^{\infty}\frac{(-z)^k}{(2k+3)!}\tag{53}
 ```
 
-**Implementation Reference — KEP-006, Equation (53).** `math/propagation/kepler.mjs::stumpff` (lines 29–35). Seventeen series terms; compared with 60-digit mpmath series. Legacy constant-only approximation differs. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::c2` (lines 18–27); `math/propagation/kepler.js::c3` (lines 29–39).
+**Implementation Reference — KEP-006, Equation (53).** `math/propagation/kepler.mjs::stumpff` (lines 29–35). Seventeen series terms; compared with 60-digit mpmath series. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::c2` (lines 8–8); `math/propagation/kepler.js::c3` (lines 9–9).
 
 For larger arguments use trigonometric functions for positive $`z`$, and hyperbolic functions for negative $`z`$. Here sinh and cosh are defined as half the difference and half the sum of the positive and negative exponential functions, respectively. Put $`y=\sqrt{|z|}`$. The code evaluates the half-angle identity for $`1-\cos y`$ or $`\cosh y-1`$ to improve numerical accuracy.
 
@@ -69,7 +69,7 @@ S(z)&=\begin{cases}
 \end{aligned}\tag{54}
 ```
 
-**Implementation Reference — KEP-007, Equation (54).** `math/propagation/kepler.mjs::stumpff` (lines 29–40). Equivalent half-angle closed forms; 60-digit reference over both signs and switch boundary. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::c2` (lines 18–27); `math/propagation/kepler.js::c3` (lines 29–39).
+**Implementation Reference — KEP-007, Equation (54).** `math/propagation/kepler.mjs::stumpff` (lines 29–40). Equivalent half-angle closed forms; 60-digit reference over both signs and switch boundary. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::c2` (lines 8–8); `math/propagation/kepler.js::c3` (lines 9–9).
 
 Both Kepler methods require solving an equation of the form $`F(x)=0`$. The variable $`x`$ represents an anomaly change, or a scaled universal anomaly; its meaning will be defined for each method. Newton's method uses the tangent line to estimate the next root. Its correction is $`F(x)/F'(x)`$, where the prime denotes differentiation with respect to the solver variable. The solver keeps a bracket $`[l,h]`$ around the root. If a Newton step would leave that interval, or its derivative is not positive, it uses the midpoint instead. After each evaluation it tightens the bracket according to the sign of the residual. Let $`u_m=2^{-52}`$ be machine epsilon and $`b_F`$ be the absolute target in the time equation. The default limit is 128 evaluations. Except for a computed zero, both the residual and correction must satisfy the following checks. A failure throws an error instead of returning an unconverged spacecraft state.
 
@@ -81,7 +81,7 @@ x_{\mathrm{next}}&=x-F(x)/F'(x)\\
 \end{aligned}\tag{55}
 ```
 
-**Implementation Reference — KEP-008, Equation (55).** `math/propagation/kepler.mjs::solveRoot` (lines 42–60). Bracketed Newton or midpoint, residual and correction checks, explicit failure; iteration-limit test. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 120–131); `math/propagation/kepler.js::universal` (lines 73–83).
+**Implementation Reference — KEP-008, Equation (55).** `math/propagation/kepler.mjs::solveRoot` (lines 42–60). Bracketed Newton or midpoint, residual and correction checks, explicit failure; iteration-limit test. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::kepler` (lines 12–12); `math/propagation/kepler.js::universal` (lines 11–11).
 
 Here $`x_{\min}`$ is JavaScript's smallest positive representable number. The acceptance test uses the calculated residual and Newton correction, not an independently proven state-error bound. A computed zero is not proof of an exact mathematical root. The midpoint fallback uses Equation (14).
 
@@ -126,7 +126,7 @@ For an ellipse, eccentric anomaly $`E`$ (rad) is an angle defined on an auxiliar
 c_0=1-A,\qquad s_0=\eta\sqrt A,\qquad \Delta M=A\sqrt A\,t_{*}\tag{58}
 ```
 
-**Implementation Reference — KEP-011, Equation (58).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–86). Difference-form anomaly components from scaled inputs; independent elliptical trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 103–119).
+**Implementation Reference — KEP-011, Equation (58).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–86). Difference-form anomaly components from scaled inputs; independent elliptical trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::kepler` (lines 12–12).
 
 Subtract the target change in mean anomaly to form the root equation. Its derivative equals the orbital radius divided by $`a`$ and is positive for a nonradial ellipse. The code starts at $`x=\Delta M`$ with a bracket from $`\Delta M-2`$ to $`\Delta M+2`$. Because $`e<1`$, the difference between changes in mean and eccentric anomaly has magnitude less than two radians; the root lies inside this bracket. The code uses Equation (52) and $`1-\cos x=2\sin^2(x/2)`$ to avoid subtracting almost equal numbers. The new method delegates near-parabolic ellipses ($`0<A<10^{-4}`$) to universal variables to avoid poorly scaled elliptical coefficients.
 
@@ -138,7 +138,7 @@ F'(x)&=1-c_0\cos x+s_0\sin x
 \end{aligned}\tag{59}
 ```
 
-**Implementation Reference — KEP-012, Equation (59).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–89). Stable residual and analytic derivative; independent DOP853 state checks, including signed time. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 116–131).
+**Implementation Reference — KEP-012, Equation (59).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–89). Stable residual and analytic derivative; independent DOP853 state checks, including signed time. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::kepler` (lines 12–12).
 
 ### 8.6 Reconstruct the state using Lagrange coefficients
 
@@ -152,7 +152,7 @@ f&=1-\frac{1-\cos x}{A},\qquad g=T_{*}\left(t_{*}-\frac{x-\sin x}{A\sqrt A}\righ
 \end{aligned}\tag{60}
 ```
 
-**Implementation Reference — KEP-013, Equation (60).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–96). Position and velocity coefficients in scaled form; reference states and Lagrange identity. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 132–139).
+**Implementation Reference — KEP-013, Equation (60).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–96). Position and velocity coefficients in scaled form; reference states and Lagrange identity. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::kepler` (lines 12–12).
 
 Evaluate $`f`$ and $`g`$ first, calculate position and its radius, then evaluate their derivatives and calculate velocity. Conservation of angular momentum implies $`f\dot g-\dot f g=1`$ for nonradial motion, since taking the cross product of the two expressions below multiplies the initial angular momentum by that scalar. This provides an independent consistency check, not a sufficient proof of correct propagation.
 
@@ -161,7 +161,7 @@ Evaluate $`f`$ and $`g`$ first, calculate position and its radius, then evaluate
 \mathbf r_f=f\mathbf r_0+g\mathbf v_0,\qquad \mathbf v_f=\dot f\mathbf r_0+\dot g\mathbf v_0\tag{61}
 ```
 
-**Implementation Reference — KEP-014, Equation (61).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–100); `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Linear combination of the initial state; independent DOP853 states and nonradial invariant checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 132–139); `math/propagation/kepler.js::universal` (lines 90–99).
+**Implementation Reference — KEP-014, Equation (61).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–100); `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Linear combination of the initial state; independent DOP853 states and nonradial invariant checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::kepler` (lines 12–12); `math/propagation/kepler.js::universal` (lines 11–11).
 
 ### 8.7 Universal-variable Kepler equation
 
@@ -175,7 +175,7 @@ F'(x)&=1+\eta x(1-zS(z))+(1-A)x^2 C(z)
 \end{aligned}\tag{62}
 ```
 
-**Implementation Reference — KEP-015, Equation (62).** `math/propagation/kepler.mjs::propagateUniversal` (lines 102–111). Dimensionless signed root; independent conic and radial reference states. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::universal` (lines 73–83).
+**Implementation Reference — KEP-015, Equation (62).** `math/propagation/kepler.mjs::propagateUniversal` (lines 102–111). Dimensionless signed root; independent conic and radial reference states. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::universal` (lines 11–11).
 
 The solver brackets the nonnegative anomaly magnitude, starting at zero and an upper bound equal to the smaller of one and $`|t_{*}|`$. It doubles the upper bound until the time equation has opposite signs at the two ends. For radial motion it caps the upper bound at the first collision anomaly (Equation 64). Newton's method then solves inside the bracket. Finite arithmetic, extreme hyperbolic arguments and nearly singular trajectories may limit the representable domain; the solver throws if it cannot bracket or converge.
 
@@ -189,7 +189,7 @@ f&=1-x^2 C(z),\qquad g=T_{*}(t_{*}-x^3 S(z))\\
 \end{aligned}\tag{63}
 ```
 
-**Implementation Reference — KEP-016, Equation (63).** `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Scaled Stumpff coefficients and derivatives; DOP853 comparisons and Lagrange identity. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::universal` (lines 85–99).
+**Implementation Reference — KEP-016, Equation (63).** `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Scaled Stumpff coefficients and derivatives; DOP853 comparisons and Lagrange identity. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::universal` (lines 11–11).
 
 For radial motion the root must not be bracketed past the first collision. In the bound case the change in eccentric anomaly to collision is $`E`$ toward the point or $`2\pi-E`$ away from it, using $`E`$ from Equation (56). In the unbound case moving toward the point, the change in hyperbolic anomaly is $`H`$ from that equation. The parabolic limit is $`\sqrt 2`$. Let $`b_{\mathrm{cap}}`$ be the upper limit on the magnitude of the universal anomaly. The bound radial case at rest has $`E=\pi`$, so either choice gives the same limit. This cap only applies to radial states.
 
@@ -216,7 +216,7 @@ The public dispatcher selects the elliptical difference equation for ordinary bo
 \end{cases}\tag{65}
 ```
 
-**Implementation Reference — KEP-018, Equation (65).** `math/propagation/kepler.mjs::propagateKepler` (lines 134–138). Explicit bound/nonradial selection; near-parabolic delegation and open/radial tests. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 103–110).
+**Implementation Reference — KEP-018, Equation (65).** `math/propagation/kepler.mjs::propagateKepler` (lines 134–138). Explicit bound/nonradial selection; near-parabolic delegation and open/radial tests. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `math/propagation/kepler.js::kepler` (lines 12–12).
 
 ### 8.8 Worked example — one orbit, both Kepler formulations
 

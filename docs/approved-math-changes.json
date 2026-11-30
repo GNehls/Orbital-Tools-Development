@@ -1,25 +1,75 @@
 {
-  "description": "M11 initial correction: user directed known legacy failures be corrected; narrow mathematical changes only, including one page-specific math file. Original manifest retained.",
+  "description": "M11 corrections and M11B reviewed math-only compatibility activation; original manifest retained.",
   "files": [
+    {
+      "path": "_tests/cowell.test.js",
+      "originalSha256": "8710772d382ba17e64779cce79671eaa912a05c689889ec64e0306e9bfeb58de",
+      "sha256": "3a27387f3a0fec294bccf1c1bbb2e15d432eb83588f8ae99fe79b9ccb231df6d"
+    },
+    {
+      "path": "_tests/orbits-math.test.js",
+      "originalSha256": "325a564d3db72d604fc167b1ea9eeb7f476635c91166c13177c6c701d685c8a2",
+      "sha256": "6d97d71b593fe38cde24c1cf54748fa8cd0e40991a9138b731fb06a02503e9d6"
+    },
+    {
+      "path": "_tests/perturbations.test.js",
+      "originalSha256": "fb660dbd4bbd50532ac62a587565de0f5630502c3f29b7e69968a8c2e3c5fba5",
+      "sha256": "ebb994cb022b378038075df4e34f780524ff94558518c54fb603f580c2eef302"
+    },
+    {
+      "path": "math/README.md",
+      "originalSha256": "ec5907730c37b342d386e582d6331eca914a5e60dda038b6636c3ddd42878fb2",
+      "sha256": "8d6f31a4738d8d36a3df6540b0774e278596494812bc740ab5cd6fc222a7b57f"
+    },
+    {
+      "path": "math/common.js",
+      "originalSha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+      "sha256": "389e6b436bd1b40b5aa3e2ff3cf6c0a9b5e3c87e8bc94ea432c0c28c6c039ce3"
+    },
     {
       "path": "math/elements.js",
       "originalSha256": "aaadf011c2ac1abf4deaf2d2ad93ac00aeb159e8d89ce6fe06fc64dcbe109089",
-      "sha256": "c3eb1a7d7a95faa23ee02e5ccd478f629b5396639eb08c9240231b9efa55042d"
+      "sha256": "249350d467cd571482f0fc57883f23838c7556f2a149d8a89cba29e063020cc7"
     },
     {
       "path": "math/propagation/cowell.js",
       "originalSha256": "f73b18c35d9d908250f6f5bf0ecfc3217a1940a5982559b14d8bf770fcbe8e22",
-      "sha256": "aac2ead8c1011a5e34d2805b5b2462a6ca364a846ad6be27eec1c153e4dfdeff"
+      "sha256": "89dbc9232d5da5fa25549c58bdaf3c12e9bea3e3729d0b5cc90e74f259efecdf"
+    },
+    {
+      "path": "math/propagation/kepler.js",
+      "originalSha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
+      "sha256": "6d1faaf9eea38f385a1d9568fe4dce8879e17de5fe56356f93f6049d3804371d"
+    },
+    {
+      "path": "math/propagation/perturbations.js",
+      "originalSha256": "a3f2dbd963511b8b2afe25b05ee458dd00e899cb5320328f4f4aa169007d9e19",
+      "sha256": "9d9eed462ff1d092e1d4505b25e20776c9c0d1ebe613a9a33869101d101f5bce"
     },
     {
       "path": "math/propagation/propagate.js",
       "originalSha256": "c7e67f4ef10fe7adb1d8368b8833b0ab7a08f6c853b1a21edcbcafe76b1d0f4d",
-      "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+      "sha256": "947f2b0767fe54cc58c51dfe1f55a4feb93a4d033c022a7d880b5112edc70553"
+    },
+    {
+      "path": "math/propagation/solvers.js",
+      "originalSha256": "69215dbcecd2c55fbb4399ced4c4a927297d504363b840a13d8e2fa6a459aa2f",
+      "sha256": "334e6ba6fc3b13b32fc90c490e73fbe8ffb43de965e2b491ef576dcdb76cc6f5"
+    },
+    {
+      "path": "math/relative-motion/cw.js",
+      "originalSha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7",
+      "sha256": "6a41e9c9602146a3210f339a67ad0dcfb0701c33adb00e36b176a21ae84aa159"
     },
     {
       "path": "math/relative-motion/exact.js",
       "originalSha256": "51609fed299e5adeeaacc2c04ee93c45d8ea3379e751490e07e97a113eaef816",
-      "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+      "sha256": "4ebe96b06e74709e64420824f03c1c768323361293f5a0c70c43935822443fd1"
+    },
+    {
+      "path": "math/time.js",
+      "originalSha256": "07dfdc64efe20177d828c8120eb2e00d9ac117b021654d70e892b3f224dac324",
+      "sha256": "abe0b9d66cd9849bedfd6ebfcb897ba9df1fcec833987a77374945829055e81b"
     },
     {
       "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",

@@ -1,7 +1,7 @@
 // Portable educational time model. All epochs explicit; no ambient clock.
 import {finite, radians, wrapPositive, TWO_PI} from '../foundations/vectors.mjs';
 import {constants} from '../foundations/constants/profiles.mjs';
-const T=constants.TIME;
+const T=constants.TIME, GMST_LINEAR=Number((constants.GMST[1]-360).toFixed(11));
 /** POSIX UTC milliseconds, or an explicitly offset ISO timestamp / Date. No leap seconds. */
 export function epochMilliseconds(epoch) {
     if (typeof epoch === 'number') return finite(epoch,'epoch milliseconds');
@@ -28,7 +28,7 @@ export function earthRotation(epoch, dut1=0) {
     const c=d/T.DAYS_PER_CENTURY, k=constants.GMST;
     // @eq TIM-003 — Equation (27)
     // Preserve the published 11 decimal places after subtracting 360.
-    const deg=k[0]+360*((fraction+d0%1)%1)+Number((k[1]-360).toFixed(11))*d+k[2]*c*c+k[3]*c*c*c;
+    const deg=k[0]+360*((fraction+d0%1)%1)+GMST_LINEAR*d+k[2]*c*c+k[3]*c*c*c;
     const theta=wrapPositive(radians(deg),TWO_PI);
     // @eq TIM-004 — Equation (28)
     const rate=radians(k[1]+(2*k[2]*c+3*k[3]*c*c)/T.DAYS_PER_CENTURY)/T.DAY_S;

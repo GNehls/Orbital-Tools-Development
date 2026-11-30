@@ -46,33 +46,18 @@
         }
 
         function coesToRv(coe) {
-            const i = coe.i * D2R, O = coe.raan * D2R, w = coe.argp * D2R, nu = coe.nu * D2R;
-            const cO = Math.cos(O), sO = Math.sin(O), cw = Math.cos(w), sw = Math.sin(w);
-            const ci = Math.cos(i), si = Math.sin(i);
-            const P = [cO * cw - sO * sw * ci, sO * cw + cO * sw * ci, sw * si];
-            const Q = [-cO * sw - sO * cw * ci, -sO * sw + cO * cw * ci, cw * si];
-            const p = coe.a * (1 - coe.e * coe.e);
-            const r = p / (1 + coe.e * Math.cos(nu));
-            const k = Math.sqrt(MU / p);
-            const cn = Math.cos(nu), sn = Math.sin(nu);
-            return {
-                r: [r * (cn * P[0] + sn * Q[0]), r * (cn * P[1] + sn * Q[1]), r * (cn * P[2] + sn * Q[2])],
-                v: [k * (-sn * P[0] + (coe.e + cn) * Q[0]), k * (-sn * P[1] + (coe.e + cn) * Q[1]), k * (-sn * P[2] + (coe.e + cn) * Q[2])]
-            };
+            return OM.canonical.stateFromElements({p:coe.a*(1-coe.e*coe.e),e:coe.e,i:coe.i*D2R,raan:coe.raan*D2R,argp:coe.argp*D2R,nu:coe.nu*D2R},MU);
         }
 
         // The conic through an ECI state: semi-latus rectum p, eccentricity e, perifocal unit
         // vectors P (toward perigee, or along r for a circle) and Q, and the true anomaly nu0 (rad)
         // of r. null when the state does not define an orbit.
         function conicFromRv(r, v) {
-            const h = cross(r, v);
-            const hn = norm(h), rn = norm(r);
-            if (hn === 0 || rn === 0) return null;
-            const ev = cross(v, h).map((x, k) => x / MU - r[k] / rn);   // eccentricity vector
-            const e = norm(ev);
-            const P = e > 1e-9 ? ev.map((x) => x / e) : r.map((x) => x / rn);
-            const Q = cross(h.map((x) => x / hn), P);
-            return { p: hn * hn / MU, e, P, Q, nu0: Math.atan2(dot(r, Q), dot(r, P)) };
+            if(norm(r)===0)return null;
+            const q=OM.canonical.orbitalInvariants(Array.from(r),Array.from(v),MU);
+            if(q.planeUnresolved)return null;
+            const P=q.e>1e-9?unit(q.eVec):unit(r),Q=cross(unit(q.h),P);
+            return {p:q.p,e:q.e,P,Q,nu0:Math.atan2(dot(r,Q),dot(r,P))};
         }
 
         // The RIC axes at time t, as ECI unit vectors, with the target's state and the frame's turn rate.
@@ -100,16 +85,10 @@
         }
         // The target's RIC axes from its r and v: R along r, C along h, I = C x R; omega = |h| / r^2.
         function basisFromRv(rv) {
-            const h = cross(rv.r, rv.v);
-            const R = unit(rv.r);
-            const C = unit(h);
-            const I = cross(C, R);
-            const rr = dot(rv.r, rv.r);
-            // @eq FRM-010 — Equation (35): radial component from cross-track acceleration.
-            // If acceleration is omitted, this is explicitly the fixed-plane (two-body) transform.
-            const ac = rv.a ? dot(rv.a,C) : 0;
-            const omegaR = rv.a && Math.abs(ac)>32*Number.EPSILON*norm(rv.a) ? Math.sqrt(rr)*ac/norm(h) : 0;
-            return { R, I, C, r: rv.r.slice(), v: rv.v.slice(), omega: norm(h) / rr, ...(omegaR ? {omegaR} : {}) };
+            const K=OM.canonical,r=Array.from(rv.r),v=Array.from(rv.v),a=rv.a?Array.from(rv.a):[0,0,0];
+            const {Q,omega}=K.ricFrame(r,v,a),[R,I,C]=Q;
+            const omegaR=rv.a&&Math.abs(dot(a,C))>32*Number.EPSILON*norm(a)?omega[0]:0;
+            return {R,I,C,r,v,omega:omega[2],...(omegaR?{omegaR}:{})};
         }
 
         /* Exact relative motion and the two RIC axis types ---------------------------------------- */
@@ -120,34 +99,15 @@
         // States are [x, y, z, xdot, ydot, zdot], rates seen from the rotating RIC axes; rt and rtDot
         // are the target's radius and its rate of change.
         function curvilinearFromRect(s, rt, rtDot) {
-            const px = rt + s[0], py = s[1], pz = s[2];
-            const vx = rtDot + s[3], vy = s[4], vz = s[5];
-            const P = Math.hypot(px, py, pz), Pdot = (px * vx + py * vy + pz * vz) / P;
-            const dTheta = Math.atan2(py, px), phi = Math.asin(pz / P);
-            const dThetaDot = (px * vy - py * vx) / (px * px + py * py);
-            const phiDot = (vz * P - pz * Pdot) / (P * P * Math.cos(phi));
-            return [P - rt, rt * dTheta, rt * phi, Pdot - rtDot, rtDot * dTheta + rt * dThetaDot, rtDot * phi + rt * phiDot];
+            return OM.canonical.curvilinearFromRect(Array.from(s),rt,rtDot);
         }
-        function rectFromCurvilinear(c, rt, rtDot) {
-            const P = rt + c[0], dTheta = c[1] / rt, phi = c[2] / rt;
-            const Pdot = rtDot + c[3];
-            const dThetaDot = (c[4] - rtDot * dTheta) / rt, phiDot = (c[5] - rtDot * phi) / rt;
-            const cT = Math.cos(dTheta), sT = Math.sin(dTheta), cP = Math.cos(phi), sP = Math.sin(phi);
-            const u = [cP * cT, cP * sT, sP];
-            const du = [0, 1, 2].map((k) => [-cP * sT, cP * cT, 0][k] * dThetaDot + [-sP * cT, -sP * sT, cP][k] * phiDot);
-            const p = u.map((x) => P * x), pDot = [0, 1, 2].map((k) => Pdot * u[k] + P * du[k]);
-            return [p[0] - rt, p[1], p[2], pDot[0] - rtDot, pDot[1], pDot[2]];
-        }
+        function rectFromCurvilinear(c,rt,rtDot){return OM.canonical.rectFromCurvilinear(Array.from(c),rt,rtDot);}
         // Rectilinear relative state of chase from target, both as { r, v } at the same moment.
         function relativeFromRv(T, Cs) {
             const basis = basisFromRv(T);
-            const dr = sub(Cs.r, T.r), dv = sub(Cs.v, T.v);
-            const rho = [dot(dr, basis.R), dot(dr, basis.I), dot(dr, basis.C)];
-            const w = basis.omega;
-            // omega x rho with omega along C is [-w y, w x, 0]. Leaving this out gives the wrong rate.
-            const wr = basis.omegaR || 0;
-            const rhoDot = [dot(dv, basis.R) + w * rho[1], dot(dv, basis.I) - w * rho[0] + wr*rho[2], dot(dv, basis.C) - wr*rho[1]];
-            return { rho, rhoDot, basis, range: norm(dr) };
+            const K=OM.canonical,dr=sub(Cs.r,T.r),dv=sub(Cs.v,T.v);
+            const q=K.rotatingState(dr,dv,[basis.R,basis.I,basis.C],[basis.omegaR||0,0,basis.omega]);
+            return {rho:q.r,rhoDot:q.v,basis,range:norm(dr)};
         }
         // The exact model: both spacecraft propagated on their own (OrbitMath.propagate, with the
         // settings' propagator), subtracted, and turned into the target's RIC axes of the given type.
@@ -194,21 +154,14 @@
         const targetSat = (coe) => rvAt(coe, 0);
 
         function ricToEci(rho, basis) {
-            return [
-                rho[0] * basis.R[0] + rho[1] * basis.I[0] + rho[2] * basis.C[0],
-                rho[0] * basis.R[1] + rho[1] * basis.I[1] + rho[2] * basis.C[1],
-                rho[0] * basis.R[2] + rho[1] * basis.I[2] + rho[2] * basis.C[2]
-            ];
+            return OM.canonical.matVec(OM.canonical.transpose([basis.R,basis.I,basis.C]),Array.from(rho).slice(0,3));
         }
 
         // Chase's ECI state from its RIC state: r = rT + rho, v = vT + omega x rho + rho dot,
         // with the frame turning at basis.omega about C.
         function chaseRvFromRic(state, basis) {
-            const w = basis.omega;
-            const rho = ricToEci(state, basis);
-            const wr = basis.omegaR || 0;
-            const rel = ricToEci([state[3] - w * state[1], state[4] + w * state[0] - wr*state[2], state[5] + wr*state[1]], basis);
-            return { r: basis.r.map((x, k) => x + rho[k]), v: basis.v.map((x, k) => x + rel[k]) };
+            const K=OM.canonical,q=K.inertialState(Array.from(state).slice(0,3),Array.from(state).slice(3,6),[basis.R,basis.I,basis.C],[basis.omegaR||0,0,basis.omega]);
+            return {r:K.add(basis.r,q.r),v:K.add(basis.v,q.v)};
         }
 
         // Exact relative position and its rate in the RIC frame at time t.

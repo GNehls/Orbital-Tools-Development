@@ -17,8 +17,12 @@
 (function (global) {
     'use strict';
 
+
     const OC = global.OrbitConstants;
     if (!OC || !OC.Settings) throw new Error('common.js: load math/constants/*.js, math/propagation/solvers.js and math/settings.js first');
+
+    const canonical=OC.Canonical;
+    if(!canonical)throw Error("Canonical math bootstrap missing");
 
     // The start time pages use when none is set: the computer clock, read once when this file loads.
     const LOAD_TIME_MS = Date.now();
@@ -61,6 +65,7 @@
     }
 
     const OrbitMath = { OC, LOAD_TIME_MS, SECTION_NAMES, define, build, bind };
+    Object.defineProperty(OrbitMath, "canonical", {value:canonical});
 
     // Points OrbitMath's sections at a constant set: an id from OrbitConstants.SETS or a set object.
     function useConstants(set) {
@@ -75,41 +80,17 @@
 
     /* 3-vectors ------------------------------------------------------------------------------ */
     define('vec', [], function () {
-        const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-        const cross = (a, b) => [
-            a[1] * b[2] - a[2] * b[1],
-            a[2] * b[0] - a[0] * b[2],
-            a[0] * b[1] - a[1] * b[0]
-        ];
-        const norm = (a) => Math.hypot(a[0], a[1], a[2]);
-        const unit = (a) => { const m = norm(a); return [a[0] / m, a[1] / m, a[2] / m]; };
-        const add = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
-        const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-        const scale = (a, s) => [a[0] * s, a[1] * s, a[2] * s];
-        return { dot, cross, norm, unit, add, sub, scale };
+        const {dot,cross,norm,unit,add,subtract,scale}=canonical;
+        // Classic callers may supply typed vectors; the portable contract uses arrays.
+        const arr=v=>Array.isArray(v)?v:Array.from(v);
+        return {dot:(a,b)=>dot(arr(a),arr(b)),cross:(a,b)=>cross(arr(a),arr(b)),
+            norm:a=>norm(arr(a)),unit:a=>unit(arr(a)),add:(a,b)=>add(arr(a),arr(b)),
+            sub:(a,b)=>subtract(arr(a),arr(b)),scale:(a,k)=>scale(arr(a),k)};
     });
 
-    /* Angles ------------------------------------------------------------------------------------- */
     define('angles', [], function () {
-        const D2R = Math.PI / 180, R2D = 180 / Math.PI, TWO_PI = 2 * Math.PI;
-        // Degrees to [0, 360).
-        function wrap360(deg) {
-            const w = ((deg % 360) + 360) % 360;
-            return w === 360 ? 0 : w;
-        }
-        // Degrees to (-180, 180].
-        function wrap180(deg) {
-            const w = wrap360(deg);
-            return w > 180 ? w - 360 : w;
-        }
-        // Radians to (-pi, pi].
-        function wrapPi(rad) {
-            let w = rad % TWO_PI;
-            if (w > Math.PI) w -= TWO_PI;
-            if (w <= -Math.PI) w += TWO_PI;
-            return w;
-        }
-        return { D2R, R2D, TWO_PI, wrap360, wrap180, wrapPi };
+        const {D2R,R2D,TWO_PI,wrap360,wrap180,wrapPi}=canonical;
+        return {D2R,R2D,TWO_PI,wrap360,wrap180,wrapPi};
     });
 
     /* Kepler's equation ----------------------------------------------------------------------- */

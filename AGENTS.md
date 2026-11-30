@@ -17,3 +17,7 @@ Future domains (conjunction assessment, cislunar and three-body dynamics, interp
 ## Module documentation and current architecture
 
 Read the root `ARCHITECTURE.md` for the current deployed/candidate distinction and adoption procedure. For each new portable module, create its adjacent `<name>.README.md` guide, documenting mathematical purpose, inputs/outputs, units, frames, assumptions, limitations, public functions, dependencies, equation IDs and verification. Maintain a `README.md` for each subsystem. Register the guide path in `docs/module-registry.json`, and update it with every API change. All previously known legacy regression tests are now required; do not mark them TODO again.
+
+## Canonical classic build
+
+Do not hand-edit the generated region in `math/propagation/solvers.js`. Rebuild via `math/compatibility/build-classic.cjs` with TypeScript 5.8.3, update the traceability hashes and source ranges, regenerate Markdown chapters and HTML, then run the production integration and full regression tests. Do not add a legacy algorithm to bypass the canonical implementation. Retain the documented degree/array/settings adapter contract.

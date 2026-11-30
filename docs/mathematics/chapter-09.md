@@ -20,7 +20,7 @@ Kepler propagation assumes that only the central body's point-mass gravity acts.
 \mathbf y=\begin{bmatrix}\mathbf r\\\mathbf v\end{bmatrix},\qquad \frac{d\mathbf y}{dt}=\mathbf F(t,\mathbf y)=\begin{bmatrix}\mathbf v\\\mathbf a(\mathbf r,\mathbf v,t_0+t)\end{bmatrix}\tag{66}
 ```
 
-**Implementation Reference — INT-007, Equation (66).** `math/propagation/cowell.mjs::cowellDerivative` (lines 7–11). Combines velocity and acceleration into the derivative. The epoch argument is converted from seconds to POSIX milliseconds. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-007, Equation (66).** `math/propagation/cowell.mjs::cowellDerivative` (lines 7–11). Combines velocity and acceleration into the derivative. The epoch argument is converted from seconds to POSIX milliseconds. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::makeDerivative` (lines 33–36).
 
 
 ### 9.2 Numerical integration with Runge–Kutta methods
@@ -35,7 +35,7 @@ Let $`h`$ be the signed step length (s), $`t_n`$ and $`\mathbf y_n`$ the time an
 \mathbf k_i=\mathbf F\left(t_n+c_i h,\ \mathbf y_n+h\sum_{j=1}^{i-1}a_{ij}\mathbf k_j\right),\qquad i=1,\ldots,m\tag{67}
 ```
 
-**Implementation Reference — INT-003, Equation (67).** `math/propagation/integrators.mjs::TABLEAUS` (lines 5–55); `math/propagation/integrators.mjs::rkStep` (lines 56–71). Evaluates each stage from previous slopes. JavaScript arrays are zero-indexed; the mathematics numbers stages from one. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-003, Equation (67).** `math/propagation/integrators.mjs::TABLEAUS` (lines 5–55); `math/propagation/integrators.mjs::rkStep` (lines 58–77). Evaluates each stage from previous slopes. JavaScript arrays are zero-indexed; the mathematics numbers stages from one. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::rkStep` (lines 37–43); `math/propagation/cowell.js::makeStepper` (lines 51–59).
 
 
 The weights $`b_i`$ combine the stages into the next state. An embedded method also has weights $`\widehat b_i`$ for a second, lower-order estimate. Their difference estimates the error over the trial step. The code computes that difference directly instead of subtracting two nearly equal full states. Classical RK4 does not have embedded weights and therefore does not estimate error using this expression.
@@ -46,7 +46,7 @@ The weights $`b_i`$ combine the stages into the next state. An embedded method a
 \begin{aligned}\mathbf y_{n+1}&=\mathbf y_n+h\sum_{i=1}^{m}b_i\mathbf k_i\\\vec{\delta}&=h\sum_{i=1}^{m}(b_i-\widehat b_i)\mathbf k_i\end{aligned}\tag{68}
 ```
 
-**Implementation Reference — INT-004, Equation (68).** `math/propagation/integrators.mjs::TABLEAUS` (lines 5–55); `math/propagation/integrators.mjs::rkStep` (lines 56–71). Computes the retained solution and (for PD78 only) the embedded difference; no first-same-as-last stage reuse. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-004, Equation (68).** `math/propagation/integrators.mjs::TABLEAUS` (lines 5–55); `math/propagation/integrators.mjs::rkStep` (lines 58–77). Computes the retained solution and (for PD78 only) the embedded difference; no first-same-as-last stage reuse. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::rkStep` (lines 37–43); `math/propagation/cowell.js::makeStepper` (lines 51–59).
 
 
 #### Classical fourth-order Runge–Kutta (RK4)
@@ -85,7 +85,7 @@ Position and velocity have different units and different typical magnitudes. Com
 e=\max_{i=1,\ldots,6}\frac{|\delta_i|}{A_i+B\max(|y_{n,i}|,|y_{n+1,i}|)}\tag{69}
 ```
 
-**Implementation Reference — INT-005, Equation (69).** `math/propagation/integrators.mjs::errorRatio` (lines 72–76); `math/propagation/cowell.mjs::propagateCowell` (lines 23–55). Uses the infinity norm of the normalized error. Accepts a trial if e is at most one; otherwise leaves time and state unchanged. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-005, Equation (69).** `math/propagation/integrators.mjs::errorRatio` (lines 78–82); `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Uses the infinity norm of the normalized error. Accepts a trial if e is at most one; otherwise leaves time and state unchanged. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::rkStep` (lines 37–43); `math/propagation/cowell.js::makeStepper` (lines 51–59).
 
 
 The error estimate approximately obeys $`e\propto |h|^8`$. Solving for a new step that would give an error near one yields the eighth root of the reciprocal error. A factor of 0.9 gives a safety margin. The limits prevent excessively large changes, and the positive floor avoids division by zero when the estimate rounds to zero. The signed direction is restored when the next trial is made.
@@ -96,7 +96,7 @@ The error estimate approximately obeys $`e\propto |h|^8`$. Solving for a new ste
 |h_{\rm next}|=|h|\min\left(5,\max\left(0.2,\ 0.9[\max(e,10^{-16})]^{-1/8}\right)\right)\tag{70}
 ```
 
-**Implementation Reference — INT-006, Equation (70).** `math/propagation/integrators.mjs::stepFactor` (lines 77–81); `math/propagation/cowell.mjs::propagateCowell` (lines 23–55). Applies the bounded eighth-root controller to both accepted and rejected trials. Remaining interval and local motion impose additional limits in Equation (86). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-006, Equation (70).** `math/propagation/integrators.mjs::stepFactor` (lines 83–87); `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Applies the bounded eighth-root controller to both accepted and rejected trials. Remaining interval and local motion impose additional limits in Equation (86). **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::rkStep` (lines 37–43); `math/propagation/cowell.js::makeStepper` (lines 51–59).
 
 
 ### 9.4 Central gravity and accelerations due to perturbations
@@ -113,7 +113,7 @@ For a point mass, gravity points toward the center. Its magnitude decreases with
 \mathbf a_0=-\frac{\mu}{R^3}\mathbf r=-\frac{\mu}{R^2}\widehat{\mathbf r}\tag{71}
 ```
 
-**Implementation Reference — FOR-001, Equation (71).** `math/propagation/forces.mjs::centralAcceleration` (lines 8–12). Evaluates the unit direction and inverse-square magnitude, rejecting zero radius. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-001, Equation (71).** `math/propagation/forces.mjs::centralAcceleration` (lines 10–14). Evaluates the unit direction and inverse-square magnitude, rejecting zero radius. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::twoBody` (lines 38–38).
 
 
 #### Zonal gravity: J2, J3 and J4
@@ -126,7 +126,7 @@ Earth is neither a sphere nor a perfect point mass. The zonal terms describe how
 \begin{aligned}P_2(s)&=(3s^2-1)/2,& P'_2(s)&=3s\\P_3(s)&=(5s^3-3s)/2,& P'_3(s)&=(15s^2-3)/2\\P_4(s)&=(35s^4-30s^2+3)/8,& P'_4(s)&=(140s^3-60s)/8\end{aligned}\tag{72}
 ```
 
-**Implementation Reference — FOR-002, Equation (72).** `math/propagation/forces.mjs::zonalAcceleration` (lines 14–21). Stores the polynomial and its derivative for degrees 2, 3 and 4. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-002, Equation (72).** `math/propagation/forces.mjs::zonalAcceleration` (lines 16–23). Stores the polynomial and its derivative for degrees 2, 3 and 4. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::j2Accel` (lines 39–39).
 
 
 Use the positive gravity potential convention: acceleration equals the gradient of the potential, so the central potential $`\mu/R`$ produces inward gravity. The zonal correction to this potential is $`U_\ell=-\mu J_\ell R_e^\ell P_\ell(s)/R^{\ell+1}`$ (km²/s²). Differentiate it with respect to position, using $`\nabla R=\widehat{\mathbf r}`$ and $`\nabla s=(\widehat{\mathbf z}-s\widehat{\mathbf r})/R`$. The result is
@@ -137,7 +137,7 @@ Use the positive gravity potential convention: acceleration equals the gradient 
 \mathbf a_\ell=\frac{\mu}{R^2}J_\ell\left(\frac{R_e}{R}\right)^\ell\left([(\ell+1)P_\ell(s)+sP'_\ell(s)]\widehat{\mathbf r}-P'_\ell(s)\widehat{\mathbf z}\right)\tag{73}
 ```
 
-**Implementation Reference — FOR-003, Equation (73).** `math/propagation/forces.mjs::zonalAcceleration` (lines 14–21). Equivalent to the component formulas in the original force model. Independent complex-step differentiation of the potential verified each degree. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-003, Equation (73).** `math/propagation/forces.mjs::zonalAcceleration` (lines 16–23). Equivalent to the component formulas in the original force model. Independent complex-step differentiation of the potential verified each degree. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::j34Accel` (lines 40–40).
 
 
 The J3 and J4 accelerations are enabled together by the existing `j34` toggle. Higher-degree gravity, tides and changes in Earth's pole direction are not modeled.
@@ -152,7 +152,7 @@ This correction describes a gravity pattern fixed to Earth as it rotates. Use th
 \begin{aligned}F&=C_{22}(u_x^2-u_y^2)+2S_{22}u_xu_y\\\mathbf a_{22}&=Q^T\frac{3\mu R_e^2}{R^4}\left(\begin{bmatrix}2(C_{22}u_x+S_{22}u_y)\\2(S_{22}u_x-C_{22}u_y)\\0\end{bmatrix}-5F\mathbf u\right)\end{aligned}\tag{74}
 ```
 
-**Implementation Reference — FOR-004, Equation (74).** `math/propagation/forces.mjs::sectoralAcceleration` (lines 22–28); `math/propagation/forces.mjs::createAcceleration` (lines 77–107). Uses the simplified sidereal rotation; reconstructs C22 and S22 from the profile amplitude and phase if both explicit coefficients are absent. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-004, Equation (74).** `math/propagation/forces.mjs::sectoralAcceleration` (lines 24–30); `math/propagation/forces.mjs::createAcceleration` (lines 79–109). Uses the simplified sidereal rotation; reconstructs C22 and S22 from the profile amplitude and phase if both explicit coefficients are absent. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::j22Accel` (lines 41–41).
 
 
 #### Atmospheric density and drag
@@ -165,7 +165,7 @@ The atmosphere produces a force that opposes motion relative to the air. In this
 \rho(h_a)=f_s\rho_0\exp\left(-\frac{h_a-h_0}{H}\right)\tag{75}
 ```
 
-**Implementation Reference — FOR-005, Equation (75).** `math/propagation/forces.mjs::atmosphericDensity` (lines 29–34). Uses the original density table in the generated constant profile; rejects negative altitude. The highest row is extrapolated beyond its reference altitude. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-005, Equation (75).** `math/propagation/forces.mjs::atmosphericDensity` (lines 31–36). Uses the original density table in the generated constant profile; rejects negative altitude. The highest row is extrapolated beyond its reference altitude. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::density` (lines 37–37).
 
 
 The drag coefficient $`C_D`$ is dimensionless, the area-to-mass ratio $`A/m`$ has units m²/kg, and $`\vec{\omega}_E`$ is Earth's assumed spin vector (rad/s). The inertial velocity of the co-rotating atmosphere is $`\vec{\omega}_E\times\mathbf r`$. Subtract it from the spacecraft velocity to find the relative air velocity $`\mathbf v_{rel}`$ in km/s. The drag law in SI units is minus one half density times drag coefficient times area-to-mass ratio times the relative speed and relative velocity. Converting both velocity factors to m/s introduces a factor of one million; converting the acceleration back to km/s² divides by one thousand. The net factor is 1,000.
@@ -176,7 +176,7 @@ The drag coefficient $`C_D`$ is dimensionless, the area-to-mass ratio $`A/m`$ ha
 \mathbf v_{rel}=\mathbf v-\vec{\omega}_E\times\mathbf r,\qquad \mathbf a_D=-500\rho C_D\frac{A}{m}\|\mathbf v_{rel}\|\mathbf v_{rel}\tag{76}
 ```
 
-**Implementation Reference — FOR-006, Equation (76).** `math/propagation/forces.mjs::dragAcceleration` (lines 35–40). Uses the profile spin constant, density model and SI spacecraft properties. The factor 500 incorporates unit conversion. Zero relative speed gives zero drag. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-006, Equation (76).** `math/propagation/forces.mjs::dragAcceleration` (lines 37–42). Uses the profile spin constant, density model and SI spacecraft properties. The factor 500 incorporates unit conversion. Zero relative speed gives zero drag. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::dragAccel` (lines 42–42).
 
 
 This is an educational mean-atmosphere model, not a weather or operational density model. It does not account for local solar time, geomagnetic activity, winds or spacecraft attitude. The density table is not exactly continuous at every row boundary. This limits the smoothness assumed by high-order integrators.
@@ -191,7 +191,7 @@ Both the spacecraft and the Earth are attracted by another body. In an Earth-cen
 \begin{aligned}\mathbf a_b&=\mu_b\left(\frac{\mathbf s-\mathbf r}{D^3}-\frac{\mathbf s}{S^3}\right)\\\Delta&=\frac{q(1+k+k^2)}{1+k},\qquad \mathbf a_b=-\frac{\mu_b}{D^2k}(\mathbf u+\Delta\mathbf w)\end{aligned}\tag{77}
 ```
 
-**Implementation Reference — FOR-007, Equation (77).** `math/propagation/forces.mjs::thirdBodyAcceleration` (lines 41–49). Uses the stable form when R/S is at most 0.1; otherwise uses the direct form. Both are algebraically equivalent. Singular distances are rejected. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-007, Equation (77).** `math/propagation/forces.mjs::thirdBodyAcceleration` (lines 43–51). Uses the stable form when R/S is at most 0.1; otherwise uses the direct form. Both are algebraically equivalent. Singular distances are rejected. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::thirdBodyAccel` (lines 43–43).
 
 
 #### Solar radiation pressure and Earth's shadow
@@ -204,7 +204,7 @@ Sunlight carries momentum. When it reaches a spacecraft, the spacecraft receives
 L=\mathbf r\cdot\widehat{\mathbf s},\qquad b=\|\mathbf r-L\widehat{\mathbf s}\|,\qquad \text{shadow if }L<0\text{ and }b<R_e\tag{78}
 ```
 
-**Implementation Reference — FOR-008, Equation (78).** `math/propagation/forces.mjs::inCylindricalShadow` (lines 50–54). Evaluates the two geometric tests. At the cylinder boundary the strict comparison treats the spacecraft as illuminated. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-008, Equation (78).** `math/propagation/forces.mjs::inCylindricalShadow` (lines 52–56). Evaluates the two geometric tests. At the cylinder boundary the strict comparison treats the spacecraft as illuminated. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::inShadow` (lines 44–44).
 
 
 Let $`P_\odot`$ be the reference solar pressure (N/m²) defined in Equation (22), $`C_R`$ the dimensionless radiation pressure coefficient, $`A/m`$ the area-to-mass ratio (m²/kg), and AU the astronomical unit (km). Let $`\mathbf d_s=\mathbf r-\mathbf s`$ be the vector from the Sun to the spacecraft. The pressure decreases with the inverse square of the distance from the Sun. Convert the SI acceleration from m/s² to km/s² by dividing by 1,000.
@@ -215,7 +215,7 @@ Let $`P_\odot`$ be the reference solar pressure (N/m²) defined in Equation (22)
 \mathbf a_{SRP}=\begin{cases}\mathbf 0&\text{in shadow}\\\displaystyle\frac{P_\odot C_R (A/m)}{1000}\left(\frac{\mathrm{AU}}{\|\mathbf d_s\|}\right)^2\frac{\mathbf d_s}{\|\mathbf d_s\|}&\text{illuminated}\end{cases}\tag{79}
 ```
 
-**Implementation Reference — FOR-009, Equation (79).** `math/propagation/forces.mjs::radiationAcceleration` (lines 55–60). Applies the cylindrical shadow switch and inverse-square pressure law. Assumes constant area-to-mass ratio. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-009, Equation (79).** `math/propagation/forces.mjs::radiationAcceleration` (lines 57–62). Applies the cylindrical shadow switch and inverse-square pressure law. Assumes constant area-to-mass ratio. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::srpAccel` (lines 45–45).
 
 
 The cylinder neglects the finite angular size of the Sun and does not represent partial eclipse. The force is discontinuous at the shadow boundary. A numerical step can cross a boundary between evaluations; the integrator does not locate eclipse events. Trajectories across discontinuities need separate convergence tests and event handling.
@@ -230,7 +230,7 @@ The original code uses short astronomical series rather than a numerical planeta
 \begin{aligned}g&=357.528+0.9856003d\\\lambda&=280.46+0.9856474d+1.915\sin g+0.020\sin(2g)\\\epsilon&=23.439-4\times10^{-7}d\\R_s&=\mathrm{AU}[1.00014-0.01671\cos g-0.00014\cos(2g)]\\\mathbf s&=R_s[\cos\lambda,\ \cos\epsilon\sin\lambda,\ \sin\epsilon\sin\lambda]^T\end{aligned}\tag{80}
 ```
 
-**Implementation Reference — FOR-010, Equation (80).** `math/propagation/forces.mjs::days` (lines 61–61); `math/propagation/forces.mjs::approximateSun` (lines 62–67). Evaluates the retained coefficient series in degrees, converts angles to radians, and rotates the ecliptic vector to equatorial coordinates. AU is in km. **Status:** Potential Concern (stated scope).
+**Implementation Reference — FOR-010, Equation (80).** `math/propagation/forces.mjs::days` (lines 63–63); `math/propagation/forces.mjs::approximateSun` (lines 64–69). Evaluates the retained coefficient series in degrees, converts angles to radians, and rotates the ecliptic vector to equatorial coordinates. AU is in km. **Status:** Potential Concern (stated scope). Compatibility calls: `math/time.js::sunPosition` (lines 32–32).
 
 
 #### Approximate Moon position
@@ -243,7 +243,7 @@ The Moon's series also estimates ecliptic longitude and latitude. Let $`T=d/3652
 \begin{aligned}\lambda&=218.32+481267.881T+\sum_{j\in L}A_j\sin(\phi_j+w_jT)\\\beta&=\sum_{j\in B}A_j\sin(\phi_j+w_jT)\\\pi_p&=0.9508+\sum_{j\in P}A_j\cos(\phi_j+w_jT)\\R_m&=6378.14/\sin\pi_p\\\mathbf u&=[\cos\beta\cos\lambda,\ \cos\beta\sin\lambda,\ \sin\beta]^T\\\mathbf s_m&=R_m\begin{bmatrix}1&0&0\\0&0.9175&-0.3978\\0&0.3978&0.9175\end{bmatrix}\mathbf u\end{aligned}\tag{81}
 ```
 
-**Implementation Reference — FOR-011, Equation (81).** `math/propagation/forces.mjs::days` (lines 61–61); `math/propagation/forces.mjs::approximateMoon` (lines 68–75). Uses `MOON_SERIES` in `math/foundations/constants/profiles.mjs`; the rounded obliquity coefficients are inherited and do not form an exactly orthogonal matrix. **Status:** Potential Concern (stated scope).
+**Implementation Reference — FOR-011, Equation (81).** `math/propagation/forces.mjs::days` (lines 63–63); `math/propagation/forces.mjs::approximateMoon` (lines 70–77). Uses `MOON_SERIES` in `math/foundations/constants/profiles.mjs`; the rounded obliquity coefficients are inherited and do not form an exactly orthogonal matrix. **Status:** Potential Concern (stated scope). Compatibility calls: `math/time.js::moonPosition` (lines 33–33).
 
 
 The exact coefficient rows used by the current model are listed here. They are inherited from `math/constants/shared.js` and stored in the portable constants snapshot.
@@ -279,7 +279,7 @@ Gravity, drag and radiation accelerations add as vectors. Each switch $`I_j`$ eq
 \mathbf a=\mathbf a_0+I_{J2}\mathbf a_2+I_{J34}(\mathbf a_3+\mathbf a_4)+I_{22}\mathbf a_{22}+I_D\mathbf a_D+I_S\mathbf a_S+I_M\mathbf a_M+I_{SRP}\mathbf a_{SRP}\tag{82}
 ```
 
-**Implementation Reference — FOR-012, Equation (82).** `math/propagation/forces.mjs::createAcceleration` (lines 77–107). The Sun and Moon accelerations use Equation (77) with their respective body positions and gravitational parameters. All six perturbation switches are explicit. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — FOR-012, Equation (82).** `math/propagation/forces.mjs::createAcceleration` (lines 79–109). The Sun and Moon accelerations use Equation (77) with their respective body positions and gravitational parameters. All six perturbation switches are explicit. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/perturbations.js::makeAcceleration` (lines 51–71).
 
 
 ### 9.5 Selecting numerical time steps
@@ -292,7 +292,7 @@ A spacecraft moves much faster near periapsis than near apoapsis in a highly ecc
 \tau_{loc}=\min\left(\sqrt{\frac{R^3}{\mu}},\frac{R}{V}\right)\tag{83}
 ```
 
-**Implementation Reference — INT-008, Equation (83).** `math/propagation/cowell.mjs::dynamicalTime` (lines 12–16). Computes the circular timescale as R divided by circular speed, and compares it with the travel time. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-008, Equation (83).** `math/propagation/cowell.mjs::dynamicalTime` (lines 12–16). Computes the circular timescale as R divided by circular speed, and compares it with the travel time. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::makeStepper` (lines 51–59).
 
 
 For nonradial motion, the instantaneous state defines an osculating two-body conic, meaning the orbit that would follow if perturbations were switched off at that instant. The periapsis radius $`r_p`$ follows from the semilatus rectum and eccentricity (Equations (41) and (46)). At periapsis, speed $`v_p`$ follows from the angular momentum or vis-viva relation. This gives a second characteristic time. For exactly radial motion no nonzero periapsis exists; use the local timescale instead.
@@ -303,7 +303,7 @@ For nonradial motion, the instantaneous state defines an osculating two-body con
 r_p=\frac{p}{1+e},\qquad v_p=\sqrt{\frac{\mu(1+e)}{r_p}},\qquad \tau_p=\frac{r_p}{v_p}\tag{84}
 ```
 
-**Implementation Reference — INT-009, Equation (84).** `math/propagation/cowell.mjs::periapsisTime` (lines 17–22). Computes p and e from a dimensionless form of the state; falls back to local motion for zero computed periapsis. This is a heuristic, not an error bound. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-009, Equation (84).** `math/propagation/cowell.mjs::periapsisTime` (lines 17–22). Computes p and e from a dimensionless form of the state; falls back to local motion for zero computed periapsis. This is a heuristic, not an error bound. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::makeStepper` (lines 51–59).
 
 
 For RK4, choose a nominal step magnitude from the smaller of the periapsis and local time scales, multiplied by $`2\pi/N_c`$. The default $`N_c=1000`$ is the number of steps per corresponding equivalent circular timescale, not necessarily per actual orbit. The option retains the name `stepsPerOrbit` for compatibility planning. A user may also set a smaller maximum step $`h_{max}`$ (s). Divide the full interval into an integer number of equal steps so the last step ends exactly at the requested time. Let $`N`$ be the number of steps and $`\Delta t`$ the requested signed duration.
@@ -314,7 +314,7 @@ For RK4, choose a nominal step magnitude from the smaller of the periapsis and l
 \begin{aligned}H&=\min\left(h_{max},\frac{2\pi\tau_p}{N_c},\frac{2\pi\tau_{loc,0}}{N_c}\right)\\N&=\left\lceil\frac{|\Delta t|}{H}\right\rceil,\qquad h=\frac{\Delta t}{N}\end{aligned}\tag{85}
 ```
 
-**Implementation Reference — INT-010, Equation (85).** `math/propagation/cowell.mjs::propagateCowell` (lines 23–55). Chooses the fixed grid once. The grid is evaluated from its integer index to avoid accumulated time roundoff; zero duration returns before step selection. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-010, Equation (85).** `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Chooses the fixed grid once. The grid is evaluated from its integer index to avoid accumulated time roundoff; zero duration returns before step selection. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::makeStepper` (lines 51–59).
 
 
 The initial osculating conic can change when perturbations act. Before each RK4 step, check the current local time scale. If the fixed step would exceed the current limit (allowing a small 10⁻¹⁰ relative roundoff margin), stop with a diagnostic instead of silently using an inadequate step. The caller can repeat with a smaller maximum step. PD78 begins with a trial no larger than one tenth of the initial local time scale. Before each subsequent trial, cap the step by one fourth of the current local time scale, the maximum step, and the remaining interval. Its error control may reduce the step further. The sign of $`\Delta t`$ determines propagation direction.
@@ -325,7 +325,7 @@ The initial osculating conic can change when perturbations act. Before each RK4 
 \begin{aligned}\text{RK4: }& |h|\le(1+10^{-10})\frac{2\pi\tau_{loc}}{N_c}\\\text{PD78: }&|h_0|\le\tau_{loc,0}/10,\quad |h_{trial}|\le\min(h_{max},|\Delta t-t|,\tau_{loc}/4)\end{aligned}\tag{86}
 ```
 
-**Implementation Reference — INT-011, Equation (86).** `math/propagation/cowell.mjs::propagateCowell` (lines 23–55). Applies the fixed-step local guard and adaptive caps. Enforces finite arithmetic, step budget and time progress. Radius checks apply at trial stages and accepted endpoints, not continuously. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — INT-011, Equation (86).** `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Applies the fixed-step local guard and adaptive caps. Enforces finite arithmetic, step budget and time progress. Radius checks apply at trial stages and accepted endpoints, not continuously. **Status:** Confirmed Correct (stated scope). Compatibility calls: `math/propagation/cowell.js::makeStepper` (lines 51–59).
 
 
 The new implementation can propagate forward or backward. A backward integration with drag mathematically reverses the dissipative differential equation, but should not be interpreted as a physically realizable forward trajectory. A configurable minimum radius can reject evaluated states below a chosen limit. This is not continuous collision or reentry detection. The propagation service will need an explicit event policy, particularly for radial collision, Earth intersection and eclipse transitions. Close approaches, very long intervals and nearly radial conics can exhaust the step budget. No global error guarantee follows solely from an accepted PD78 error estimate or the RK4 step heuristic.

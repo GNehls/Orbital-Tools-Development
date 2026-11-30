@@ -53,20 +53,26 @@ export const TABLEAUS=freeze({
             b: [1 / 6, 1 / 3, 1 / 3, 1 / 6]
         }
 });
+// Private numeric copies avoid repeatedly traversing frozen array elements in the hot loop.
+const weights=Object.fromEntries(Object.entries(TABLEAUS).map(([id,t])=>[id,{c:Float64Array.from(t.c),a:t.a.map(row=>Float64Array.from(row)),b:Float64Array.from(t.b),bHat:t.bHat?Float64Array.from(t.bHat):null}]));
 export function rkStep(solver,f,t,y,h){
     if(!Object.hasOwn(TABLEAUS,solver))throw new RangeError('Unknown solver');
     finite(t);finite(h);if(!Array.isArray(y)||!y.length||!Array.from(y).every(Number.isFinite))throw new TypeError('Finite state required');
-    const tab=TABLEAUS[solver],k=[];
+    const tab=weights[solver],k=[],n=y.length;
     // @eq INT-003 — Equation (67)
     for(let i=0;i<tab.c.length;i++){
-        const yi=y.map((x,m)=>finite(x+h*tab.a[i].reduce((s,w,j)=>s+w*k[j][m],0)));
+        const yi=y.slice(),row=tab.a[i];
+        for(let j=0;j<i;j++){const w=h*row[j];if(w!==0)for(let m=0;m<n;m++)yi[m]+=w*k[j][m];}
+        for(let m=0;m<n;m++)finite(yi[m]);
         const ki=f(finite(t+tab.c[i]*h),yi);
-        if(!Array.isArray(ki)||ki.length!==y.length||!Array.from(ki).every(Number.isFinite))throw new RangeError('Invalid derivative');
+        if(!Array.isArray(ki)||ki.length!==n)throw new RangeError('Invalid derivative');
+        for(let m=0;m<n;m++)if(!Number.isFinite(ki[m]))throw new RangeError('Invalid derivative');
         k.push(ki.slice());
     }
     // @eq INT-004 — Equation (68)
-    const next=y.map((x,m)=>finite(x+h*tab.b.reduce((s,w,j)=>s+w*k[j][m],0)));
-    const error=tab.bHat?y.map((_,m)=>finite(h*tab.b.reduce((s,w,j)=>s+(w-tab.bHat[j])*k[j][m],0))):null;
+    const next=y.slice(),error=tab.bHat?Array(n).fill(0):null;
+    for(let i=0;i<k.length;i++){const w=h*tab.b[i],we=error?h*(tab.b[i]-tab.bHat[i]):0;for(let m=0;m<n;m++){next[m]+=w*k[i][m];if(error)error[m]+=we*k[i][m];}}
+    for(let m=0;m<n;m++){finite(next[m]);if(error)finite(error[m]);}
     return {y:next,error,stages:k,evals:k.length};
 }
 export function errorRatio(y,next,error,rtol,atol){

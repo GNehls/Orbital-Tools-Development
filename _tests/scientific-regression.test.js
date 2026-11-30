@@ -66,10 +66,10 @@ for(const f of F.conics){
 // Controlled failure injection isolates cache bookkeeping from the physical cause.
 // No production source is edited; each test uses a newly built math registry.
 for(const profile of ['course','wgs84'])for(const check of ['actual-time','opposite-direction'])known(`TEST-SVC-STOP ${profile} ${check}`,()=>{
-    const S=OM.OC.Settings,previous=S.get(),m=OM.build(OM.OC.SETS[profile]),orig=m.cowell.propagate;
+    const S=OM.OC.Settings,previous=S.get(),m=OM.build(OM.OC.SETS[profile]),orig=m.cowell.makeStepper;
     try{
         S.set({propagator:'cowell',solver:'PD78',startMs:Date.parse(epoch),forces:Object.fromEntries(OM.OC.FORCE_IDS.map(k=>[k,false]))});
-        m.cowell.propagate=(r,v,dt,opts)=>{if(dt>0)throw new Error('Controlled forward integrator failure');return orig(r,v,dt,opts);};
+        m.cowell.makeStepper=opts=>{const step=orig(opts);return (r,v,dt,epoch)=>{if(dt>0)throw new Error('Controlled forward integrator failure');return step(r,v,dt,epoch);};};
         const sat=m.propagate.satellite([7000,0,0],[0,8,0],37),failed=m.propagate.stateAt(sat,1000);
         assert.ok(failed.stopped,'must reproduce forward stop');
         assert.deepEqual(failed.r,sat.r);assert.deepEqual(failed.v,sat.v);

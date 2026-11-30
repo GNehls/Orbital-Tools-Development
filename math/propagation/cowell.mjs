@@ -7,7 +7,7 @@ import {rkStep,errorRatio,stepFactor} from './integrators.mjs';
 export function cowellDerivative(acceleration,epoch){
     const ms=epochMilliseconds(epoch);
     // @eq INT-007 — Equation (66)
-    return (t,y)=>[...y.slice(3),...acceleration(y.slice(0,3),y.slice(3),ms+t*1000)];
+    return (t,y)=>{const v=[y[3],y[4],y[5]],a=acceleration([y[0],y[1],y[2]],v,ms+t*1000);return [v[0],v[1],v[2],a[0],a[1],a[2]];};
 }
 export function dynamicalTime(r,v,mu){
     validateMu(mu);const R=norm(r);if(!(R>0))throw new RangeError('Point-mass collision');
@@ -20,11 +20,15 @@ export function periapsisTime(r,v,mu){
     const p=R*h*h,rp=p/(1+e);
     return rp>0?rp/Math.sqrt(mu*(1+e)/rp):dynamicalTime(r,v,mu);
 }
-export function propagateCowell(r,v,dt,options={}){
-    vector3(r);vector3(v);finite(dt);const {mu,solver='PD78',epoch,rtol=1e-12,atolPosition=1e-12,atolVelocity=1e-12,stepsPerOrbit=1000,maxStep=Infinity,maxSteps=1000000,minRadius=0,onStep}=options;
+/** Bind immutable physical and numerical options once for a sequence of independent arcs. */
+export function createCowellStepper(options={}){
+    const {mu,solver='PD78',rtol=1e-12,atolPosition=1e-12,atolVelocity=1e-12,stepsPerOrbit=1000,maxStep=Infinity,maxSteps=1000000,minRadius=0}=options;
     validateMu(mu);if(!['PD78','RK4'].includes(solver))throw new RangeError('Only RK4 and PD78 supported');
     if(![rtol,atolPosition,atolVelocity,stepsPerOrbit].every(x=>Number.isFinite(x)&&x>0)||!Number.isSafeInteger(maxSteps)||maxSteps<1||!(typeof maxStep==='number'&&maxStep>0)||!Number.isFinite(minRadius)||minRadius<0||stepsPerOrbit<10)throw new RangeError('Invalid integration options');
-    const accel=createAcceleration(options),deriv=cowellDerivative(accel,epoch),guard=y=>{if(!(norm(y.slice(0,3))>minRadius))throw new RangeError('Minimum radius reached');};
+    const accel=createAcceleration(options);
+    return function integrate(r,v,dt,epoch,onStep){
+    vector3(r);vector3(v);finite(dt);
+    const deriv=cowellDerivative(accel,epoch),guard=y=>{if(minRadius===0?(y[0]===0&&y[1]===0&&y[2]===0):!(Math.hypot(y[0],y[1],y[2])>minRadius))throw new RangeError('Minimum radius reached');};
     const f=(t,y)=>{guard(y);return deriv(t,y);};let y=[...r,...v],t=0,steps=0,rejected=0,evals=0;guard(y);
     if(dt===0)return {r:r.slice(),v:v.slice(),t,steps,rejected,evals,solver};
     const direction=Math.sign(dt),span=Math.abs(dt),atol=[atolPosition,atolPosition,atolPosition,atolVelocity,atolVelocity,atolVelocity];
@@ -52,4 +56,8 @@ export function propagateCowell(r,v,dt,options={}){
         if(solver==='PD78')h=size*stepFactor(e);
     }
     return {r:y.slice(0,3),v:y.slice(3),t,steps,rejected,evals,solver};
+    };
+}
+export function propagateCowell(r,v,dt,options={}){
+    return createCowellStepper(options)(r,v,dt,options.epoch,options.onStep);
 }

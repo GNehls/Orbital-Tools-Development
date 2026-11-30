@@ -2,6 +2,8 @@
 
 This folder holds the math that more than one page uses. Math that only one page uses lives in that page's folder, in `<page>-math.js`, and moves here once a second page needs it. Nothing here touches the page, so the tests in `_tests/` run every file in Node.
 
+The authoritative reusable mathematics is in the scientific subsystem folders and [public API index](index.README.md). Classic `.js` files preserve the website interface, delegating core calculations through the generated [compatibility library](compatibility/README.md). Some application-specific policies and mappings remain independent.
+
 ## Files
 
 | File | What it is for |
@@ -33,7 +35,7 @@ Moving a satellite through time.
 |---|---|
 | `kepler.js` | The default propagator: exact two-body motion. |
 | `cowell.js` | The alternative propagator, Cowell's method, which steps the orbit forward with whatever perturbations are turned on. |
-| `solvers.js` | The four Runge-Kutta solvers Cowell's method can use, as coefficient tables, each with its source. |
+| `solvers.js` | Synchronous generated canonical library and the two supported RK4/PD78 tables. Do not edit the generated region. |
 | `perturbations.js` | The seven perturbing forces Cowell's method can include: J2, J3 and J4, J2,2, drag, the Sun, the Moon and solar radiation pressure. All are off by default. |
 | `propagate.js` | Moves a satellite with the propagator the reader chose. Every page that draws a moving satellite uses it. |
 

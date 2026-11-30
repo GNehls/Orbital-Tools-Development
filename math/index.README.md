@@ -1,6 +1,6 @@
 # Portable mathematical API
 
-`index.mjs` is the stable public entry point; internal modules import defining files directly. See [architecture](../ARCHITECTURE.md) and [mathematics](../MATHEMATICS.md).
+`index.mjs` is the stable public entry point; internal modules import defining files directly. The website uses a deterministic classic build of this entry point through compatibility adapters; see [build guide](compatibility/README.md). See [architecture](../ARCHITECTURE.md) and [mathematics](../MATHEMATICS.md).
 
 ## Subsystems
 
