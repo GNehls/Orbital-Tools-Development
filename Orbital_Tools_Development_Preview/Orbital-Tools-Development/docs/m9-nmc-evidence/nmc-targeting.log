@@ -1,0 +1,418 @@
+TAP version 13
+# Subtest: Timed axis burn independent exponential course 0
+ok 1 - Timed axis burn independent exponential course 0
+  ---
+  duration_ms: 24.642595
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 1
+ok 2 - Timed axis burn independent exponential course 1
+  ---
+  duration_ms: 0.385201
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 2
+ok 3 - Timed axis burn independent exponential course 2
+  ---
+  duration_ms: 0.284129
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 3
+ok 4 - Timed axis burn independent exponential course 3
+  ---
+  duration_ms: 0.326913
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 4
+ok 5 - Timed axis burn independent exponential course 4
+  ---
+  duration_ms: 0.249887
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 5
+ok 6 - Timed axis burn independent exponential course 5
+  ---
+  duration_ms: 0.205801
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 6
+ok 7 - Timed axis burn independent exponential course 6
+  ---
+  duration_ms: 0.210187
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 7
+ok 8 - Timed axis burn independent exponential course 7
+  ---
+  duration_ms: 0.177277
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 8
+ok 9 - Timed axis burn independent exponential course 8
+  ---
+  duration_ms: 0.400434
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 9
+ok 10 - Timed axis burn independent exponential course 9
+  ---
+  duration_ms: 0.479283
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 10
+ok 11 - Timed axis burn independent exponential course 10
+  ---
+  duration_ms: 0.354174
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential course 11
+ok 12 - Timed axis burn independent exponential course 11
+  ---
+  duration_ms: 0.283918
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 12
+ok 13 - Timed axis burn independent exponential wgs84 12
+  ---
+  duration_ms: 0.147172
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 13
+ok 14 - Timed axis burn independent exponential wgs84 13
+  ---
+  duration_ms: 0.134322
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 14
+ok 15 - Timed axis burn independent exponential wgs84 14
+  ---
+  duration_ms: 0.205349
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 15
+ok 16 - Timed axis burn independent exponential wgs84 15
+  ---
+  duration_ms: 0.70234
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 16
+ok 17 - Timed axis burn independent exponential wgs84 16
+  ---
+  duration_ms: 0.11244
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 17
+ok 18 - Timed axis burn independent exponential wgs84 17
+  ---
+  duration_ms: 0.095043
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 18
+ok 19 - Timed axis burn independent exponential wgs84 18
+  ---
+  duration_ms: 0.09312
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 19
+ok 20 - Timed axis burn independent exponential wgs84 19
+  ---
+  duration_ms: 0.188755
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 20
+ok 21 - Timed axis burn independent exponential wgs84 20
+  ---
+  duration_ms: 0.209686
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 21
+ok 22 - Timed axis burn independent exponential wgs84 21
+  ---
+  duration_ms: 0.194203
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 22
+ok 23 - Timed axis burn independent exponential wgs84 22
+  ---
+  duration_ms: 0.114733
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 23
+ok 24 - Timed axis burn independent exponential wgs84 23
+  ---
+  duration_ms: 0.099069
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 0
+ok 25 - Bar hop independent planar solve course 0
+  ---
+  duration_ms: 0.532974
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 1
+ok 26 - Bar hop independent planar solve course 1
+  ---
+  duration_ms: 0.138739
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 2
+ok 27 - Bar hop independent planar solve course 2
+  ---
+  duration_ms: 0.311981
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 3
+ok 28 - Bar hop independent planar solve course 3
+  ---
+  duration_ms: 0.292411
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 4
+ok 29 - Bar hop independent planar solve course 4
+  ---
+  duration_ms: 0.343718
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 5
+ok 30 - Bar hop independent planar solve course 5
+  ---
+  duration_ms: 0.225751
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 6
+ok 31 - Bar hop independent planar solve course 6
+  ---
+  duration_ms: 0.201103
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 7
+ok 32 - Bar hop independent planar solve course 7
+  ---
+  duration_ms: 0.203567
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 8
+ok 33 - Bar hop independent planar solve course 8
+  ---
+  duration_ms: 0.294264
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 9
+ok 34 - Bar hop independent planar solve course 9
+  ---
+  duration_ms: 0.213042
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 10
+ok 35 - Bar hop independent planar solve course 10
+  ---
+  duration_ms: 0.184869
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve course 11
+ok 36 - Bar hop independent planar solve course 11
+  ---
+  duration_ms: 3.305166
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 12
+ok 37 - Bar hop independent planar solve wgs84 12
+  ---
+  duration_ms: 0.226912
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 13
+ok 38 - Bar hop independent planar solve wgs84 13
+  ---
+  duration_ms: 0.147523
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 14
+ok 39 - Bar hop independent planar solve wgs84 14
+  ---
+  duration_ms: 0.184238
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 15
+ok 40 - Bar hop independent planar solve wgs84 15
+  ---
+  duration_ms: 0.166641
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 16
+ok 41 - Bar hop independent planar solve wgs84 16
+  ---
+  duration_ms: 0.170137
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 17
+ok 42 - Bar hop independent planar solve wgs84 17
+  ---
+  duration_ms: 0.17236
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 18
+ok 43 - Bar hop independent planar solve wgs84 18
+  ---
+  duration_ms: 0.133882
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 19
+ok 44 - Bar hop independent planar solve wgs84 19
+  ---
+  duration_ms: 0.143697
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 20
+ok 45 - Bar hop independent planar solve wgs84 20
+  ---
+  duration_ms: 0.14595
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 21
+ok 46 - Bar hop independent planar solve wgs84 21
+  ---
+  duration_ms: 0.239732
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 22
+ok 47 - Bar hop independent planar solve wgs84 22
+  ---
+  duration_ms: 0.083616
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 23
+ok 48 - Bar hop independent planar solve wgs84 23
+  ---
+  duration_ms: 0.081132
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention course 0
+ok 49 - Chase plane-angle convention course 0
+  ---
+  duration_ms: 0.327074
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention course 0.7
+ok 50 - Chase plane-angle convention course 0.7
+  ---
+  duration_ms: 0.085439
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention course 3.141592653589793
+ok 51 - Chase plane-angle convention course 3.141592653589793
+  ---
+  duration_ms: 0.088424
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention wgs84 0
+ok 52 - Chase plane-angle convention wgs84 0
+  ---
+  duration_ms: 0.060852
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention wgs84 0.7
+ok 53 - Chase plane-angle convention wgs84 0.7
+  ---
+  duration_ms: 0.181704
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention wgs84 3.141592653589793
+ok 54 - Chase plane-angle convention wgs84 3.141592653589793
+  ---
+  duration_ms: 0.064347
+  type: 'test'
+  ...
+# Subtest: Four NMC phase boundaries and strict next passage course
+ok 55 - Four NMC phase boundaries and strict next passage course
+  ---
+  duration_ms: 0.68296
+  type: 'test'
+  ...
+# Subtest: Forward/inverse modal changes and rule signs course
+ok 56 - Forward/inverse modal changes and rule signs course
+  ---
+  duration_ms: 0.898335
+  type: 'test'
+  ...
+# Subtest: Inverse future timing and phase course
+ok 57 - Inverse future timing and phase course
+  ---
+  duration_ms: 0.440234
+  type: 'test'
+  ...
+# Subtest: Hop constrained boundaries course
+ok 58 - Hop constrained boundaries course
+  ---
+  duration_ms: 0.605403
+  type: 'test'
+  ...
+# Subtest: Exact inertial orbit after timed RIC burn course
+ok 59 - Exact inertial orbit after timed RIC burn course
+  ---
+  duration_ms: 3.100027
+  type: 'test'
+  ...
+# Subtest: Four NMC phase boundaries and strict next passage wgs84
+ok 60 - Four NMC phase boundaries and strict next passage wgs84
+  ---
+  duration_ms: 0.414926
+  type: 'test'
+  ...
+# Subtest: Forward/inverse modal changes and rule signs wgs84
+ok 61 - Forward/inverse modal changes and rule signs wgs84
+  ---
+  duration_ms: 0.309186
+  type: 'test'
+  ...
+# Subtest: Inverse future timing and phase wgs84
+ok 62 - Inverse future timing and phase wgs84
+  ---
+  duration_ms: 0.261755
+  type: 'test'
+  ...
+# Subtest: Hop constrained boundaries wgs84
+ok 63 - Hop constrained boundaries wgs84
+  ---
+  duration_ms: 0.110707
+  type: 'test'
+  ...
+# Subtest: Exact inertial orbit after timed RIC burn wgs84
+ok 64 - Exact inertial orbit after timed RIC burn wgs84
+  ---
+  duration_ms: 0.713757
+  type: 'test'
+  ...
+# Subtest: Nonlinear trajectory preview and independent replay course
+ok 65 - Nonlinear trajectory preview and independent replay course
+  ---
+  duration_ms: 17.184114
+  type: 'test'
+  ...
+# Subtest: Nonlinear trajectory preview and independent replay wgs84
+ok 66 - Nonlinear trajectory preview and independent replay wgs84
+  ---
+  duration_ms: 8.440823
+  type: 'test'
+  ...
+# Subtest: Nonlinear timed burn independent DOP853 course
+ok 67 - Nonlinear timed burn independent DOP853 course
+  ---
+  duration_ms: 6.247656
+  type: 'test'
+  ...
+# Subtest: Nonlinear timed burn independent DOP853 wgs84
+ok 68 - Nonlinear timed burn independent DOP853 wgs84
+  ---
+  duration_ms: 7.188044
+  type: 'test'
+  ...
+1..68
+# tests 68
+# suites 0
+# pass 68
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 156.14709

@@ -1,0 +1,664 @@
+TAP version 13
+# {"id":"CE-01","profile":"course","steps":1,"drKm":14247.623784694597,"dvKmS":5.78117747980385}
+# {"id":"CE-01","profile":"wgs84","steps":1,"drKm":14247.623851631712,"dvKmS":5.781177504045431}
+# {"id":"CE-02-forward","profile":"course","rho":[5.3290705182007514e-14,4.973799150320701e-14,100.00000000000001],"rhoDot":[-2.906022922329143e-14,0.00009095433468656881,-1.6816111220521734e-14]}
+# {"id":"CE-02-inverse","profile":"course","drKm":0,"dvKmS":0.00009095433468662628}
+# {"id":"CE-02-forward","profile":"wgs84","rho":[5.3290705182007514e-14,4.973799150320701e-14,100.00000000000001],"rhoDot":[-8.486803849761096e-14,0.00009095405588998411,1.6030264545245296e-13]}
+# {"id":"CE-02-inverse","profile":"wgs84","drKm":0,"dvKmS":0.00009095405589004157}
+# {"id":"CE-03","profile":"course","expected":"circular","actual":"circular equatorial","a":7000.000000000001,"e":1.2478157701784527e-16}
+# {"id":"CE-03","profile":"course","expected":"elliptical","actual":"elliptical equatorial","a":7990.252143694483,"e":0.1239325275205416}
+# {"id":"CE-03","profile":"course","expected":"parabolic","actual":"elliptical equatorial","a":-14024506195732154000,"e":1.0000000000000004}
+# {"id":"CE-03","profile":"course","expected":"hyperbolic","actual":"elliptical equatorial","a":-13236.312751210728,"e":1.5288481869212185}
+# {"id":"CE-03","profile":"course","expected":"radial","actual":"elliptical inclined","angles":["0","0","NaN","NaN"]}
+# {"id":"CE-03","profile":"wgs84","expected":"circular","actual":"circular equatorial","a":6999.999999999999,"e":1.247815764543566e-16}
+# {"id":"CE-03","profile":"wgs84","expected":"elliptical","actual":"elliptical equatorial","a":7990.252097403342,"e":0.12393252244508686}
+# {"id":"CE-03","profile":"wgs84","expected":"parabolic","actual":"elliptical equatorial","a":-28049012518128046000,"e":1.0000000000000002}
+# {"id":"CE-03","profile":"wgs84","expected":"hyperbolic","actual":"elliptical equatorial","a":-13236.313037031301,"e":1.5288481755014456}
+# {"id":"CE-03","profile":"wgs84","expected":"radial","actual":"elliptical inclined","angles":["0","0","NaN","NaN"]}
+# Subtest: KEP-001/KEP-002 course-circular-0
+ok 1 - KEP-001/KEP-002 course-circular-0
+  ---
+  duration_ms: 1.185957
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-0
+ok 2 - INT-002 course-circular-0
+  ---
+  duration_ms: 0.456638
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-1
+ok 3 - KEP-001/KEP-002 course-circular-1
+  ---
+  duration_ms: 0.26527
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-1
+ok 4 - INT-002 course-circular-1
+  ---
+  duration_ms: 0.705082
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-2
+ok 5 - KEP-001/KEP-002 course-circular-2
+  ---
+  duration_ms: 0.173922
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-2
+ok 6 - INT-002 course-circular-2
+  ---
+  duration_ms: 0.622538
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-3
+ok 7 - KEP-001/KEP-002 course-circular-3
+  ---
+  duration_ms: 0.169546
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-3
+ok 8 - INT-002 course-circular-3
+  ---
+  duration_ms: 3.014763
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-4
+ok 9 - KEP-001/KEP-002 course-example-4
+  ---
+  duration_ms: 0.227914
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-4
+ok 10 - INT-002 course-example-4
+  ---
+  duration_ms: 0.724171
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-5
+ok 11 - KEP-001/KEP-002 course-example-5
+  ---
+  duration_ms: 0.129305
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-5
+ok 12 - INT-002 course-example-5
+  ---
+  duration_ms: 0.339853
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-6
+ok 13 - KEP-001/KEP-002 course-example-6
+  ---
+  duration_ms: 0.047321
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-6
+ok 14 - INT-002 course-example-6
+  ---
+  duration_ms: 0.729029
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-high-e-7
+ok 15 - KEP-001/KEP-002 course-high-e-7
+  ---
+  duration_ms: 0.055543
+  type: 'test'
+  ...
+# Subtest: INT-002 course-high-e-7
+ok 16 - INT-002 course-high-e-7
+  ---
+  duration_ms: 1.209011
+  type: 'test'
+  ...
+# Subtest: TEST-RK4-HIGH-E course
+not ok 17 - TEST-RK4-HIGH-E course
+  ---
+  duration_ms: 1.538828
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'position km: got 14247.623784694597, expected 0, tol 0.1'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:28:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: KEP-001/KEP-002 course-parabolic-8
+ok 18 - KEP-001/KEP-002 course-parabolic-8
+  ---
+  duration_ms: 0.311059
+  type: 'test'
+  ...
+# Subtest: INT-002 course-parabolic-8
+ok 19 - INT-002 course-parabolic-8
+  ---
+  duration_ms: 1.903328
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-parabolic-9
+ok 20 - KEP-001/KEP-002 course-parabolic-9
+  ---
+  duration_ms: 0.073631
+  type: 'test'
+  ...
+# Subtest: INT-002 course-parabolic-9
+ok 21 - INT-002 course-parabolic-9
+  ---
+  duration_ms: 0.198589
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-hyperbolic-10
+ok 22 - KEP-001/KEP-002 course-hyperbolic-10
+  ---
+  duration_ms: 0.131879
+  type: 'test'
+  ...
+# Subtest: INT-002 course-hyperbolic-10
+ok 23 - INT-002 course-hyperbolic-10
+  ---
+  duration_ms: 0.355626
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-hyperbolic-11
+ok 24 - KEP-001/KEP-002 course-hyperbolic-11
+  ---
+  duration_ms: 0.062324
+  type: 'test'
+  ...
+# Subtest: INT-002 course-hyperbolic-11
+ok 25 - INT-002 course-hyperbolic-11
+  ---
+  duration_ms: 0.196796
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-radial-out-12
+ok 26 - KEP-001/KEP-002 course-radial-out-12
+  ---
+  duration_ms: 0.061072
+  type: 'test'
+  ...
+# Subtest: INT-002 course-radial-out-12
+ok 27 - INT-002 course-radial-out-12
+  ---
+  duration_ms: 0.134602
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-13
+ok 28 - KEP-001/KEP-002 wgs84-circular-13
+  ---
+  duration_ms: 0.059069
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-13
+ok 29 - INT-002 wgs84-circular-13
+  ---
+  duration_ms: 0.047131
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-14
+ok 30 - KEP-001/KEP-002 wgs84-circular-14
+  ---
+  duration_ms: 0.090427
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-14
+ok 31 - INT-002 wgs84-circular-14
+  ---
+  duration_ms: 0.088143
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-15
+ok 32 - KEP-001/KEP-002 wgs84-circular-15
+  ---
+  duration_ms: 0.04645
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-15
+ok 33 - INT-002 wgs84-circular-15
+  ---
+  duration_ms: 0.070566
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-16
+ok 34 - KEP-001/KEP-002 wgs84-circular-16
+  ---
+  duration_ms: 0.035424
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-16
+ok 35 - INT-002 wgs84-circular-16
+  ---
+  duration_ms: 1.620692
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-17
+ok 36 - KEP-001/KEP-002 wgs84-example-17
+  ---
+  duration_ms: 0.056976
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-17
+ok 37 - INT-002 wgs84-example-17
+  ---
+  duration_ms: 0.234583
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-18
+ok 38 - KEP-001/KEP-002 wgs84-example-18
+  ---
+  duration_ms: 0.044947
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-18
+ok 39 - INT-002 wgs84-example-18
+  ---
+  duration_ms: 0.342446
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-19
+ok 40 - KEP-001/KEP-002 wgs84-example-19
+  ---
+  duration_ms: 0.143356
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-19
+ok 41 - INT-002 wgs84-example-19
+  ---
+  duration_ms: 1.327149
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-high-e-20
+ok 42 - KEP-001/KEP-002 wgs84-high-e-20
+  ---
+  duration_ms: 0.149736
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-high-e-20
+ok 43 - INT-002 wgs84-high-e-20
+  ---
+  duration_ms: 2.039773
+  type: 'test'
+  ...
+# Subtest: TEST-RK4-HIGH-E wgs84
+not ok 44 - TEST-RK4-HIGH-E wgs84
+  ---
+  duration_ms: 0.328565
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'position km: got 14247.623851631712, expected 0, tol 0.1'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:28:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-parabolic-21
+ok 45 - KEP-001/KEP-002 wgs84-parabolic-21
+  ---
+  duration_ms: 0.131398
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-parabolic-21
+ok 46 - INT-002 wgs84-parabolic-21
+  ---
+  duration_ms: 1.13436
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-parabolic-22
+ok 47 - KEP-001/KEP-002 wgs84-parabolic-22
+  ---
+  duration_ms: 0.221534
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-parabolic-22
+ok 48 - INT-002 wgs84-parabolic-22
+  ---
+  duration_ms: 0.850652
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-hyperbolic-23
+ok 49 - KEP-001/KEP-002 wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.131869
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-hyperbolic-23
+ok 50 - INT-002 wgs84-hyperbolic-23
+  ---
+  duration_ms: 1.044594
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-hyperbolic-24
+ok 51 - KEP-001/KEP-002 wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.088914
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-hyperbolic-24
+ok 52 - INT-002 wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.897743
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-radial-out-25
+ok 53 - KEP-001/KEP-002 wgs84-radial-out-25
+  ---
+  duration_ms: 0.080671
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-radial-out-25
+ok 54 - INT-002 wgs84-radial-out-25
+  ---
+  duration_ms: 0.1992
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE forward course
+not ok 55 - TEST-RIC-PERTURBED-RATE forward course
+  ---
+  duration_ms: 0.561766
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'rate km/s: got 0.00009095433468656881, expected 0, tol 1e-8'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:36:62)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE inverse course
+not ok 56 - TEST-RIC-PERTURBED-RATE inverse course
+  ---
+  duration_ms: 0.34539
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'velocity km/s: got 0.00009095433468662628, expected 0, tol 1e-8'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:42:50)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE forward wgs84
+not ok 57 - TEST-RIC-PERTURBED-RATE forward wgs84
+  ---
+  duration_ms: 0.260102
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'rate km/s: got 0.00009095405588998411, expected 0, tol 1e-8'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:36:62)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE inverse wgs84
+not ok 58 - TEST-RIC-PERTURBED-RATE inverse wgs84
+  ---
+  duration_ms: 0.130407
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'velocity km/s: got 0.00009095405589004157, expected 0, tol 1e-8'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:42:50)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: ORB-CLASS course circular
+ok 59 - ORB-CLASS course circular
+  ---
+  duration_ms: 0.649679
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS course elliptical
+ok 60 - ORB-CLASS course elliptical
+  ---
+  duration_ms: 0.141183
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC course parabolic
+not ok 61 - TEST-COE-CONIC course parabolic
+  ---
+  duration_ms: 0.681587
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'elliptical'
+    - 'parabolic'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'parabolic'
+  actual: 'elliptical'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.fn (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:57:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-COE-CONIC course hyperbolic
+not ok 62 - TEST-COE-CONIC course hyperbolic
+  ---
+  duration_ms: 0.272511
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'elliptical'
+    - 'hyperbolic'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'hyperbolic'
+  actual: 'elliptical'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.fn (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:57:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-COE-CONIC course radial
+not ok 63 - TEST-COE-CONIC course radial
+  ---
+  duration_ms: 0.754367
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /radial|degenerate/i. Input:
+    
+    'elliptical inclined'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: 'elliptical inclined'
+  operator: 'match'
+  stack: |-
+    TestContext.fn (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:53:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: ORB-CLASS wgs84 circular
+ok 64 - ORB-CLASS wgs84 circular
+  ---
+  duration_ms: 0.12577
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS wgs84 elliptical
+ok 65 - ORB-CLASS wgs84 elliptical
+  ---
+  duration_ms: 0.120251
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC wgs84 parabolic
+not ok 66 - TEST-COE-CONIC wgs84 parabolic
+  ---
+  duration_ms: 0.216186
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'elliptical'
+    - 'parabolic'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'parabolic'
+  actual: 'elliptical'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.fn (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:57:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-COE-CONIC wgs84 hyperbolic
+not ok 67 - TEST-COE-CONIC wgs84 hyperbolic
+  ---
+  duration_ms: 0.23886
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'elliptical'
+    - 'hyperbolic'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'hyperbolic'
+  actual: 'elliptical'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.fn (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:57:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-COE-CONIC wgs84 radial
+not ok 68 - TEST-COE-CONIC wgs84 radial
+  ---
+  duration_ms: 0.205139
+  type: 'test'
+  location: '/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /radial|degenerate/i. Input:
+    
+    'elliptical inclined'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: 'elliptical inclined'
+  operator: 'match'
+  stack: |-
+    TestContext.fn (/tmp/m6/OTC-OW-Pages-main/_tests/scientific-regression.test.js:53:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..68
+# tests 68
+# suites 0
+# pass 56
+# fail 12
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 129.591711

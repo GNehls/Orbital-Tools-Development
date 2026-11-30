@@ -1,0 +1,686 @@
+TAP version 13
+# {
+#   profile: 'course',
+#   label: 'elliptical',
+#   solver: 'RK4',
+#   maxDrKm: 1.2129237777259657e-8,
+#   maxDvKmS: 5.024060604532495e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'elliptical',
+#   solver: 'PD78',
+#   maxDrKm: 6.769928143781928e-10,
+#   maxDvKmS: 5.611556233048371e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'inclined-j2',
+#   solver: 'RK4',
+#   maxDrKm: 1.5467189459495243e-8,
+#   maxDvKmS: 2.307289958465958e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'inclined-j2',
+#   solver: 'PD78',
+#   maxDrKm: 1.6915883254750597e-10,
+#   maxDvKmS: 2.393898737244064e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'hyperbolic',
+#   solver: 'RK4',
+#   maxDrKm: 1.2956363770529056e-8,
+#   maxDvKmS: 2.798767165195397e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'hyperbolic',
+#   solver: 'PD78',
+#   maxDrKm: 9.271063627698036e-9,
+#   maxDvKmS: 2.7930788992197014e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'high-e',
+#   solver: 'RK4',
+#   maxDrKm: 7.016669486476769e-9,
+#   maxDvKmS: 4.1416687975803766e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'high-e',
+#   solver: 'PD78',
+#   maxDrKm: 1.8524991176531233e-9,
+#   maxDvKmS: 4.115237676931617e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   solver: 'RK4',
+#   maxDrKm: 1.2160624564068838e-8,
+#   maxDvKmS: 5.014762760034204e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   solver: 'PD78',
+#   maxDrKm: 6.723105472891075e-10,
+#   maxDvKmS: 5.611015767331463e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'inclined-j2',
+#   solver: 'RK4',
+#   maxDrKm: 1.5427531929415534e-8,
+#   maxDvKmS: 2.305837100165931e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'inclined-j2',
+#   solver: 'PD78',
+#   maxDrKm: 1.7333212924480712e-10,
+#   maxDvKmS: 2.3929829596339164e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'hyperbolic',
+#   solver: 'RK4',
+#   maxDrKm: 1.2962035466282214e-8,
+#   maxDvKmS: 2.7987982674610725e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'hyperbolic',
+#   solver: 'PD78',
+#   maxDrKm: 9.301405072579112e-9,
+#   maxDvKmS: 2.793048581272743e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'high-e',
+#   solver: 'RK4',
+#   maxDrKm: 7.027842032895347e-9,
+#   maxDvKmS: 4.1417484550047457e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'high-e',
+#   solver: 'PD78',
+#   maxDrKm: 1.8634209997149574e-9,
+#   maxDvKmS: 4.115255829219549e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'elliptical',
+#   direction: 1,
+#   eventTime: 577.4096050539713,
+#   lastValid: 577.4096044794697,
+#   clearanceKm: 9.965542631107382e-7
+# }
+# {
+#   profile: 'course',
+#   label: 'elliptical',
+#   direction: -1,
+#   eventTime: -577.4096050539713,
+#   lastValid: -577.4096044794697,
+#   clearanceKm: 9.965542631107382e-7
+# }
+# {
+#   profile: 'course',
+#   label: 'radial',
+#   direction: 1,
+#   eventTime: 245.59309942825402,
+#   lastValid: 245.59309913044626,
+#   clearanceKm: 9.304039849666879e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   direction: 1,
+#   eventTime: 577.4096014303111,
+#   lastValid: 577.4096008558028,
+#   clearanceKm: 9.965533536160365e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   direction: -1,
+#   eventTime: -577.4096014303111,
+#   lastValid: -577.4096008558028,
+#   clearanceKm: 9.965533536160365e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'radial',
+#   direction: 1,
+#   eventTime: 245.59309905578672,
+#   lastValid: 245.59309875798084,
+#   clearanceKm: 9.304039849666879e-7
+# }
+# {
+#   cowellStopTime: 239.1686913645003,
+#   cowellDirectStopTime: 236.9845531840689
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 4.153180379672741e-7,
+#   maxDvKmS: 4.847866256611211e-10,
+#   nodes: 962
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 2.676449907005401e-10,
+#   maxDvKmS: 2.12798186408485e-11,
+#   nodes: 962
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 6.360693054748436e-7,
+#   maxDvKmS: 8.712956091151781e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 3.159725047280612e-9,
+#   maxDvKmS: 1.1371037348803302e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 0.0000018956166648398327,
+#   maxDvKmS: 1.4382724150152682e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 8.626107542442575e-8,
+#   maxDvKmS: 1.0876304324890793e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 0.000001501653685709202,
+#   maxDvKmS: 1.0888762319694477e-10,
+#   nodes: 578
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 4.143344836352091e-9,
+#   maxDvKmS: 8.650977563525189e-12,
+#   nodes: 577
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 8.481715837031384e-7,
+#   maxDvKmS: 1.0117029767027633e-9,
+#   nodes: 253
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 7.394984890678267e-8,
+#   maxDvKmS: 9.826667837424257e-10,
+#   nodes: 253
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 4.169145565922919e-7,
+#   maxDvKmS: 4.865230446822953e-10,
+#   nodes: 962
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 5.866078666224009e-10,
+#   maxDvKmS: 2.104254954689298e-11,
+#   nodes: 962
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 6.398796162603749e-7,
+#   maxDvKmS: 8.754664909430818e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 2.272209017681566e-9,
+#   maxDvKmS: 1.1484965480174853e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 0.0000019319533689990526,
+#   maxDvKmS: 1.4686062279067658e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 8.853584703943737e-8,
+#   maxDvKmS: 1.0875465581841994e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 0.0000015126293789931408,
+#   maxDvKmS: 1.0978753345294463e-10,
+#   nodes: 578
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 5.302620868938165e-9,
+#   maxDvKmS: 8.660717649022027e-12,
+#   nodes: 578
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 8.362486716543063e-7,
+#   maxDvKmS: 1.010975893332835e-9,
+#   nodes: 253
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 7.408578624722043e-8,
+#   maxDvKmS: 9.822649794633938e-10,
+#   nodes: 253
+# }
+# Subtest: Sampled RK4 independent trajectory course elliptical
+ok 1 - Sampled RK4 independent trajectory course elliptical
+  ---
+  duration_ms: 83.922141
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory course elliptical
+ok 2 - Sampled PD78 independent trajectory course elliptical
+  ---
+  duration_ms: 8.292237
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory course inclined-j2
+ok 3 - Sampled RK4 independent trajectory course inclined-j2
+  ---
+  duration_ms: 78.056421
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory course inclined-j2
+ok 4 - Sampled PD78 independent trajectory course inclined-j2
+  ---
+  duration_ms: 9.99898
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory course hyperbolic
+ok 5 - Sampled RK4 independent trajectory course hyperbolic
+  ---
+  duration_ms: 31.926508
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory course hyperbolic
+ok 6 - Sampled PD78 independent trajectory course hyperbolic
+  ---
+  duration_ms: 7.878323
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory course high-e
+ok 7 - Sampled RK4 independent trajectory course high-e
+  ---
+  duration_ms: 27.883945
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory course high-e
+ok 8 - Sampled PD78 independent trajectory course high-e
+  ---
+  duration_ms: 6.587769
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 elliptical
+ok 9 - Sampled RK4 independent trajectory wgs84 elliptical
+  ---
+  duration_ms: 20.899628
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 elliptical
+ok 10 - Sampled PD78 independent trajectory wgs84 elliptical
+  ---
+  duration_ms: 6.290922
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 inclined-j2
+ok 11 - Sampled RK4 independent trajectory wgs84 inclined-j2
+  ---
+  duration_ms: 57.428432
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 inclined-j2
+ok 12 - Sampled PD78 independent trajectory wgs84 inclined-j2
+  ---
+  duration_ms: 8.469814
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 hyperbolic
+ok 13 - Sampled RK4 independent trajectory wgs84 hyperbolic
+  ---
+  duration_ms: 30.053554
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 hyperbolic
+ok 14 - Sampled PD78 independent trajectory wgs84 hyperbolic
+  ---
+  duration_ms: 5.304274
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 high-e
+ok 15 - Sampled RK4 independent trajectory wgs84 high-e
+  ---
+  duration_ms: 26.380278
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 high-e
+ok 16 - Sampled PD78 independent trajectory wgs84 high-e
+  ---
+  duration_ms: 5.205575
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop course elliptical 1
+ok 17 - Conservative Kepler surface stop course elliptical 1
+  ---
+  duration_ms: 5.175259
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop course elliptical -1
+ok 18 - Conservative Kepler surface stop course elliptical -1
+  ---
+  duration_ms: 4.33996
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop course radial 1
+ok 19 - Conservative Kepler surface stop course radial 1
+  ---
+  duration_ms: 3.852967
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 elliptical 1
+ok 20 - Conservative Kepler surface stop wgs84 elliptical 1
+  ---
+  duration_ms: 4.996081
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 elliptical -1
+ok 21 - Conservative Kepler surface stop wgs84 elliptical -1
+  ---
+  duration_ms: 5.61965
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 radial 1
+ok 22 - Conservative Kepler surface stop wgs84 radial 1
+  ---
+  duration_ms: 2.771597
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity course 600 j22
+ok 23 - Epoch offset with rotating gravity course 600 j22
+  ---
+  duration_ms: 3.292242
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity course 600 j2,j34,j22,drag,sun,moon,srp
+ok 24 - Epoch offset with rotating gravity course 600 j2,j34,j22,drag,sun,moon,srp
+  ---
+  duration_ms: 12.734843
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity course -600 j2,j22
+ok 25 - Epoch offset with rotating gravity course -600 j2,j22
+  ---
+  duration_ms: 3.414205
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 600 j22
+ok 26 - Epoch offset with rotating gravity wgs84 600 j22
+  ---
+  duration_ms: 3.667548
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 600 j2,j34,j22,drag,sun,moon,srp
+ok 27 - Epoch offset with rotating gravity wgs84 600 j2,j34,j22,drag,sun,moon,srp
+  ---
+  duration_ms: 13.704595
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 -600 j2,j22
+ok 28 - Epoch offset with rotating gravity wgs84 -600 j2,j22
+  ---
+  duration_ms: 4.825382
+  type: 'test'
+  ...
+# Subtest: Method selection, zero time, caller order, and explicit force policy
+ok 29 - Method selection, zero time, caller order, and explicit force policy
+  ---
+  duration_ms: 0.739675
+  type: 'test'
+  ...
+# Subtest: Cache independence, copied configuration and copied outputs
+ok 30 - Cache independence, copied configuration and copied outputs
+  ---
+  duration_ms: 0.80246
+  type: 'test'
+  ...
+# Subtest: No extrapolation; signed binary search and sample interval limits
+ok 31 - No extrapolation; signed binary search and sample interval limits
+  ---
+  duration_ms: 0.249766
+  type: 'test'
+  ...
+# Subtest: Interpolation velocity is the derivative of the same position curve; force acceleration is separate
+ok 32 - Interpolation velocity is the derivative of the same position curve; force acceleration is separate
+  ---
+  duration_ms: 0.57686
+  type: 'test'
+  ...
+# Subtest: Cowell radius termination retains accepted state and actual time; opposite cache independent
+ok 33 - Cowell radius termination retains accepted state and actual time; opposite cache independent
+  ---
+  duration_ms: 1.138396
+  type: 'test'
+  ...
+# Subtest: Speculative cache interval failing after the requested time retries only to the requested time
+ok 34 - Speculative cache interval failing after the requested time retries only to the requested time
+  ---
+  duration_ms: 0.281154
+  type: 'test'
+  ...
+# Subtest: Sample budget, failure metadata, and invalid inputs
+ok 35 - Sample budget, failure metadata, and invalid inputs
+  ---
+  duration_ms: 0.638352
+  type: 'test'
+  ...
+# Subtest: Kepler full revolution cannot skip a protected periapsis; safe exterior orbits remain direct
+ok 36 - Kepler full revolution cannot skip a protected periapsis; safe exterior orbits remain direct
+  ---
+  duration_ms: 2.825048
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course LEO RK4
+ok 37 - Multi-orbit cache course LEO RK4
+  ---
+  duration_ms: 96.808083
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course LEO PD78
+ok 38 - Multi-orbit cache course LEO PD78
+  ---
+  duration_ms: 30.56457
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course GPS RK4
+ok 39 - Multi-orbit cache course GPS RK4
+  ---
+  duration_ms: 36.782055
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course GPS PD78
+ok 40 - Multi-orbit cache course GPS PD78
+  ---
+  duration_ms: 11.749057
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course Molniya RK4
+ok 41 - Multi-orbit cache course Molniya RK4
+  ---
+  duration_ms: 297.082812
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course Molniya PD78
+ok 42 - Multi-orbit cache course Molniya PD78
+  ---
+  duration_ms: 15.747753
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course GEO RK4
+ok 43 - Multi-orbit cache course GEO RK4
+  ---
+  duration_ms: 49.155138
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course GEO PD78
+ok 44 - Multi-orbit cache course GEO PD78
+  ---
+  duration_ms: 16.97307
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course transfer RK4
+ok 45 - Multi-orbit cache course transfer RK4
+  ---
+  duration_ms: 129.458981
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course transfer PD78
+ok 46 - Multi-orbit cache course transfer PD78
+  ---
+  duration_ms: 7.757842
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 LEO RK4
+ok 47 - Multi-orbit cache wgs84 LEO RK4
+  ---
+  duration_ms: 78.520129
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 LEO PD78
+ok 48 - Multi-orbit cache wgs84 LEO PD78
+  ---
+  duration_ms: 27.33684
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GPS RK4
+ok 49 - Multi-orbit cache wgs84 GPS RK4
+  ---
+  duration_ms: 31.913338
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GPS PD78
+ok 50 - Multi-orbit cache wgs84 GPS PD78
+  ---
+  duration_ms: 11.537017
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 Molniya RK4
+ok 51 - Multi-orbit cache wgs84 Molniya RK4
+  ---
+  duration_ms: 283.754174
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 Molniya PD78
+ok 52 - Multi-orbit cache wgs84 Molniya PD78
+  ---
+  duration_ms: 15.433139
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GEO RK4
+ok 53 - Multi-orbit cache wgs84 GEO RK4
+  ---
+  duration_ms: 47.535913
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GEO PD78
+ok 54 - Multi-orbit cache wgs84 GEO PD78
+  ---
+  duration_ms: 16.517954
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 transfer RK4
+ok 55 - Multi-orbit cache wgs84 transfer RK4
+  ---
+  duration_ms: 142.946859
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 transfer PD78
+ok 56 - Multi-orbit cache wgs84 transfer PD78
+  ---
+  duration_ms: 7.777491
+  type: 'test'
+  ...
+1..56
+# tests 56
+# suites 0
+# pass 56
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1918.918383

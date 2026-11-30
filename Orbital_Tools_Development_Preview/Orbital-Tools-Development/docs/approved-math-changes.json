@@ -1,0 +1,30 @@
+{
+  "description": "M11 initial correction: user directed known legacy failures be corrected; narrow mathematical changes only, including one page-specific math file. Original manifest retained.",
+  "files": [
+    {
+      "path": "math/elements.js",
+      "originalSha256": "aaadf011c2ac1abf4deaf2d2ad93ac00aeb159e8d89ce6fe06fc64dcbe109089",
+      "sha256": "c3eb1a7d7a95faa23ee02e5ccd478f629b5396639eb08c9240231b9efa55042d"
+    },
+    {
+      "path": "math/propagation/cowell.js",
+      "originalSha256": "f73b18c35d9d908250f6f5bf0ecfc3217a1940a5982559b14d8bf770fcbe8e22",
+      "sha256": "aac2ead8c1011a5e34d2805b5b2462a6ca364a846ad6be27eec1c153e4dfdeff"
+    },
+    {
+      "path": "math/propagation/propagate.js",
+      "originalSha256": "c7e67f4ef10fe7adb1d8368b8833b0ab7a08f6c853b1a21edcbcafe76b1d0f4d",
+      "sha256": "18b8227df029ca46b68f8022be17beb2db608c1e5109ff27fe3863d1b5d1be97"
+    },
+    {
+      "path": "math/relative-motion/exact.js",
+      "originalSha256": "51609fed299e5adeeaacc2c04ee93c45d8ea3379e751490e07e97a113eaef816",
+      "sha256": "a8bf5e307d48a94e4922913a1bc0cf1bd4936e6036377451d1a321658729dd52"
+    },
+    {
+      "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
+      "originalSha256": "7257bf7a5a193284e34101fed79d1c623b4e764076b13107aa7dd293ebef43f1",
+      "sha256": "b23a75dc6ed281c17b209e5894779c351833bf37cddaf496f86b2617eccc9495"
+    }
+  ]
+}

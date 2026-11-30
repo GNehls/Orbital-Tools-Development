@@ -1,0 +1,384 @@
+TAP version 13
+# ok    _tests/views-check.html has Cache-Control meta tag in head
+# ok    _tests/views-check.html does not contain static un-busted local script tags
+# ok    frames/frame-observatory.html has Cache-Control meta tag in head
+# ok    frames/frame-observatory.html does not contain static un-busted local script tags
+# ok    index.html has Cache-Control meta tag in head
+# ok    index.html does not contain static un-busted local script tags
+# ok    orbits/ground-track.html has Cache-Control meta tag in head
+# ok    orbits/ground-track.html does not contain static un-busted local script tags
+# ok    orbits/inertial-rendezvous.html has Cache-Control meta tag in head
+# ok    orbits/inertial-rendezvous.html does not contain static un-busted local script tags
+# ok    orbits/mechanical-energy.html has Cache-Control meta tag in head
+# ok    orbits/mechanical-energy.html does not contain static un-busted local script tags
+# ok    orbits/orbit-equation.html has Cache-Control meta tag in head
+# ok    orbits/orbit-equation.html does not contain static un-busted local script tags
+# ok    orbits/orbital-elements.html has Cache-Control meta tag in head
+# ok    orbits/orbital-elements.html does not contain static un-busted local script tags
+# ok    orbits/orbital-maneuvers.html has Cache-Control meta tag in head
+# ok    orbits/orbital-maneuvers.html does not contain static un-busted local script tags
+# ok    orbits/perturbations.html has Cache-Control meta tag in head
+# ok    orbits/perturbations.html does not contain static un-busted local script tags
+# ok    orbits/sun-synchronous.html has Cache-Control meta tag in head
+# ok    orbits/sun-synchronous.html does not contain static un-busted local script tags
+# ok    practice/test-1-practice.html has Cache-Control meta tag in head
+# ok    practice/test-1-practice.html does not contain static un-busted local script tags
+# ok    practice/test-2-practice.html has Cache-Control meta tag in head
+# ok    practice/test-2-practice.html does not contain static un-busted local script tags
+# ok    rpo/burn-sandbox.html has Cache-Control meta tag in head
+# ok    rpo/burn-sandbox.html does not contain static un-busted local script tags
+# ok    rpo/relative-motion-explorer.html has Cache-Control meta tag in head
+# ok    rpo/relative-motion-explorer.html does not contain static un-busted local script tags
+# ok    rpo/rmoe-explorer.html has Cache-Control meta tag in head
+# ok    rpo/rmoe-explorer.html does not contain static un-busted local script tags
+# ok    rpo/two-views.html has Cache-Control meta tag in head
+# ok    rpo/two-views.html does not contain static un-busted local script tags
+# ok    study/test-1-practice/index.html has Cache-Control meta tag in head
+# ok    study/test-1-practice/index.html does not contain static un-busted local script tags
+# ok    study/test-2-practice/index.html has Cache-Control meta tag in head
+# ok    study/test-2-practice/index.html does not contain static un-busted local script tags
+# ok    study-guides.html has Cache-Control meta tag in head
+# ok    study-guides.html does not contain static un-busted local script tags
+# ok    time/solar-sidereal-day.html has Cache-Control meta tag in head
+# ok    time/solar-sidereal-day.html does not contain static un-busted local script tags
+# ok    tools/_template/tool-template/index.html has Cache-Control meta tag in head
+# ok    tools/_template/tool-template/index.html does not contain static un-busted local script tags
+# ok    tools/frames-and-time/frame-observatory/index.html has Cache-Control meta tag in head
+# ok    tools/frames-and-time/frame-observatory/index.html does not contain static un-busted local script tags
+# ok    tools/frames-and-time/solar-sidereal-day/index.html has Cache-Control meta tag in head
+# ok    tools/frames-and-time/solar-sidereal-day/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/ground-track/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/ground-track/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/inertial-rendezvous/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/inertial-rendezvous/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/mechanical-energy/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/mechanical-energy/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbit-equation/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbit-equation/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbital-elements/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbital-elements/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbital-maneuvers/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbital-maneuvers/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/perturbations/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/perturbations/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/sun-synchronous/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/sun-synchronous/index.html does not contain static un-busted local script tags
+# ok    tools/relative-frame/burn-sandbox/index.html has Cache-Control meta tag in head
+# ok    tools/relative-frame/burn-sandbox/index.html does not contain static un-busted local script tags
+# ok    tools/relative-frame/relative-motion-explorer/index.html has Cache-Control meta tag in head
+# ok    tools/relative-frame/relative-motion-explorer/index.html does not contain static un-busted local script tags
+# ok    tools/_template/tool-template/index.html sets up cache-busting for all new pages
+# ok    tools/_template/README.md documents the cache-busting rule for new tools
+# ok    _tests/views-check.html loads the math files in order
+# ok    index.html loads the math files in order
+# ok    study/test-1-practice/index.html loads the math files in order
+# ok    study/test-2-practice/index.html loads the math files in order
+# ok    tools/_template/tool-template/index.html loads the math files in order
+# ok    tools/frames-and-time/frame-observatory/index.html loads the math files in order
+# ok    tools/frames-and-time/solar-sidereal-day/index.html loads the math files in order
+# ok    tools/inertial-frame/ground-track/index.html loads the math files in order
+# ok    tools/inertial-frame/inertial-rendezvous/index.html loads the math files in order
+# ok    tools/inertial-frame/mechanical-energy/index.html loads the math files in order
+# ok    tools/inertial-frame/orbit-equation/index.html loads the math files in order
+# ok    tools/inertial-frame/orbital-elements/index.html loads the math files in order
+# ok    tools/inertial-frame/orbital-maneuvers/index.html loads the math files in order
+# ok    tools/inertial-frame/perturbations/index.html loads the math files in order
+# ok    tools/inertial-frame/sun-synchronous/index.html loads the math files in order
+# ok    tools/relative-frame/burn-sandbox/index.html loads the math files in order
+# ok    tools/relative-frame/relative-motion-explorer/index.html loads the math files in order
+# Cache busting verification: 87 passed, 0 failed
+# Subtest: _tests/cache-busting.test.js
+ok 1 - _tests/cache-busting.test.js
+  ---
+  duration_ms: 68.431196
+  type: 'test'
+  ...
+# ok    every table is consistent, and a planted typo is caught
+# ok    solver setting: default PD78, follows the site settings, unknown ids fall back
+# ok    observed order matches each method (fixed step, 5 orbits, e = 0.1)
+# ok    each solver matches Kepler over 5 orbits (e = 0.1) with its stated cost
+# ok    slope reuse: DP45 spends 6 new evaluations per step, others reuse after a rejection
+# ok    PD78 agrees with the site's universal-variable Kepler on 200 random orbits
+# ok    PD78 agrees with universal-variable Kepler on hyperbolic arcs
+# ok    forward then backward returns to the start
+# ok    with J2: energy and polar angular momentum are conserved
+# ok    with J2: node turns at the secular rate (ISS-like orbit, 15 orbits, within 1%)
+# ok    trajectory returns the same states as single propagations, in any time order
+# ok    missing constants are refused instead of guessed
+# 12 passed, 0 failed
+# Subtest: _tests/cowell.test.js
+ok 2 - _tests/cowell.test.js
+  ---
+  duration_ms: 300.859144
+  type: 'test'
+  ...
+# ok    elements to r, v and back round-trip on 10,000 random orbits of every kind
+# ok    the stand-in angles follow the usual conventions
+# ok    a worked case: Vallado example 2-6 style orbit gives the textbook r and v magnitudes
+# ok    Kepler propagation matches the universal-variable solver and keeps energy and h
+# ok    Kepler propagation moves the mean anomaly by n t, exactly, across many periods
+# ok    open orbits and zero time steps
+# ok    a page tracker and the rpo states rebuild r and v when the elements change
+# 7 passed, 0 failed
+# Subtest: _tests/elements-propagate.test.js
+ok 3 - _tests/elements-propagate.test.js
+  ---
+  duration_ms: 135.210814
+  type: 'test'
+  ...
+# pend  Two-body LEO, 1 day
+#       site: x 38.83432023, y -4565.858135, z -5013.392958, vx 7.052125021, vy 2.249220226, vz -1.991168436
+# pend  Two-body Molniya, 2 orbits
+#       site: x -703.0863404, y -3483.253130, z -6056.197047, vx 9.451226292, vy 2.716649509, vz -1.357318102
+# pend  Two-body GEO, 1 day
+#       site: x 42157.93127, y 725.3016061, z 0.000000000, vx -0.05288983261, vy 3.074205144, vz 0.000000000
+# pend  J2 only: node change of a LEO orbit over 30 days
+#       site: dRaan_deg -150.0974393
+# pend  J2 to J4 zonal: LEO state after 1 day
+#       site: x -1500.757478, y 3315.029945, z -5970.879272, vx -0.7202729167, vy 6.489506929, vz 3.784514605
+# pend  Sun and Moon: GEO state after 7 days (loose: ephemeris models differ)
+#       site: x 41854.87582, y 5107.039685, z -16.26686888, vx -0.3723020270, vy 3.051870703, vz 0.0009723061134
+# pend  Drag: 300 km LEO after 1 day (loose: atmosphere models differ)
+#       site: x 5683.240335, y -2174.983372, z -2744.121711, vx 4.053224177, vy 4.086822444, vz 5.156241159
+# pend  Exact two-body relative motion: GEO, chase on a 1 km NMC
+#       site: x@0.25 -0.00001185855945, y@0.25 1.000002112, z@0.25 0.000000000, x@0.5 0.4999881410, y@0.5 0.00002794120423, z@0.5 0.000000000, x@1 -0.5000000002, y@1 0.00005588519436, z@1 0.000000000, x@2 -0.4999999998, y@2 0.0001117653776, z@2 0.000000000
+# pend  Exact two-body relative motion: LEO, chase on a 10 km NMC and 2 km cross-track
+#       site: x@0.25 -0.006791043659, y@0.25 10.00051221, z@0.25 -0.002952992742, x@0.5 4.993204315, y@0.5 0.01460862723, z@0.5 -2.002950835, x@1 -5.000000063, y@1 0.02926036228, z@1 2.000000000, x@2 -5.000000253, y@2 0.05852072510, z@2 2.000000000
+# 0 passed, 0 failed, 9 pending a GMAT run
+# Subtest: _tests/gmat-cases.test.js
+ok 4 - _tests/gmat-cases.test.js
+  ---
+  duration_ms: 745.399031
+  type: 'test'
+  ...
+# ok    constants: no orbital constant is written anywhere but math/constants
+# ok    Kepler's equation: every solver agrees with bisection for e up to 0.9
+# ok    universal-variable propagation (Inertial Rendezvous) matches Kepler propagation, 300 orbits
+# ok    Hohmann transfer, 300 km LEO to GEO: the published values
+# ok    plane changes and combined maneuvers equal the velocity-vector difference, 200 each
+# ok    coplanar rendezvous: in the animation the chase reaches the target, 200 cases
+# ok    co-orbital rendezvous: in the animation the chase reaches the target, 200 cases
+# ok    drag: the atmosphere table has no typing errors (each band meets the next within 0.5%)
+# ok    drag: circular decay rate is -rho B sqrt(mu a), and the lifetime integration agrees with an independent one
+# ok    J2: node and perigee rates, sun-synchronous inclination, critical inclination
+# ok    J2,2 at GEO: acceleration, stable points, libration period, east-west budget
+# ok    third-body gravity at GEO: exact on the body line and at right angles, and the far-body limit
+# ok    Sun-Synchronous page: 98.6 deg at 800 km, and its node keeps pace with the mean sun
+# ok    Solar vs. Sidereal Day page: the sidereal day is 86,164.09 s
+# ok    Ground Track page: equal-time motion along the orbit, and Earth turning at 15.04 deg/h
+# ok    Reference Frame Observatory: GEO radius, sidereal day, RIC axes, ECEF, sun direction
+# 16 passed, 0 failed
+# Subtest: _tests/orbits-math.test.js
+ok 5 - _tests/orbits-math.test.js
+  ---
+  duration_ms: 241.265428
+  type: 'test'
+  ...
+# ok    toggles: all off is two-body, unknown names refused, time needed only where it matters
+# ok    start time: Date, ms and ISO text agree; default is the clock when the file loaded
+# ok    J2, J3+J4 and J2,2 accelerations equal the gradient of their potentials
+# ok    sidereal time matches Meeus examples 12.a and 12.b
+# ok    Sun position matches Meeus example 25.a (1992-10-13)
+# ok    Moon position matches Meeus example 47.a (1992-04-12)
+# ok    third-body acceleration matches closed forms on the body line and at right angles
+# ok    J2,2 along-track acceleration at GEO matches the Perturbations Explorer
+# ok    solar radiation pressure: size at 1 AU, points away from the Sun, zero in Earth's shadow
+# ok    drag: turning atmosphere, decay rate of a 400 km polar orbit matches -rho B sqrt(mu a)
+# ok    with J2 and J3+J4 on, energy (including those potentials) is conserved over 15 orbits
+# ok    Sun and Moon tilt a GEO orbit by 0.75 to 0.95 deg in a year
+# ok    trajectory carries the start time forward between samples
+# ok    every force on at once runs with each solver and the solvers agree
+# 14 passed, 0 failed
+# Subtest: _tests/perturbations.test.js
+ok 6 - _tests/perturbations.test.js
+  ---
+  duration_ms: 552.199227
+  type: 'test'
+  ...
+# ok    the default is Kepler, and stateAt matches the Kepler solver exactly
+# ok    Cowell with every force off matches Kepler to under 1 mm on each page orbit (cached samples)
+# ok    Cowell short steps (an animation frame) match Kepler too, and so does going backward
+# ok    every solver stays within 1 mm of Kepler over one LEO orbit with forces off
+# ok    J2 on: the node of a prograde LEO orbit moves west at the secular rate
+# ok    drag on: a low orbit loses energy; Kepler does not
+# ok    changing a setting starts the samples again
+# ok    date-dependent forces use each satellite's own time: restarting from a later state changes nothing
+# ok    Inertial Rendezvous: a plan flown with Cowell and no forces arrives within 1 mm; with J2 it misses
+#       median 33.8 ms (runs: 31.4, 31.9, 33.8, 34.0, 39.5)
+# ok    budget: 5 LEO orbits sampled with every force on in under 50 ms per satellite (median of 5)
+# ok    Frame Observatory: the RIC axes follow the drawn target with Cowell and J2 on
+# 11 passed, 0 failed
+# Subtest: _tests/propagator-setting.test.js
+ok 7 - _tests/propagator-setting.test.js
+  ---
+  duration_ms: 515.531142
+  type: 'test'
+  ...
+# ok    initialization state
+# ok    RMOE mode: setTargetA updates n, P, drift rate, period, and boundary tables immediately
+# ok    PV mode: setTargetA preserves user typed velocities and recomputes RMOEs
+# ok    Orbital phase (revolution fraction) is preserved when a changes
+# ok    COE mode is open to everyone
+# ok    COE mode: changing a updates chase orbit, n, P, and DOM a-field
+# ok    Live typing in target-a input updates calculations immediately
+# ok    Switching COEs, RMOEs, and position and velocity keeps the RMOEs, across settings changes too
+# ok    Switching modes never changes the motion, with CW or the exact model
+# ok    The CW overlay starts from chase's exact relative state, so rectilinear CW drifts off a perch
+# ok    CW starts from position and velocity: RMOEs and orbits agree that way in every mode
+# ok    The CW checks rate the assumptions
+# ok    RMOEs picked with Exact difference: asks; Stay or Escape keep everything, Use CW switches
+# ok    Exact difference chosen in RMOEs: asks; Keep CW or Escape put CW back, Use COEs or P&V switch
+# ok    Position and Velocity with Exact difference works for an eccentric target, and keeps the typed state
+# ok    CW chosen with an eccentric target: asks; Keep or Escape put Exact back, Set e to 0 switches
+# ok    Advanced off or a preset with an eccentric target: asks; keeping changes nothing
+# ok    Randomized: switching between COEs, RMOEs, and position and velocity never changes a number
+# 18 passed, 0 failed
+# Subtest: _tests/relative-motion-explorer.test.js
+ok 8 - _tests/relative-motion-explorer.test.js
+  ---
+  duration_ms: 1049.188378
+  type: 'test'
+  ...
+# ok    [course] kepler.solve
+# ok    [course] groundTrack.solveKepler vs kepler.solve
+# ok    [course] motion.trueFromMean vs energy.trueFromMean
+# ok    [course] rpo.rmoeFromState
+# ok    [course] rpo.cwPropagate
+# ok    [course] rpo.stateFromRmoe
+# ok    [course] rpo.transferVelocity
+# ok    [course] rpo.coesToRv
+# ok    [course] rpo.conicFromRv
+# ok    [course] rpo.coeDifference
+# ok    [course] rpo.relativeState
+# ok    [course] rvCoe.solve vs rpo.conicFromRv
+# ok    [course] rendezvous.propagate
+# ok    [course] rendezvous.solveCoplanar
+# ok    [course] rendezvous.solveCoOrbital
+# ok    [course] maneuver.solveHohmann
+# ok    [course] maneuver.solveInclinationChange
+# ok    [course] maneuver.solvePolarRaanChange
+# ok    [course] maneuver.solveCombined
+# ok    [course] maneuverGeometry.transferU
+# ok    [wgs84] kepler.solve
+# ok    [wgs84] groundTrack.solveKepler vs kepler.solve
+# ok    [wgs84] motion.trueFromMean vs energy.trueFromMean
+# ok    [wgs84] rpo.rmoeFromState
+# ok    [wgs84] rpo.cwPropagate
+# ok    [wgs84] rpo.stateFromRmoe
+# ok    [wgs84] rpo.transferVelocity
+# ok    [wgs84] rpo.coesToRv
+# ok    [wgs84] rpo.conicFromRv
+# ok    [wgs84] rpo.coeDifference
+# ok    [wgs84] rpo.relativeState
+# ok    [wgs84] rvCoe.solve vs rpo.conicFromRv
+# ok    [wgs84] rendezvous.propagate
+# ok    [wgs84] rendezvous.solveCoplanar
+# ok    [wgs84] rendezvous.solveCoOrbital
+# ok    [wgs84] maneuver.solveHohmann
+# ok    [wgs84] maneuver.solveInclinationChange
+# ok    [wgs84] maneuver.solvePolarRaanChange
+# ok    [wgs84] maneuver.solveCombined
+# ok    [wgs84] maneuverGeometry.transferU
+# 40 passed, 0 failed
+# Subtest: _tests/review-math-cross-check.test.js
+ok 9 - _tests/review-math-cross-check.test.js
+  ---
+  duration_ms: 1094.219796
+  type: 'test'
+  ...
+# ok    a 1 km NMC at GEO: CW and exact agree to under 1 m over one orbit, both axis types
+# ok    the gap grows with the separation (about as its square), as the CW error table expects
+# ok    curvilinear keeps a co-orbital chase 50 km ahead fixed; rectilinear sees it drift
+# ok    curvilinear and rectilinear states convert both ways
+# ok    the exact state agrees with the elements-based relativeState in rectilinear axes
+# ok    the chase built from a RIC state reads back the same state at that moment
+# ok    an elliptical target (its radius changing): curvilinear rates read back, and match a finite difference
+# ok    sampled paths give the chosen axes and the rectilinear path for ECI
+# 8 passed, 0 failed
+# Subtest: _tests/ric-model.test.js
+ok 10 - _tests/ric-model.test.js
+  ---
+  duration_ms: 74.513413
+  type: 'test'
+  ...
+# ok    reference numbers
+# ok    state to RMOEs at GEO
+# ok    RMOEs to state at GEO
+# ok    round trip state -> RMOEs -> state, 500 states
+# ok    CW closed form = RMOE propagation = matrices
+# ok    basic burns from rest (a = 7000, 1 m/s)
+# ok    burn rules (n = 0.0012)
+# ok    two-burn transfer and its singular times (GEO)
+# ok    planner examples (burns with CW coasts)
+# ok    Kepler equation
+# ok    elements to RIC, exact and linear (a = 6900)
+# ok    general case: linear mapping and exact model
+# ok    exact model with an eccentric target
+# ok    exact model integrity
+# ok    same-orbit cases
+# ok    the rate in RIC needs the frame-rotation term
+# ok    element differences are inverses of each other, 200 pairs
+# ok    motion names, formats, orbit checks
+# 18 passed, 0 failed
+# Subtest: _tests/rpo-math.test.js
+ok 11 - _tests/rpo-math.test.js
+  ---
+  duration_ms: 61.100393
+  type: 'test'
+  ...
+# ok    starts on the defaults: course constants, Kepler, PD78, no forces, CW, rectilinear, clock time
+# ok    unknown or damaged values fall back to the defaults
+# ok    set saves to storage, tells listeners which keys changed, and never saves the start time
+# ok    OrbitMath follows the constants setting
+# ok    forces merge one at a time
+# ok    a shared link applies for the visit only, until the reader keeps it
+# ok    share links round-trip settings and page options, including non-ASCII text
+# ok    damaged or old links are refused, so the page falls back to its own settings
+# 8 passed, 0 failed
+# Subtest: _tests/settings.test.js
+ok 12 - _tests/settings.test.js
+  ---
+  duration_ms: 44.81068
+  type: 'test'
+  ...
+# ok    R-V to COEs: 200 problems, by Vallado's route and back to the vectors
+# ok    COE boxes: 200 problems, every box worked from the position vector
+# ok    Maneuvers: 200 problems, burns from velocity vectors
+# ok    Rendezvous: 200 problems, each plan flown to see that the spacecraft meet
+# ok    Time of flight: 200 problems, D = RT on a circle
+# ok    Ground tracks: 200 problems, each answer read off a track drawn here
+# ok    Propulsion: 200 problems over all 17 templates, worked from the printed givens
+# ok    Laws: Kepler's three and Newton's four, each with its own statement and equation
+# 8 passed, 0 failed
+# Subtest: _tests/test-1-problems.test.js
+ok 13 - _tests/test-1-problems.test.js
+  ---
+  duration_ms: 3247.616506
+  type: 'test'
+  ...
+# ok    COE to RIC Signs: 200 problems, signs from the linear mapping by hand
+#       471 of 4800 values fall outside the numeric tolerance when worked exactly; worst 144.7 times the tolerance
+# ok    COE to RIC Signs: the exact answer departs beyond tolerance only where the solution says so
+# ok    Visualize from ρ̄, ρ̄̇: 200 problems
+# ok    Visualize from RMOEs: 200 problems
+# ok    ρ̄, ρ̄̇ to RMOEs: 200 problems
+# ok    RMOEs to ρ̄, ρ̄̇: 200 problems
+# ok    Burn Trajectories: 200 problems against CW from the start point
+# ok    Visualize from COEs: 200 problems
+# ok    RMOE Propagation: 200 problems against CW propagation
+# 9 passed, 0 failed
+# Subtest: _tests/test-2-problems.test.js
+ok 14 - _tests/test-2-problems.test.js
+  ---
+  duration_ms: 387.184316
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8531.245855

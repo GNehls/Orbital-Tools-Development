@@ -1,0 +1,629 @@
+TAP version 13
+# {
+#   rk: { count: 8, worst: 1.1102230246251565e-16 },
+#   pd: { count: 200, worst: 1.8318679906315083e-15 },
+#   low: { count: 85, worst: 2.7755575615628914e-16 }
+# }
+# {
+#   profile: 'course',
+#   solver: 'RK4',
+#   steps: 872,
+#   rejected: 0,
+#   drKm: 2.698185237360289e-7,
+#   dvKmS: 9.246739282356449e-11
+# }
+# {
+#   profile: 'course',
+#   solver: 'PD78',
+#   steps: 31,
+#   rejected: 1,
+#   drKm: 6.217139739110173e-10,
+#   dvKmS: 2.531370823688176e-13
+# }
+# {
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   steps: 872,
+#   rejected: 0,
+#   drKm: 2.6988410723660023e-7,
+#   dvKmS: 9.247302997449183e-11
+# }
+# {
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   steps: 31,
+#   rejected: 1,
+#   drKm: 6.501328705751972e-10,
+#   dvKmS: 2.6423457259341064e-13
+# }
+# Subtest: RK4 and PD78 tableau consistency and all rooted-tree conditions through advertised orders
+ok 1 - RK4 and PD78 tableau consistency and all rooted-tree conditions through advertised orders
+  ---
+  duration_ms: 30.250911
+  type: 'test'
+  ...
+# Subtest: RK4 fourth-order convergence and PD78 local error scaling on nonlinear nonautonomous exact solution
+ok 2 - RK4 fourth-order convergence and PD78 local error scaling on nonlinear nonautonomous exact solution
+  ---
+  duration_ms: 1.625605
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-circular-0
+ok 3 - RK4 two-body independent course-circular-0
+  ---
+  duration_ms: 0.920078
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-circular-0
+ok 4 - PD78 two-body independent course-circular-0
+  ---
+  duration_ms: 0.203705
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-circular-1
+ok 5 - RK4 two-body independent course-circular-1
+  ---
+  duration_ms: 3.508504
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-circular-1
+ok 6 - PD78 two-body independent course-circular-1
+  ---
+  duration_ms: 0.729102
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-circular-2
+ok 7 - RK4 two-body independent course-circular-2
+  ---
+  duration_ms: 1.578924
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-circular-2
+ok 8 - PD78 two-body independent course-circular-2
+  ---
+  duration_ms: 0.488021
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-circular-3
+ok 9 - RK4 two-body independent course-circular-3
+  ---
+  duration_ms: 16.699533
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-circular-3
+ok 10 - PD78 two-body independent course-circular-3
+  ---
+  duration_ms: 2.421606
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-example-4
+ok 11 - RK4 two-body independent course-example-4
+  ---
+  duration_ms: 2.051842
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-example-4
+ok 12 - PD78 two-body independent course-example-4
+  ---
+  duration_ms: 0.42735
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-example-5
+ok 13 - RK4 two-body independent course-example-5
+  ---
+  duration_ms: 4.921961
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-example-5
+ok 14 - PD78 two-body independent course-example-5
+  ---
+  duration_ms: 0.704526
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-example-6
+ok 15 - RK4 two-body independent course-example-6
+  ---
+  duration_ms: 4.668181
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-example-6
+ok 16 - PD78 two-body independent course-example-6
+  ---
+  duration_ms: 0.782061
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-high-e-7
+ok 17 - RK4 two-body independent course-high-e-7
+  ---
+  duration_ms: 20.463555
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-high-e-7
+ok 18 - PD78 two-body independent course-high-e-7
+  ---
+  duration_ms: 1.610081
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-parabolic-8
+ok 19 - RK4 two-body independent course-parabolic-8
+  ---
+  duration_ms: 4.918385
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-parabolic-8
+ok 20 - PD78 two-body independent course-parabolic-8
+  ---
+  duration_ms: 0.711846
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-parabolic-9
+ok 21 - RK4 two-body independent course-parabolic-9
+  ---
+  duration_ms: 5.051445
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-parabolic-9
+ok 22 - PD78 two-body independent course-parabolic-9
+  ---
+  duration_ms: 3.494894
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-hyperbolic-10
+ok 23 - RK4 two-body independent course-hyperbolic-10
+  ---
+  duration_ms: 8.019359
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-hyperbolic-10
+ok 24 - PD78 two-body independent course-hyperbolic-10
+  ---
+  duration_ms: 0.703304
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-hyperbolic-11
+ok 25 - RK4 two-body independent course-hyperbolic-11
+  ---
+  duration_ms: 2.255637
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-hyperbolic-11
+ok 26 - PD78 two-body independent course-hyperbolic-11
+  ---
+  duration_ms: 0.510655
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-radial-out-12
+ok 27 - RK4 two-body independent course-radial-out-12
+  ---
+  duration_ms: 0.183054
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-radial-out-12
+ok 28 - PD78 two-body independent course-radial-out-12
+  ---
+  duration_ms: 0.233099
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-13
+ok 29 - RK4 two-body independent wgs84-circular-13
+  ---
+  duration_ms: 0.070496
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-13
+ok 30 - PD78 two-body independent wgs84-circular-13
+  ---
+  duration_ms: 0.109904
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-14
+ok 31 - RK4 two-body independent wgs84-circular-14
+  ---
+  duration_ms: 0.799898
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-14
+ok 32 - PD78 two-body independent wgs84-circular-14
+  ---
+  duration_ms: 0.210215
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-15
+ok 33 - RK4 two-body independent wgs84-circular-15
+  ---
+  duration_ms: 0.776212
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-15
+ok 34 - PD78 two-body independent wgs84-circular-15
+  ---
+  duration_ms: 0.205698
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-16
+ok 35 - RK4 two-body independent wgs84-circular-16
+  ---
+  duration_ms: 7.417518
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-16
+ok 36 - PD78 two-body independent wgs84-circular-16
+  ---
+  duration_ms: 1.575889
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-17
+ok 37 - RK4 two-body independent wgs84-example-17
+  ---
+  duration_ms: 1.230823
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-17
+ok 38 - PD78 two-body independent wgs84-example-17
+  ---
+  duration_ms: 0.216645
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-18
+ok 39 - RK4 two-body independent wgs84-example-18
+  ---
+  duration_ms: 1.650112
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-18
+ok 40 - PD78 two-body independent wgs84-example-18
+  ---
+  duration_ms: 0.351276
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-19
+ok 41 - RK4 two-body independent wgs84-example-19
+  ---
+  duration_ms: 4.41684
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-19
+ok 42 - PD78 two-body independent wgs84-example-19
+  ---
+  duration_ms: 0.705367
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-high-e-20
+ok 43 - RK4 two-body independent wgs84-high-e-20
+  ---
+  duration_ms: 6.77817
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-high-e-20
+ok 44 - PD78 two-body independent wgs84-high-e-20
+  ---
+  duration_ms: 1.56272
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-parabolic-21
+ok 45 - RK4 two-body independent wgs84-parabolic-21
+  ---
+  duration_ms: 2.353875
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-parabolic-21
+ok 46 - PD78 two-body independent wgs84-parabolic-21
+  ---
+  duration_ms: 0.659007
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-parabolic-22
+ok 47 - RK4 two-body independent wgs84-parabolic-22
+  ---
+  duration_ms: 2.315347
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-parabolic-22
+ok 48 - PD78 two-body independent wgs84-parabolic-22
+  ---
+  duration_ms: 0.439668
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-hyperbolic-23
+ok 49 - RK4 two-body independent wgs84-hyperbolic-23
+  ---
+  duration_ms: 3.176988
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-hyperbolic-23
+ok 50 - PD78 two-body independent wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.845857
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-hyperbolic-24
+ok 51 - RK4 two-body independent wgs84-hyperbolic-24
+  ---
+  duration_ms: 3.319271
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-hyperbolic-24
+ok 52 - PD78 two-body independent wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.481822
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-radial-out-25
+ok 53 - RK4 two-body independent wgs84-radial-out-25
+  ---
+  duration_ms: 0.258657
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-radial-out-25
+ok 54 - PD78 two-body independent wgs84-radial-out-25
+  ---
+  duration_ms: 0.18725
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms course 6700,1200,900
+ok 55 - Independent acceleration terms course 6700,1200,900
+  ---
+  duration_ms: 1.349832
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms course -7000,0,0
+ok 56 - Independent acceleration terms course -7000,0,0
+  ---
+  duration_ms: 0.323154
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms course 0,0,7200
+ok 57 - Independent acceleration terms course 0,0,7200
+  ---
+  duration_ms: 0.337987
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 6700,1200,900
+ok 58 - Independent acceleration terms wgs84 6700,1200,900
+  ---
+  duration_ms: 0.214401
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 -7000,0,0
+ok 59 - Independent acceleration terms wgs84 -7000,0,0
+  ---
+  duration_ms: 0.54067
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 0,0,7200
+ok 60 - Independent acceleration terms wgs84 0,0,7200
+  ---
+  duration_ms: 0.191907
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 1767225600000
+ok 61 - Specified low-precision ephemeris arithmetic 1767225600000
+  ---
+  duration_ms: 0.101262
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 1767349056789
+ok 62 - Specified low-precision ephemeris arithmetic 1767349056789
+  ---
+  duration_ms: 0.055673
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 946728000000
+ok 63 - Specified low-precision ephemeris arithmetic 946728000000
+  ---
+  duration_ms: 0.035683
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j2 1800
+ok 64 - RK4 perturbed DOP853 course j2 1800
+  ---
+  duration_ms: 6.445522
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j2 1800
+ok 65 - PD78 perturbed DOP853 course j2 1800
+  ---
+  duration_ms: 1.326856
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j34 600
+ok 66 - RK4 perturbed DOP853 course j34 600
+  ---
+  duration_ms: 3.736766
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j34 600
+ok 67 - PD78 perturbed DOP853 course j34 600
+  ---
+  duration_ms: 0.548752
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j22 600
+ok 68 - RK4 perturbed DOP853 course j22 600
+  ---
+  duration_ms: 3.526671
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j22 600
+ok 69 - PD78 perturbed DOP853 course j22 600
+  ---
+  duration_ms: 0.986658
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course drag 600
+ok 70 - RK4 perturbed DOP853 course drag 600
+  ---
+  duration_ms: 3.161645
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course drag 600
+ok 71 - PD78 perturbed DOP853 course drag 600
+  ---
+  duration_ms: 0.732417
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course sun,moon 600
+ok 72 - RK4 perturbed DOP853 course sun,moon 600
+  ---
+  duration_ms: 6.316429
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course sun,moon 600
+ok 73 - PD78 perturbed DOP853 course sun,moon 600
+  ---
+  duration_ms: 0.949742
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course srp 600
+ok 74 - RK4 perturbed DOP853 course srp 600
+  ---
+  duration_ms: 2.197861
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course srp 600
+ok 75 - PD78 perturbed DOP853 course srp 600
+  ---
+  duration_ms: 1.701598
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j2,j34,j22,drag,sun,moon,srp 600
+ok 76 - RK4 perturbed DOP853 course j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 10.2437
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j2,j34,j22,drag,sun,moon,srp 600
+ok 77 - PD78 perturbed DOP853 course j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 7.242837
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j2,j22 -600
+ok 78 - RK4 perturbed DOP853 course j2,j22 -600
+  ---
+  duration_ms: 3.554083
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j2,j22 -600
+ok 79 - PD78 perturbed DOP853 course j2,j22 -600
+  ---
+  duration_ms: 0.766598
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2 1800
+ok 80 - RK4 perturbed DOP853 wgs84 j2 1800
+  ---
+  duration_ms: 5.039006
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2 1800
+ok 81 - PD78 perturbed DOP853 wgs84 j2 1800
+  ---
+  duration_ms: 1.426206
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j34 600
+ok 82 - RK4 perturbed DOP853 wgs84 j34 600
+  ---
+  duration_ms: 1.985764
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j34 600
+ok 83 - PD78 perturbed DOP853 wgs84 j34 600
+  ---
+  duration_ms: 0.472397
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j22 600
+ok 84 - RK4 perturbed DOP853 wgs84 j22 600
+  ---
+  duration_ms: 2.842317
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j22 600
+ok 85 - PD78 perturbed DOP853 wgs84 j22 600
+  ---
+  duration_ms: 0.507861
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 drag 600
+ok 86 - RK4 perturbed DOP853 wgs84 drag 600
+  ---
+  duration_ms: 1.631754
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 drag 600
+ok 87 - PD78 perturbed DOP853 wgs84 drag 600
+  ---
+  duration_ms: 0.443535
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 sun,moon 600
+ok 88 - RK4 perturbed DOP853 wgs84 sun,moon 600
+  ---
+  duration_ms: 3.807783
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 sun,moon 600
+ok 89 - PD78 perturbed DOP853 wgs84 sun,moon 600
+  ---
+  duration_ms: 0.698887
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 srp 600
+ok 90 - RK4 perturbed DOP853 wgs84 srp 600
+  ---
+  duration_ms: 1.921067
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 srp 600
+ok 91 - PD78 perturbed DOP853 wgs84 srp 600
+  ---
+  duration_ms: 1.626315
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+ok 92 - RK4 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 8.613249
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+ok 93 - PD78 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 6.358873
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2,j22 -600
+ok 94 - RK4 perturbed DOP853 wgs84 j2,j22 -600
+  ---
+  duration_ms: 3.179972
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2,j22 -600
+ok 95 - PD78 perturbed DOP853 wgs84 j2,j22 -600
+  ---
+  duration_ms: 0.579177
+  type: 'test'
+  ...
+# Subtest: Tidal cancellation, direct near-body branch and drag/radiation directions
+ok 96 - Tidal cancellation, direct near-body branch and drag/radiation directions
+  ---
+  duration_ms: 0.335152
+  type: 'test'
+  ...
+# Subtest: Integrator safeguards, rejections, stage count, epoch validation and immutability
+ok 97 - Integrator safeguards, rejections, stage count, epoch validation and immutability
+  ---
+  duration_ms: 2.126215
+  type: 'test'
+  ...
+1..97
+# tests 97
+# suites 0
+# pass 97
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 339.248894

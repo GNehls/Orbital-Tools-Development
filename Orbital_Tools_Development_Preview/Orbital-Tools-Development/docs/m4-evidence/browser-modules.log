@@ -1,0 +1,33 @@
+{
+  "chromium": "144.0.7559.96",
+  "isolatedNativeModule": "PASS",
+  "result": {
+    "dot": 32,
+    "cross": [
+      0,
+      0,
+      1
+    ],
+    "root": {
+      "root": 1.414213562372879,
+      "residual": 6.108447081487611e-13,
+      "bracket": [
+        1.4142135623724243,
+        1.4142135623733338
+      ],
+      "iterations": 42,
+      "converged": true,
+      "reason": "tolerances"
+    },
+    "course": 398600.44,
+    "wgs84": 398600.4418,
+    "hyperbolic": "hyperbolic",
+    "gmst": 4.894961212735793,
+    "ric": [
+      1.4285714285714286e-06,
+      0,
+      0.001
+    ],
+    "globalsAbsent": true
+  }
+}

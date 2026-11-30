@@ -1,0 +1,18 @@
+{
+  "description": "Development upload packaging only; commit documentation and identify the preview. No presentation or mathematical source edits.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "originalSha256": "1b0d0e01741c12dcef1e5c85221b771cd015b8741f4f4a5160810eda8f72f9fb",
+      "sha256": "15250b510956d93263b0e00355453cea3ec9c9afea3d5fb8ad4d589373c26142"
+    },
+    {
+      "path": "README.md",
+      "originalSha256": "95df77e7879f8fe02476e923eecda2d3622a3a54ead6f4909211ac00d4a33292",
+      "sha256": "05d67205b5ed10636d6efea3ae656ec26dfe806298e839a80ecdad303684da73"
+    }
+  ],
+  "additions": [
+    ".nojekyll"
+  ]
+}

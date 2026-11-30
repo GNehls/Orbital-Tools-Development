@@ -1,0 +1,115 @@
+{
+  "networkMode": "offline (external requests blocked deliberately)",
+  "pages": [
+    {
+      "file": "index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/frames-and-time/frame-observatory/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/frames-and-time/frame-observatory/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/frames-and-time/frame-observatory/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/frames-and-time/solar-sidereal-day/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/frames-and-time/solar-sidereal-day/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/frames-and-time/solar-sidereal-day/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/inertial-frame/ground-track/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/ground-track/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/ground-track/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/inertial-frame/inertial-rendezvous/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/inertial-rendezvous/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/inertial-rendezvous/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/inertial-frame/mechanical-energy/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/mechanical-energy/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/mechanical-energy/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/inertial-frame/orbit-equation/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/orbit-equation/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/orbit-equation/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/inertial-frame/orbital-elements/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/orbital-elements/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/orbital-elements/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/inertial-frame/orbital-maneuvers/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/orbital-maneuvers/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/orbital-maneuvers/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/inertial-frame/perturbations/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/perturbations/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/perturbations/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/inertial-frame/sun-synchronous/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/sun-synchronous/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/sun-synchronous/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/relative-frame/burn-sandbox/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/relative-frame/burn-sandbox/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/relative-frame/burn-sandbox/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "tools/relative-frame/relative-motion-explorer/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/relative-frame/relative-motion-explorer/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/relative-frame/relative-motion-explorer/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "study/test-1-practice/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/study/test-1-practice/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/study/test-1-practice/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    },
+    {
+      "file": "study/test-2-practice/index.html",
+      "navigationError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/study/test-2-practice/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/study/test-2-practice/index.html\", waiting until \"load\"\n",
+      "errors": [],
+      "failedRequests": [],
+      "httpErrors": []
+    }
+  ],
+  "pilot": {},
+  "settings": {},
+  "chromium": "144.0.7559.96",
+  "status": "blocked or failed; no browser acceptance",
+  "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36263/tools/inertial-frame/orbital-elements/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36263/tools/inertial-frame/orbital-elements/index.html\", waiting until \"load\"\n"
+}

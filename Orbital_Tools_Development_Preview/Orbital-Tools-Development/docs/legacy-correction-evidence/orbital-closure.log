@@ -1,0 +1,66 @@
+TAP version 13
+# {"profile":"course","name":"circular LEO","periodSeconds":5828.516650846224,"results":[{"solver":"elliptical","direction":1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"elliptical","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"universal","direction":1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"universal","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"classic Kepler","direction":1,"drKm":6.863095471152799e-12,"dvKmS":7.469245514498568e-15},{"solver":"classic Kepler","direction":-1,"drKm":6.863095471152799e-12,"dvKmS":2.4960716686778668e-14},{"solver":"RK4","direction":1,"drKm":9.97687983523576e-8,"dvKmS":1.0754913073418271e-10},{"solver":"RK4","direction":-1,"drKm":9.97687983523576e-8,"dvKmS":1.0754913073418271e-10},{"solver":"PD78","direction":1,"drKm":8.132906642992654e-9,"dvKmS":8.588242932809009e-12},{"solver":"PD78","direction":-1,"drKm":8.132906642992654e-9,"dvKmS":8.588242932809009e-12},{"solver":"classic RK4","direction":1,"drKm":6.556146613390492e-8,"dvKmS":7.074006701083386e-11},{"solver":"classic RK4","direction":-1,"drKm":6.556146613390492e-8,"dvKmS":7.074006701083386e-11},{"solver":"classic PD78","direction":1,"drKm":8.220309927538022e-9,"dvKmS":8.67726105885656e-12},{"solver":"classic PD78","direction":-1,"drKm":8.220309927538022e-9,"dvKmS":8.67726105885656e-12}]}
+# {"profile":"course","name":"eccentric inclined","periodSeconds":9952.014072961843,"results":[{"solver":"elliptical","direction":1,"drKm":1.4895204919483634e-11,"dvKmS":1.294996121322158e-14},{"solver":"elliptical","direction":-1,"drKm":1.4895204919483634e-11,"dvKmS":1.294996121322158e-14},{"solver":"universal","direction":1,"drKm":1.4895204919483634e-11,"dvKmS":1.2949961213221579e-14},{"solver":"universal","direction":-1,"drKm":1.4895204919483634e-11,"dvKmS":1.2949961213221579e-14},{"solver":"classic Kepler","direction":1,"drKm":5.930392284927814e-11,"dvKmS":5.1559109447730925e-14},{"solver":"classic Kepler","direction":-1,"drKm":5.930392284927814e-11,"dvKmS":5.43984543363092e-14},{"solver":"RK4","direction":1,"drKm":6.074147210483874e-8,"dvKmS":6.64941495738335e-11},{"solver":"RK4","direction":-1,"drKm":6.074147210483874e-8,"dvKmS":6.64941495738335e-11},{"solver":"PD78","direction":1,"drKm":1.953963709682497e-8,"dvKmS":1.6244375288782522e-11},{"solver":"PD78","direction":-1,"drKm":1.953963709682497e-8,"dvKmS":1.6244375288782522e-11},{"solver":"classic RK4","direction":1,"drKm":3.827335467001589e-8,"dvKmS":4.223423064692725e-11},{"solver":"classic RK4","direction":-1,"drKm":3.827335467001589e-8,"dvKmS":4.223423064692725e-11},{"solver":"classic PD78","direction":1,"drKm":1.9350685608039092e-8,"dvKmS":1.6065838659274216e-11},{"solver":"classic PD78","direction":-1,"drKm":1.9350685608039092e-8,"dvKmS":1.6065838659274216e-11}]}
+# {"profile":"course","name":"Molniya","periodSeconds":43175.10837963057,"results":[{"solver":"elliptical","direction":1,"drKm":1.5557186362812363e-9,"dvKmS":1.312798838683541e-12},{"solver":"elliptical","direction":-1,"drKm":1.5557186362812363e-9,"dvKmS":1.312798838683541e-12},{"solver":"universal","direction":1,"drKm":1.4908970264361847e-9,"dvKmS":1.3293972878255463e-12},{"solver":"universal","direction":-1,"drKm":1.4908970264361847e-9,"dvKmS":1.3293972878255463e-12},{"solver":"classic Kepler","direction":1,"drKm":1.0929428120852444e-9,"dvKmS":8.63191020591445e-13},{"solver":"classic Kepler","direction":-1,"drKm":1.0929428120852444e-9,"dvKmS":9.095136556575914e-13},{"solver":"RK4","direction":1,"drKm":0.0000010388238304153627,"dvKmS":8.731286775077603e-10},{"solver":"RK4","direction":-1,"drKm":0.0000010388238304153627,"dvKmS":8.731286775077603e-10},{"solver":"PD78","direction":1,"drKm":1.5919672746189504e-7,"dvKmS":1.3307128571724882e-10},{"solver":"PD78","direction":-1,"drKm":1.5919672746189504e-7,"dvKmS":1.3307128571724882e-10},{"solver":"classic RK4","direction":1,"drKm":6.404559602630419e-7,"dvKmS":5.386339768275479e-10},{"solver":"classic RK4","direction":-1,"drKm":6.404559602630419e-7,"dvKmS":5.386339768275479e-10},{"solver":"classic PD78","direction":1,"drKm":1.5552483749856542e-7,"dvKmS":1.3001497819537995e-10},{"solver":"classic PD78","direction":-1,"drKm":1.5552483749856542e-7,"dvKmS":1.3001497819537995e-10}]}
+# {"profile":"course","name":"GEO","periodSeconds":86164.09184684143,"results":[{"solver":"elliptical","direction":1,"drKm":7.489861175713486e-11,"dvKmS":5.4616934599285655e-15},{"solver":"elliptical","direction":-1,"drKm":7.489861175713486e-11,"dvKmS":5.4616934599285655e-15},{"solver":"universal","direction":1,"drKm":7.489861175713486e-11,"dvKmS":5.461693459928564e-15},{"solver":"universal","direction":-1,"drKm":7.489861175713486e-11,"dvKmS":5.461693459928564e-15},{"solver":"classic Kepler","direction":1,"drKm":0,"dvKmS":2.730846729964282e-15},{"solver":"classic Kepler","direction":-1,"drKm":0,"dvKmS":2.730846729964282e-15},{"solver":"RK4","direction":1,"drKm":6.018122937488459e-7,"dvKmS":4.389938794741506e-11},{"solver":"RK4","direction":-1,"drKm":6.018122937488459e-7,"dvKmS":4.389938794741506e-11},{"solver":"PD78","direction":1,"drKm":5.601630288019368e-8,"dvKmS":4.006093066539958e-12},{"solver":"PD78","direction":-1,"drKm":5.601630288019368e-8,"dvKmS":4.006093066539958e-12},{"solver":"classic RK4","direction":1,"drKm":3.9110840664232435e-7,"dvKmS":2.851117145666061e-11},{"solver":"classic RK4","direction":-1,"drKm":3.9110840664232435e-7,"dvKmS":2.851117145666061e-11},{"solver":"classic PD78","direction":1,"drKm":5.660038414163697e-8,"dvKmS":4.047951316756248e-12},{"solver":"classic PD78","direction":-1,"drKm":5.660038414163697e-8,"dvKmS":4.047951316756248e-12}]}
+# {"profile":"wgs84","name":"circular LEO","periodSeconds":5828.516637686015,"results":[{"solver":"elliptical","direction":1,"drKm":6.217248937900877e-12,"dvKmS":8.550491687765758e-15},{"solver":"elliptical","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":8.550491687765758e-15},{"solver":"universal","direction":1,"drKm":6.217248937900877e-12,"dvKmS":1.0527856621944192e-14},{"solver":"universal","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":1.0527856621944192e-14},{"solver":"classic Kepler","direction":1,"drKm":1.3726190973297964e-11,"dvKmS":1.4938491079431762e-14},{"solver":"classic Kepler","direction":-1,"drKm":1.3726190973297964e-11,"dvKmS":1.1556233370776179e-14},{"solver":"RK4","direction":1,"drKm":9.994509523318666e-8,"dvKmS":1.0772889892891899e-10},{"solver":"RK4","direction":-1,"drKm":9.994509523318666e-8,"dvKmS":1.0772889892891899e-10},{"solver":"PD78","direction":1,"drKm":8.090101535474305e-9,"dvKmS":8.541629568836433e-12},{"solver":"PD78","direction":-1,"drKm":8.090101535474305e-9,"dvKmS":8.541629568836433e-12},{"solver":"classic RK4","direction":1,"drKm":6.580368594832534e-8,"dvKmS":7.093641714423159e-11},{"solver":"classic RK4","direction":-1,"drKm":6.580368594832534e-8,"dvKmS":7.093641714423159e-11},{"solver":"classic PD78","direction":1,"drKm":8.33148748091838e-9,"dvKmS":8.782551776120154e-12},{"solver":"classic PD78","direction":-1,"drKm":8.33148748091838e-9,"dvKmS":8.782551776120154e-12}]}
+# {"profile":"wgs84","name":"eccentric inclined","periodSeconds":9952.014050491189,"results":[{"solver":"elliptical","direction":1,"drKm":7.447602459741821e-11,"dvKmS":4.692179084980525e-14},{"solver":"elliptical","direction":-1,"drKm":7.447602459741821e-11,"dvKmS":4.692179084980525e-14},{"solver":"universal","direction":1,"drKm":8.937122951690185e-11,"dvKmS":7.046589440530211e-14},{"solver":"universal","direction":-1,"drKm":8.937122951690185e-11,"dvKmS":7.046589440530211e-14},{"solver":"classic Kepler","direction":1,"drKm":4.4477942237385364e-11,"dvKmS":1.2891518024836762e-14},{"solver":"classic Kepler","direction":-1,"drKm":4.4477942237385364e-11,"dvKmS":3.866933226042116e-14},{"solver":"RK4","direction":1,"drKm":6.137103489064988e-8,"dvKmS":6.705440408291246e-11},{"solver":"RK4","direction":-1,"drKm":6.137103489064988e-8,"dvKmS":6.705440408291246e-11},{"solver":"PD78","direction":1,"drKm":1.964323356932227e-8,"dvKmS":1.633044117586501e-11},{"solver":"PD78","direction":-1,"drKm":1.964323356932227e-8,"dvKmS":1.633044117586501e-11},{"solver":"classic RK4","direction":1,"drKm":3.7571386479544755e-8,"dvKmS":4.1744089906562446e-11},{"solver":"classic RK4","direction":-1,"drKm":3.7571386479544755e-8,"dvKmS":4.1744089906562446e-11},{"solver":"classic PD78","direction":1,"drKm":1.9765318670449568e-8,"dvKmS":1.6409052771879107e-11},{"solver":"classic PD78","direction":-1,"drKm":1.9765318670449568e-8,"dvKmS":1.6409052771879107e-11}]}
+# {"profile":"wgs84","name":"Molniya","periodSeconds":43175.10828214549,"results":[{"solver":"elliptical","direction":1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"elliptical","direction":-1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"universal","direction":1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"universal","direction":-1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"classic Kepler","direction":1,"drKm":8.014913973388667e-10,"dvKmS":6.795897860696944e-13},{"solver":"classic Kepler","direction":-1,"drKm":8.014913973388667e-10,"dvKmS":5.722683160592719e-13},{"solver":"RK4","direction":1,"drKm":0.0000010237492327431049,"dvKmS":8.606194302199626e-10},{"solver":"RK4","direction":-1,"drKm":0.0000010237492327431049,"dvKmS":8.606194302199626e-10},{"solver":"PD78","direction":1,"drKm":1.5398298460715203e-7,"dvKmS":1.2873522312007587e-10},{"solver":"PD78","direction":-1,"drKm":1.5398298460715203e-7,"dvKmS":1.2873522312007587e-10},{"solver":"classic RK4","direction":1,"drKm":6.364070736649764e-7,"dvKmS":5.352575211759923e-10},{"solver":"classic RK4","direction":-1,"drKm":6.364070736649764e-7,"dvKmS":5.352575211759923e-10},{"solver":"classic PD78","direction":1,"drKm":1.565849039347656e-7,"dvKmS":1.308957346705136e-10},{"solver":"classic PD78","direction":-1,"drKm":1.565849039347656e-7,"dvKmS":1.308957346705136e-10}]}
+# {"profile":"wgs84","name":"GEO","periodSeconds":86164.09165229152,"results":[{"solver":"elliptical","direction":1,"drKm":3.744930587856742e-11,"dvKmS":3.4839212626410643e-15},{"solver":"elliptical","direction":-1,"drKm":3.744930587856742e-11,"dvKmS":3.4839212626410643e-15},{"solver":"universal","direction":1,"drKm":3.744930587856742e-11,"dvKmS":0},{"solver":"universal","direction":-1,"drKm":3.744930587856742e-11,"dvKmS":0},{"solver":"classic Kepler","direction":1,"drKm":1.7896877169903283e-10,"dvKmS":1.1676461471031849e-14},{"solver":"classic Kepler","direction":-1,"drKm":1.7896877169903283e-10,"dvKmS":1.3050612880453619e-14},{"solver":"RK4","direction":1,"drKm":6.009042879085148e-7,"dvKmS":4.380638136209073e-11},{"solver":"RK4","direction":-1,"drKm":6.009042879085148e-7,"dvKmS":4.380638136209073e-11},{"solver":"PD78","direction":1,"drKm":5.631427798174021e-8,"dvKmS":4.02745856228787e-12},{"solver":"PD78","direction":-1,"drKm":5.631427798174021e-8,"dvKmS":4.02745856228787e-12},{"solver":"classic RK4","direction":1,"drKm":3.932849193401039e-7,"dvKmS":2.8702306596753302e-11},{"solver":"classic RK4","direction":-1,"drKm":3.932849193401039e-7,"dvKmS":2.8702306596753302e-11},{"solver":"classic PD78","direction":1,"drKm":5.573565422047984e-8,"dvKmS":3.989513988784568e-12},{"solver":"classic PD78","direction":-1,"drKm":5.573565422047984e-8,"dvKmS":3.989513988784568e-12}]}
+# Subtest: One full two-body orbit course circular LEO
+ok 1 - One full two-body orbit course circular LEO
+  ---
+  duration_ms: 119.16517
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit course eccentric inclined
+ok 2 - One full two-body orbit course eccentric inclined
+  ---
+  duration_ms: 61.170199
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit course Molniya
+ok 3 - One full two-body orbit course Molniya
+  ---
+  duration_ms: 291.129146
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit course GEO
+ok 4 - One full two-body orbit course GEO
+  ---
+  duration_ms: 32.873274
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit wgs84 circular LEO
+ok 5 - One full two-body orbit wgs84 circular LEO
+  ---
+  duration_ms: 46.35444
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit wgs84 eccentric inclined
+ok 6 - One full two-body orbit wgs84 eccentric inclined
+  ---
+  duration_ms: 58.376577
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit wgs84 Molniya
+ok 7 - One full two-body orbit wgs84 Molniya
+  ---
+  duration_ms: 271.89082
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit wgs84 GEO
+ok 8 - One full two-body orbit wgs84 GEO
+  ---
+  duration_ms: 30.09132
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1009.036111

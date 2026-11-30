@@ -1,0 +1,4314 @@
+TAP version 13
+# ok    _tests/views-check.html has Cache-Control meta tag in head
+# ok    _tests/views-check.html does not contain static un-busted local script tags
+# ok    frames/frame-observatory.html has Cache-Control meta tag in head
+# ok    frames/frame-observatory.html does not contain static un-busted local script tags
+# ok    index.html has Cache-Control meta tag in head
+# ok    index.html does not contain static un-busted local script tags
+# ok    orbits/ground-track.html has Cache-Control meta tag in head
+# ok    orbits/ground-track.html does not contain static un-busted local script tags
+# ok    orbits/inertial-rendezvous.html has Cache-Control meta tag in head
+# ok    orbits/inertial-rendezvous.html does not contain static un-busted local script tags
+# ok    orbits/mechanical-energy.html has Cache-Control meta tag in head
+# ok    orbits/mechanical-energy.html does not contain static un-busted local script tags
+# ok    orbits/orbit-equation.html has Cache-Control meta tag in head
+# ok    orbits/orbit-equation.html does not contain static un-busted local script tags
+# ok    orbits/orbital-elements.html has Cache-Control meta tag in head
+# ok    orbits/orbital-elements.html does not contain static un-busted local script tags
+# ok    orbits/orbital-maneuvers.html has Cache-Control meta tag in head
+# ok    orbits/orbital-maneuvers.html does not contain static un-busted local script tags
+# ok    orbits/perturbations.html has Cache-Control meta tag in head
+# ok    orbits/perturbations.html does not contain static un-busted local script tags
+# ok    orbits/sun-synchronous.html has Cache-Control meta tag in head
+# ok    orbits/sun-synchronous.html does not contain static un-busted local script tags
+# ok    practice/test-1-practice.html has Cache-Control meta tag in head
+# ok    practice/test-1-practice.html does not contain static un-busted local script tags
+# ok    practice/test-2-practice.html has Cache-Control meta tag in head
+# ok    practice/test-2-practice.html does not contain static un-busted local script tags
+# ok    rpo/burn-sandbox.html has Cache-Control meta tag in head
+# ok    rpo/burn-sandbox.html does not contain static un-busted local script tags
+# ok    rpo/relative-motion-explorer.html has Cache-Control meta tag in head
+# ok    rpo/relative-motion-explorer.html does not contain static un-busted local script tags
+# ok    rpo/rmoe-explorer.html has Cache-Control meta tag in head
+# ok    rpo/rmoe-explorer.html does not contain static un-busted local script tags
+# ok    rpo/two-views.html has Cache-Control meta tag in head
+# ok    rpo/two-views.html does not contain static un-busted local script tags
+# ok    study/test-1-practice/index.html has Cache-Control meta tag in head
+# ok    study/test-1-practice/index.html does not contain static un-busted local script tags
+# ok    study/test-2-practice/index.html has Cache-Control meta tag in head
+# ok    study/test-2-practice/index.html does not contain static un-busted local script tags
+# ok    study-guides.html has Cache-Control meta tag in head
+# ok    study-guides.html does not contain static un-busted local script tags
+# ok    time/solar-sidereal-day.html has Cache-Control meta tag in head
+# ok    time/solar-sidereal-day.html does not contain static un-busted local script tags
+# ok    tools/_template/tool-template/index.html has Cache-Control meta tag in head
+# ok    tools/_template/tool-template/index.html does not contain static un-busted local script tags
+# ok    tools/frames-and-time/frame-observatory/index.html has Cache-Control meta tag in head
+# ok    tools/frames-and-time/frame-observatory/index.html does not contain static un-busted local script tags
+# ok    tools/frames-and-time/solar-sidereal-day/index.html has Cache-Control meta tag in head
+# ok    tools/frames-and-time/solar-sidereal-day/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/ground-track/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/ground-track/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/inertial-rendezvous/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/inertial-rendezvous/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/mechanical-energy/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/mechanical-energy/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbit-equation/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbit-equation/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbital-elements/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbital-elements/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbital-maneuvers/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbital-maneuvers/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/perturbations/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/perturbations/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/sun-synchronous/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/sun-synchronous/index.html does not contain static un-busted local script tags
+# ok    tools/relative-frame/burn-sandbox/index.html has Cache-Control meta tag in head
+# ok    tools/relative-frame/burn-sandbox/index.html does not contain static un-busted local script tags
+# ok    tools/relative-frame/relative-motion-explorer/index.html has Cache-Control meta tag in head
+# ok    tools/relative-frame/relative-motion-explorer/index.html does not contain static un-busted local script tags
+# ok    tools/_template/tool-template/index.html sets up cache-busting for all new pages
+# ok    tools/_template/README.md documents the cache-busting rule for new tools
+# ok    _tests/views-check.html loads the math files in order
+# ok    index.html loads the math files in order
+# ok    study/test-1-practice/index.html loads the math files in order
+# ok    study/test-2-practice/index.html loads the math files in order
+# ok    tools/_template/tool-template/index.html loads the math files in order
+# ok    tools/frames-and-time/frame-observatory/index.html loads the math files in order
+# ok    tools/frames-and-time/solar-sidereal-day/index.html loads the math files in order
+# ok    tools/inertial-frame/ground-track/index.html loads the math files in order
+# ok    tools/inertial-frame/inertial-rendezvous/index.html loads the math files in order
+# ok    tools/inertial-frame/mechanical-energy/index.html loads the math files in order
+# ok    tools/inertial-frame/orbit-equation/index.html loads the math files in order
+# ok    tools/inertial-frame/orbital-elements/index.html loads the math files in order
+# ok    tools/inertial-frame/orbital-maneuvers/index.html loads the math files in order
+# ok    tools/inertial-frame/perturbations/index.html loads the math files in order
+# ok    tools/inertial-frame/sun-synchronous/index.html loads the math files in order
+# ok    tools/relative-frame/burn-sandbox/index.html loads the math files in order
+# ok    tools/relative-frame/relative-motion-explorer/index.html loads the math files in order
+# Cache busting verification: 87 passed, 0 failed
+# Subtest: _tests/cache-busting.test.js
+ok 1 - _tests/cache-busting.test.js
+  ---
+  duration_ms: 64.483582
+  type: 'test'
+  ...
+# Subtest: ESM vs generated classic pilot vs existing elements energy
+ok 2 - ESM vs generated classic pilot vs existing elements energy
+  ---
+  duration_ms: 7.329894
+  type: 'test'
+  ...
+# Subtest: equation comment synchronization demonstration (fixture only)
+ok 3 - equation comment synchronization demonstration (fixture only)
+  ---
+  duration_ms: 0.408566
+  type: 'test'
+  ...
+# {
+#   rk: { count: 8, worst: 1.1102230246251565e-16 },
+#   pd: { count: 200, worst: 1.8318679906315083e-15 },
+#   low: { count: 85, worst: 2.7755575615628914e-16 }
+# }
+# {
+#   profile: 'course',
+#   solver: 'RK4',
+#   steps: 872,
+#   rejected: 0,
+#   drKm: 2.698185237360289e-7,
+#   dvKmS: 9.246739282356449e-11
+# }
+# {
+#   profile: 'course',
+#   solver: 'PD78',
+#   steps: 31,
+#   rejected: 1,
+#   drKm: 6.217139739110173e-10,
+#   dvKmS: 2.531370823688176e-13
+# }
+# {
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   steps: 872,
+#   rejected: 0,
+#   drKm: 2.6988410723660023e-7,
+#   dvKmS: 9.247302997449183e-11
+# }
+# {
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   steps: 31,
+#   rejected: 1,
+#   drKm: 6.501328705751972e-10,
+#   dvKmS: 2.6423457259341064e-13
+# }
+# Subtest: RK4 and PD78 tableau consistency and all rooted-tree conditions through advertised orders
+ok 4 - RK4 and PD78 tableau consistency and all rooted-tree conditions through advertised orders
+  ---
+  duration_ms: 32.533892
+  type: 'test'
+  ...
+# Subtest: RK4 fourth-order convergence and PD78 local error scaling on nonlinear nonautonomous exact solution
+ok 5 - RK4 fourth-order convergence and PD78 local error scaling on nonlinear nonautonomous exact solution
+  ---
+  duration_ms: 1.546793
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-circular-0
+ok 6 - RK4 two-body independent course-circular-0
+  ---
+  duration_ms: 1.231437
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-circular-0
+ok 7 - PD78 two-body independent course-circular-0
+  ---
+  duration_ms: 0.29158
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-circular-1
+ok 8 - RK4 two-body independent course-circular-1
+  ---
+  duration_ms: 3.09
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-circular-1
+ok 9 - PD78 two-body independent course-circular-1
+  ---
+  duration_ms: 0.702569
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-circular-2
+ok 10 - RK4 two-body independent course-circular-2
+  ---
+  duration_ms: 1.709758
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-circular-2
+ok 11 - PD78 two-body independent course-circular-2
+  ---
+  duration_ms: 0.528226
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-circular-3
+ok 12 - RK4 two-body independent course-circular-3
+  ---
+  duration_ms: 12.642134
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-circular-3
+ok 13 - PD78 two-body independent course-circular-3
+  ---
+  duration_ms: 3.436863
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-example-4
+ok 14 - RK4 two-body independent course-example-4
+  ---
+  duration_ms: 1.77001
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-example-4
+ok 15 - PD78 two-body independent course-example-4
+  ---
+  duration_ms: 0.473754
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-example-5
+ok 16 - RK4 two-body independent course-example-5
+  ---
+  duration_ms: 2.986444
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-example-5
+ok 17 - PD78 two-body independent course-example-5
+  ---
+  duration_ms: 0.442076
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-example-6
+ok 18 - RK4 two-body independent course-example-6
+  ---
+  duration_ms: 7.180258
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-example-6
+ok 19 - PD78 two-body independent course-example-6
+  ---
+  duration_ms: 0.80896
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-high-e-7
+ok 20 - RK4 two-body independent course-high-e-7
+  ---
+  duration_ms: 12.14826
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-high-e-7
+ok 21 - PD78 two-body independent course-high-e-7
+  ---
+  duration_ms: 1.386882
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-parabolic-8
+ok 22 - RK4 two-body independent course-parabolic-8
+  ---
+  duration_ms: 3.55487
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-parabolic-8
+ok 23 - PD78 two-body independent course-parabolic-8
+  ---
+  duration_ms: 0.970344
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-parabolic-9
+ok 24 - RK4 two-body independent course-parabolic-9
+  ---
+  duration_ms: 4.176108
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-parabolic-9
+ok 25 - PD78 two-body independent course-parabolic-9
+  ---
+  duration_ms: 0.535708
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-hyperbolic-10
+ok 26 - RK4 two-body independent course-hyperbolic-10
+  ---
+  duration_ms: 3.412967
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-hyperbolic-10
+ok 27 - PD78 two-body independent course-hyperbolic-10
+  ---
+  duration_ms: 0.598483
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-hyperbolic-11
+ok 28 - RK4 two-body independent course-hyperbolic-11
+  ---
+  duration_ms: 4.015966
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-hyperbolic-11
+ok 29 - PD78 two-body independent course-hyperbolic-11
+  ---
+  duration_ms: 1.238688
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent course-radial-out-12
+ok 30 - RK4 two-body independent course-radial-out-12
+  ---
+  duration_ms: 0.365461
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent course-radial-out-12
+ok 31 - PD78 two-body independent course-radial-out-12
+  ---
+  duration_ms: 0.177057
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-13
+ok 32 - RK4 two-body independent wgs84-circular-13
+  ---
+  duration_ms: 0.072219
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-13
+ok 33 - PD78 two-body independent wgs84-circular-13
+  ---
+  duration_ms: 0.113651
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-14
+ok 34 - RK4 two-body independent wgs84-circular-14
+  ---
+  duration_ms: 1.318258
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-14
+ok 35 - PD78 two-body independent wgs84-circular-14
+  ---
+  duration_ms: 0.428085
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-15
+ok 36 - RK4 two-body independent wgs84-circular-15
+  ---
+  duration_ms: 1.79033
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-15
+ok 37 - PD78 two-body independent wgs84-circular-15
+  ---
+  duration_ms: 0.267944
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-16
+ok 38 - RK4 two-body independent wgs84-circular-16
+  ---
+  duration_ms: 8.777487
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-16
+ok 39 - PD78 two-body independent wgs84-circular-16
+  ---
+  duration_ms: 1.845773
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-17
+ok 40 - RK4 two-body independent wgs84-example-17
+  ---
+  duration_ms: 0.890092
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-17
+ok 41 - PD78 two-body independent wgs84-example-17
+  ---
+  duration_ms: 0.22525
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-18
+ok 42 - RK4 two-body independent wgs84-example-18
+  ---
+  duration_ms: 1.568495
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-18
+ok 43 - PD78 two-body independent wgs84-example-18
+  ---
+  duration_ms: 0.613264
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-19
+ok 44 - RK4 two-body independent wgs84-example-19
+  ---
+  duration_ms: 2.209452
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-19
+ok 45 - PD78 two-body independent wgs84-example-19
+  ---
+  duration_ms: 0.442206
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-high-e-20
+ok 46 - RK4 two-body independent wgs84-high-e-20
+  ---
+  duration_ms: 5.977153
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-high-e-20
+ok 47 - PD78 two-body independent wgs84-high-e-20
+  ---
+  duration_ms: 1.103544
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-parabolic-21
+ok 48 - RK4 two-body independent wgs84-parabolic-21
+  ---
+  duration_ms: 2.104114
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-parabolic-21
+ok 49 - PD78 two-body independent wgs84-parabolic-21
+  ---
+  duration_ms: 0.827818
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-parabolic-22
+ok 50 - RK4 two-body independent wgs84-parabolic-22
+  ---
+  duration_ms: 3.305355
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-parabolic-22
+ok 51 - PD78 two-body independent wgs84-parabolic-22
+  ---
+  duration_ms: 1.025186
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-hyperbolic-23
+ok 52 - RK4 two-body independent wgs84-hyperbolic-23
+  ---
+  duration_ms: 3.528982
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-hyperbolic-23
+ok 53 - PD78 two-body independent wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.897213
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-hyperbolic-24
+ok 54 - RK4 two-body independent wgs84-hyperbolic-24
+  ---
+  duration_ms: 3.896516
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-hyperbolic-24
+ok 55 - PD78 two-body independent wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.898135
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-radial-out-25
+ok 56 - RK4 two-body independent wgs84-radial-out-25
+  ---
+  duration_ms: 0.285681
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-radial-out-25
+ok 57 - PD78 two-body independent wgs84-radial-out-25
+  ---
+  duration_ms: 0.17921
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms course 6700,1200,900
+ok 58 - Independent acceleration terms course 6700,1200,900
+  ---
+  duration_ms: 2.251615
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms course -7000,0,0
+ok 59 - Independent acceleration terms course -7000,0,0
+  ---
+  duration_ms: 0.453634
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms course 0,0,7200
+ok 60 - Independent acceleration terms course 0,0,7200
+  ---
+  duration_ms: 0.481035
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 6700,1200,900
+ok 61 - Independent acceleration terms wgs84 6700,1200,900
+  ---
+  duration_ms: 0.322917
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 -7000,0,0
+ok 62 - Independent acceleration terms wgs84 -7000,0,0
+  ---
+  duration_ms: 0.558723
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 0,0,7200
+ok 63 - Independent acceleration terms wgs84 0,0,7200
+  ---
+  duration_ms: 0.268404
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 1767225600000
+ok 64 - Specified low-precision ephemeris arithmetic 1767225600000
+  ---
+  duration_ms: 0.128274
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 1767349056789
+ok 65 - Specified low-precision ephemeris arithmetic 1767349056789
+  ---
+  duration_ms: 0.084187
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 946728000000
+ok 66 - Specified low-precision ephemeris arithmetic 946728000000
+  ---
+  duration_ms: 0.058949
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j2 1800
+ok 67 - RK4 perturbed DOP853 course j2 1800
+  ---
+  duration_ms: 9.355348
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j2 1800
+ok 68 - PD78 perturbed DOP853 course j2 1800
+  ---
+  duration_ms: 1.351378
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j34 600
+ok 69 - RK4 perturbed DOP853 course j34 600
+  ---
+  duration_ms: 3.48116
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j34 600
+ok 70 - PD78 perturbed DOP853 course j34 600
+  ---
+  duration_ms: 0.569609
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j22 600
+ok 71 - RK4 perturbed DOP853 course j22 600
+  ---
+  duration_ms: 4.231481
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j22 600
+ok 72 - PD78 perturbed DOP853 course j22 600
+  ---
+  duration_ms: 0.890422
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course drag 600
+ok 73 - RK4 perturbed DOP853 course drag 600
+  ---
+  duration_ms: 2.730908
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course drag 600
+ok 74 - PD78 perturbed DOP853 course drag 600
+  ---
+  duration_ms: 0.654747
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course sun,moon 600
+ok 75 - RK4 perturbed DOP853 course sun,moon 600
+  ---
+  duration_ms: 5.097117
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course sun,moon 600
+ok 76 - PD78 perturbed DOP853 course sun,moon 600
+  ---
+  duration_ms: 0.817273
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course srp 600
+ok 77 - RK4 perturbed DOP853 course srp 600
+  ---
+  duration_ms: 2.361972
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course srp 600
+ok 78 - PD78 perturbed DOP853 course srp 600
+  ---
+  duration_ms: 1.502696
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j2,j34,j22,drag,sun,moon,srp 600
+ok 79 - RK4 perturbed DOP853 course j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 9.926739
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j2,j34,j22,drag,sun,moon,srp 600
+ok 80 - PD78 perturbed DOP853 course j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 7.491307
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 course j2,j22 -600
+ok 81 - RK4 perturbed DOP853 course j2,j22 -600
+  ---
+  duration_ms: 3.56732
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 course j2,j22 -600
+ok 82 - PD78 perturbed DOP853 course j2,j22 -600
+  ---
+  duration_ms: 0.600646
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2 1800
+ok 83 - RK4 perturbed DOP853 wgs84 j2 1800
+  ---
+  duration_ms: 5.899036
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2 1800
+ok 84 - PD78 perturbed DOP853 wgs84 j2 1800
+  ---
+  duration_ms: 1.57853
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j34 600
+ok 85 - RK4 perturbed DOP853 wgs84 j34 600
+  ---
+  duration_ms: 2.114399
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j34 600
+ok 86 - PD78 perturbed DOP853 wgs84 j34 600
+  ---
+  duration_ms: 0.752495
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j22 600
+ok 87 - RK4 perturbed DOP853 wgs84 j22 600
+  ---
+  duration_ms: 2.600512
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j22 600
+ok 88 - PD78 perturbed DOP853 wgs84 j22 600
+  ---
+  duration_ms: 0.837944
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 drag 600
+ok 89 - RK4 perturbed DOP853 wgs84 drag 600
+  ---
+  duration_ms: 1.67127
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 drag 600
+ok 90 - PD78 perturbed DOP853 wgs84 drag 600
+  ---
+  duration_ms: 0.338991
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 sun,moon 600
+ok 91 - RK4 perturbed DOP853 wgs84 sun,moon 600
+  ---
+  duration_ms: 3.773471
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 sun,moon 600
+ok 92 - PD78 perturbed DOP853 wgs84 sun,moon 600
+  ---
+  duration_ms: 0.665243
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 srp 600
+ok 93 - RK4 perturbed DOP853 wgs84 srp 600
+  ---
+  duration_ms: 2.638709
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 srp 600
+ok 94 - PD78 perturbed DOP853 wgs84 srp 600
+  ---
+  duration_ms: 1.632863
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+ok 95 - RK4 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 9.894461
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+ok 96 - PD78 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 6.562376
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2,j22 -600
+ok 97 - RK4 perturbed DOP853 wgs84 j2,j22 -600
+  ---
+  duration_ms: 3.425606
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2,j22 -600
+ok 98 - PD78 perturbed DOP853 wgs84 j2,j22 -600
+  ---
+  duration_ms: 0.57034
+  type: 'test'
+  ...
+# Subtest: Tidal cancellation, direct near-body branch and drag/radiation directions
+ok 99 - Tidal cancellation, direct near-body branch and drag/radiation directions
+  ---
+  duration_ms: 0.287403
+  type: 'test'
+  ...
+# Subtest: Integrator safeguards, rejections, stage count, epoch validation and immutability
+ok 100 - Integrator safeguards, rejections, stage count, epoch validation and immutability
+  ---
+  duration_ms: 2.177774
+  type: 'test'
+  ...
+# ok    every table is consistent, and a planted typo is caught
+# ok    solver setting: default PD78, follows the site settings, unknown ids fall back
+# ok    observed order matches each method (fixed step, 5 orbits, e = 0.1)
+# ok    each solver matches Kepler over 5 orbits (e = 0.1) with its stated cost
+# ok    slope reuse: DP45 spends 6 new evaluations per step, others reuse after a rejection
+# ok    PD78 agrees with the site's universal-variable Kepler on 200 random orbits
+# ok    PD78 agrees with universal-variable Kepler on hyperbolic arcs
+# ok    forward then backward returns to the start
+# ok    with J2: energy and polar angular momentum are conserved
+# ok    with J2: node turns at the secular rate (ISS-like orbit, 15 orbits, within 1%)
+# ok    trajectory returns the same states as single propagations, in any time order
+# ok    missing constants are refused instead of guessed
+# 12 passed, 0 failed
+# Subtest: _tests/cowell.test.js
+ok 4 - _tests/cowell.test.js
+  ---
+  duration_ms: 258.972851
+  type: 'test'
+  ...
+# ok    elements to r, v and back round-trip on 10,000 random orbits of every kind
+# ok    the stand-in angles follow the usual conventions
+# ok    a worked case: Vallado example 2-6 style orbit gives the textbook r and v magnitudes
+# ok    Kepler propagation matches the universal-variable solver and keeps energy and h
+# ok    Kepler propagation moves the mean anomaly by n t, exactly, across many periods
+# ok    open orbits and zero time steps
+# ok    a page tracker and the rpo states rebuild r and v when the elements change
+# 7 passed, 0 failed
+# Subtest: _tests/elements-propagate.test.js
+ok 5 - _tests/elements-propagate.test.js
+  ---
+  duration_ms: 141.671994
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 0
+ok 103 - VEC-001..006 NumPy fixture 0
+  ---
+  duration_ms: 23.047326
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 1
+ok 104 - VEC-001..006 NumPy fixture 1
+  ---
+  duration_ms: 0.261514
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 2
+ok 105 - VEC-001..006 NumPy fixture 2
+  ---
+  duration_ms: 0.103716
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 3
+ok 106 - VEC-001..006 NumPy fixture 3
+  ---
+  duration_ms: 0.09953
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 4
+ok 107 - VEC-001..006 NumPy fixture 4
+  ---
+  duration_ms: 0.290188
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 5
+ok 108 - VEC-001..006 NumPy fixture 5
+  ---
+  duration_ms: 0.106831
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 6
+ok 109 - VEC-001..006 NumPy fixture 6
+  ---
+  duration_ms: 0.130016
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 7
+ok 110 - VEC-001..006 NumPy fixture 7
+  ---
+  duration_ms: 0.083456
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 8
+ok 111 - VEC-001..006 NumPy fixture 8
+  ---
+  duration_ms: 0.256546
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 9
+ok 112 - VEC-001..006 NumPy fixture 9
+  ---
+  duration_ms: 0.345061
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 10
+ok 113 - VEC-001..006 NumPy fixture 10
+  ---
+  duration_ms: 0.144057
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 11
+ok 114 - VEC-001..006 NumPy fixture 11
+  ---
+  duration_ms: 0.07323
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 12
+ok 115 - VEC-001..006 NumPy fixture 12
+  ---
+  duration_ms: 0.060542
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 13
+ok 116 - VEC-001..006 NumPy fixture 13
+  ---
+  duration_ms: 0.065068
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 14
+ok 117 - VEC-001..006 NumPy fixture 14
+  ---
+  duration_ms: 0.067381
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 15
+ok 118 - VEC-001..006 NumPy fixture 15
+  ---
+  duration_ms: 0.073711
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 0
+ok 119 - MAT-001..004 NumPy fixture 0
+  ---
+  duration_ms: 0.27851
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 1
+ok 120 - MAT-001..004 NumPy fixture 1
+  ---
+  duration_ms: 0.091618
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 2
+ok 121 - MAT-001..004 NumPy fixture 2
+  ---
+  duration_ms: 0.080722
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 3
+ok 122 - MAT-001..004 NumPy fixture 3
+  ---
+  duration_ms: 0.075364
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 4
+ok 123 - MAT-001..004 NumPy fixture 4
+  ---
+  duration_ms: 0.074893
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 5
+ok 124 - MAT-001..004 NumPy fixture 5
+  ---
+  duration_ms: 0.074662
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 6
+ok 125 - MAT-001..004 NumPy fixture 6
+  ---
+  duration_ms: 0.070877
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 7
+ok 126 - MAT-001..004 NumPy fixture 7
+  ---
+  duration_ms: 0.069715
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 8
+ok 127 - MAT-001..004 NumPy fixture 8
+  ---
+  duration_ms: 0.359051
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 9
+ok 128 - MAT-001..004 NumPy fixture 9
+  ---
+  duration_ms: 0.095364
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 10
+ok 129 - MAT-001..004 NumPy fixture 10
+  ---
+  duration_ms: 0.074242
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 11
+ok 130 - MAT-001..004 NumPy fixture 11
+  ---
+  duration_ms: 0.073531
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 12
+ok 131 - MAT-001..004 NumPy fixture 12
+  ---
+  duration_ms: 0.064948
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 13
+ok 132 - MAT-001..004 NumPy fixture 13
+  ---
+  duration_ms: 0.072049
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 14
+ok 133 - MAT-001..004 NumPy fixture 14
+  ---
+  duration_ms: 0.117187
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 15
+ok 134 - MAT-001..004 NumPy fixture 15
+  ---
+  duration_ms: 0.074513
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 0
+ok 135 - NUM-006..008 NumPy solve 0
+  ---
+  duration_ms: 0.458832
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 1
+ok 136 - NUM-006..008 NumPy solve 1
+  ---
+  duration_ms: 0.265831
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 2
+ok 137 - NUM-006..008 NumPy solve 2
+  ---
+  duration_ms: 0.163987
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 3
+ok 138 - NUM-006..008 NumPy solve 3
+  ---
+  duration_ms: 0.082174
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 4
+ok 139 - NUM-006..008 NumPy solve 4
+  ---
+  duration_ms: 0.977615
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 5
+ok 140 - NUM-006..008 NumPy solve 5
+  ---
+  duration_ms: 0.096215
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 6
+ok 141 - NUM-006..008 NumPy solve 6
+  ---
+  duration_ms: 0.094252
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 7
+ok 142 - NUM-006..008 NumPy solve 7
+  ---
+  duration_ms: 0.054512
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 8
+ok 143 - NUM-006..008 NumPy solve 8
+  ---
+  duration_ms: 0.044497
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 9
+ok 144 - NUM-006..008 NumPy solve 9
+  ---
+  duration_ms: 0.042033
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 10
+ok 145 - NUM-006..008 NumPy solve 10
+  ---
+  duration_ms: 0.043996
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 11
+ok 146 - NUM-006..008 NumPy solve 11
+  ---
+  duration_ms: 0.046901
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 12
+ok 147 - NUM-006..008 NumPy solve 12
+  ---
+  duration_ms: 0.050646
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 13
+ok 148 - NUM-006..008 NumPy solve 13
+  ---
+  duration_ms: 0.043485
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 14
+ok 149 - NUM-006..008 NumPy solve 14
+  ---
+  duration_ms: 0.043295
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 15
+ok 150 - NUM-006..008 NumPy solve 15
+  ---
+  duration_ms: 0.042184
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 16
+ok 151 - NUM-006..008 NumPy solve 16
+  ---
+  duration_ms: 0.058168
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 17
+ok 152 - NUM-006..008 NumPy solve 17
+  ---
+  duration_ms: 0.038849
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 0
+ok 153 - NUM-003..005 SciPy Hermite 0
+  ---
+  duration_ms: 1.171166
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 1
+ok 154 - NUM-003..005 SciPy Hermite 1
+  ---
+  duration_ms: 0.221935
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 2
+ok 155 - NUM-003..005 SciPy Hermite 2
+  ---
+  duration_ms: 0.141263
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 3
+ok 156 - NUM-003..005 SciPy Hermite 3
+  ---
+  duration_ms: 0.401666
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 4
+ok 157 - NUM-003..005 SciPy Hermite 4
+  ---
+  duration_ms: 0.091538
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 5
+ok 158 - NUM-003..005 SciPy Hermite 5
+  ---
+  duration_ms: 0.071588
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 6
+ok 159 - NUM-003..005 SciPy Hermite 6
+  ---
+  duration_ms: 0.068803
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 7
+ok 160 - NUM-003..005 SciPy Hermite 7
+  ---
+  duration_ms: 0.088414
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 8
+ok 161 - NUM-003..005 SciPy Hermite 8
+  ---
+  duration_ms: 0.067702
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 9
+ok 162 - NUM-003..005 SciPy Hermite 9
+  ---
+  duration_ms: 0.063566
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 10
+ok 163 - NUM-003..005 SciPy Hermite 10
+  ---
+  duration_ms: 0.065939
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 11
+ok 164 - NUM-003..005 SciPy Hermite 11
+  ---
+  duration_ms: 0.064337
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 12
+ok 165 - NUM-003..005 SciPy Hermite 12
+  ---
+  duration_ms: 0.0657
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 13
+ok 166 - NUM-003..005 SciPy Hermite 13
+  ---
+  duration_ms: 0.154793
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 14
+ok 167 - NUM-003..005 SciPy Hermite 14
+  ---
+  duration_ms: 0.067702
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 15
+ok 168 - NUM-003..005 SciPy Hermite 15
+  ---
+  duration_ms: 0.063486
+  type: 'test'
+  ...
+# Subtest: NUM-001..002 Brent oracle sqrt2
+ok 169 - NUM-001..002 Brent oracle sqrt2
+  ---
+  duration_ms: 0.355106
+  type: 'test'
+  ...
+# Subtest: NUM-001..002 Brent oracle cos
+ok 170 - NUM-001..002 Brent oracle cos
+  ---
+  duration_ms: 0.101293
+  type: 'test'
+  ...
+# Subtest: VEC-003/004 extreme normalization, invalid inputs and no silent NaN
+ok 171 - VEC-003/004 extreme normalization, invalid inputs and no silent NaN
+  ---
+  duration_ms: 0.744482
+  type: 'test'
+  ...
+# Subtest: ANG-001..003 exact boundaries, tiny angles, negative zero, conversions
+ok 172 - ANG-001..003 exact boundaries, tiny angles, negative zero, conversions
+  ---
+  duration_ms: 0.291169
+  type: 'test'
+  ...
+# Subtest: NUM-001..002 root endpoint, bad bracket, iteration cap and stagnation
+ok 173 - NUM-001..002 root endpoint, bad bracket, iteration cap and stagnation
+  ---
+  duration_ms: 0.213241
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 invalid interpolation and exactly reproducible polynomial
+ok 174 - NUM-003..005 invalid interpolation and exactly reproducible polynomial
+  ---
+  duration_ms: 0.194303
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 invalid, singular and small scaled pivot
+ok 175 - NUM-006..008 invalid, singular and small scaled pivot
+  ---
+  duration_ms: 0.288184
+  type: 'test'
+  ...
+# Subtest: CON-001 profiles reproducible, deeply frozen, explicit mu, no ambient settings
+ok 176 - CON-001 profiles reproducible, deeply frozen, explicit mu, no ambient settings
+  ---
+  duration_ms: 27.929113
+  type: 'test'
+  ...
+# Subtest: CON-002..004 derived constants independently reconstructed
+ok 177 - CON-002..004 derived constants independently reconstructed
+  ---
+  duration_ms: 0.157317
+  type: 'test'
+  ...
+# Subtest: Compatibility: legacy vectors and angles on representative valid inputs, defects isolated
+ok 178 - Compatibility: legacy vectors and angles on representative valid inputs, defects isolated
+  ---
+  duration_ms: 8.811898
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course circular case 0
+ok 179 - COE-001..011 FRM-005 course circular case 0
+  ---
+  duration_ms: 17.609425
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course circular case 1
+ok 180 - COE-001..011 FRM-005 course circular case 1
+  ---
+  duration_ms: 0.603239
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course circular case 2
+ok 181 - COE-001..011 FRM-005 course circular case 2
+  ---
+  duration_ms: 0.613886
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course elliptical case 3
+ok 182 - COE-001..011 FRM-005 course elliptical case 3
+  ---
+  duration_ms: 1.638145
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course elliptical case 4
+ok 183 - COE-001..011 FRM-005 course elliptical case 4
+  ---
+  duration_ms: 0.283257
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course elliptical case 5
+ok 184 - COE-001..011 FRM-005 course elliptical case 5
+  ---
+  duration_ms: 0.221864
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course elliptical case 6
+ok 185 - COE-001..011 FRM-005 course elliptical case 6
+  ---
+  duration_ms: 0.293132
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course parabolic case 7
+ok 186 - COE-001..011 FRM-005 course parabolic case 7
+  ---
+  duration_ms: 0.223587
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course parabolic case 8
+ok 187 - COE-001..011 FRM-005 course parabolic case 8
+  ---
+  duration_ms: 0.422848
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course hyperbolic case 9
+ok 188 - COE-001..011 FRM-005 course hyperbolic case 9
+  ---
+  duration_ms: 0.599403
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course hyperbolic case 10
+ok 189 - COE-001..011 FRM-005 course hyperbolic case 10
+  ---
+  duration_ms: 0.261905
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course elliptical case 11
+ok 190 - COE-001..011 FRM-005 course elliptical case 11
+  ---
+  duration_ms: 0.23195
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 course hyperbolic case 12
+ok 191 - COE-001..011 FRM-005 course hyperbolic case 12
+  ---
+  duration_ms: 0.262266
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 circular case 13
+ok 192 - COE-001..011 FRM-005 wgs84 circular case 13
+  ---
+  duration_ms: 0.155865
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 circular case 14
+ok 193 - COE-001..011 FRM-005 wgs84 circular case 14
+  ---
+  duration_ms: 0.233502
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 circular case 15
+ok 194 - COE-001..011 FRM-005 wgs84 circular case 15
+  ---
+  duration_ms: 0.15874
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 16
+ok 195 - COE-001..011 FRM-005 wgs84 elliptical case 16
+  ---
+  duration_ms: 0.350839
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 17
+ok 196 - COE-001..011 FRM-005 wgs84 elliptical case 17
+  ---
+  duration_ms: 0.713135
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 18
+ok 197 - COE-001..011 FRM-005 wgs84 elliptical case 18
+  ---
+  duration_ms: 0.213252
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 19
+ok 198 - COE-001..011 FRM-005 wgs84 elliptical case 19
+  ---
+  duration_ms: 0.140722
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 parabolic case 20
+ok 199 - COE-001..011 FRM-005 wgs84 parabolic case 20
+  ---
+  duration_ms: 0.097727
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 parabolic case 21
+ok 200 - COE-001..011 FRM-005 wgs84 parabolic case 21
+  ---
+  duration_ms: 0.088113
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 hyperbolic case 22
+ok 201 - COE-001..011 FRM-005 wgs84 hyperbolic case 22
+  ---
+  duration_ms: 0.121293
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 hyperbolic case 23
+ok 202 - COE-001..011 FRM-005 wgs84 hyperbolic case 23
+  ---
+  duration_ms: 0.094753
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 24
+ok 203 - COE-001..011 FRM-005 wgs84 elliptical case 24
+  ---
+  duration_ms: 0.123416
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 hyperbolic case 25
+ok 204 - COE-001..011 FRM-005 wgs84 hyperbolic case 25
+  ---
+  duration_ms: 0.142836
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 1970-01-01T00:00:00Z
+ok 205 - TIM-001..004 FRM-006..008 1970-01-01T00:00:00Z
+  ---
+  duration_ms: 0.975571
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 2000-01-01T12:00:00Z
+ok 206 - TIM-001..004 FRM-006..008 2000-01-01T12:00:00Z
+  ---
+  duration_ms: 0.264429
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 2026-11-27T12:34:56.123Z
+ok 207 - TIM-001..004 FRM-006..008 2026-11-27T12:34:56.123Z
+  ---
+  duration_ms: 0.23196
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 1960-01-01T00:00:00Z
+ok 208 - TIM-001..004 FRM-006..008 1960-01-01T00:00:00Z
+  ---
+  duration_ms: 0.287283
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 2050-06-01T00:00:00Z
+ok 209 - TIM-001..004 FRM-006..008 2050-06-01T00:00:00Z
+  ---
+  duration_ms: 0.182134
+  type: 'test'
+  ...
+# Subtest: FRM-009..012 course J2=false differentiated basis
+ok 210 - FRM-009..012 course J2=false differentiated basis
+  ---
+  duration_ms: 0.334805
+  type: 'test'
+  ...
+# Subtest: FRM-009..012 course J2=true differentiated basis
+ok 211 - FRM-009..012 course J2=true differentiated basis
+  ---
+  duration_ms: 0.115144
+  type: 'test'
+  ...
+# Subtest: FRM-009..012 wgs84 J2=false differentiated basis
+ok 212 - FRM-009..012 wgs84 J2=false differentiated basis
+  ---
+  duration_ms: 0.23168
+  type: 'test'
+  ...
+# Subtest: FRM-009..012 wgs84 J2=true differentiated basis
+ok 213 - FRM-009..012 wgs84 J2=true differentiated basis
+  ---
+  duration_ms: 0.569368
+  type: 'test'
+  ...
+# Subtest: FRM-004 right-handed axis rotations and matrix invariants
+ok 214 - FRM-004 right-handed axis rotations and matrix invariants
+  ---
+  duration_ms: 0.309637
+  type: 'test'
+  ...
+# Subtest: COE radial regimes, invalid and physical conic branch
+ok 215 - COE radial regimes, invalid and physical conic branch
+  ---
+  duration_ms: 0.544721
+  type: 'test'
+  ...
+# Subtest: TIM explicit epochs, invalid calendar and leap second rejection
+ok 216 - TIM explicit epochs, invalid calendar and leap second rejection
+  ---
+  duration_ms: 0.201925
+  type: 'test'
+  ...
+# Subtest: FRM-013 proper rotation contract and COE near-singular plane
+ok 217 - FRM-013 proper rotation contract and COE near-singular plane
+  ---
+  duration_ms: 0.219501
+  type: 'test'
+  ...
+# pend  Two-body LEO, 1 day
+#       site: x 38.83432023, y -4565.858135, z -5013.392958, vx 7.052125021, vy 2.249220226, vz -1.991168436
+# pend  Two-body Molniya, 2 orbits
+#       site: x -703.0863404, y -3483.253130, z -6056.197047, vx 9.451226292, vy 2.716649509, vz -1.357318102
+# pend  Two-body GEO, 1 day
+#       site: x 42157.93127, y 725.3016061, z 0.000000000, vx -0.05288983261, vy 3.074205144, vz 0.000000000
+# pend  J2 only: node change of a LEO orbit over 30 days
+#       site: dRaan_deg -150.0974393
+# pend  J2 to J4 zonal: LEO state after 1 day
+#       site: x -1500.757478, y 3315.029945, z -5970.879272, vx -0.7202729167, vy 6.489506929, vz 3.784514605
+# pend  Sun and Moon: GEO state after 7 days (loose: ephemeris models differ)
+#       site: x 41854.87582, y 5107.039685, z -16.26686888, vx -0.3723020270, vy 3.051870703, vz 0.0009723061134
+# pend  Drag: 300 km LEO after 1 day (loose: atmosphere models differ)
+#       site: x 5683.240335, y -2174.983372, z -2744.121711, vx 4.053224177, vy 4.086822444, vz 5.156241159
+# pend  Exact two-body relative motion: GEO, chase on a 1 km NMC
+#       site: x@0.25 -0.00001185855945, y@0.25 1.000002112, z@0.25 0.000000000, x@0.5 0.4999881410, y@0.5 0.00002794120423, z@0.5 0.000000000, x@1 -0.5000000002, y@1 0.00005588519436, z@1 0.000000000, x@2 -0.4999999998, y@2 0.0001117653776, z@2 0.000000000
+# pend  Exact two-body relative motion: LEO, chase on a 10 km NMC and 2 km cross-track
+#       site: x@0.25 -0.006791043659, y@0.25 10.00051221, z@0.25 -0.002952992742, x@0.5 4.993204315, y@0.5 0.01460862723, z@0.5 -2.002950835, x@1 -5.000000063, y@1 0.02926036228, z@1 2.000000000, x@2 -5.000000253, y@2 0.05852072510, z@2 2.000000000
+# 0 passed, 0 failed, 9 pending a GMAT run
+# Subtest: _tests/gmat-cases.test.js
+ok 8 - _tests/gmat-cases.test.js
+  ---
+  duration_ms: 750.828878
+  type: 'test'
+  ...
+# Subtest: Kepler independent course circular 0
+ok 219 - Kepler independent course circular 0
+  ---
+  duration_ms: 23.391181
+  type: 'test'
+  ...
+# Subtest: Kepler independent course circular 600
+ok 220 - Kepler independent course circular 600
+  ---
+  duration_ms: 0.583277
+  type: 'test'
+  ...
+# Subtest: Kepler independent course circular -600
+ok 221 - Kepler independent course circular -600
+  ---
+  duration_ms: 0.270086
+  type: 'test'
+  ...
+# Subtest: Kepler independent course circular 5828.5166508462235
+ok 222 - Kepler independent course circular 5828.5166508462235
+  ---
+  duration_ms: 0.109605
+  type: 'test'
+  ...
+# Subtest: Kepler independent course example 600
+ok 223 - Kepler independent course example 600
+  ---
+  duration_ms: 0.241533
+  type: 'test'
+  ...
+# Subtest: Kepler independent course example 1200
+ok 224 - Kepler independent course example 1200
+  ---
+  duration_ms: 0.186671
+  type: 'test'
+  ...
+# Subtest: Kepler independent course example 1800
+ok 225 - Kepler independent course example 1800
+  ---
+  duration_ms: 0.141092
+  type: 'test'
+  ...
+# Subtest: Kepler independent course high-e 3600
+ok 226 - Kepler independent course high-e 3600
+  ---
+  duration_ms: 0.138629
+  type: 'test'
+  ...
+# Subtest: Kepler independent course parabolic 1200
+ok 227 - Kepler independent course parabolic 1200
+  ---
+  duration_ms: 0.336986
+  type: 'test'
+  ...
+# Subtest: Kepler independent course parabolic -1200
+ok 228 - Kepler independent course parabolic -1200
+  ---
+  duration_ms: 0.464548
+  type: 'test'
+  ...
+# Subtest: Kepler independent course hyperbolic 1200
+ok 229 - Kepler independent course hyperbolic 1200
+  ---
+  duration_ms: 0.176636
+  type: 'test'
+  ...
+# Subtest: Kepler independent course hyperbolic -1200
+ok 230 - Kepler independent course hyperbolic -1200
+  ---
+  duration_ms: 0.103556
+  type: 'test'
+  ...
+# Subtest: Kepler independent course radial-out 100
+ok 231 - Kepler independent course radial-out 100
+  ---
+  duration_ms: 0.277377
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 circular 0
+ok 232 - Kepler independent wgs84 circular 0
+  ---
+  duration_ms: 0.103175
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 circular 600
+ok 233 - Kepler independent wgs84 circular 600
+  ---
+  duration_ms: 0.180452
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 circular -600
+ok 234 - Kepler independent wgs84 circular -600
+  ---
+  duration_ms: 0.10655
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 circular 5828.516637686015
+ok 235 - Kepler independent wgs84 circular 5828.516637686015
+  ---
+  duration_ms: 0.159991
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 example 600
+ok 236 - Kepler independent wgs84 example 600
+  ---
+  duration_ms: 0.127752
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 example 1200
+ok 237 - Kepler independent wgs84 example 1200
+  ---
+  duration_ms: 0.094632
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 example 1800
+ok 238 - Kepler independent wgs84 example 1800
+  ---
+  duration_ms: 0.294072
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 high-e 3600
+ok 239 - Kepler independent wgs84 high-e 3600
+  ---
+  duration_ms: 0.599802
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 parabolic 1200
+ok 240 - Kepler independent wgs84 parabolic 1200
+  ---
+  duration_ms: 0.098979
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 parabolic -1200
+ok 241 - Kepler independent wgs84 parabolic -1200
+  ---
+  duration_ms: 0.071948
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 hyperbolic 1200
+ok 242 - Kepler independent wgs84 hyperbolic 1200
+  ---
+  duration_ms: 0.063155
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 hyperbolic -1200
+ok 243 - Kepler independent wgs84 hyperbolic -1200
+  ---
+  duration_ms: 0.171658
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-out 100
+ok 244 - Kepler independent wgs84 radial-out 100
+  ---
+  duration_ms: 0.09282
+  type: 'test'
+  ...
+# Subtest: Kepler independent course near-parabolic-bound 1800
+ok 245 - Kepler independent course near-parabolic-bound 1800
+  ---
+  duration_ms: 0.292911
+  type: 'test'
+  ...
+# Subtest: Kepler independent course near-parabolic-open -1800
+ok 246 - Kepler independent course near-parabolic-open -1800
+  ---
+  duration_ms: 0.085539
+  type: 'test'
+  ...
+# Subtest: Kepler independent course inclined -2400
+ok 247 - Kepler independent course inclined -2400
+  ---
+  duration_ms: 0.074923
+  type: 'test'
+  ...
+# Subtest: Kepler independent course radial-in 100
+ok 248 - Kepler independent course radial-in 100
+  ---
+  duration_ms: 0.082925
+  type: 'test'
+  ...
+# Subtest: Kepler independent course radial-rest 100
+ok 249 - Kepler independent course radial-rest 100
+  ---
+  duration_ms: 0.133931
+  type: 'test'
+  ...
+# Subtest: Kepler independent course radial-escape 1000
+ok 250 - Kepler independent course radial-escape 1000
+  ---
+  duration_ms: 0.149966
+  type: 'test'
+  ...
+# Subtest: Kepler independent course radial-escape-back -100
+ok 251 - Kepler independent course radial-escape-back -100
+  ---
+  duration_ms: 0.178478
+  type: 'test'
+  ...
+# Subtest: Kepler independent course radial-bound-back -100
+ok 252 - Kepler independent course radial-bound-back -100
+  ---
+  duration_ms: 0.160251
+  type: 'test'
+  ...
+# Subtest: Kepler independent course radial-parabolic 100
+ok 253 - Kepler independent course radial-parabolic 100
+  ---
+  duration_ms: 0.111437
+  type: 'test'
+  ...
+# Subtest: Kepler independent course tiny-time 1e-9
+ok 254 - Kepler independent course tiny-time 1e-9
+  ---
+  duration_ms: 0.115434
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 near-parabolic-bound 1800
+ok 255 - Kepler independent wgs84 near-parabolic-bound 1800
+  ---
+  duration_ms: 0.17309
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 near-parabolic-open -1800
+ok 256 - Kepler independent wgs84 near-parabolic-open -1800
+  ---
+  duration_ms: 0.07981
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 inclined -2400
+ok 257 - Kepler independent wgs84 inclined -2400
+  ---
+  duration_ms: 0.475785
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-in 100
+ok 258 - Kepler independent wgs84 radial-in 100
+  ---
+  duration_ms: 0.091408
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-rest 100
+ok 259 - Kepler independent wgs84 radial-rest 100
+  ---
+  duration_ms: 0.095584
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-escape 1000
+ok 260 - Kepler independent wgs84 radial-escape 1000
+  ---
+  duration_ms: 0.108132
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-escape-back -100
+ok 261 - Kepler independent wgs84 radial-escape-back -100
+  ---
+  duration_ms: 0.068422
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-bound-back -100
+ok 262 - Kepler independent wgs84 radial-bound-back -100
+  ---
+  duration_ms: 0.107832
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-parabolic 100
+ok 263 - Kepler independent wgs84 radial-parabolic 100
+  ---
+  duration_ms: 0.068633
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 tiny-time 1e-9
+ok 264 - Kepler independent wgs84 tiny-time 1e-9
+  ---
+  duration_ms: 0.065408
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-100
+ok 265 - Stumpff high precision z=-100
+  ---
+  duration_ms: 0.271889
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-10
+ok 266 - Stumpff high precision z=-10
+  ---
+  duration_ms: 0.049975
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-0.5000001
+ok 267 - Stumpff high precision z=-0.5000001
+  ---
+  duration_ms: 0.035514
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-0.5
+ok 268 - Stumpff high precision z=-0.5
+  ---
+  duration_ms: 0.031707
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-0.000001
+ok 269 - Stumpff high precision z=-0.000001
+  ---
+  duration_ms: 0.075022
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-1e-12
+ok 270 - Stumpff high precision z=-1e-12
+  ---
+  duration_ms: 0.084137
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=0
+ok 271 - Stumpff high precision z=0
+  ---
+  duration_ms: 0.032869
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=1e-12
+ok 272 - Stumpff high precision z=1e-12
+  ---
+  duration_ms: 0.025719
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=0.000001
+ok 273 - Stumpff high precision z=0.000001
+  ---
+  duration_ms: 0.025027
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=0.5
+ok 274 - Stumpff high precision z=0.5
+  ---
+  duration_ms: 0.030506
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=0.5000001
+ok 275 - Stumpff high precision z=0.5000001
+  ---
+  duration_ms: 0.028062
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=10
+ok 276 - Stumpff high precision z=10
+  ---
+  duration_ms: 0.024457
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=100
+ok 277 - Stumpff high precision z=100
+  ---
+  duration_ms: 0.024727
+  type: 'test'
+  ...
+# Subtest: Radial collision course -1
+ok 278 - Radial collision course -1
+  ---
+  duration_ms: 0.488976
+  type: 'test'
+  ...
+# Subtest: Radial collision course 0
+ok 279 - Radial collision course 0
+  ---
+  duration_ms: 0.093972
+  type: 'test'
+  ...
+# Subtest: Radial collision course -12
+ok 280 - Radial collision course -12
+  ---
+  duration_ms: 0.094212
+  type: 'test'
+  ...
+# Subtest: Radial collision course -10.6717308811645
+ok 281 - Radial collision course -10.6717308811645
+  ---
+  duration_ms: 0.053781
+  type: 'test'
+  ...
+# Subtest: Radial collision wgs84 -1
+ok 282 - Radial collision wgs84 -1
+  ---
+  duration_ms: 0.041532
+  type: 'test'
+  ...
+# Subtest: Radial collision wgs84 0
+ok 283 - Radial collision wgs84 0
+  ---
+  duration_ms: 0.037327
+  type: 'test'
+  ...
+# Subtest: Radial collision wgs84 -12
+ok 284 - Radial collision wgs84 -12
+  ---
+  duration_ms: 0.036515
+  type: 'test'
+  ...
+# Subtest: Radial collision wgs84 -10.671730905260201
+ok 285 - Radial collision wgs84 -10.671730905260201
+  ---
+  duration_ms: 0.042333
+  type: 'test'
+  ...
+# Subtest: Kepler invariants, signed periods and reverse course
+ok 286 - Kepler invariants, signed periods and reverse course
+  ---
+  duration_ms: 0.559291
+  type: 'test'
+  ...
+# Subtest: Kepler invariants, signed periods and reverse wgs84
+ok 287 - Kepler invariants, signed periods and reverse wgs84
+  ---
+  duration_ms: 0.225709
+  type: 'test'
+  ...
+# Subtest: Kepler invalid inputs, exact zero, open/radial dispatch and iteration limit
+ok 288 - Kepler invalid inputs, exact zero, open/radial dispatch and iteration limit
+  ---
+  duration_ms: 1.109189
+  type: 'test'
+  ...
+# 142 display expressions and 567 inline expressions passed static checks
+# Subtest: Manuscript: balanced math delimiters, safe multiline fences and prohibited macros
+ok 289 - Manuscript: balanced math delimiters, safe multiline fences and prohibited macros
+  ---
+  duration_ms: 7.057685
+  type: 'test'
+  ...
+# ok    constants: no orbital constant is written anywhere but math/constants
+# ok    Kepler's equation: every solver agrees with bisection for e up to 0.9
+# ok    universal-variable propagation (Inertial Rendezvous) matches Kepler propagation, 300 orbits
+# ok    Hohmann transfer, 300 km LEO to GEO: the published values
+# ok    plane changes and combined maneuvers equal the velocity-vector difference, 200 each
+# ok    coplanar rendezvous: in the animation the chase reaches the target, 200 cases
+# ok    co-orbital rendezvous: in the animation the chase reaches the target, 200 cases
+# ok    drag: the atmosphere table has no typing errors (each band meets the next within 0.5%)
+# ok    drag: circular decay rate is -rho B sqrt(mu a), and the lifetime integration agrees with an independent one
+# ok    J2: node and perigee rates, sun-synchronous inclination, critical inclination
+# ok    J2,2 at GEO: acceleration, stable points, libration period, east-west budget
+# ok    third-body gravity at GEO: exact on the body line and at right angles, and the far-body limit
+# ok    Sun-Synchronous page: 98.6 deg at 800 km, and its node keeps pace with the mean sun
+# ok    Solar vs. Sidereal Day page: the sidereal day is 86,164.09 s
+# ok    Ground Track page: equal-time motion along the orbit, and Earth turning at 15.04 deg/h
+# ok    Reference Frame Observatory: GEO radius, sidereal day, RIC axes, ECEF, sun direction
+# 16 passed, 0 failed
+# Subtest: _tests/orbits-math.test.js
+ok 11 - _tests/orbits-math.test.js
+  ---
+  duration_ms: 231.417553
+  type: 'test'
+  ...
+# ok    toggles: all off is two-body, unknown names refused, time needed only where it matters
+# ok    start time: Date, ms and ISO text agree; default is the clock when the file loaded
+# ok    J2, J3+J4 and J2,2 accelerations equal the gradient of their potentials
+# ok    sidereal time matches Meeus examples 12.a and 12.b
+# ok    Sun position matches Meeus example 25.a (1992-10-13)
+# ok    Moon position matches Meeus example 47.a (1992-04-12)
+# ok    third-body acceleration matches closed forms on the body line and at right angles
+# ok    J2,2 along-track acceleration at GEO matches the Perturbations Explorer
+# ok    solar radiation pressure: size at 1 AU, points away from the Sun, zero in Earth's shadow
+# ok    drag: turning atmosphere, decay rate of a 400 km polar orbit matches -rho B sqrt(mu a)
+# ok    with J2 and J3+J4 on, energy (including those potentials) is conserved over 15 orbits
+# ok    Sun and Moon tilt a GEO orbit by 0.75 to 0.95 deg in a year
+# ok    trajectory carries the start time forward between samples
+# ok    every force on at once runs with each solver and the solvers agree
+# 14 passed, 0 failed
+# Subtest: _tests/perturbations.test.js
+ok 12 - _tests/perturbations.test.js
+  ---
+  duration_ms: 540.999906
+  type: 'test'
+  ...
+# {
+#   profile: 'course',
+#   label: 'elliptical',
+#   solver: 'RK4',
+#   maxDrKm: 1.2129237777259657e-8,
+#   maxDvKmS: 5.024060604532495e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'elliptical',
+#   solver: 'PD78',
+#   maxDrKm: 6.769928143781928e-10,
+#   maxDvKmS: 5.611556233048371e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'inclined-j2',
+#   solver: 'RK4',
+#   maxDrKm: 1.5467189459495243e-8,
+#   maxDvKmS: 2.307289958465958e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'inclined-j2',
+#   solver: 'PD78',
+#   maxDrKm: 1.6915883254750597e-10,
+#   maxDvKmS: 2.393898737244064e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'hyperbolic',
+#   solver: 'RK4',
+#   maxDrKm: 1.2956363770529056e-8,
+#   maxDvKmS: 2.798767165195397e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'hyperbolic',
+#   solver: 'PD78',
+#   maxDrKm: 9.271063627698036e-9,
+#   maxDvKmS: 2.7930788992197014e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'high-e',
+#   solver: 'RK4',
+#   maxDrKm: 7.016669486476769e-9,
+#   maxDvKmS: 4.1416687975803766e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'high-e',
+#   solver: 'PD78',
+#   maxDrKm: 1.8524991176531233e-9,
+#   maxDvKmS: 4.115237676931617e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   solver: 'RK4',
+#   maxDrKm: 1.2160624564068838e-8,
+#   maxDvKmS: 5.014762760034204e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   solver: 'PD78',
+#   maxDrKm: 6.723105472891075e-10,
+#   maxDvKmS: 5.611015767331463e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'inclined-j2',
+#   solver: 'RK4',
+#   maxDrKm: 1.5427531929415534e-8,
+#   maxDvKmS: 2.305837100165931e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'inclined-j2',
+#   solver: 'PD78',
+#   maxDrKm: 1.7333212924480712e-10,
+#   maxDvKmS: 2.3929829596339164e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'hyperbolic',
+#   solver: 'RK4',
+#   maxDrKm: 1.2962035466282214e-8,
+#   maxDvKmS: 2.7987982674610725e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'hyperbolic',
+#   solver: 'PD78',
+#   maxDrKm: 9.301405072579112e-9,
+#   maxDvKmS: 2.793048581272743e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'high-e',
+#   solver: 'RK4',
+#   maxDrKm: 7.027842032895347e-9,
+#   maxDvKmS: 4.1417484550047457e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'high-e',
+#   solver: 'PD78',
+#   maxDrKm: 1.8634209997149574e-9,
+#   maxDvKmS: 4.115255829219549e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'course',
+#   label: 'elliptical',
+#   direction: 1,
+#   eventTime: 577.4096050539713,
+#   lastValid: 577.4096044794697,
+#   clearanceKm: 9.965542631107382e-7
+# }
+# {
+#   profile: 'course',
+#   label: 'elliptical',
+#   direction: -1,
+#   eventTime: -577.4096050539713,
+#   lastValid: -577.4096044794697,
+#   clearanceKm: 9.965542631107382e-7
+# }
+# {
+#   profile: 'course',
+#   label: 'radial',
+#   direction: 1,
+#   eventTime: 245.59309942825402,
+#   lastValid: 245.59309913044626,
+#   clearanceKm: 9.304039849666879e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   direction: 1,
+#   eventTime: 577.4096014303111,
+#   lastValid: 577.4096008558028,
+#   clearanceKm: 9.965533536160365e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   direction: -1,
+#   eventTime: -577.4096014303111,
+#   lastValid: -577.4096008558028,
+#   clearanceKm: 9.965533536160365e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'radial',
+#   direction: 1,
+#   eventTime: 245.59309905578672,
+#   lastValid: 245.59309875798084,
+#   clearanceKm: 9.304039849666879e-7
+# }
+# {
+#   cowellStopTime: 239.1686913645003,
+#   cowellDirectStopTime: 236.9845531840689
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 4.153180379672741e-7,
+#   maxDvKmS: 4.847866256611211e-10,
+#   nodes: 962
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 2.676449907005401e-10,
+#   maxDvKmS: 2.12798186408485e-11,
+#   nodes: 962
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 6.360693054748436e-7,
+#   maxDvKmS: 8.712956091151781e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 3.159725047280612e-9,
+#   maxDvKmS: 1.1371037348803302e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 0.0000018956166648398327,
+#   maxDvKmS: 1.4382724150152682e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 8.626107542442575e-8,
+#   maxDvKmS: 1.0876304324890793e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 0.000001501653685709202,
+#   maxDvKmS: 1.0888762319694477e-10,
+#   nodes: 578
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 4.143344836352091e-9,
+#   maxDvKmS: 8.650977563525189e-12,
+#   nodes: 577
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'course',
+#   solver: 'RK4',
+#   maxDrKm: 8.481715837031384e-7,
+#   maxDvKmS: 1.0117029767027633e-9,
+#   nodes: 253
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'course',
+#   solver: 'PD78',
+#   maxDrKm: 7.394984890678267e-8,
+#   maxDvKmS: 9.826667837424257e-10,
+#   nodes: 253
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 4.169145565922919e-7,
+#   maxDvKmS: 4.865230446822953e-10,
+#   nodes: 962
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 5.866078666224009e-10,
+#   maxDvKmS: 2.104254954689298e-11,
+#   nodes: 962
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 6.398796162603749e-7,
+#   maxDvKmS: 8.754664909430818e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 2.272209017681566e-9,
+#   maxDvKmS: 1.1484965480174853e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 0.0000019319533689990526,
+#   maxDvKmS: 1.4686062279067658e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 8.853584703943737e-8,
+#   maxDvKmS: 1.0875465581841994e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 0.0000015126293789931408,
+#   maxDvKmS: 1.0978753345294463e-10,
+#   nodes: 578
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 5.302620868938165e-9,
+#   maxDvKmS: 8.660717649022027e-12,
+#   nodes: 578
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 8.362486716543063e-7,
+#   maxDvKmS: 1.010975893332835e-9,
+#   nodes: 253
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 7.408578624722043e-8,
+#   maxDvKmS: 9.822649794633938e-10,
+#   nodes: 253
+# }
+# Subtest: Sampled RK4 independent trajectory course elliptical
+ok 292 - Sampled RK4 independent trajectory course elliptical
+  ---
+  duration_ms: 111.156159
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory course elliptical
+ok 293 - Sampled PD78 independent trajectory course elliptical
+  ---
+  duration_ms: 11.692466
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory course inclined-j2
+ok 294 - Sampled RK4 independent trajectory course inclined-j2
+  ---
+  duration_ms: 85.124397
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory course inclined-j2
+ok 295 - Sampled PD78 independent trajectory course inclined-j2
+  ---
+  duration_ms: 10.417057
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory course hyperbolic
+ok 296 - Sampled RK4 independent trajectory course hyperbolic
+  ---
+  duration_ms: 32.669566
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory course hyperbolic
+ok 297 - Sampled PD78 independent trajectory course hyperbolic
+  ---
+  duration_ms: 5.754385
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory course high-e
+ok 298 - Sampled RK4 independent trajectory course high-e
+  ---
+  duration_ms: 28.120454
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory course high-e
+ok 299 - Sampled PD78 independent trajectory course high-e
+  ---
+  duration_ms: 6.528709
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 elliptical
+ok 300 - Sampled RK4 independent trajectory wgs84 elliptical
+  ---
+  duration_ms: 21.390762
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 elliptical
+ok 301 - Sampled PD78 independent trajectory wgs84 elliptical
+  ---
+  duration_ms: 5.351919
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 inclined-j2
+ok 302 - Sampled RK4 independent trajectory wgs84 inclined-j2
+  ---
+  duration_ms: 56.716331
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 inclined-j2
+ok 303 - Sampled PD78 independent trajectory wgs84 inclined-j2
+  ---
+  duration_ms: 8.352563
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 hyperbolic
+ok 304 - Sampled RK4 independent trajectory wgs84 hyperbolic
+  ---
+  duration_ms: 30.281023
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 hyperbolic
+ok 305 - Sampled PD78 independent trajectory wgs84 hyperbolic
+  ---
+  duration_ms: 5.599401
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 high-e
+ok 306 - Sampled RK4 independent trajectory wgs84 high-e
+  ---
+  duration_ms: 28.125782
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 high-e
+ok 307 - Sampled PD78 independent trajectory wgs84 high-e
+  ---
+  duration_ms: 5.71184
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop course elliptical 1
+ok 308 - Conservative Kepler surface stop course elliptical 1
+  ---
+  duration_ms: 4.785758
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop course elliptical -1
+ok 309 - Conservative Kepler surface stop course elliptical -1
+  ---
+  duration_ms: 3.226092
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop course radial 1
+ok 310 - Conservative Kepler surface stop course radial 1
+  ---
+  duration_ms: 3.60368
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 elliptical 1
+ok 311 - Conservative Kepler surface stop wgs84 elliptical 1
+  ---
+  duration_ms: 4.333978
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 elliptical -1
+ok 312 - Conservative Kepler surface stop wgs84 elliptical -1
+  ---
+  duration_ms: 5.10618
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 radial 1
+ok 313 - Conservative Kepler surface stop wgs84 radial 1
+  ---
+  duration_ms: 1.860008
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity course 600 j22
+ok 314 - Epoch offset with rotating gravity course 600 j22
+  ---
+  duration_ms: 3.362428
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity course 600 j2,j34,j22,drag,sun,moon,srp
+ok 315 - Epoch offset with rotating gravity course 600 j2,j34,j22,drag,sun,moon,srp
+  ---
+  duration_ms: 11.610362
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity course -600 j2,j22
+ok 316 - Epoch offset with rotating gravity course -600 j2,j22
+  ---
+  duration_ms: 3.325442
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 600 j22
+ok 317 - Epoch offset with rotating gravity wgs84 600 j22
+  ---
+  duration_ms: 2.208602
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 600 j2,j34,j22,drag,sun,moon,srp
+ok 318 - Epoch offset with rotating gravity wgs84 600 j2,j34,j22,drag,sun,moon,srp
+  ---
+  duration_ms: 10.521705
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 -600 j2,j22
+ok 319 - Epoch offset with rotating gravity wgs84 -600 j2,j22
+  ---
+  duration_ms: 2.978791
+  type: 'test'
+  ...
+# Subtest: Method selection, zero time, caller order, and explicit force policy
+ok 320 - Method selection, zero time, caller order, and explicit force policy
+  ---
+  duration_ms: 0.795967
+  type: 'test'
+  ...
+# Subtest: Cache independence, copied configuration and copied outputs
+ok 321 - Cache independence, copied configuration and copied outputs
+  ---
+  duration_ms: 1.28315
+  type: 'test'
+  ...
+# Subtest: No extrapolation; signed binary search and sample interval limits
+ok 322 - No extrapolation; signed binary search and sample interval limits
+  ---
+  duration_ms: 0.262575
+  type: 'test'
+  ...
+# Subtest: Interpolation velocity is the derivative of the same position curve; force acceleration is separate
+ok 323 - Interpolation velocity is the derivative of the same position curve; force acceleration is separate
+  ---
+  duration_ms: 0.542326
+  type: 'test'
+  ...
+# Subtest: Cowell radius termination retains accepted state and actual time; opposite cache independent
+ok 324 - Cowell radius termination retains accepted state and actual time; opposite cache independent
+  ---
+  duration_ms: 0.843649
+  type: 'test'
+  ...
+# Subtest: Speculative cache interval failing after the requested time retries only to the requested time
+ok 325 - Speculative cache interval failing after the requested time retries only to the requested time
+  ---
+  duration_ms: 0.335975
+  type: 'test'
+  ...
+# Subtest: Sample budget, failure metadata, and invalid inputs
+ok 326 - Sample budget, failure metadata, and invalid inputs
+  ---
+  duration_ms: 0.883058
+  type: 'test'
+  ...
+# Subtest: Kepler full revolution cannot skip a protected periapsis; safe exterior orbits remain direct
+ok 327 - Kepler full revolution cannot skip a protected periapsis; safe exterior orbits remain direct
+  ---
+  duration_ms: 2.605208
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course LEO RK4
+ok 328 - Multi-orbit cache course LEO RK4
+  ---
+  duration_ms: 93.261845
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course LEO PD78
+ok 329 - Multi-orbit cache course LEO PD78
+  ---
+  duration_ms: 33.295497
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course GPS RK4
+ok 330 - Multi-orbit cache course GPS RK4
+  ---
+  duration_ms: 33.120373
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course GPS PD78
+ok 331 - Multi-orbit cache course GPS PD78
+  ---
+  duration_ms: 12.786742
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course Molniya RK4
+ok 332 - Multi-orbit cache course Molniya RK4
+  ---
+  duration_ms: 281.214087
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course Molniya PD78
+ok 333 - Multi-orbit cache course Molniya PD78
+  ---
+  duration_ms: 17.903167
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course GEO RK4
+ok 334 - Multi-orbit cache course GEO RK4
+  ---
+  duration_ms: 53.553294
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course GEO PD78
+ok 335 - Multi-orbit cache course GEO PD78
+  ---
+  duration_ms: 16.865786
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course transfer RK4
+ok 336 - Multi-orbit cache course transfer RK4
+  ---
+  duration_ms: 131.188267
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache course transfer PD78
+ok 337 - Multi-orbit cache course transfer PD78
+  ---
+  duration_ms: 7.710827
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 LEO RK4
+ok 338 - Multi-orbit cache wgs84 LEO RK4
+  ---
+  duration_ms: 80.162955
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 LEO PD78
+ok 339 - Multi-orbit cache wgs84 LEO PD78
+  ---
+  duration_ms: 27.857678
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GPS RK4
+ok 340 - Multi-orbit cache wgs84 GPS RK4
+  ---
+  duration_ms: 33.666465
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GPS PD78
+ok 341 - Multi-orbit cache wgs84 GPS PD78
+  ---
+  duration_ms: 14.134859
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 Molniya RK4
+ok 342 - Multi-orbit cache wgs84 Molniya RK4
+  ---
+  duration_ms: 284.78654
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 Molniya PD78
+ok 343 - Multi-orbit cache wgs84 Molniya PD78
+  ---
+  duration_ms: 15.161854
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GEO RK4
+ok 344 - Multi-orbit cache wgs84 GEO RK4
+  ---
+  duration_ms: 50.049494
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GEO PD78
+ok 345 - Multi-orbit cache wgs84 GEO PD78
+  ---
+  duration_ms: 19.13545
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 transfer RK4
+ok 346 - Multi-orbit cache wgs84 transfer RK4
+  ---
+  duration_ms: 134.804226
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 transfer PD78
+ok 347 - Multi-orbit cache wgs84 transfer PD78
+  ---
+  duration_ms: 7.901263
+  type: 'test'
+  ...
+# ok    the default is Kepler, and stateAt matches the Kepler solver exactly
+# ok    Cowell with every force off matches Kepler to under 1 mm on each page orbit (cached samples)
+# ok    Cowell short steps (an animation frame) match Kepler too, and so does going backward
+# ok    every solver stays within 1 mm of Kepler over one LEO orbit with forces off
+# ok    J2 on: the node of a prograde LEO orbit moves west at the secular rate
+# ok    drag on: a low orbit loses energy; Kepler does not
+# ok    changing a setting starts the samples again
+# ok    date-dependent forces use each satellite's own time: restarting from a later state changes nothing
+# ok    Inertial Rendezvous: a plan flown with Cowell and no forces arrives within 1 mm; with J2 it misses
+#       median 30.3 ms (runs: 28.5, 29.4, 30.3, 32.6, 38.6)
+# ok    budget: 5 LEO orbits sampled with every force on in under 50 ms per satellite (median of 5)
+# ok    Frame Observatory: the RIC axes follow the drawn target with Cowell and J2 on
+# 11 passed, 0 failed
+# Subtest: _tests/propagator-setting.test.js
+ok 14 - _tests/propagator-setting.test.js
+  ---
+  duration_ms: 477.04369
+  type: 'test'
+  ...
+# {
+#   profile: 'course',
+#   j2: false,
+#   t: -600,
+#   drKm: 2.9436800233264257e-12,
+#   dvKmS: 2.593203827698111e-12,
+#   curvDrKm: 2.884225914627533e-12,
+#   curvDvKmS: 5.2474665013260594e-12
+# }
+# {
+#   profile: 'course',
+#   j2: false,
+#   t: 0,
+#   drKm: 1.4217791915866692e-14,
+#   dvKmS: 1.4441049934684627e-12,
+#   curvDrKm: 9.481153825972066e-13,
+#   curvDvKmS: 1.5237827513661932e-12
+# }
+# {
+#   profile: 'course',
+#   j2: false,
+#   t: 37.5,
+#   drKm: 1.0214843433163127e-12,
+#   dvKmS: 1.839246963738187e-12,
+#   curvDrKm: 1.9217162025710965e-12,
+#   curvDvKmS: 2.3637910746196518e-12
+# }
+# {
+#   profile: 'course',
+#   j2: false,
+#   t: 800,
+#   drKm: 1.0169452856879869e-12,
+#   dvKmS: 1.5451818026222103e-12,
+#   curvDrKm: 9.34573054533836e-13,
+#   curvDvKmS: 3.4161238532152187e-12
+# }
+# {
+#   profile: 'course',
+#   j2: true,
+#   t: -600,
+#   drKm: 1.7845926905607938e-11,
+#   dvKmS: 4.175516664386548e-12,
+#   curvDrKm: 1.7973860729918037e-11,
+#   curvDvKmS: 7.196693331600918e-12
+# }
+# {
+#   profile: 'course',
+#   j2: true,
+#   t: 0,
+#   drKm: 1.4217791915866692e-14,
+#   dvKmS: 1.669331432170325e-12,
+#   curvDrKm: 9.481153825972066e-13,
+#   curvDvKmS: 7.935876361291648e-12
+# }
+# {
+#   profile: 'course',
+#   j2: true,
+#   t: 37.5,
+#   drKm: 9.089120817534093e-13,
+#   dvKmS: 1.1757184478946118e-12,
+#   curvDrKm: 2.7302207336542023e-12,
+#   curvDvKmS: 3.1724997844342307e-12
+# }
+# {
+#   profile: 'course',
+#   j2: true,
+#   t: 800,
+#   drKm: 2.911120209793372e-11,
+#   dvKmS: 1.7386846645812291e-12,
+#   curvDrKm: 2.979675004639734e-11,
+#   curvDvKmS: 5.38907903557572e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: false,
+#   t: -600,
+#   drKm: 2.2776857191721993e-12,
+#   dvKmS: 9.393726049378455e-13,
+#   curvDrKm: 2.10498210517151e-12,
+#   curvDvKmS: 6.435887443814408e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: false,
+#   t: 0,
+#   drKm: 1.4217791915866692e-14,
+#   dvKmS: 1.3197695267640944e-12,
+#   curvDrKm: 9.481153825972066e-13,
+#   curvDvKmS: 9.210943103025983e-13
+# }
+# {
+#   profile: 'wgs84',
+#   j2: false,
+#   t: 37.5,
+#   drKm: 2.7369838769756774e-12,
+#   dvKmS: 1.1982778584102912e-12,
+#   curvDrKm: 1.922193963004678e-12,
+#   curvDvKmS: 2.276875338127012e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: false,
+#   t: 800,
+#   drKm: 2.1509268219516963e-12,
+#   dvKmS: 1.7989707703627597e-12,
+#   curvDrKm: 1.5727891945144322e-12,
+#   curvDvKmS: 2.8057022976981993e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: true,
+#   t: -600,
+#   drKm: 1.766876919810059e-11,
+#   dvKmS: 1.2907175169261735e-12,
+#   curvDrKm: 1.729535457828733e-11,
+#   curvDvKmS: 7.875249524393258e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: true,
+#   t: 0,
+#   drKm: 1.4217791915866692e-14,
+#   dvKmS: 4.102457487354312e-13,
+#   curvDrKm: 9.481153825972066e-13,
+#   curvDvKmS: 1.471916846283773e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: true,
+#   t: 37.5,
+#   drKm: 1.0478009876162435e-12,
+#   dvKmS: 1.017932389449215e-12,
+#   curvDrKm: 1.0139683841744807e-12,
+#   curvDvKmS: 3.525372987219206e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: true,
+#   t: 800,
+#   drKm: 2.314056066164228e-11,
+#   dvKmS: 8.557958732178523e-13,
+#   curvDrKm: 2.2692576998888963e-11,
+#   curvDvKmS: 8.338007441932826e-12
+# }
+# {
+#   profile: 'course',
+#   i: 0,
+#   f: 1,
+#   mapErrorKm: 0.0013052588329077626,
+#   mapRateErrorKmS: 8.285249852793724e-7
+# }
+# {
+#   profile: 'course',
+#   i: 0,
+#   f: 0.1,
+#   mapErrorKm: 0.000013052753111510918,
+#   mapRateErrorKmS: 8.285212898679396e-9
+# }
+# {
+#   profile: 'course',
+#   i: 0,
+#   f: 0.01,
+#   mapErrorKm: 1.3052701538909807e-7,
+#   mapRateErrorKmS: 8.285227330036291e-11
+# }
+# {
+#   profile: 'course',
+#   i: 0.8,
+#   f: 1,
+#   mapErrorKm: 0.0011582969183925565,
+#   mapRateErrorKmS: 4.6414942784489707e-7
+# }
+# {
+#   profile: 'course',
+#   i: 0.8,
+#   f: 0.1,
+#   mapErrorKm: 0.000011583298422704327,
+#   mapRateErrorKmS: 4.6402028755864845e-9
+# }
+# {
+#   profile: 'course',
+#   i: 0.8,
+#   f: 0.01,
+#   mapErrorKm: 1.1583438579967086e-7,
+#   mapRateErrorKmS: 4.6400845447016965e-11
+# }
+# {
+#   profile: 'course',
+#   i: 3.141592653589793,
+#   f: 1,
+#   mapErrorKm: 0.00004701652539519777,
+#   mapRateErrorKmS: 2.3927266812416184e-7
+# }
+# {
+#   profile: 'course',
+#   i: 3.141592653589793,
+#   f: 0.1,
+#   mapErrorKm: 4.700833316531692e-7,
+#   mapRateErrorKmS: 2.392515647867793e-9
+# }
+# {
+#   profile: 'course',
+#   i: 3.141592653589793,
+#   f: 0.01,
+#   mapErrorKm: 4.701339470063269e-9,
+#   mapRateErrorKmS: 2.3925002660370312e-11
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0,
+#   f: 1,
+#   mapErrorKm: 0.0013052588329077626,
+#   mapRateErrorKmS: 8.285249868825785e-7
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0,
+#   f: 0.1,
+#   mapErrorKm: 0.000013052753111510918,
+#   mapRateErrorKmS: 8.28521365759276e-9
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0,
+#   f: 0.01,
+#   mapErrorKm: 1.3052701538909807e-7,
+#   mapRateErrorKmS: 8.285266901472334e-11
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0.8,
+#   f: 1,
+#   mapErrorKm: 0.0011582969183926803,
+#   mapRateErrorKmS: 4.6414942859117344e-7
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0.8,
+#   f: 0.1,
+#   mapErrorKm: 0.000011583298422719813,
+#   mapRateErrorKmS: 4.640203541498631e-9
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0.8,
+#   f: 0.01,
+#   mapErrorKm: 1.1583438580063871e-7,
+#   mapRateErrorKmS: 4.640097692005918e-11
+# }
+# {
+#   profile: 'wgs84',
+#   i: 3.141592653589793,
+#   f: 1,
+#   mapErrorKm: 0.00004701652539519777,
+#   mapRateErrorKmS: 2.3927266879000014e-7
+# }
+# {
+#   profile: 'wgs84',
+#   i: 3.141592653589793,
+#   f: 0.1,
+#   mapErrorKm: 4.700833316531692e-7,
+#   mapRateErrorKmS: 2.392514455521408e-9
+# }
+# {
+#   profile: 'wgs84',
+#   i: 3.141592653589793,
+#   f: 0.01,
+#   mapErrorKm: 4.701339470063269e-9,
+#   mapRateErrorKmS: 2.392429661500121e-11
+# }
+# {
+#   profile: 'course',
+#   positionLinearizationErrorsKm: [
+#     0.047516551506678044,
+#     0.0004762423319426212,
+#     0.000004763501966917412
+#   ]
+# }
+# {
+#   profile: 'wgs84',
+#   positionLinearizationErrorsKm: [
+#     0.04751655182190461,
+#     0.00047624233682546236,
+#     0.000004763503860095876
+#   ]
+# }
+# Subtest: CW independent matrix exponential course a=7000 nt=0
+ok 349 - CW independent matrix exponential course a=7000 nt=0
+  ---
+  duration_ms: 20.228646
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=7000 nt=1e-8
+ok 350 - CW independent matrix exponential course a=7000 nt=1e-8
+  ---
+  duration_ms: 0.526414
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=7000 nt=-0.0003
+ok 351 - CW independent matrix exponential course a=7000 nt=-0.0003
+  ---
+  duration_ms: 0.197558
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=7000 nt=0.45
+ok 352 - CW independent matrix exponential course a=7000 nt=0.45
+  ---
+  duration_ms: 0.30546
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=7000 nt=-1.2
+ok 353 - CW independent matrix exponential course a=7000 nt=-1.2
+  ---
+  duration_ms: 0.26533
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=7000 nt=3.141592653589793
+ok 354 - CW independent matrix exponential course a=7000 nt=3.141592653589793
+  ---
+  duration_ms: 0.136836
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=7000 nt=6.283185307179586
+ok 355 - CW independent matrix exponential course a=7000 nt=6.283185307179586
+  ---
+  duration_ms: 0.140222
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=7000 nt=13.7
+ok 356 - CW independent matrix exponential course a=7000 nt=13.7
+  ---
+  duration_ms: 0.166551
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=42164 nt=0
+ok 357 - CW independent matrix exponential course a=42164 nt=0
+  ---
+  duration_ms: 0.362146
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=42164 nt=1e-8
+ok 358 - CW independent matrix exponential course a=42164 nt=1e-8
+  ---
+  duration_ms: 0.365872
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=42164 nt=-0.0003
+ok 359 - CW independent matrix exponential course a=42164 nt=-0.0003
+  ---
+  duration_ms: 0.303197
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=42164 nt=0.45
+ok 360 - CW independent matrix exponential course a=42164 nt=0.45
+  ---
+  duration_ms: 0.295415
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=42164 nt=-1.2
+ok 361 - CW independent matrix exponential course a=42164 nt=-1.2
+  ---
+  duration_ms: 0.233001
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=42164 nt=3.1415926535897927
+ok 362 - CW independent matrix exponential course a=42164 nt=3.1415926535897927
+  ---
+  duration_ms: 0.119229
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=42164 nt=6.283185307179585
+ok 363 - CW independent matrix exponential course a=42164 nt=6.283185307179585
+  ---
+  duration_ms: 0.146752
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential course a=42164 nt=13.7
+ok 364 - CW independent matrix exponential course a=42164 nt=13.7
+  ---
+  duration_ms: 0.133231
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=0
+ok 365 - CW independent matrix exponential wgs84 a=7000 nt=0
+  ---
+  duration_ms: 0.754858
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=1e-8
+ok 366 - CW independent matrix exponential wgs84 a=7000 nt=1e-8
+  ---
+  duration_ms: 0.096866
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=-0.0003
+ok 367 - CW independent matrix exponential wgs84 a=7000 nt=-0.0003
+  ---
+  duration_ms: 0.076856
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=0.45
+ok 368 - CW independent matrix exponential wgs84 a=7000 nt=0.45
+  ---
+  duration_ms: 0.138739
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=-1.2
+ok 369 - CW independent matrix exponential wgs84 a=7000 nt=-1.2
+  ---
+  duration_ms: 0.113962
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=3.141592653589793
+ok 370 - CW independent matrix exponential wgs84 a=7000 nt=3.141592653589793
+  ---
+  duration_ms: 0.07952
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=6.283185307179586
+ok 371 - CW independent matrix exponential wgs84 a=7000 nt=6.283185307179586
+  ---
+  duration_ms: 0.094773
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=13.7
+ok 372 - CW independent matrix exponential wgs84 a=7000 nt=13.7
+  ---
+  duration_ms: 0.151629
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=0
+ok 373 - CW independent matrix exponential wgs84 a=42164 nt=0
+  ---
+  duration_ms: 0.174282
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=1e-8
+ok 374 - CW independent matrix exponential wgs84 a=42164 nt=1e-8
+  ---
+  duration_ms: 0.14633
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=-0.0003
+ok 375 - CW independent matrix exponential wgs84 a=42164 nt=-0.0003
+  ---
+  duration_ms: 0.18586
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=0.45
+ok 376 - CW independent matrix exponential wgs84 a=42164 nt=0.45
+  ---
+  duration_ms: 0.186631
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=-1.1999999999999997
+ok 377 - CW independent matrix exponential wgs84 a=42164 nt=-1.1999999999999997
+  ---
+  duration_ms: 0.096395
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=3.1415926535897936
+ok 378 - CW independent matrix exponential wgs84 a=42164 nt=3.1415926535897936
+  ---
+  duration_ms: 0.078969
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=6.283185307179587
+ok 379 - CW independent matrix exponential wgs84 a=42164 nt=6.283185307179587
+  ---
+  duration_ms: 0.074472
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=13.7
+ok 380 - CW independent matrix exponential wgs84 a=42164 nt=13.7
+  ---
+  duration_ms: 0.07917
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states course J2=false t=-600
+ok 381 - Independent nonlinear relative states course J2=false t=-600
+  ---
+  duration_ms: 2.638288
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states course J2=false t=0
+ok 382 - Independent nonlinear relative states course J2=false t=0
+  ---
+  duration_ms: 0.816541
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states course J2=false t=37.5
+ok 383 - Independent nonlinear relative states course J2=false t=37.5
+  ---
+  duration_ms: 0.575547
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states course J2=false t=800
+ok 384 - Independent nonlinear relative states course J2=false t=800
+  ---
+  duration_ms: 1.066929
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states course J2=true t=-600
+ok 385 - Independent nonlinear relative states course J2=true t=-600
+  ---
+  duration_ms: 13.281764
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states course J2=true t=0
+ok 386 - Independent nonlinear relative states course J2=true t=0
+  ---
+  duration_ms: 0.780116
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states course J2=true t=37.5
+ok 387 - Independent nonlinear relative states course J2=true t=37.5
+  ---
+  duration_ms: 2.31541
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states course J2=true t=800
+ok 388 - Independent nonlinear relative states course J2=true t=800
+  ---
+  duration_ms: 9.502616
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=false t=-600
+ok 389 - Independent nonlinear relative states wgs84 J2=false t=-600
+  ---
+  duration_ms: 0.51757
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=false t=0
+ok 390 - Independent nonlinear relative states wgs84 J2=false t=0
+  ---
+  duration_ms: 0.275947
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=false t=37.5
+ok 391 - Independent nonlinear relative states wgs84 J2=false t=37.5
+  ---
+  duration_ms: 0.366392
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=false t=800
+ok 392 - Independent nonlinear relative states wgs84 J2=false t=800
+  ---
+  duration_ms: 0.641837
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=true t=-600
+ok 393 - Independent nonlinear relative states wgs84 J2=true t=-600
+  ---
+  duration_ms: 8.738944
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=true t=0
+ok 394 - Independent nonlinear relative states wgs84 J2=true t=0
+  ---
+  duration_ms: 0.462487
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=true t=37.5
+ok 395 - Independent nonlinear relative states wgs84 J2=true t=37.5
+  ---
+  duration_ms: 1.933555
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=true t=800
+ok 396 - Independent nonlinear relative states wgs84 J2=true t=800
+  ---
+  duration_ms: 11.031031
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=0 f=1
+ok 397 - Course element mapping course i=0 f=1
+  ---
+  duration_ms: 1.159218
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=0 f=0.1
+ok 398 - Course element mapping course i=0 f=0.1
+  ---
+  duration_ms: 0.338049
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=0 f=0.01
+ok 399 - Course element mapping course i=0 f=0.01
+  ---
+  duration_ms: 0.246031
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=0.8 f=1
+ok 400 - Course element mapping course i=0.8 f=1
+  ---
+  duration_ms: 0.190007
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=0.8 f=0.1
+ok 401 - Course element mapping course i=0.8 f=0.1
+  ---
+  duration_ms: 0.23259
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=0.8 f=0.01
+ok 402 - Course element mapping course i=0.8 f=0.01
+  ---
+  duration_ms: 0.153712
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=3.141592653589793 f=1
+ok 403 - Course element mapping course i=3.141592653589793 f=1
+  ---
+  duration_ms: 0.228264
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=3.141592653589793 f=0.1
+ok 404 - Course element mapping course i=3.141592653589793 f=0.1
+  ---
+  duration_ms: 0.462948
+  type: 'test'
+  ...
+# Subtest: Course element mapping course i=3.141592653589793 f=0.01
+ok 405 - Course element mapping course i=3.141592653589793 f=0.01
+  ---
+  duration_ms: 0.266792
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0 f=1
+ok 406 - Course element mapping wgs84 i=0 f=1
+  ---
+  duration_ms: 0.282976
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0 f=0.1
+ok 407 - Course element mapping wgs84 i=0 f=0.1
+  ---
+  duration_ms: 0.316808
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0 f=0.01
+ok 408 - Course element mapping wgs84 i=0 f=0.01
+  ---
+  duration_ms: 0.265701
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0.8 f=1
+ok 409 - Course element mapping wgs84 i=0.8 f=1
+  ---
+  duration_ms: 0.149195
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0.8 f=0.1
+ok 410 - Course element mapping wgs84 i=0.8 f=0.1
+  ---
+  duration_ms: 0.205951
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0.8 f=0.01
+ok 411 - Course element mapping wgs84 i=0.8 f=0.01
+  ---
+  duration_ms: 0.181784
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=3.141592653589793 f=1
+ok 412 - Course element mapping wgs84 i=3.141592653589793 f=1
+  ---
+  duration_ms: 0.294394
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=3.141592653589793 f=0.1
+ok 413 - Course element mapping wgs84 i=3.141592653589793 f=0.1
+  ---
+  duration_ms: 0.235065
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=3.141592653589793 f=0.01
+ok 414 - Course element mapping wgs84 i=3.141592653589793 f=0.01
+  ---
+  duration_ms: 0.222786
+  type: 'test'
+  ...
+# Subtest: CW linearization error reduces quadratically course
+ok 415 - CW linearization error reduces quadratically course
+  ---
+  duration_ms: 0.79629
+  type: 'test'
+  ...
+# Subtest: CW linearization error reduces quadratically wgs84
+ok 416 - CW linearization error reduces quadratically wgs84
+  ---
+  duration_ms: 0.529198
+  type: 'test'
+  ...
+# Subtest: CW zero time, singular targeting, derivative and burn
+ok 417 - CW zero time, singular targeting, derivative and burn
+  ---
+  duration_ms: 1.131126
+  type: 'test'
+  ...
+# Subtest: Curvilinear chart boundaries and variable radius rates
+ok 418 - Curvilinear chart boundaries and variable radius rates
+  ---
+  duration_ms: 0.26524
+  type: 'test'
+  ...
+# Subtest: Nonlinear relative states reject failed or mismatched epochs and radial target
+ok 419 - Nonlinear relative states reject failed or mismatched epochs and radial target
+  ---
+  duration_ms: 4.546204
+  type: 'test'
+  ...
+# Subtest: RMOE modal geometry, phase advance, drift and phase-specific burn rules
+ok 420 - RMOE modal geometry, phase advance, drift and phase-specific burn rules
+  ---
+  duration_ms: 0.923522
+  type: 'test'
+  ...
+# Subtest: CW service rotates/reconstructs inertial display without propagating an exact chase
+ok 421 - CW service rotates/reconstructs inertial display without propagating an exact chase
+  ---
+  duration_ms: 1.009081
+  type: 'test'
+  ...
+# Subtest: Element differences wrap angles; invalid inverse geometry rejected
+ok 422 - Element differences wrap angles; invalid inverse geometry rejected
+  ---
+  duration_ms: 0.218699
+  type: 'test'
+  ...
+# ok    initialization state
+# ok    RMOE mode: setTargetA updates n, P, drift rate, period, and boundary tables immediately
+# ok    PV mode: setTargetA preserves user typed velocities and recomputes RMOEs
+# ok    Orbital phase (revolution fraction) is preserved when a changes
+# ok    COE mode is open to everyone
+# ok    COE mode: changing a updates chase orbit, n, P, and DOM a-field
+# ok    Live typing in target-a input updates calculations immediately
+# ok    Switching COEs, RMOEs, and position and velocity keeps the RMOEs, across settings changes too
+# ok    Switching modes never changes the motion, with CW or the exact model
+# ok    The CW overlay starts from chase's exact relative state, so rectilinear CW drifts off a perch
+# ok    CW starts from position and velocity: RMOEs and orbits agree that way in every mode
+# ok    The CW checks rate the assumptions
+# ok    RMOEs picked with Exact difference: asks; Stay or Escape keep everything, Use CW switches
+# ok    Exact difference chosen in RMOEs: asks; Keep CW or Escape put CW back, Use COEs or P&V switch
+# ok    Position and Velocity with Exact difference works for an eccentric target, and keeps the typed state
+# ok    CW chosen with an eccentric target: asks; Keep or Escape put Exact back, Set e to 0 switches
+# ok    Advanced off or a preset with an eccentric target: asks; keeping changes nothing
+# ok    Randomized: switching between COEs, RMOEs, and position and velocity never changes a number
+# 18 passed, 0 failed
+# Subtest: _tests/relative-motion-explorer.test.js
+ok 16 - _tests/relative-motion-explorer.test.js
+  ---
+  duration_ms: 1004.917745
+  type: 'test'
+  ...
+# ok    [course] kepler.solve
+# ok    [course] groundTrack.solveKepler vs kepler.solve
+# ok    [course] motion.trueFromMean vs energy.trueFromMean
+# ok    [course] rpo.rmoeFromState
+# ok    [course] rpo.cwPropagate
+# ok    [course] rpo.stateFromRmoe
+# ok    [course] rpo.transferVelocity
+# ok    [course] rpo.coesToRv
+# ok    [course] rpo.conicFromRv
+# ok    [course] rpo.coeDifference
+# ok    [course] rpo.relativeState
+# ok    [course] rvCoe.solve vs rpo.conicFromRv
+# ok    [course] rendezvous.propagate
+# ok    [course] rendezvous.solveCoplanar
+# ok    [course] rendezvous.solveCoOrbital
+# ok    [course] maneuver.solveHohmann
+# ok    [course] maneuver.solveInclinationChange
+# ok    [course] maneuver.solvePolarRaanChange
+# ok    [course] maneuver.solveCombined
+# ok    [course] maneuverGeometry.transferU
+# ok    [wgs84] kepler.solve
+# ok    [wgs84] groundTrack.solveKepler vs kepler.solve
+# ok    [wgs84] motion.trueFromMean vs energy.trueFromMean
+# ok    [wgs84] rpo.rmoeFromState
+# ok    [wgs84] rpo.cwPropagate
+# ok    [wgs84] rpo.stateFromRmoe
+# ok    [wgs84] rpo.transferVelocity
+# ok    [wgs84] rpo.coesToRv
+# ok    [wgs84] rpo.conicFromRv
+# ok    [wgs84] rpo.coeDifference
+# ok    [wgs84] rpo.relativeState
+# ok    [wgs84] rvCoe.solve vs rpo.conicFromRv
+# ok    [wgs84] rendezvous.propagate
+# ok    [wgs84] rendezvous.solveCoplanar
+# ok    [wgs84] rendezvous.solveCoOrbital
+# ok    [wgs84] maneuver.solveHohmann
+# ok    [wgs84] maneuver.solveInclinationChange
+# ok    [wgs84] maneuver.solvePolarRaanChange
+# ok    [wgs84] maneuver.solveCombined
+# ok    [wgs84] maneuverGeometry.transferU
+# 40 passed, 0 failed
+# Subtest: _tests/review-math-cross-check.test.js
+ok 17 - _tests/review-math-cross-check.test.js
+  ---
+  duration_ms: 1231.729676
+  type: 'test'
+  ...
+# ok    a 1 km NMC at GEO: CW and exact agree to under 1 m over one orbit, both axis types
+# ok    the gap grows with the separation (about as its square), as the CW error table expects
+# ok    curvilinear keeps a co-orbital chase 50 km ahead fixed; rectilinear sees it drift
+# ok    curvilinear and rectilinear states convert both ways
+# ok    the exact state agrees with the elements-based relativeState in rectilinear axes
+# ok    the chase built from a RIC state reads back the same state at that moment
+# ok    an elliptical target (its radius changing): curvilinear rates read back, and match a finite difference
+# ok    sampled paths give the chosen axes and the rectilinear path for ECI
+# 8 passed, 0 failed
+# Subtest: _tests/ric-model.test.js
+ok 18 - _tests/ric-model.test.js
+  ---
+  duration_ms: 75.99819
+  type: 'test'
+  ...
+# ok    reference numbers
+# ok    state to RMOEs at GEO
+# ok    RMOEs to state at GEO
+# ok    round trip state -> RMOEs -> state, 500 states
+# ok    CW closed form = RMOE propagation = matrices
+# ok    basic burns from rest (a = 7000, 1 m/s)
+# ok    burn rules (n = 0.0012)
+# ok    two-burn transfer and its singular times (GEO)
+# ok    planner examples (burns with CW coasts)
+# ok    Kepler equation
+# ok    elements to RIC, exact and linear (a = 6900)
+# ok    general case: linear mapping and exact model
+# ok    exact model with an eccentric target
+# ok    exact model integrity
+# ok    same-orbit cases
+# ok    the rate in RIC needs the frame-rotation term
+# ok    element differences are inverses of each other, 200 pairs
+# ok    motion names, formats, orbit checks
+# 18 passed, 0 failed
+# Subtest: _tests/rpo-math.test.js
+ok 19 - _tests/rpo-math.test.js
+  ---
+  duration_ms: 64.027147
+  type: 'test'
+  ...
+# {"id":"CE-01","profile":"course","steps":1,"drKm":14247.623784694597,"dvKmS":5.78117747980385}
+# {"id":"CE-01","profile":"wgs84","steps":1,"drKm":14247.623851631712,"dvKmS":5.781177504045431}
+# {"id":"CE-02-forward","profile":"course","rho":[5.3290705182007514e-14,4.973799150320701e-14,100.00000000000001],"rhoDot":[-2.906022922329143e-14,0.00009095433468656881,-1.6816111220521734e-14]}
+# {"id":"CE-02-inverse","profile":"course","drKm":0,"dvKmS":0.00009095433468662628}
+# {"id":"CE-02-forward","profile":"wgs84","rho":[5.3290705182007514e-14,4.973799150320701e-14,100.00000000000001],"rhoDot":[-8.486803849761096e-14,0.00009095405588998411,1.6030264545245296e-13]}
+# {"id":"CE-02-inverse","profile":"wgs84","drKm":0,"dvKmS":0.00009095405589004157}
+# {"id":"CE-03","profile":"course","expected":"circular","actual":"circular equatorial","a":7000.000000000001,"e":1.2478157701784527e-16}
+# {"id":"CE-03","profile":"course","expected":"elliptical","actual":"elliptical equatorial","a":7990.252143694483,"e":0.1239325275205416}
+# {"id":"CE-03","profile":"course","expected":"parabolic","actual":"elliptical equatorial","a":-14024506195732154000,"e":1.0000000000000004}
+# {"id":"CE-03","profile":"course","expected":"hyperbolic","actual":"elliptical equatorial","a":-13236.312751210728,"e":1.5288481869212185}
+# {"id":"CE-03","profile":"course","expected":"radial","actual":"elliptical inclined","angles":["0","0","NaN","NaN"]}
+# {"id":"CE-03","profile":"wgs84","expected":"circular","actual":"circular equatorial","a":6999.999999999999,"e":1.247815764543566e-16}
+# {"id":"CE-03","profile":"wgs84","expected":"elliptical","actual":"elliptical equatorial","a":7990.252097403342,"e":0.12393252244508686}
+# {"id":"CE-03","profile":"wgs84","expected":"parabolic","actual":"elliptical equatorial","a":-28049012518128046000,"e":1.0000000000000002}
+# {"id":"CE-03","profile":"wgs84","expected":"hyperbolic","actual":"elliptical equatorial","a":-13236.313037031301,"e":1.5288481755014456}
+# {"id":"CE-03","profile":"wgs84","expected":"radial","actual":"elliptical inclined","angles":["0","0","NaN","NaN"]}
+# {"id":"TEST-SVC-STOP","profile":"course","actualTime":37,"returnedTime":1000,"stopped":{"t":0,"message":"Controlled forward integrator failure"}}
+# {"id":"TEST-SVC-STOP","profile":"course","oppositeStopped":true}
+# {"id":"TEST-SVC-STOP","profile":"wgs84","actualTime":37,"returnedTime":1000,"stopped":{"t":0,"message":"Controlled forward integrator failure"}}
+# {"id":"TEST-SVC-STOP","profile":"wgs84","oppositeStopped":true}
+# Subtest: KEP-001/KEP-002 course-circular-0
+ok 427 - KEP-001/KEP-002 course-circular-0
+  ---
+  duration_ms: 1.236804
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-0
+ok 428 - INT-002 course-circular-0
+  ---
+  duration_ms: 0.41115
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-1
+ok 429 - KEP-001/KEP-002 course-circular-1
+  ---
+  duration_ms: 0.458431
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-1
+ok 430 - INT-002 course-circular-1
+  ---
+  duration_ms: 0.779686
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-2
+ok 431 - KEP-001/KEP-002 course-circular-2
+  ---
+  duration_ms: 0.17292
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-2
+ok 432 - INT-002 course-circular-2
+  ---
+  duration_ms: 0.435787
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-3
+ok 433 - KEP-001/KEP-002 course-circular-3
+  ---
+  duration_ms: 0.089565
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-3
+ok 434 - INT-002 course-circular-3
+  ---
+  duration_ms: 2.895586
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-4
+ok 435 - KEP-001/KEP-002 course-example-4
+  ---
+  duration_ms: 0.248985
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-4
+ok 436 - INT-002 course-example-4
+  ---
+  duration_ms: 1.575906
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-5
+ok 437 - KEP-001/KEP-002 course-example-5
+  ---
+  duration_ms: 0.199581
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-5
+ok 438 - INT-002 course-example-5
+  ---
+  duration_ms: 0.429968
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-6
+ok 439 - KEP-001/KEP-002 course-example-6
+  ---
+  duration_ms: 0.273452
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-6
+ok 440 - INT-002 course-example-6
+  ---
+  duration_ms: 0.571562
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-high-e-7
+ok 441 - KEP-001/KEP-002 course-high-e-7
+  ---
+  duration_ms: 0.057427
+  type: 'test'
+  ...
+# Subtest: INT-002 course-high-e-7
+ok 442 - INT-002 course-high-e-7
+  ---
+  duration_ms: 1.136964
+  type: 'test'
+  ...
+# Subtest: TEST-RK4-HIGH-E course
+not ok 443 - TEST-RK4-HIGH-E course # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 1.408013
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'position km: got 14247.623784694597, expected 0, tol 0.1'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:28:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: KEP-001/KEP-002 course-parabolic-8
+ok 444 - KEP-001/KEP-002 course-parabolic-8
+  ---
+  duration_ms: 0.250448
+  type: 'test'
+  ...
+# Subtest: INT-002 course-parabolic-8
+ok 445 - INT-002 course-parabolic-8
+  ---
+  duration_ms: 0.171649
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-parabolic-9
+ok 446 - KEP-001/KEP-002 course-parabolic-9
+  ---
+  duration_ms: 0.057677
+  type: 'test'
+  ...
+# Subtest: INT-002 course-parabolic-9
+ok 447 - INT-002 course-parabolic-9
+  ---
+  duration_ms: 0.230007
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-hyperbolic-10
+ok 448 - KEP-001/KEP-002 course-hyperbolic-10
+  ---
+  duration_ms: 0.175034
+  type: 'test'
+  ...
+# Subtest: INT-002 course-hyperbolic-10
+ok 449 - INT-002 course-hyperbolic-10
+  ---
+  duration_ms: 0.156697
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-hyperbolic-11
+ok 450 - KEP-001/KEP-002 course-hyperbolic-11
+  ---
+  duration_ms: 0.05293
+  type: 'test'
+  ...
+# Subtest: INT-002 course-hyperbolic-11
+ok 451 - INT-002 course-hyperbolic-11
+  ---
+  duration_ms: 0.47758
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-radial-out-12
+ok 452 - KEP-001/KEP-002 course-radial-out-12
+  ---
+  duration_ms: 0.107672
+  type: 'test'
+  ...
+# Subtest: INT-002 course-radial-out-12
+ok 453 - INT-002 course-radial-out-12
+  ---
+  duration_ms: 0.077187
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-13
+ok 454 - KEP-001/KEP-002 wgs84-circular-13
+  ---
+  duration_ms: 0.245851
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-13
+ok 455 - INT-002 wgs84-circular-13
+  ---
+  duration_ms: 0.131879
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-14
+ok 456 - KEP-001/KEP-002 wgs84-circular-14
+  ---
+  duration_ms: 0.102174
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-14
+ok 457 - INT-002 wgs84-circular-14
+  ---
+  duration_ms: 0.17914
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-15
+ok 458 - KEP-001/KEP-002 wgs84-circular-15
+  ---
+  duration_ms: 0.05969
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-15
+ok 459 - INT-002 wgs84-circular-15
+  ---
+  duration_ms: 0.12604
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-16
+ok 460 - KEP-001/KEP-002 wgs84-circular-16
+  ---
+  duration_ms: 0.043656
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-16
+ok 461 - INT-002 wgs84-circular-16
+  ---
+  duration_ms: 0.692604
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-17
+ok 462 - KEP-001/KEP-002 wgs84-example-17
+  ---
+  duration_ms: 0.052179
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-17
+ok 463 - INT-002 wgs84-example-17
+  ---
+  duration_ms: 0.561657
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-18
+ok 464 - KEP-001/KEP-002 wgs84-example-18
+  ---
+  duration_ms: 0.05318
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-18
+ok 465 - INT-002 wgs84-example-18
+  ---
+  duration_ms: 0.436148
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-19
+ok 466 - KEP-001/KEP-002 wgs84-example-19
+  ---
+  duration_ms: 0.055593
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-19
+ok 467 - INT-002 wgs84-example-19
+  ---
+  duration_ms: 0.536399
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-high-e-20
+ok 468 - KEP-001/KEP-002 wgs84-high-e-20
+  ---
+  duration_ms: 0.168925
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-high-e-20
+ok 469 - INT-002 wgs84-high-e-20
+  ---
+  duration_ms: 1.273751
+  type: 'test'
+  ...
+# Subtest: TEST-RK4-HIGH-E wgs84
+not ok 470 - TEST-RK4-HIGH-E wgs84 # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.257268
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'position km: got 14247.623851631712, expected 0, tol 0.1'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:28:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-parabolic-21
+ok 471 - KEP-001/KEP-002 wgs84-parabolic-21
+  ---
+  duration_ms: 0.076325
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-parabolic-21
+ok 472 - INT-002 wgs84-parabolic-21
+  ---
+  duration_ms: 1.747675
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-parabolic-22
+ok 473 - KEP-001/KEP-002 wgs84-parabolic-22
+  ---
+  duration_ms: 0.186771
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-parabolic-22
+ok 474 - INT-002 wgs84-parabolic-22
+  ---
+  duration_ms: 0.918474
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-hyperbolic-23
+ok 475 - KEP-001/KEP-002 wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.096375
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-hyperbolic-23
+ok 476 - INT-002 wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.682148
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-hyperbolic-24
+ok 477 - KEP-001/KEP-002 wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.063095
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-hyperbolic-24
+ok 478 - INT-002 wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.677902
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-radial-out-25
+ok 479 - KEP-001/KEP-002 wgs84-radial-out-25
+  ---
+  duration_ms: 0.057046
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-radial-out-25
+ok 480 - INT-002 wgs84-radial-out-25
+  ---
+  duration_ms: 0.152379
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE forward course
+not ok 481 - TEST-RIC-PERTURBED-RATE forward course # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.39803
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'rate km/s: got 0.00009095433468656881, expected 0, tol 1e-8'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:36:62)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE inverse course
+not ok 482 - TEST-RIC-PERTURBED-RATE inverse course # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.315445
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'velocity km/s: got 0.00009095433468662628, expected 0, tol 1e-8'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:42:50)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE forward wgs84
+not ok 483 - TEST-RIC-PERTURBED-RATE forward wgs84 # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.174283
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'rate km/s: got 0.00009095405588998411, expected 0, tol 1e-8'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:36:62)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE inverse wgs84
+not ok 484 - TEST-RIC-PERTURBED-RATE inverse wgs84 # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.151148
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'velocity km/s: got 0.00009095405589004157, expected 0, tol 1e-8'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    near (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:8:32)
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:42:50)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: ORB-CLASS course circular
+ok 485 - ORB-CLASS course circular
+  ---
+  duration_ms: 0.472882
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS course elliptical
+ok 486 - ORB-CLASS course elliptical
+  ---
+  duration_ms: 0.185199
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC course parabolic
+not ok 487 - TEST-COE-CONIC course parabolic # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.801208
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'elliptical'
+    - 'parabolic'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'parabolic'
+  actual: 'elliptical'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.fn (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:57:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-COE-CONIC course hyperbolic
+not ok 488 - TEST-COE-CONIC course hyperbolic # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.398581
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'elliptical'
+    - 'hyperbolic'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'hyperbolic'
+  actual: 'elliptical'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.fn (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:57:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-COE-CONIC course radial
+not ok 489 - TEST-COE-CONIC course radial # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.614106
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /radial|degenerate/i. Input:
+    
+    'elliptical inclined'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: 'elliptical inclined'
+  operator: 'match'
+  stack: |-
+    TestContext.fn (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:53:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: ORB-CLASS wgs84 circular
+ok 490 - ORB-CLASS wgs84 circular
+  ---
+  duration_ms: 0.19238
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS wgs84 elliptical
+ok 491 - ORB-CLASS wgs84 elliptical
+  ---
+  duration_ms: 0.171648
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC wgs84 parabolic
+not ok 492 - TEST-COE-CONIC wgs84 parabolic # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.23844
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'elliptical'
+    - 'parabolic'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'parabolic'
+  actual: 'elliptical'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.fn (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:57:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-COE-CONIC wgs84 hyperbolic
+not ok 493 - TEST-COE-CONIC wgs84 hyperbolic # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.338661
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'elliptical'
+    - 'hyperbolic'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'hyperbolic'
+  actual: 'elliptical'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.fn (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:57:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-COE-CONIC wgs84 radial
+not ok 494 - TEST-COE-CONIC wgs84 radial # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.254504
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /radial|degenerate/i. Input:
+    
+    'elliptical inclined'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: 'elliptical inclined'
+  operator: 'match'
+  stack: |-
+    TestContext.fn (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:53:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-SVC-STOP course actual-time
+not ok 495 - TEST-SVC-STOP course actual-time # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 2.246016
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    returned state must have its actual time
+    
+    1000 !== 37
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 37
+  actual: 1000
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:75:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-SVC-STOP course opposite-direction
+not ok 496 - TEST-SVC-STOP course opposite-direction # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.62345
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'independent backward query should not inherit forward failure'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:79:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-SVC-STOP wgs84 actual-time
+not ok 497 - TEST-SVC-STOP wgs84 actual-time # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.64382
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: |-
+    returned state must have its actual time
+    
+    1000 !== 37
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 37
+  actual: 1000
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:75:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: TEST-SVC-STOP wgs84 opposite-direction
+not ok 498 - TEST-SVC-STOP wgs84 opposite-direction # TODO Known defect; must be resolved before release
+  ---
+  duration_ms: 0.509738
+  type: 'test'
+  location: '/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:11:22'
+  failureType: 'testCodeFailure'
+  error: 'independent backward query should not inherit forward failure'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (/tmp/m8work/OTC-OW-Pages-main/_tests/scientific-regression.test.js:79:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# ok    starts on the defaults: course constants, Kepler, PD78, no forces, CW, rectilinear, clock time
+# ok    unknown or damaged values fall back to the defaults
+# ok    set saves to storage, tells listeners which keys changed, and never saves the start time
+# ok    OrbitMath follows the constants setting
+# ok    forces merge one at a time
+# ok    a shared link applies for the visit only, until the reader keeps it
+# ok    share links round-trip settings and page options, including non-ASCII text
+# ok    damaged or old links are refused, so the page falls back to its own settings
+# 8 passed, 0 failed
+# Subtest: _tests/settings.test.js
+ok 21 - _tests/settings.test.js
+  ---
+  duration_ms: 49.722502
+  type: 'test'
+  ...
+# Verified 232 original files; 111 additions restricted to approved paths.
+# Subtest: Original files frozen; additions restricted to approved paths
+ok 500 - Original files frozen; additions restricted to approved paths
+  ---
+  duration_ms: 13.009303
+  type: 'test'
+  ...
+# ok    R-V to COEs: 200 problems, by Vallado's route and back to the vectors
+# ok    COE boxes: 200 problems, every box worked from the position vector
+# ok    Maneuvers: 200 problems, burns from velocity vectors
+# ok    Rendezvous: 200 problems, each plan flown to see that the spacecraft meet
+# ok    Time of flight: 200 problems, D = RT on a circle
+# ok    Ground tracks: 200 problems, each answer read off a track drawn here
+# ok    Propulsion: 200 problems over all 17 templates, worked from the printed givens
+# ok    Laws: Kepler's three and Newton's four, each with its own statement and equation
+# 8 passed, 0 failed
+# Subtest: _tests/test-1-problems.test.js
+ok 23 - _tests/test-1-problems.test.js
+  ---
+  duration_ms: 3146.784039
+  type: 'test'
+  ...
+# ok    COE to RIC Signs: 200 problems, signs from the linear mapping by hand
+#       471 of 4800 values fall outside the numeric tolerance when worked exactly; worst 144.7 times the tolerance
+# ok    COE to RIC Signs: the exact answer departs beyond tolerance only where the solution says so
+# ok    Visualize from ρ̄, ρ̄̇: 200 problems
+# ok    Visualize from RMOEs: 200 problems
+# ok    ρ̄, ρ̄̇ to RMOEs: 200 problems
+# ok    RMOEs to ρ̄, ρ̄̇: 200 problems
+# ok    Burn Trajectories: 200 problems against CW from the start point
+# ok    Visualize from COEs: 200 problems
+# ok    RMOE Propagation: 200 problems against CW propagation
+# 9 passed, 0 failed
+# Subtest: _tests/test-2-problems.test.js
+ok 24 - _tests/test-2-problems.test.js
+  ---
+  duration_ms: 347.386647
+  type: 'test'
+  ...
+# 15 page math loaders × 2 profiles; settings and synchronous/delayed-loader pilot passed (VM only). Foundation bridge: not active.
+# 15 page math loaders × 2 profiles; settings and synchronous/delayed-loader pilot passed (VM only). Foundation bridge: in-memory adapter passed.
+# Subtest: reproduce original page-math baselines and VM loader pilot
+ok 503 - reproduce original page-math baselines and VM loader pilot
+  ---
+  duration_ms: 261.453227
+  type: 'test'
+  ...
+# 140 requirement records and 130 draft equations checked; final manuscript/production integration remain open.
+# Subtest: Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments
+ok 504 - Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments
+  ---
+  duration_ms: 17.459352
+  type: 'test'
+  ...
+1..504
+# tests 504
+# suites 0
+# pass 488
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 16
+# duration_ms 11777.774593
