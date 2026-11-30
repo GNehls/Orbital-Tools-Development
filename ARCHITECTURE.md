@@ -32,7 +32,7 @@ This is the native ECMAScript module (ESM) architecture for Orbital Tools. Scien
 | `foundations/vectors.mjs` | Vector/matrix operations, angle wrapping and unit conversion |
 | `foundations/numerics.mjs` | Numerical root solving and interpolation |
 | `foundations/constants/shared.mjs` | Common physical data, atmospheric table, ephemeris coefficients and educational constants |
-| `foundations/constants/profiles/course.mjs` | Original course constant values |
+| `foundations/constants/profiles/otc.mjs` | Original OTC constant values |
 | `foundations/constants/profiles/wgs84.mjs` | WGS84-based Earth values and documented supplementary EGM96 data |
 | `foundations/constants/profiles.mjs` | Immutable profile registry, explicit lookup and validation |
 | `time/time.mjs` | Julian date, sidereal angle and approximate solar/lunar ephemerides |
@@ -60,6 +60,7 @@ Each module guide explains API, units, applicability and equation references. Se
 | File in `app/` | Responsibility |
 |---|---|
 | `settings.mjs` | Selected profile, propagator/force settings, persistence and listeners |
+| `tool-capabilities.mjs` | Declares and enforces the engineering options appropriate for each tool |
 | `model-inputs.mjs` | Explicit imported collection of catalog and preferences for application model composition |
 | `profile-cache.mjs` | Memoizes models per immutable profile |
 | `load-page.mjs` | Loads existing presentation assets and native page entry points in required order |
@@ -82,7 +83,7 @@ Each `index.html` is the existing page layout; its main `.js` is the controller 
 
 ## Constants and settings
 
-Add a new profile in `math/foundations/constants/profiles/`, with stable ID, name, units, cited course source and all required fields. Register it in `profiles.mjs`; do not modify existing profiles to add a course. The current settings panel derives choices from the catalog. Profiles are immutable, and canonical scientific functions receive required values explicitly. Existing practice pages intentionally use course values. No additional university profile is invented here. The profile system does not automatically make an Earth-specific force model applicable to another body.
+Add a new profile in `math/foundations/constants/profiles/`, with stable ID, name, units, recorded value provenance and all required fields. Register it in `profiles.mjs`; do not modify existing profiles to add a course. The current settings panel derives choices from the catalog. Profiles are immutable, and canonical scientific functions receive required values explicitly. Existing practice pages intentionally use OTC Constants. No additional university profile is invented here. The profile system does not automatically make an Earth-specific force model applicable to another body.
 
 ## Removed infrastructure
 
@@ -90,8 +91,25 @@ The old classic `math/index.js`, `common.js`, `settings.js`, constant scripts, e
 
 ## Acceptance and deferred work
 
-Model-availability restrictions are explicitly deferred; no change to supported tool choices is introduced here. Existing trajectory event handling, cache policy, near-equal-radius rendezvous timing, practice-specific approximations and embedded scientific display calculations require the next scientific audit. Full hosted visual/interaction acceptance is required before merging to `main`. Preserve existing UI layouts, styling, current tool URLs and mathematical model assumptions unless explicitly approved. Architecture is the stable target, not a claim that all future scientific work is finished.
+Model-availability restrictions are enforced by the M11D capability policy below. Existing trajectory event handling, cache policy, near-equal-radius rendezvous timing, practice-specific approximations and embedded scientific display calculations require the next scientific audit. Full hosted visual/interaction acceptance is required before merging to `main`. Preserve existing UI layouts, styling, current tool URLs and mathematical model assumptions unless explicitly approved. Architecture is the stable target, not a claim that all future scientific work is finished.
 
 ## Scientific safeguards
 
-M11C retains the native architecture. Positive spherical exclusion radii trigger conservative Cowell trial refinement and interpolant checks; actual stopped time/state must not be replaced by requested time/state. The application uses this protection for drag-enabled Cowell trajectories. Course practice keeps the prescribed educational models. See `docs/M11C_SCIENTIFIC_AUDIT.md` for test scope and limitations. Tool-specific capability controls and local Three.js vendoring remain deferred.
+M11C retains the native architecture. Positive spherical exclusion radii trigger conservative Cowell trial refinement and interpolant checks; actual stopped time/state must not be replaced by requested time/state. The application uses this protection for drag-enabled Cowell trajectories. Course practice keeps the prescribed educational models. See `docs/M11C_SCIENTIFIC_AUDIT.md` for test scope and limitations. Tool-specific capability controls are enforced in M11D; local Three.js vendoring remains deferred.
+
+## Future configurable educational mathematical models
+
+Constants and mathematical model selection are independent. `otc` (OTC Constants) is the current default physical-constant profile, not the identifier for a course syllabus or an equation variant. Preserve the existing practice methods by default.
+
+Future course/instructor/learner customization must use explicit, immutable, versioned model configurations, with a stable model ID and revision, supported equations or named canonical algorithm variants, explicit constant profile, assumptions, units, rounding, grading tolerances, and supported input domain. Reuse canonical functions in `math/`; when two legitimate equations differ, implement and test separately named alternatives in the appropriate subsystem instead of overwriting an existing formula or making it depend on global UI preferences. Do not execute arbitrary user-provided JavaScript. A future equation editor would require a restricted, validated expression representation or reviewed named algorithms.
+
+The existing practice binding permits explicit constant injection, but the default practice problem scripts capture their selected solver and grading conventions. Future customization requires passing a validated model context into problem generation, solution steps, answers, grading and visualization together; those consumers must use the same revision. Persist the model/constant IDs and revisions with a generated problem, and include them in cache keys. Do not silently change an already generated problem when preferences change. Test equivalence to the default course and independently verify every new variant within its own stated assumptions. This is an extension contract, not an implemented user-facing editor or model selector.
+
+
+## Engineering and educational model boundary (M11D)
+
+All standalone visualization tools use engineering mathematics from `math/`. Valid analytical approximations (CW, averaged J2, ideal mean Sun, analytical transfers) remain engineering models with explicitly limited assumptions; an approximate model is not automatically a course model. The engineering settings store applies the route capability policy in `app/tool-capabilities.mjs` before returning effective settings or accepting edits/shared links. It preserves unrelated requested site preferences. New tools must opt in to supported capabilities. A tool may combine an analytical plan with separately identified numerical replay, but the replay does not validate the plan's assumptions or guarantee a successful maneuver.
+
+Practice and test-preparation applications are educational consumers. The current OTC educational model is independent of engineering settings, and practice imports the constant catalog directly. Future course models may select separately validated equation variants and constant sets. Course-bound visualizations within practice follow that educational model, not the standalone engineering tool settings. Do not import `study/` into standalone engineering tools or use course selections to change engineering functions. All share the canonical mathematical library, without duplicating identical equations.
+
+`MATHEMATICS.md` and its generated engineering HTML/LaTeX/PDF reading copies cover engineering equations only. Shared engineering equations remain even if originally introduced by practice work. Educational-only methods, grading and custom equations are not required in the engineering report. Preserve existing permanent IDs and numbers; the separate `docs/EDUCATIONAL_MATHEMATICS.md` retains previously documented OTC-specific relationships. `docs/traceability.json` explicitly distinguishes the two scopes. See `docs/M11D_MODEL_CAPABILITIES.md` for capability and acceptance requirements.

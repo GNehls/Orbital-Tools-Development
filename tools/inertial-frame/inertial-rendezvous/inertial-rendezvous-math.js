@@ -386,18 +386,15 @@ export function createRendezvousPlanModel(C, OC, RM){
     const MIN_ALT = OC.LIMITS.minSafeAltitude;
     const R2D = 180 / Math.PI;
 
-    // The lesson's worked examples use these rounded constants
-    const LESSON_MU = OC.LESSON.rendezvousExample.mu;
-    const LESSON_R_EARTH = OC.LESSON.rendezvousExample.re;
-
-    function solveRendezvous(mode, vals, useLessonConstants) {
-        const mu = useLessonConstants ? LESSON_MU : MU;
-        const rEarth = useLessonConstants ? LESSON_R_EARTH : R_EARTH;
+    // Example geometry and ordinary inputs both use the selected engineering profile.
+    function solveRendezvous(mode, vals) {
+        const mu = MU;
+        const rEarth = R_EARTH;
         if (mode === 'coplanar') return RM.solveCoplanar({ ...vals, mu, rEarth });
         if (mode === 'coorbital') return RM.solveCoOrbital({ ...vals, mu, rEarth });
         return null;
     }
-    return { MU, R_EARTH, MIN_ALT, R2D, LESSON_MU, LESSON_R_EARTH, solveRendezvous };
+    return { MU, R_EARTH, MIN_ALT, R2D, solveRendezvous };
 }
 export const getRendezvousPlanModel=perProfile(C=>createRendezvousPlanModel(C,modelInputs,getRendezvousModel(C)));
 

@@ -5,8 +5,8 @@
 const assert = require('node:assert');
 globalThis.window = globalThis;
 const OM = require('./load-math.js');
-// Tool math runs on the set named by CONSTANTS (course by default): CONSTANTS=wgs84 node <test>.
-const TEST_SET = require("../math/index.mjs").constants.SETS[process.env.CONSTANTS || 'course'];
+// Tool math runs on the set named by CONSTANTS (otc by default): CONSTANTS=wgs84 node <test>.
+const TEST_SET = require("../math/index.mjs").constants.SETS[process.env.CONSTANTS || 'otc'];
 if (!TEST_SET) throw new Error('Unknown CONSTANTS set: ' + process.env.CONSTANTS);
 const OC = require("../app/model-inputs.mjs").modelInputs;
 const T = { TABLEAUS: OC.SOLVERS, IDS: OC.SOLVER_IDS, validate: OC.validateTableau };
@@ -29,7 +29,7 @@ function rnd(lo, hi) {
 }
 
 const WGS = { mu: 398600.4418, re: 6378.137, J2: 1.08262668e-3 };
-const COURSE = { mu: 398600.44, re: 6378, J2: 1.08263e-3 };
+const OTC = { mu: 398600.44, re: 6378, J2: 1.08263e-3 };
 const D2R = Math.PI / 180;
 const norm = (a) => Math.hypot(a[0], a[1], a[2]);
 const diff = (a, b) => norm([a[0] - b[0], a[1] - b[1], a[2] - b[2]]);
@@ -150,7 +150,7 @@ check('retired methods rejected and canonical PD78 stage evaluations counted', (
 check('PD78 agrees with the site\'s universal-variable Kepler on 200 random orbits', () => {
     let worst = 0;
     for (let k = 0; k < 200; k++) {
-        const C = k % 2 ? WGS : COURSE;
+        const C = k % 2 ? WGS : OTC;
         const rp = rnd(6578, 9000), e = rnd(0, 0.7);
         const a = rp / (1 - e);
         const s = rvFromCoe(C.mu, a, e, rnd(0, 180), rnd(0, 360), rnd(0, 360), rnd(0, 360));

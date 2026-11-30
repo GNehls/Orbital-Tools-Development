@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceArchiveSha256": "b7ba0d15a1dbbaadd2adabef19be73bb8a185cdb367cb3535cd3ce365517bd43",
-  "scope": "Numbered mathematical requirements and exact implementation locations through NMC targeting, orbital maneuvers, relative planning and propulsion; classic references identify related implementations.",
+  "scope": "Engineering equations and separately scoped OTC educational relationships. Permanent IDs and numbers are preserved; each record identifies its authoritative manuscript. Related caller locations remain in legacyImplementation for schema compatibility.",
   "testFile": "tests/scientific-regression.test.js",
   "records": [
     {
@@ -27,7 +27,8 @@
         ],
         "status": "Confirmed Correct",
         "remaining": "Previously failing regression now passes under both constant profiles; verification limited to tested domains. Full integration and browser gate remain open."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-001",
@@ -52,7 +53,8 @@
         ],
         "status": "Unverified",
         "remaining": "Independent rotation matrix, p-based parabolic reconstruction and all singularity regimes needed."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-001",
@@ -77,7 +79,8 @@
         ],
         "status": "Potential Concern",
         "remaining": "Selected independent state tests pass; root acceptance, near-parabolic boundaries and extreme intervals remain open."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-002",
@@ -119,7 +122,8 @@
         ],
         "status": "Potential Concern",
         "remaining": "Selected open cases pass; direct universal call, small-argument accuracy and nonconvergence remain open."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-001",
@@ -153,7 +157,8 @@
         ],
         "status": "Confirmed Correct",
         "remaining": "Previously failing regression now passes under both constant profiles; verification limited to tested domains. Full integration and browser gate remain open."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-002",
@@ -196,7 +201,8 @@
         ],
         "status": "Unverified",
         "remaining": "Selected two-body comparisons pass; full tableau/order/control and perturbed model verification pending."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-002",
@@ -220,7 +226,8 @@
         ],
         "status": "Confirmed Correct",
         "remaining": "Previously failing regression now passes under both constant profiles; verification limited to tested domains. Full integration and browser gate remain open."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-003",
@@ -263,7 +270,8 @@
         ],
         "status": "Confirmed Correct",
         "remaining": "Previously failing regression now passes under both constant profiles; verification limited to tested domains. Full integration and browser gate remain open."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "VEC-001",
@@ -304,7 +312,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "VEC-002",
@@ -345,7 +354,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "VEC-003",
@@ -386,7 +396,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "VEC-004",
@@ -427,7 +438,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "VEC-005",
@@ -477,7 +489,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "VEC-006",
@@ -518,7 +531,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAT-001",
@@ -546,7 +560,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAT-002",
@@ -574,7 +589,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAT-003",
@@ -602,7 +618,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAT-004",
@@ -630,7 +647,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "ANG-001",
@@ -671,7 +689,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "ANG-002",
@@ -721,7 +740,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "ANG-003",
@@ -771,7 +791,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NUM-001",
@@ -810,7 +831,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NUM-002",
@@ -839,7 +861,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NUM-003",
@@ -881,7 +904,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NUM-004",
@@ -923,7 +947,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NUM-005",
@@ -965,7 +990,8 @@
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
       ],
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NUM-006",
@@ -994,7 +1020,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NUM-007",
@@ -1023,7 +1050,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NUM-008",
@@ -1052,7 +1080,8 @@
       },
       "stage": "M3 draft",
       "activation": "inactive portable pilot",
-      "commentStatus": "Draft number present in portable implementation."
+      "commentStatus": "Draft number present in portable implementation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CON-002",
@@ -1080,7 +1109,8 @@
       },
       "stage": "M3 draft",
       "activation": "legacy-derived constant; portable snapshot",
-      "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot."
+      "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CON-003",
@@ -1108,7 +1138,8 @@
       },
       "stage": "M3 draft",
       "activation": "legacy-derived constant; portable snapshot",
-      "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot."
+      "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CON-004",
@@ -1136,7 +1167,8 @@
       },
       "stage": "M3 draft",
       "activation": "legacy-derived constant; portable snapshot",
-      "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot."
+      "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CON-001",
@@ -1153,7 +1185,7 @@
             8,
             10
           ],
-          "sha256": "a3903c25a218b1e820d9452544f85d82c2fa80863aa8c7f8724e4308f82ea349"
+          "sha256": "cef9c63bcb310482f8b676a1e0c88e96dc5ca1f2f177ee318183a209ba7945ef"
         }
       ],
       "verification": {
@@ -1164,7 +1196,8 @@
         "status": "Confirmed Correct",
         "remaining": "Exact legacy reproduction verified; source attribution and physical model scope remain open.",
         "testSelector": "CON-001 profiles"
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "TIM-001",
@@ -1203,7 +1236,8 @@
           "sha256": "49f29e2ff4cbe1e3e40abe16973dd7d68619156cd87ce564ed70fda251ab879b",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "TIM-002",
@@ -1242,7 +1276,8 @@
           "sha256": "49f29e2ff4cbe1e3e40abe16973dd7d68619156cd87ce564ed70fda251ab879b",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "TIM-003",
@@ -1281,7 +1316,8 @@
           "sha256": "49f29e2ff4cbe1e3e40abe16973dd7d68619156cd87ce564ed70fda251ab879b",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "TIM-004",
@@ -1308,7 +1344,8 @@
         "status": "Confirmed Correct",
         "remaining": "Does not include changing DUT1 or physical length-of-day corrections."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-004",
@@ -1353,7 +1390,8 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-005",
@@ -1392,7 +1430,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-006",
@@ -1431,7 +1470,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-007",
@@ -1470,7 +1510,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-008",
@@ -1515,7 +1556,8 @@
         "status": "Confirmed Correct",
         "remaining": "GMST-only realization; no precession, nutation, polar motion or GCRF/ITRF certification."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-009",
@@ -1554,7 +1596,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-010",
@@ -1593,7 +1636,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-011",
@@ -1632,7 +1676,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-012",
@@ -1671,7 +1716,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-001",
@@ -1710,7 +1756,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-002",
@@ -1759,7 +1806,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-003",
@@ -1798,7 +1846,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-004",
@@ -1837,7 +1886,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-005",
@@ -1876,7 +1926,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-006",
@@ -1915,7 +1966,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-007",
@@ -1954,7 +2006,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-008",
@@ -1993,7 +2046,8 @@
           "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-009",
@@ -2052,7 +2106,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-010",
@@ -2111,7 +2166,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "COE-011",
@@ -2160,7 +2216,8 @@
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FRM-013",
@@ -2187,7 +2244,8 @@
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-003",
@@ -2234,7 +2292,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-004",
@@ -2272,7 +2331,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-005",
@@ -2300,7 +2360,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-006",
@@ -2347,7 +2408,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-007",
@@ -2394,7 +2456,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-008",
@@ -2441,7 +2504,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-009",
@@ -2469,7 +2533,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-010",
@@ -2497,7 +2562,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-011",
@@ -2535,7 +2601,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-012",
@@ -2573,7 +2640,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-013",
@@ -2611,7 +2679,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-014",
@@ -2667,7 +2736,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-015",
@@ -2705,7 +2775,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-016",
@@ -2743,7 +2814,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-017",
@@ -2771,7 +2843,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "KEP-018",
@@ -2809,7 +2882,8 @@
         "status": "Confirmed Correct",
         "remaining": "Specified tests only; broader conditioning and production activation remain open."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-007",
@@ -2848,7 +2922,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-003",
@@ -2906,7 +2981,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-004",
@@ -2964,7 +3040,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-005",
@@ -3022,7 +3099,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-006",
@@ -3080,7 +3158,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-001",
@@ -3108,7 +3187,7 @@
             33,
             33
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3119,7 +3198,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-002",
@@ -3147,7 +3227,7 @@
             34,
             34
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3158,7 +3238,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-003",
@@ -3186,7 +3267,7 @@
             35,
             35
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3197,7 +3278,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-004",
@@ -3234,7 +3316,7 @@
             36,
             36
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3245,7 +3327,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-005",
@@ -3273,7 +3356,7 @@
             32,
             32
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3284,7 +3367,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-006",
@@ -3312,7 +3396,7 @@
             37,
             37
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3323,7 +3407,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-007",
@@ -3351,7 +3436,7 @@
             38,
             38
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         },
         {
@@ -3372,7 +3457,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-008",
@@ -3400,7 +3486,7 @@
             39,
             39
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3411,7 +3497,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-009",
@@ -3439,7 +3526,7 @@
             40,
             40
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3450,7 +3537,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-010",
@@ -3498,7 +3586,8 @@
         "status": "Potential Concern",
         "remaining": "Arithmetic verified against independent evaluation of the specified series; external ephemeris accuracy, date range, and frame/time fidelity not validated."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-011",
@@ -3546,7 +3635,8 @@
         "status": "Potential Concern",
         "remaining": "Arithmetic verified against independent evaluation of the specified series; physical ephemeris accuracy and date range remain unverified."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "FOR-012",
@@ -3574,7 +3664,7 @@
             46,
             66
           ],
-          "sha256": "a709ffaff754e0971024dd5ca611596667b4b33834ca560e0e27900a0951baf0",
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3585,7 +3675,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-008",
@@ -3624,7 +3715,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-009",
@@ -3663,7 +3755,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-010",
@@ -3702,7 +3795,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified in specified test domains; production activation and broader numerical envelopes pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "INT-011",
@@ -3741,7 +3835,8 @@
         "status": "Confirmed Correct",
         "remaining": "Heuristic local resolution and sufficient exterior-interpolant test; no certified global error or exact collision epoch."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-001",
@@ -3779,7 +3874,8 @@
         "status": "Confirmed Correct",
         "remaining": "Resolution heuristic verified for circular and high-speed cases; no global error bound. Production activation pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-002",
@@ -3818,7 +3914,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified exact nodes, positive/negative bracketing and rejection of extrapolation. Canonical callers exercised in remaining integration tests."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-003",
@@ -3856,7 +3953,8 @@
         "status": "Confirmed Correct",
         "remaining": "Explicit base epoch verified with time-dependent sectoral gravity. Production activation pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-004",
@@ -3885,7 +3983,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified safe and intersecting conic cases; floating-point margin is heuristic, not a formal certificate. Production activation pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-005",
@@ -3914,7 +4013,8 @@
         "status": "Confirmed Correct",
         "remaining": "Derived from two-body energy; valid outside a positive sphere in point-mass motion. Production activation pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-006",
@@ -3952,7 +4052,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified with forward/backward cases, nonzero anchor time and failure metadata. Production activation pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-007",
@@ -3980,7 +4081,8 @@
         "status": "Confirmed Correct",
         "remaining": "Independent DOP853 radius events for six controlled cases; approximate last exterior state, not exact event time. Production activation pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-008",
@@ -4027,7 +4129,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified against independent acceleration fixtures and derivative consistency; polynomial and physical accelerations are separately exposed. Production activation pending."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SVC-STOP-LEGACY",
@@ -4070,7 +4173,8 @@
         ],
         "status": "Confirmed Correct",
         "remaining": "Previously failing regression now passes under both constant profiles; verification limited to tested domains. Full integration and browser gate remain open."
-      }
+      },
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-001",
@@ -4106,7 +4210,8 @@
           ],
           "sha256": "f65ca7c8231901cd93801045e5fa00702631837519b7c2213974f5411528396d"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-002",
@@ -4149,9 +4254,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-003",
@@ -4187,7 +4293,8 @@
           ],
           "sha256": "2eb9dcf5537999d97b752a6c0ed5149f7fe78882969f34e59514477ea5c36c2b"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-004",
@@ -4230,9 +4337,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-005",
@@ -4275,9 +4383,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-006",
@@ -4320,9 +4429,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-007",
@@ -4365,9 +4475,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-008",
@@ -4410,9 +4521,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-009",
@@ -4455,9 +4567,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "REL-001",
@@ -4493,7 +4606,8 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "REL-002",
@@ -4529,7 +4643,8 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "REL-003",
@@ -4565,7 +4680,8 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "REL-004",
@@ -4601,7 +4717,8 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "REL-005",
@@ -4637,7 +4754,8 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "REL-006",
@@ -4673,7 +4791,8 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "REL-007",
@@ -4725,9 +4844,10 @@
             145,
             151
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "REL-008",
@@ -4779,9 +4899,10 @@
             117,
             122
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-001",
@@ -4824,9 +4945,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-002",
@@ -4869,9 +4991,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-003",
@@ -4914,9 +5037,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-004",
@@ -4959,9 +5083,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-005",
@@ -4997,7 +5122,8 @@
           ],
           "sha256": "2eb9dcf5537999d97b752a6c0ed5149f7fe78882969f34e59514477ea5c36c2b"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-006",
@@ -5040,9 +5166,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-007",
@@ -5085,9 +5212,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-008",
@@ -5123,7 +5251,8 @@
           ],
           "sha256": "2eb9dcf5537999d97b752a6c0ed5149f7fe78882969f34e59514477ea5c36c2b"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-009",
@@ -5186,7 +5315,7 @@
             38,
             42
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5195,7 +5324,7 @@
             44,
             48
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "tools/inertial-frame/ground-track/ground-track-math.js",
@@ -5215,7 +5344,8 @@
           ],
           "sha256": "c317ff28df5cdd237b5aa66dd72889b42ab46f6cd00192e3b8c3f39a2e035563"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-010",
@@ -5268,7 +5398,7 @@
             38,
             42
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "app/orbit-units.mjs",
@@ -5288,7 +5418,8 @@
           ],
           "sha256": "c317ff28df5cdd237b5aa66dd72889b42ab46f6cd00192e3b8c3f39a2e035563"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-011",
@@ -5332,9 +5463,10 @@
             125,
             129
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-012",
@@ -5378,9 +5510,10 @@
             125,
             129
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-013",
@@ -5424,9 +5557,10 @@
             137,
             142
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-014",
@@ -5470,9 +5604,10 @@
             137,
             142
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-015",
@@ -5515,9 +5650,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-016",
@@ -5560,9 +5696,10 @@
             52,
             54
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-017",
@@ -5606,9 +5743,10 @@
             163,
             170
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMO-018",
@@ -5652,9 +5790,10 @@
             172,
             181
           ],
-          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+          "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CW-010",
@@ -5688,9 +5827,10 @@
             338,
             359
           ],
-          "sha256": "9e5a10d5c34572976590d3531c5cbeb1576dd9b59996e28d933ddc0823c7a2b7"
+          "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-001",
@@ -5715,7 +5855,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-002",
@@ -5740,7 +5881,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-003",
@@ -5765,7 +5907,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-004",
@@ -5790,7 +5933,8 @@
         "status": "Confirmed Correct",
         "remaining": "Independent centered finite differences for inclined elliptic and hyperbolic states; no universal condition bound."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-005",
@@ -5815,7 +5959,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-006",
@@ -5849,7 +5994,7 @@
             139,
             190
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5858,9 +6003,10 @@
             193,
             245
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-007",
@@ -5904,7 +6050,7 @@
             139,
             190
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5913,7 +6059,7 @@
             193,
             245
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5922,7 +6068,7 @@
             248,
             276
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
@@ -5933,7 +6079,8 @@
           ],
           "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-008",
@@ -5977,7 +6124,7 @@
             130,
             136
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5986,7 +6133,7 @@
             248,
             276
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -5995,9 +6142,10 @@
             149,
             250
           ],
-          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-009",
@@ -6041,7 +6189,7 @@
             130,
             136
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6050,7 +6198,7 @@
             248,
             276
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6059,9 +6207,10 @@
             149,
             250
           ],
-          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-010",
@@ -6115,7 +6264,7 @@
             149,
             250
           ],
-          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6124,9 +6273,10 @@
             503,
             608
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-011",
@@ -6161,7 +6311,7 @@
             255,
             373
           ],
-          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6170,9 +6320,10 @@
             613,
             729
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-012",
@@ -6207,7 +6358,7 @@
             255,
             373
           ],
-          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6216,9 +6367,10 @@
             613,
             729
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-013",
@@ -6243,7 +6395,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-014",
@@ -6268,7 +6421,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-015",
@@ -6293,7 +6447,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-016",
@@ -6329,7 +6484,8 @@
           ],
           "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-017",
@@ -6354,7 +6510,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-018",
@@ -6379,7 +6536,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-019",
@@ -6404,7 +6562,8 @@
         "status": "Confirmed Correct",
         "remaining": "Scaled pivot test is not a condition-number estimate. Large finite changes require exact target-orbit matching or an iterative nonlinear method."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMV-001",
@@ -6429,7 +6588,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMV-002",
@@ -6454,7 +6614,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMV-003",
@@ -6479,7 +6640,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMV-004",
@@ -6504,7 +6666,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMV-005",
@@ -6541,7 +6704,8 @@
           ],
           "sha256": "94b7a0460057c69347d7466f7fbdaa8697146925e1999dbef562fdcd9c757115"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMV-006",
@@ -6578,7 +6742,8 @@
           ],
           "sha256": "94b7a0460057c69347d7466f7fbdaa8697146925e1999dbef562fdcd9c757115"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "RMV-007",
@@ -6603,7 +6768,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "PRP-001",
@@ -6637,9 +6803,10 @@
             342,
             358
           ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "PRP-002",
@@ -6673,9 +6840,10 @@
             388,
             407
           ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "PRP-003",
@@ -6700,7 +6868,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-LEGACY-001",
@@ -6715,7 +6884,7 @@
             65,
             89
           ],
-          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6724,7 +6893,7 @@
             97,
             143
           ],
-          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         }
       ],
       "verification": {
@@ -6735,7 +6904,8 @@
         "status": "Confirmed Correct",
         "remaining": "Previously failing regression now passes under both constant profiles; verification limited to tested domains. Full integration and browser gate remain open."
       },
-      "commentStatus": "Deferred: defect record, not a numbered equation."
+      "commentStatus": "Deferred: defect record, not a numbered equation.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-001",
@@ -6770,7 +6940,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-002",
@@ -6795,7 +6966,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-003",
@@ -6820,7 +6992,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-004",
@@ -6845,7 +7018,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-005",
@@ -6870,7 +7044,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-006",
@@ -6896,7 +7071,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-007",
@@ -6922,7 +7098,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-008",
@@ -6947,7 +7124,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-009",
@@ -6972,7 +7150,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "NMC-010",
@@ -6997,7 +7176,8 @@
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "GND-001",
@@ -7033,7 +7213,8 @@
           ],
           "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "GND-002",
@@ -7079,7 +7260,8 @@
           ],
           "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "GND-003",
@@ -7124,7 +7306,8 @@
           ],
           "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "GND-004",
@@ -7149,7 +7332,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CEL-001",
@@ -7185,7 +7369,8 @@
           ],
           "sha256": "027531572ee56c82620ad270bfa3be2dee466339879fe2dd2b8d74ea999b68fc"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CEL-002",
@@ -7210,7 +7395,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CEL-003",
@@ -7244,7 +7430,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CEL-004",
@@ -7269,7 +7456,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CEL-005",
@@ -7294,7 +7482,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-001",
@@ -7340,7 +7529,8 @@
           ],
           "sha256": "18b7242e577bd70966917ff998523a351ab27840bf47981d1f4451acc70b88f4"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-002",
@@ -7395,7 +7585,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-003",
@@ -7432,7 +7623,8 @@
           ],
           "sha256": "18b7242e577bd70966917ff998523a351ab27840bf47981d1f4451acc70b88f4"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-004",
@@ -7469,7 +7661,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-005",
@@ -7506,7 +7699,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-006",
@@ -7543,7 +7737,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-007",
@@ -7616,7 +7811,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-008",
@@ -7653,7 +7849,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-009",
@@ -7690,7 +7887,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-010",
@@ -7727,7 +7925,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-011",
@@ -7763,7 +7962,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-012",
@@ -7800,7 +8000,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-013",
@@ -7837,7 +8038,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-014",
@@ -7882,7 +8084,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-015",
@@ -7918,7 +8121,8 @@
           ],
           "sha256": "01df5795eea1f55ff8f5a671e9566c6a434891973e5e55976d83f05b842326d7"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-016",
@@ -7955,7 +8159,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-017",
@@ -7992,7 +8197,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-018",
@@ -8029,7 +8235,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "SEC-019",
@@ -8066,7 +8273,8 @@
           ],
           "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
         }
-      ]
+      ],
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "EDU-001",
@@ -8074,15 +8282,6 @@
       "equationNumber": 198,
       "equationLabel": "EDU-001",
       "implementation": [
-        {
-          "path": "study/test-1-practice/test-1-law-matching.js",
-          "function": "LAWS",
-          "lines": [
-            18,
-            68
-          ],
-          "sha256": "0e0f8c37b57b952732ac6619e1ac6f23e92d9beee219358ebe10e335ad83a95f"
-        },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "ellipsePeriod",
@@ -8112,7 +8311,19 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "MATHEMATICS.md",
+      "legacyImplementation": [
+        {
+          "path": "study/test-1-practice/test-1-law-matching.js",
+          "function": "LAWS",
+          "lines": [
+            18,
+            68
+          ],
+          "sha256": "0e0f8c37b57b952732ac6619e1ac6f23e92d9beee219358ebe10e335ad83a95f"
+        }
+      ]
     },
     {
       "id": "EDU-002",
@@ -8138,7 +8349,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Deferred: protected educational source; source annotation requires approval.",
+      "manuscript": "docs/EDUCATIONAL_MATHEMATICS.md"
     },
     {
       "id": "EDU-003",
@@ -8153,7 +8365,7 @@
             146,
             212
           ],
-          "sha256": "e719476cba5447093442974d7dc2f179de9a72e58271dbc5a007cf743e79411a"
+          "sha256": "78ad743c02e7b66fe94bd2b541bfacdb070a48c622ca513bd85b67c54a188e4f"
         },
         {
           "path": "study/test-1-practice/test-1-tof-problems.js",
@@ -8162,7 +8374,7 @@
             217,
             294
           ],
-          "sha256": "e719476cba5447093442974d7dc2f179de9a72e58271dbc5a007cf743e79411a"
+          "sha256": "78ad743c02e7b66fe94bd2b541bfacdb070a48c622ca513bd85b67c54a188e4f"
         }
       ],
       "verification": {
@@ -8173,7 +8385,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Deferred: protected educational source; source annotation requires approval.",
+      "manuscript": "docs/EDUCATIONAL_MATHEMATICS.md"
     },
     {
       "id": "EDU-004",
@@ -8188,7 +8401,7 @@
             70,
             114
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         }
       ],
       "verification": {
@@ -8199,7 +8412,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Deferred: protected educational source; source annotation requires approval.",
+      "manuscript": "docs/EDUCATIONAL_MATHEMATICS.md"
     },
     {
       "id": "EDU-005",
@@ -8207,24 +8421,6 @@
       "equationNumber": 202,
       "equationLabel": "EDU-005",
       "implementation": [
-        {
-          "path": "study/test-1-practice/test-1-practice-math.js",
-          "function": "apsisSpeed",
-          "lines": [
-            118,
-            118
-          ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
-        },
-        {
-          "path": "study/test-1-practice/test-1-practice-math.js",
-          "function": "inverseA",
-          "lines": [
-            119,
-            119
-          ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
-        },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "apsisSpeed",
@@ -8253,7 +8449,28 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "MATHEMATICS.md",
+      "legacyImplementation": [
+        {
+          "path": "study/test-1-practice/test-1-practice-math.js",
+          "function": "apsisSpeed",
+          "lines": [
+            118,
+            118
+          ],
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+        },
+        {
+          "path": "study/test-1-practice/test-1-practice-math.js",
+          "function": "inverseA",
+          "lines": [
+            119,
+            119
+          ],
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+        }
+      ]
     },
     {
       "id": "EDU-006",
@@ -8261,15 +8478,6 @@
       "equationNumber": 203,
       "equationLabel": "EDU-006",
       "implementation": [
-        {
-          "path": "study/test-1-practice/test-1-practice-math.js",
-          "function": "eccentricityFor",
-          "lines": [
-            344,
-            346
-          ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
-        },
         {
           "path": "math/ground-track/ground-track.mjs",
           "function": "eccentricityFromQuarterAnomalyTime",
@@ -8289,7 +8497,19 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "MATHEMATICS.md",
+      "legacyImplementation": [
+        {
+          "path": "study/test-1-practice/test-1-practice-math.js",
+          "function": "eccentricityFor",
+          "lines": [
+            344,
+            346
+          ],
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+        }
+      ]
     },
     {
       "id": "EDU-007",
@@ -8304,7 +8524,7 @@
             361,
             375
           ],
-          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
         },
         {
           "path": "study/test-1-practice/test-1-ground-track-problems.js",
@@ -8313,7 +8533,7 @@
             135,
             358
           ],
-          "sha256": "73d153862b537e8a69fb2003ef9cac1910fd60d66f3cda17ffffb734606301e7"
+          "sha256": "8a5a4ef6a2bb31f02b19a8a89a41cbceae49dc069b0f891ed5e1c04e81fc8177"
         }
       ],
       "verification": {
@@ -8324,7 +8544,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Deferred: protected educational source; source annotation requires approval.",
+      "manuscript": "docs/EDUCATIONAL_MATHEMATICS.md"
     },
     {
       "id": "EDU-008",
@@ -8332,42 +8553,6 @@
       "equationNumber": 205,
       "equationLabel": "EDU-008",
       "implementation": [
-        {
-          "path": "study/test-1-practice/test-1-propulsion-problems.js",
-          "function": "minimumIsp",
-          "lines": [
-            433,
-            452
-          ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
-        },
-        {
-          "path": "study/test-1-practice/test-1-propulsion-problems.js",
-          "function": "disposalReserve",
-          "lines": [
-            534,
-            559
-          ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
-        },
-        {
-          "path": "study/test-1-practice/test-1-propulsion-problems.js",
-          "function": "maximumDryMass",
-          "lines": [
-            562,
-            587
-          ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
-        },
-        {
-          "path": "study/test-1-practice/test-1-propulsion-problems.js",
-          "function": "stationkeepingBudget",
-          "lines": [
-            594,
-            626
-          ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
-        },
         {
           "path": "math/propulsion/propulsion.mjs",
           "function": "rocketMassRatio",
@@ -8414,7 +8599,46 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "MATHEMATICS.md",
+      "legacyImplementation": [
+        {
+          "path": "study/test-1-practice/test-1-propulsion-problems.js",
+          "function": "minimumIsp",
+          "lines": [
+            433,
+            452
+          ],
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
+        },
+        {
+          "path": "study/test-1-practice/test-1-propulsion-problems.js",
+          "function": "disposalReserve",
+          "lines": [
+            534,
+            559
+          ],
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
+        },
+        {
+          "path": "study/test-1-practice/test-1-propulsion-problems.js",
+          "function": "maximumDryMass",
+          "lines": [
+            562,
+            587
+          ],
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
+        },
+        {
+          "path": "study/test-1-practice/test-1-propulsion-problems.js",
+          "function": "stationkeepingBudget",
+          "lines": [
+            594,
+            626
+          ],
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
+        }
+      ]
     },
     {
       "id": "EDU-009",
@@ -8429,7 +8653,7 @@
             320,
             339
           ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
         },
         {
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
@@ -8438,7 +8662,7 @@
             361,
             385
           ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
         },
         {
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
@@ -8447,7 +8671,7 @@
             629,
             674
           ],
-          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
+          "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956"
         },
         {
           "path": "math/propulsion/propulsion.mjs",
@@ -8486,7 +8710,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "docs/EDUCATIONAL_MATHEMATICS.md"
     },
     {
       "id": "EDU-010",
@@ -8531,7 +8756,8 @@
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Deferred: protected educational source; source annotation requires approval.",
+      "manuscript": "docs/EDUCATIONAL_MATHEMATICS.md"
     },
     {
       "id": "ELL-001",
@@ -8556,7 +8782,8 @@
         "status": "Confirmed Correct",
         "remaining": "Signed eccentricity is also accepted for an apsis-referenced planar transfer; the physical apsidal distances then use the magnitude of eccentricity."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "ELL-002",
@@ -8581,7 +8808,8 @@
         "status": "Confirmed Correct",
         "remaining": "Bound elliptical geometry only."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "ELL-003",
@@ -8624,7 +8852,8 @@
         "status": "Confirmed Correct",
         "remaining": "Two-body energy relation for bound orbits; not an energy conservation claim under drag or other nonconservative forces."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "CEL-006",
@@ -8649,7 +8878,8 @@
         "status": "Confirmed Correct",
         "remaining": "Uniform longitude, fixed obliquity and equinox origin are educational approximations, not an epoch-dependent precision ephemeris."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in portable code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "EVT-001",
@@ -8674,7 +8904,8 @@
         "status": "Confirmed Correct",
         "remaining": "Sufficient convex-hull condition for the numerical interpolant, not an exact-ODE enclosure."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "EVT-002",
@@ -8699,7 +8930,8 @@
         "status": "Confirmed Correct",
         "remaining": "Step refinement can stop before an actual crossing; exact impact epoch and eclipse events not certified."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "MATHEMATICS.md"
     },
     {
       "id": "MAN-021",
@@ -8724,9 +8956,12 @@
         "status": "Confirmed Correct",
         "remaining": "Circular coplanar phase matching only; very long waiting times can lose absolute epoch/phase precision."
       },
-      "commentStatus": "Draft equation annotation in canonical code."
+      "commentStatus": "Draft equation annotation in canonical code.",
+      "manuscript": "MATHEMATICS.md"
     }
   ],
   "draftManuscript": "MATHEMATICS.md",
-  "draftEquationCount": 214
+  "draftEquationCount": 208,
+  "educationalManuscript": "docs/EDUCATIONAL_MATHEMATICS.md",
+  "educationalEquationCount": 6
 }

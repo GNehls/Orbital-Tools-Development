@@ -39,7 +39,7 @@ for(const [k,c] of data.bodies.entries())test(`Sun Earth Moon model and translat
 for(const [i,c] of data.phases.entries())test(`Lunar geometric phase ${i}`,async()=>{
  const m=await api,p=m.lunarPhaseGeometry(c.sun,c.moon,0);close(p.phaseAngle,c.phaseAngle,1e-14);close(p.elongation,c.elongation,1e-14);close(p.illuminatedFraction,c.illumination,1e-14);
 });
-for(const profile of ['course','wgs84']){
+for(const profile of ['otc','wgs84']){
  test(`SSO feasibility, local time and critical inclination ${profile}`,async()=>{
   const m=await api,p=m.getProfile(profile),s=m.sunSynchronousInclination(7000,.01,p);assert.equal(s.status,'ok');assert.ok(s.inclination>Math.PI/2);close(m.secularJ2Rates(7000,.01,s.inclination,p).raanRate,s.sunRate,1e-19);assert.equal(m.sunSynchronousInclination(42164,0,p).status,'infeasible');
   const c=m.secularJ2Rates(7000,.02,Math.acos(1/Math.sqrt(5)),p);close(c.argpRate,0,1e-19);const polar=m.secularJ2Rates(7000,.02,Math.PI/2,p);close(polar.raanRate,0,1e-19);
@@ -65,7 +65,7 @@ test('Mean solar and sidereal period arithmetic and lunar alignment',async()=>{c
 test('Inclined GEO geometry independent rotating Cartesian state',async()=>{const m=await api;for(const i of [.1,.4,1.2,2.1])for(const u of [0,.4,1.8,3,5]){const r=[Math.cos(u),Math.cos(i)*Math.sin(u),Math.sin(i)*Math.sin(u)],g=m.groundTrackPoint(r,0,{rotationAngle:u}),q=m.inclinedGeoPoint(i,u);close(q.latitude,g.latitude,1e-14);close(m.wrapPi(q.longitudeOffset-g.longitude),0,1e-14);}assert.equal(m.inclinedGeoPoint(Math.PI/2,Math.PI/2).longitudeOffset,null);});
 test('SRP lesson integrated eccentricity derivative and tidal limit',async()=>{const m=await api,acc=1e-9,speed=3,sunRate=2e-7,t=1e6,q=m.solarPressureEccentricity(t,{acceleration:acc,speed,sunRate});let ex=0,ey=0;const N=10000;for(let k=0;k<N;k++){const L=sunRate*(k+.5)*t/N;ex-=1.5*acc/speed*Math.sin(L)*t/N;ey+=1.5*acc/speed*Math.cos(L)*t/N;}near([q.ex,q.ey],[ex,ey],1e-12);assert.equal(m.solarPressureEccentricity(0,{acceleration:acc,speed,sunRate}).argp,null);const r=7000,d=1e10,mu=132712440018;close(m.thirdBodyAcceleration([r,0,0],[d,0,0],mu)[0]/m.tidalAccelerationScale(mu,r,d),1,2e-6);});
 test('Empirical tilt derivative and elliptic-integral boundary',async()=>{const m=await api;const o={maxInclination:.25,period:53*365.25*86400},t=o.period*.25,h=1000,q=m.geoTiltLesson(t,o);close(q.rate,(m.geoTiltLesson(t+h,o).signedInclination-m.geoTiltLesson(t-h,o).signedInclination)/(2*h),1e-19);close(m.completeEllipticK(0),Math.PI/2,1e-15);assert.equal(m.completeEllipticK(1),Infinity);assert.equal(m.geoLibrationPeriod(1,Math.PI/2),Infinity);});
-for(const profile of ['course','wgs84'])test(`Supplementary lesson magnitudes against original models ${profile}`,async()=>{
+for(const profile of ['otc','wgs84'])test(`Supplementary lesson magnitudes against original models ${profile}`,async()=>{
  const m=await api,p=m.getProfile(profile),OM=require('./load-math.js'),old=OM.bind(require("../math/index.mjs").constants.SETS[profile]).perturbation;
  for(const h of [400,1000,10000,35786]){const a=m.perturbationMagnitudeEstimates(h,p),b=old.accelerationsAt(h);for(const k of Object.keys(a))a[k]===null?assert.equal(b[k],null):close(a[k]*1000,b[k],Math.max(1e-15,Math.abs(b[k])*1e-13));}
  const r=m.geosynchronousRadius(p.mu,p.omegaE);close(Math.sqrt(p.mu/r**3),p.omegaE,1e-18);close(m.apoapsisLatitude(.9,.4),old.apogeeLatitude(.9*180/Math.PI,.4*180/Math.PI)*Math.PI/180,1e-14);

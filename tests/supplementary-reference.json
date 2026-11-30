@@ -1,7 +1,7 @@
 {
   "ground": [
     {
-      "profile": "course",
+      "profile": "otc",
       "coe": {
         "a": 7000,
         "e": 0,
@@ -109,7 +109,7 @@
       "shift": -0.42502126269635754
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "coe": {
         "a": 10000,
         "e": 0.25,
@@ -217,7 +217,7 @@
       "shift": -0.7257108182144506
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "coe": {
         "a": 26560,
         "e": 0.71,
@@ -651,7 +651,7 @@
   ],
   "j2": [
     {
-      "profile": "course",
+      "profile": "otc",
       "a": 7200,
       "e": 0.05,
       "i": 0.7,
@@ -661,7 +661,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "a": 12000,
       "e": 0.3,
       "i": 1.107,
@@ -671,7 +671,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "a": 26560,
       "e": 0.71,
       "i": 1.9,
@@ -713,7 +713,7 @@
   ],
   "drag": [
     {
-      "profile": "course",
+      "profile": "otc",
       "a": 6798.137,
       "e": 0,
       "B": 0.022,
@@ -727,7 +727,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "a": 6898.137,
       "e": 0.005,
       "B": 0.022,
@@ -741,7 +741,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "a": 7028.137,
       "e": 0.025,
       "B": 0.022,
@@ -799,7 +799,7 @@
   ],
   "decay": [
     {
-      "profile": "course",
+      "profile": "otc",
       "a": 6828.137,
       "e": 0.003,
       "duration": 86400.0,
@@ -821,7 +821,7 @@
   ],
   "geo": [
     {
-      "profile": "course",
+      "profile": "otc",
       "rGeo": 42164.0,
       "phase": -0.2617993877991494,
       "initial": {
@@ -887,7 +887,7 @@
   ],
   "bodies": [
     {
-      "profile": "course",
+      "profile": "otc",
       "epoch": 946728000000.0,
       "sun": [
         26493040.53598543,
@@ -919,7 +919,7 @@
       "illumination": 0.23045551974028172
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "epoch": 1767225600000.0,
       "sun": [
         26978173.775693882,
@@ -951,7 +951,7 @@
       "illumination": 0.9150799053512089
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "epoch": 1767830400000.0,
       "sun": [
         44731067.12182211,
@@ -983,7 +983,7 @@
       "illumination": 0.755065442274897
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "epoch": 1768435200000.0,
       "sun": [
         61802736.251800455,
@@ -1015,7 +1015,7 @@
       "illumination": 0.13524062772284273
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "epoch": 1769776992000.0,
       "sun": [
         95968272.393973,
@@ -1047,7 +1047,7 @@
       "illumination": 0.9237794736396627
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "epoch": 1798782526080.0,
       "sun": [
         26976765.58109819,

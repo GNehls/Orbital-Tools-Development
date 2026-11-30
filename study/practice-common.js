@@ -1,4 +1,4 @@
-import {modelInputs} from '../app/model-inputs.mjs';
+import {constants as educationalConstants} from '../math/foundations/constants/profiles.mjs';
 import {vectors,anomalies} from '../app/orbit-units.mjs';
 // practice-common.js
 // The math Test 1 and Test 2 Practice both use, written as the course teaches it, and the plumbing
@@ -6,12 +6,12 @@ import {vectors,anomalies} from '../app/orbit-units.mjs';
 // (study/test-1-practice/test-1-practice-math.js, study/test-2-practice/test-2-practice-math.js).
 // Practice retains course-specific formulas and uses canonical vector/anomaly operations, so the tests can
 // check the two against each other; it ignores the site's settings (constants, propagator, RIC
-// model) and always uses the course constants.
+// model) and always uses the OTC Constants.
 //
 //   vec      3-vector helpers
 //   kepler   Kepler's equation
 //   define(name, deps, factory): adds a section; factory(C, OC, ...the sections named in deps)
-//            returns it. The sections on TestReviewMath are built from the course constants.
+//            returns it. The sections on TestReviewMath are built from the OTC Constants.
 //            build(C) and bind(C) build every section from another set, for the tests that
 //            compare the two files under both sets.
 //
@@ -20,8 +20,8 @@ import {vectors,anomalies} from '../app/orbit-units.mjs';
 (function (global) {
     'use strict';
 
-    const OC = modelInputs;
-    if (!OC || !OC.SETS.course) throw new Error('practice-common.js: load the canonical constant catalog first');
+    const OC = educationalConstants;
+    if (!OC || !OC.SETS.otc) throw new Error('practice-common.js: load the canonical constant catalog first');
 
     const entries = [];
     const SECTION_NAMES = [];
@@ -30,20 +30,20 @@ import {vectors,anomalies} from '../app/orbit-units.mjs';
     const addTo = (S, e) => { S[e.name] = e.factory(S.constants, OC, ...e.deps.map((d) => S[d])); };
 
     function build(constants) {
-        const C = Object.freeze({ ...OC.SETS.course, ...constants });
+        const C = Object.freeze({ ...OC.SETS.otc, ...constants });
         const S = { constants: C };
         for (const e of entries) addTo(S, e);
         return S;
     }
     function bind(constants) {
-        const key = JSON.stringify({ ...OC.SETS.course, ...constants });
+        const key = JSON.stringify({ ...OC.SETS.otc, ...constants });
         if (!cache.has(key)) cache.set(key, build(constants));
         return cache.get(key);
     }
 
-    // Practice always uses the course constants, whatever the site's settings say.
-    const COURSE = bind(OC.SETS.course);
-    const TestReviewMath = { OC, constants: COURSE.constants, SECTION_NAMES, define, build, bind };
+    // Practice always uses the OTC Constants, whatever the site's settings say.
+    const OTC = bind(OC.SETS.otc);
+    const TestReviewMath = { OC, model: Object.freeze({id:'otc-astrodynamics',revision:1,constantProfile:'otc'}), constants: OTC.constants, SECTION_NAMES, define, build, bind };
 
     function define(name, deps, factory) {
         if (TestReviewMath[name] !== undefined || SECTION_NAMES.includes(name)) throw new Error(`TestReviewMath: section "${name}" is already defined`);
@@ -54,7 +54,7 @@ import {vectors,anomalies} from '../app/orbit-units.mjs';
         entries.push(e);
         SECTION_NAMES.push(name);
         for (const S of cache.values()) addTo(S, e);
-        TestReviewMath[name] = COURSE[name];
+        TestReviewMath[name] = OTC[name];
     }
 
     /* 3-vectors ------------------------------------------------------------------------------ */

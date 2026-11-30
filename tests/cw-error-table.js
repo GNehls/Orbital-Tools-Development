@@ -1,4 +1,4 @@
-// Run with: node tests/cw-error-table.js            (course constants)
+// Run with: node tests/cw-error-table.js            (OTC Constants)
 //       or: CONSTANTS=wgs84 node tests/cw-error-table.js
 // Prints the CW-versus-exact error table as Markdown: for LEO and GEO targets, three kinds of motion
 // at separations from 1 to 300 km, the worst distance between the CW path and the exact path (two
@@ -9,7 +9,7 @@
 globalThis.window = globalThis;
 const OM = require('./load-math.js');
 const OC = require("../app/model-inputs.mjs").modelInputs;
-const SET = OC.SETS[process.env.CONSTANTS || 'course'];
+const SET = OC.SETS[process.env.CONSTANTS || 'otc'];
 if (!SET) throw new Error('Unknown CONSTANTS set: ' + process.env.CONSTANTS);
 OC.Settings.set({ constants: SET.id });
 const M = OM.rpo;

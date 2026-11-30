@@ -36,7 +36,7 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 - Equation (158) — `PRP-002`: Propellant consumption and feasibility
 - Equation (159) — `PRP-003`: Constant thrust estimates
 - Equation (205) — `EDU-008`: Rocket-equation inverses
-- Equation (206) — `EDU-009`: Constant-ignition-acceleration approximation
+- Educational Equation (206) — `EDU-009`: Constant-ignition-acceleration approximation; see `docs/EDUCATIONAL_MATHEMATICS.md`, not the engineering manuscript.
 
 ## Verification
 

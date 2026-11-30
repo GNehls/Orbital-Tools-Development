@@ -20,5 +20,5 @@ export * from './ground-track/ground-track.mjs';
 export * from './celestial/celestial.mjs';
 export * from './secular/secular.mjs';
 export {shared} from './foundations/constants/shared.mjs';
-export {course} from './foundations/constants/profiles/course.mjs';
+export {otc} from './foundations/constants/profiles/otc.mjs';
 export {wgs84} from './foundations/constants/profiles/wgs84.mjs';

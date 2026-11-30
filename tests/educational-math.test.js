@@ -2,7 +2,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict');
 globalThis.window=globalThis;require('./load-math.js');require('../study/answer-check.js');require('../assets/tex-render.js');require('../study/test-1-practice/test-1-rendezvous-problems.js');require('../study/test-1-practice/test-1-propulsion-problems.js');
 const R=require('./reference-data.json'),G=require('./supplementary-reference.json');
 const close=(a,b,t)=>assert.ok(Math.abs(a-b)<=t,`${a} vs ${b}, tol ${t}`),near=(a,b,t)=>a.forEach((x,i)=>close(x,b[i],t));
-for(const p of ['course','wgs84']){
+for(const p of ['otc','wgs84']){
  const T=globalThis.TestReviewMath.bind(require("../math/index.mjs").constants.SETS[p]),mu=require("../math/index.mjs").constants.SETS[p].mu;
  test(`Practice CW and modal state vs independent matrix exponential: ${p}`,()=>{
   const cases=R.relative.cw.filter(c=>c.profile===p);assert.ok(cases.length);

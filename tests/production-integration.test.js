@@ -9,7 +9,7 @@ test('Native services expose canonical API and only supported tableaux',async()=
  const K=await import('../math/index.mjs');assert.deepEqual(Object.keys(OM.canonical).sort(),Object.keys(K).sort());
  assert.deepEqual(OM.OC.SOLVERS,K.TABLEAUS);assert.deepEqual(OM.OC.SOLVER_IDS.slice().sort(),['PD78','RK4']);
  const r=[7000,0,0],v=[0,8,0],epoch=Date.UTC(2026,0,1);
- for(const profile of ['course','wgs84']){
+ for(const profile of ['otc','wgs84']){
   const c=OM.OC.SETS[profile],m=OM.bind(c),mu=c.mu;
   const q=K.propagateKepler(r,v,1800,mu);assert.deepEqual(m.keplerPropagator.kepler(r,v,1800),{r:q.r,v:q.v});
   const n=K.circularMeanMotion(7000,mu),state=[1,2,3,.001,.002,.003];assert.deepEqual(m.cw.cwPropagate(state,n,300),K.cwPropagate(state,n,300));

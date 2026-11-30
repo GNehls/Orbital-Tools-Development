@@ -170,8 +170,8 @@ globalThis.MutationObserver = class { constructor(cb) { mutationCallbacks.push(c
 const fireMutations = () => mutationCallbacks.forEach(cb => cb([]));
 
 const OM = require('./load-math.js');
-// Tool math runs on the set named by CONSTANTS (course by default): CONSTANTS=wgs84 node <test>.
-const TEST_SET = require("../math/index.mjs").constants.SETS[process.env.CONSTANTS || 'course'];
+// Tool math runs on the set named by CONSTANTS (otc by default): CONSTANTS=wgs84 node <test>.
+const TEST_SET = require("../math/index.mjs").constants.SETS[process.env.CONSTANTS || 'otc'];
 if (!TEST_SET) throw new Error('Unknown CONSTANTS set: ' + process.env.CONSTANTS);
 const M = OM.bind(TEST_SET).rpo;
 // The page reads OrbitMath.rpo, which follows the settings: put them on the same set.
@@ -475,7 +475,7 @@ async function runTests() {
             same(rme.state.rmoe, r0, 1e-9, 'to COEs');
             same(fromCoes(), rme.state.rmoe, 1e-6, 'COEs give the RMOEs');
             // A settings change in COE mode: the COEs and RMOEs must still agree.
-            S.set({ constants: TEST_SET.id === 'course' ? 'wgs84' : 'course' });
+            S.set({ constants: TEST_SET.id === 'otc' ? 'wgs84' : 'otc' });
             same(fromCoes(), rme.state.rmoe, 1e-6, 'after a constants change, COEs give the RMOEs');
             const r1 = { ...rme.state.rmoe };
             rme.selectMode('pv');

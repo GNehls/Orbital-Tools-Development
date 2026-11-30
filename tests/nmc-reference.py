@@ -9,7 +9,7 @@ from scipy.spatial.transform import Rotation
 OUT=pathlib.Path(__file__).with_suffix('.json')
 def data():
     out={'burns':[],'hops':[],'planes':[],'nonlinear':[]}
-    for profile,mu in [('course',398600.44),('wgs84',398600.4418)]:
+    for profile,mu in [('otc',398600.44),('wgs84',398600.4418)]:
         # Profile values are independently recorded in original constants files.
         n=math.sqrt(mu/7000**3)
         A=np.zeros((6,6));A[:3,3:]=np.eye(3);A[3,0]=3*n*n;A[3,4]=2*n;A[4,3]=-2*n;A[5,2]=-n*n
@@ -33,7 +33,7 @@ def data():
             out['planes'].append(dict(profile=profile,target=dict(a=7000,e=0,i=i1,raan=O1,argp=.3,nu=.5),chase=dict(a=7012,e=.001,i=i2,raan=O2,argp=.2,nu=.6),theta=theta,zmax=7012*theta))
         # Independently integrate target and chase with central gravity + J2.
         # Derive the RIC basis derivative directly from position and angular momentum.
-        J2=1.08263e-3 if profile=='course' else 1.08262668e-3
+        J2=1.08263e-3 if profile=='otc' else 1.08262668e-3
         def acceleration(r):
             R=np.linalg.norm(r);x,y,z=r;f=1.5*J2*mu*6378.137**2/R**5;q=5*(z/R)**2
             return -mu*r/R**3+f*np.array([x*(q-1),y*(q-1),z*(q-3)])

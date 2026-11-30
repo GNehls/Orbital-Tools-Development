@@ -18,7 +18,7 @@ for(const c of data.transfers)test(`Hohmann combined ${c.profile} ${c.r1} ${c.r2
 for(const c of data.cw)test(`CW maneuver independent matrix exponential ${c.profile} ${c.t}`,async()=>{
  const m=await api,p=m.planCwLeg(c.s,c.dest,c.n,c.t,{arrivalVelocity:[0,0,0]});assert.equal(p.status,'planned');near(p.departureDv,c.departureDv,1e-12);near(p.arrivalDv,c.arrivalDv,1e-12);near(p.arrive,c.end,1e-9);near(p.after.slice(0,3),c.dest,1e-9);near(p.after.slice(3),[0,0,0],1e-15);
 });
-for(const profile of ['course','wgs84']){
+for(const profile of ['otc','wgs84']){
  test(`Circular rendezvous and phasing arrival ${profile}`,async()=>{
   const m=await api,mu=m.getProfile(profile).mu,opts={mu,epoch},circle=(r,q)=>({r:[r*Math.cos(q),r*Math.sin(q),0],v:[-Math.sqrt(mu/r)*Math.sin(q),Math.sqrt(mu/r)*Math.cos(q),0],t:0});
   for(const [r1,r2] of [[7000,11000],[11000,7000],[7000,7000]])for(const phase of [-.4,.5]){
@@ -47,7 +47,7 @@ for(const profile of ['course','wgs84']){
   const m=await api,earth=m.getProfile(profile),mu=earth.mu,c={r:[7000,0,0],v:[0,Math.sqrt(mu/7000),0]},g={r:[0,11000,0],v:[-Math.sqrt(mu/11000),0,0]};const p=m.planCircularRendezvous(c,g,mu),opts={mu,epoch,earth,forces:{j2:true}};const x=m.executeManeuvers(c,p.burns,p.endTime,opts),y=m.propagateState(g,p.endTime,opts);assert.equal(x.status,'ok');const z=m.rendezvousResidual(x.state,y);assert.equal(z.success,false);assert.ok(z.positionError>1e-3);console.log({profile,perturbedMissKm:z.positionError,perturbedRateKmS:z.velocityError});assert.throws(()=>m.rendezvousResidual(x.state,{...y,t:y.t+1}));
  });
 }
-for(const profile of ['course','wgs84']){
+for(const profile of ['otc','wgs84']){
  test(`Gauss inverse targeting and true residual ${profile}`,async()=>{
   const m=await api,mu=m.getProfile(profile).mu,s=m.stateFromElements({p:9000,e:.2,i:.6,raan:.4,argp:.7,nu:.5},mu),dv=[1e-5,2e-5,-3e-5],g=m.gaussVariation(s,dv,mu);const p=m.planGaussImpulse(s,{a:g.a,e:g.e,i:g.i},mu,{maxDeltaV:.001});assert.equal(p.status,'planned');near(p.dv,dv,1e-16);assert.ok(Math.abs(p.actual.a-g.a)<1e-5);assert.equal(m.planGaussImpulse(s,{a:g.a,e:g.e,i:g.i},mu,{maxDeltaV:1e-6}).status,'impulse-budget');assert.equal(m.planGaussImpulse(s,{i:1,raan:1,argp:1},mu,{maxDeltaV:.1}).status,'singular-target');
  });
@@ -58,7 +58,7 @@ for(const profile of ['course','wgs84']){
   const m=await api,earth=m.getProfile(profile),mu=earth.mu,opts={mu,epoch,earth,forces:{drag:true},spacecraft:{areaToMass:.01}},s={r:[earth.re+300,0,0],v:[0,Math.sqrt(mu/(earth.re+300)),0]},propulsion={mass:1000,dryMass:500,isp:300,g0:9.80665};const x=m.executeManeuvers(s,[{t:0,dv:[0,.1,0]}],100,opts,{propulsion});assert.equal(x.status,'ok');const expected=m.propagateState(x.events[0].after,100,{...opts,spacecraft:{areaToMass:.01*1000/x.mass}});near(x.state.r,expected.r,1e-10);near(x.state.v,expected.v,1e-12);assert.throws(()=>m.executeManeuvers(s,[],100,{...opts,spacecraft:{}},{propulsion}));
  });
 }
-for(const profile of ['course','wgs84']){
+for(const profile of ['otc','wgs84']){
  test(`Combined speed and arbitrary eccentric plane change ${profile}`,async()=>{
   const m=await api,mu=m.getProfile(profile).mu;
   for(const a of [0,1e-9,.3,Math.PI])for(const [v1,v2] of [[7,7],[7,9],[0,2]])assert.ok(Math.abs(m.combinedBurnMagnitude(v1,v2,a)-Math.hypot(v2*Math.cos(a)-v1,v2*Math.sin(a)))<1e-13);

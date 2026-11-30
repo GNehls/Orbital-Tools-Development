@@ -16,12 +16,12 @@ import {getRendezvousModel, getRendezvousPlanModel} from "./inertial-rendezvous-
     /* ================================================================== */
     
     let {
-        MU, R_EARTH, MIN_ALT, R2D, LESSON_MU, LESSON_R_EARTH, solveRendezvous
+        MU, R_EARTH, MIN_ALT, R2D, solveRendezvous
     } = getRendezvousPlanModel();
     // Read the math again after the constants setting changes.
     function rebindMath() {
         ({
-            MU, R_EARTH, MIN_ALT, R2D, LESSON_MU, LESSON_R_EARTH, solveRendezvous
+            MU, R_EARTH, MIN_ALT, R2D, solveRendezvous
         } = getRendezvousPlanModel());
     }
     const RM = getRendezvousModel();
@@ -164,7 +164,7 @@ import {getRendezvousModel, getRendezvousPlanModel} from "./inertial-rendezvous-
         const mode = state.mode;
         const vals = state.values[mode] || state.values.coplanar;
         const isEx = state.lessonExample[mode];
-        const model = solveRendezvous(mode, vals, Boolean(isEx));
+        const model = solveRendezvous(mode, vals);
         if (model) model.lessonExample = isEx ? LESSON_EXAMPLES[mode].name : '';
         return model;
     }
@@ -553,14 +553,13 @@ import {getRendezvousModel, getRendezvousPlanModel} from "./inertial-rendezvous-
     /* ------------------------------------------------------------------ */
     /* Live Values & Constraint Chips                                     */
     /* ------------------------------------------------------------------ */
-    // Only the flags the numbers alone do not show: the lesson example's rounded
-    // constants, a same-orbit case, and the co-orbital perigee check. The values
+    // Show example identity and selected constants, same-orbit and perigee flags. The values
     // themselves are in the equation cards.
     function renderChips(model) {
         if (!constraintChipsEl) return;
         let chipsHtml = '';
         if (model.lessonExample) {
-            chipsHtml += `<span class="constraint-chip info">${model.lessonExample}: μ = ${groupDigits(LESSON_MU, ',')}, R⊕ = ${groupDigits(LESSON_R_EARTH, ',')} km</span>`;
+            chipsHtml += `<span class="constraint-chip info">${model.lessonExample}: μ = ${groupDigits(MU, ',')}, R⊕ = ${groupDigits(R_EARTH, ',')} km</span>`;
         }
         if (isSameOrbit(model)) {
             chipsHtml += '<span class="constraint-chip warn">Same orbit: use Co-orbital</span>';

@@ -137,11 +137,11 @@ check(`COE to RIC Signs: ${COUNT} problems, signs from the linear mapping by han
 });
 
 // The course's element-difference answers against the exact r/v answer from the tools' math
-// (OrbitMath, course set): every value the exact answer would put outside the numeric tolerance
+// (OrbitMath, OTC set): every value the exact answer would put outside the numeric tolerance
 // must be explained in the solution. Reports how often and by how much.
 check('COE to RIC Signs: the exact answer departs beyond tolerance only where the solution says so', () => {
     const OM = require('./load-math.js');
-    const O = OM.bind(require("../math/index.mjs").constants.SETS.course).rpo;
+    const O = OM.bind(require("../math/index.mjs").constants.SETS.otc).rpo;
     const C2 = globalThis.Test2Common;
     let off = 0, total = 0, worst = 0, flips = 0;
     for (let k = 0; k < 4 * COUNT; k++) {

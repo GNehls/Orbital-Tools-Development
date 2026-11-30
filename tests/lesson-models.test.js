@@ -25,7 +25,7 @@ test('Ideal mean Sun and solar/sidereal lesson agree with independent angular ge
  for(const [t,expected] of [[0,[1,0,0]],[year/4,[0,Math.cos(ob),Math.sin(ob)]],[year/2,[-1,0,0]]])m.uniformSunDirection(t,year,ob).forEach((x,i)=>near(x,expected[i]));
 });
 test('Lesson energy, orbit and template use explicit constant inputs',async()=>{
- const m=await load(),C=m.getProfile('course'),K={solve:m.solveEllipticAnomaly},a=8000,e=.1;
+ const m=await load(),C=m.getProfile('otc'),K={solve:m.solveEllipticAnomaly},a=8000,e=.1;
  const o=m.createOrbitLessonModel(C,{},K);near(o.radiusAt(a,e,0),a*(1-e));near(o.circularSpeed(a),Math.sqrt(C.mu/a));
  const q=m.createEnergyLessonModel(C,{},K),el=q.orbitFromAltitudes(400,1000),s=q.pointAt(el,1.2);near(s.ke+s.pe,-C.mu/(2*el.a));near(s.V,Math.hypot(s.vx,s.vy));
  near(m.createToolTemplateLessonModel(C,{}).circularPeriod(a),2*Math.PI*Math.sqrt(a**3/C.mu));

@@ -6,8 +6,8 @@ const assert = require('node:assert');
 globalThis.window = globalThis;
 const OM = require('./load-math.js');
 const OC = require("../app/model-inputs.mjs").modelInputs;
-// Tool math runs on the set named by CONSTANTS (course by default): CONSTANTS=wgs84 node <test>.
-const TEST_SET = OC.SETS[process.env.CONSTANTS || 'course'];
+// Tool math runs on the set named by CONSTANTS (otc by default): CONSTANTS=wgs84 node <test>.
+const TEST_SET = OC.SETS[process.env.CONSTANTS || 'otc'];
 if (!TEST_SET) throw new Error('Unknown CONSTANTS set: ' + process.env.CONSTANTS);
 OC.Settings.set({ constants: TEST_SET.id });
 const M = OM.rpo;

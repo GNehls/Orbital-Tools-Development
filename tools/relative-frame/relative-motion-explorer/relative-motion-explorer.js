@@ -592,7 +592,7 @@ import {getRelativeDisplay} from "../../../app/relative-display.mjs";
         // An eccentric target only with Advanced on.
         const eOk = eccOk();
         cells.e.target.disabled = !eOk;
-        cells.e.target.title = eOk ? 'The target’s eccentricity. Above 0 the course model (RMOEs) does not apply.'
+        cells.e.target.title = eOk ? 'The target’s eccentricity. Above 0 the circular-reference CW model (RMOEs) does not apply.'
             : isExactRic() ? 'Turn on Advanced to give the target an eccentric orbit.'
             : 'CW assumes a circular target. Turn on Advanced and set Relative motion to Exact difference in Settings to give the target an eccentric orbit.';
     }
@@ -677,7 +677,7 @@ import {getRelativeDisplay} from "../../../app/relative-display.mjs";
         if (state.mode !== 'coe') return;
         const t = state.target, c = chaseCoe(), notes = [];
         if (t.i < 1 && Math.abs(state.diff.draan) > 1e-9) notes.push('At zero inclination, turning the node only moves chase along the orbit.');
-        if (t.e > 1e-6) notes.push('The target’s orbit is not circular, so the course model (RMOEs) does not apply. Switching to RMOEs makes it circular.');
+        if (t.e > 1e-6) notes.push('The target’s orbit is not circular, so the circular-reference CW model (RMOEs) does not apply. Switching to RMOEs makes it circular.');
         if (Math.abs(state.diff.dnu) > 1e-12 && (t.e > 1e-6 || c.e > 1e-6 || Math.abs(state.diff.da) > 1e-9))
             notes.push('A difference in ν is a fixed distance along the track only when both orbits are circular and the same size.');
         $('el-notes').innerHTML = notes.map(s => '<li>' + s + '</li>').join('');

@@ -4,7 +4,7 @@ const d=require('./reference-data.json'),api=import('../math/index.mjs');
 const epoch=Date.parse('2026-01-01T00:00:00Z');
 const dist=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]));
 function near(a,b,tol,label){assert.ok(dist(a,b)<=tol,`${label}: ${dist(a,b)} > ${tol}`);}
-for(const profile of ['course','wgs84'])for(const label of ['elliptical','inclined-j2','hyperbolic','high-e'])for(const solver of ['RK4','PD78'])test(`Sampled ${solver} independent trajectory ${profile} ${label}`,async()=>{
+for(const profile of ['otc','wgs84'])for(const label of ['elliptical','inclined-j2','hyperbolic','high-e'])for(const solver of ['RK4','PD78'])test(`Sampled ${solver} independent trajectory ${profile} ${label}`,async()=>{
     const m=await api,C=m.getProfile(profile),cases=d.propagation.cases.filter(c=>c.profile===profile&&c.label===label),c=cases[0];
     const opts={mu:C.mu,earth:C,method:'cowell',solver,forces:{j2:c.j2},epoch,stepsPerOrbit:2000};
     const svc=m.createPropagationService({r:c.r,v:c.v,t:37},opts),ts=cases.map(c=>c.dt+37);

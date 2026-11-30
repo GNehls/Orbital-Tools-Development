@@ -6,7 +6,7 @@
   },
   "elliptic": [
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "circular",
       "mu": 398600.44,
       "r": [
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "circular",
       "mu": 398600.44,
       "r": [
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "circular",
       "mu": 398600.44,
       "r": [
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "circular",
       "mu": 398600.44,
       "r": [
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "eccentric",
       "mu": 398600.44,
       "r": [
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "eccentric",
       "mu": 398600.44,
       "r": [
@@ -162,7 +162,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "eccentric",
       "mu": 398600.44,
       "r": [
@@ -188,7 +188,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "eccentric",
       "mu": 398600.44,
       "r": [
@@ -214,7 +214,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "high-e",
       "mu": 398600.44,
       "r": [
@@ -240,7 +240,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "high-e",
       "mu": 398600.44,
       "r": [
@@ -266,7 +266,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "high-e",
       "mu": 398600.44,
       "r": [
@@ -292,7 +292,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "label": "high-e",
       "mu": 398600.44,
       "r": [
@@ -632,7 +632,7 @@
   ],
   "j2": [
     {
-      "profile": "course",
+      "profile": "otc",
       "mu": 398600.44,
       "j2": 0.00108263,
       "re": 6378.137,

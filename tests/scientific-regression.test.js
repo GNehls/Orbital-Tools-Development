@@ -65,7 +65,7 @@ for(const f of F.conics){
 
 // Controlled failure injection isolates cache bookkeeping from the physical cause.
 // No production source is edited; each test uses a newly built math registry.
-for(const profile of ['course','wgs84'])for(const check of ['actual-time','opposite-direction'])known(`TEST-SVC-STOP ${profile} ${check}`,()=>{
+for(const profile of ['otc','wgs84'])for(const check of ['actual-time','opposite-direction'])known(`TEST-SVC-STOP ${profile} ${check}`,()=>{
     const S=OM.OC.Settings,previous=S.get(),m=OM.build(OM.OC.SETS[profile]),orig=m.cowell.makeStepper;
     try{
         S.set({propagator:'cowell',solver:'PD78',startMs:Date.parse(epoch),forces:Object.fromEntries(OM.OC.FORCE_IDS.map(k=>[k,false]))});
@@ -84,7 +84,7 @@ for(const profile of ['course','wgs84'])for(const check of ['actual-time','oppos
     }finally{S.set(previous);}
 });
 // Arrival must preserve the achieved position, even when an ideal plan misses under perturbations.
-for(const profile of ['course','wgs84'])known(`TEST-RENDEZVOUS-SNAP ${profile}`,()=>{
+for(const profile of ['otc','wgs84'])known(`TEST-RENDEZVOUS-SNAP ${profile}`,()=>{
  const S=require("../app/settings.mjs").Settings;
  try{
   S.reset();S.set({constants:profile,propagator:'cowell',forces:{j2:true}});

@@ -29,7 +29,7 @@ To preview the template itself, serve the repository over HTTP and open `tool-te
 | `assets/tool-theme.css` | Navigation bar, one-screen layout, view box, labels, status box, panels, controls, and phone layout |
 | `assets/tool-kit.js` | Canvas sizing, animation loop, button groups, and label placement |
 | `assets/earth-scene.js` | 3D Earth with land outlines and atmosphere, and the star field. Needs `assets/earth-land.js` |
-| `math/foundations/constants/` | Every orbital constant: the course set (default), the WGS-84 set, and the numbers both use |
+| `math/foundations/constants/` | Every orbital constant: the OTC set (default), the WGS-84 set, and the numbers both use |
 | `app/settings.mjs` | The settings store: the reader's choices, saved in the browser |
 | `math/` | Canonical mathematics: explicitly import from `math/index.mjs` and supply the profile parameters |
 | `assets/orbit-settings-panel.js` | The Model badge in the top bar and the settings panel it opens: constants, propagator and forces, relative-motion model, Share |
@@ -84,3 +84,5 @@ Upright phones match `(max-width: 640px) and (orientation: portrait)`. Rotated p
 - Check for console errors, sideways scrolling, cut-off text, and overlapping labels.
 - Check displayed numbers against the calculations.
 - Check that the page contains no identifying information, as required by the project contribution rules.
+
+Declare each standalone engineering tool's supported model choices in `app/tool-capabilities.mjs` before deployment. The template has no selectable propagation model by default. A tool must not import course-specific problem solvers from `study/`; reuse canonical functions and retain scientifically valid assumptions.

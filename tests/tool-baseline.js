@@ -6,7 +6,7 @@ const shared=require('./load-math.js'),oc=shared.OC;
 const sections={'orbital-elements':'coe','ground-track':'groundTrack','orbital-maneuvers':'maneuver','inertial-rendezvous':'rendezvousPlan','mechanical-energy':'energy','orbit-equation':'orbit','perturbations':'perturbation','sun-synchronous':'sunSync','frame-observatory':'frames','solar-sidereal-day':'earthRotation','burn-sandbox':'burns'};
 function outputs(ctx,file){const {m,tr,oc}=ctx;
  if(file==='index.html')return {constants:oc.Settings.active().mu,solver:oc.Settings.get().solver};
- if(tr)return file.includes('test-1')?{mu:tr.course.MU,hohmann:tr.maneuver.solveHohmann(7000,14000)}:{mu:tr.rpo.MU,cw:tr.rpo.cwPropagate([1,2,3,.001,.002,.003],tr.rpo.meanMotion(7000),600)};
+ if(tr)return file.includes('test-1')?{mu:tr.otc.MU,hohmann:tr.maneuver.solveHohmann(7000,14000)}:{mu:tr.rpo.MU,cw:tr.rpo.cwPropagate([1,2,3,.001,.002,.003],tr.rpo.meanMotion(7000),600)};
  const n=Math.sqrt(m.constants.mu/7000**3);
  if(m.coe)return m.coe.orbitState(el);
  if(m.groundTrack)return {position:m.groundTrack.positionAt(el,m.groundTrack.orbitBasis(el),25),shortTime:m.groundTrack.shortestTimeBetween(el,25,90),turn:m.groundTrack.earthTurn(600)};
@@ -24,14 +24,14 @@ function outputs(ctx,file){const {m,tr,oc}=ctx;
 }
 function clean(x){return JSON.parse(JSON.stringify(x,(_,v)=>{if(typeof v==='number'&&!Number.isFinite(v))throw new Error('Nonfinite snapshot');if(ArrayBuffer.isView(v))return Array.from(v);return v;}));}
 function compare(a,b,p='root'){if(typeof a==='number'){assert.ok(typeof b==='number'&&Math.abs(a-b)<=1e-10+1e-12*Math.max(Math.abs(a),Math.abs(b)),`${p}: ${a} != ${b}`);}else if(a!==null&&typeof a==='object'){assert.deepEqual(Object.keys(a),Object.keys(b),p);for(const k of Object.keys(a))compare(a[k],b[k],p+'.'+k);}else assert.equal(a,b,p);}
-for(const {file,profiles} of fixture.pages){for(const profile of ['course','wgs84']){
+for(const {file,profiles} of fixture.pages){for(const profile of ['otc','wgs84']){
  oc.Settings.reset();oc.Settings.set({constants:profile,startMs:epoch});
  const bound=shared.bind(),key=sections[path.basename(path.dirname(file))];
  const m={constants:bound.constants,exact:bound.exact,cw:bound.cw};if(key)m[key]=bound[key];
  const tr=file.startsWith('study/')?globalThis.TestReviewMath:null;
  compare(profiles[profile],clean(outputs({m,tr,oc},file)),file+'.'+profile);
 }}
-for(const profile of ['course','wgs84'])for(const [name,propagator,solver,j2] of [['kepler','kepler','PD78',false],['pd78-central','cowell','PD78',false],['rk4-central','cowell','RK4',false],['pd78-j2','cowell','PD78',true]]){
+for(const profile of ['otc','wgs84'])for(const [name,propagator,solver,j2] of [['kepler','kepler','PD78',false],['pd78-central','cowell','PD78',false],['rk4-central','cowell','RK4',false],['pd78-j2','cowell','PD78',true]]){
  oc.Settings.reset();oc.Settings.set({constants:profile,startMs:epoch,propagator,solver,forces:{j2}});
  const m=shared.bind(),t=m.exact.targetSat({...el,a:7000,e:0}),ch=m.exact.chaseSatFromRic([1,2,3,.001,.002,.003],t,0);
  compare(fixture.propagationModes[profile][name],clean({rect:m.exact.relativeStateSats(t,ch,600,'rectilinear'),curv:m.exact.relativeStateSats(t,ch,600,'curvilinear')}),profile+'.'+name);

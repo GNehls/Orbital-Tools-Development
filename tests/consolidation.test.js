@@ -25,12 +25,12 @@ test('Ignition-mass approximation remains distinct from exact ideal constant thr
  assert.ok(expected>K.constantThrustEstimate(m0,mf,isp,g,F).duration);
  assert.throws(()=>K.ignitionThrust(dv,0,m0));
 });
-test('Practice canonical CW and universal solvers, fixed course profile despite application preferences',()=>{
- require('./load-math.js'); const P=globalThis.TestReviewMath, C=K.getProfile('course');
+test('Practice canonical CW and universal solvers, fixed OTC profile despite application preferences',()=>{
+ require('./load-math.js'); const P=globalThis.TestReviewMath, C=K.getProfile('otc');
  const prefs=require('../app/settings.mjs');const before=prefs.Settings.get();
  try{
   prefs.Settings.set({constants:'wgs84',propagator:'cowell'});
-  assert.equal(P.course.MU,C.mu);const n=K.circularMeanMotion(7000,C.mu),s=[1,2,3,.001,-.002,.003];
+  assert.equal(P.otc.MU,C.mu);const n=K.circularMeanMotion(7000,C.mu),s=[1,2,3,.001,-.002,.003];
   assert.deepEqual(P.rpo.cwPropagate(s,n,1200),K.cwPropagate(s,n,1200));
   const r=[7000,0,0],v=[0,8,0],q=K.propagateUniversal(r,v,1800,C.mu);
   assert.deepEqual(P.rendezvous.propagate(r,v,1800),{r:q.r,v:q.v});

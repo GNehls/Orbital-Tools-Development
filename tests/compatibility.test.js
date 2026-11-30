@@ -7,7 +7,7 @@ test('ESM vs generated classic pilot vs existing elements energy',async()=>{
  const src=fs.readFileSync(require.resolve('./compatibility-pilot.mjs'),'utf8');
  const ctx=vm.createContext({});
  vm.runInContext(src.replace('export function','function')+'\nglobalThis.M2Pilot={specificEnergy};',ctx);
- for(const profile of ['course','wgs84']){
+ for(const profile of ['otc','wgs84']){
    const m=OM.bind(OM.OC.SETS[profile]);const r=[7000,0,0],v=[0,8,0];
    const a=esm.specificEnergy(r,v,m.constants.mu),b=ctx.M2Pilot.specificEnergy(r,v,m.constants.mu);
    assert.equal(a,b);assert.ok(Math.abs(a-m.elements.elementsFromRv(r,v).energy)<1e-12);

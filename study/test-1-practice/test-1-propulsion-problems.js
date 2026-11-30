@@ -24,7 +24,7 @@ import {rocketDeltaV,rocketMassRatio,rocketFinalMass,rocketInitialMass,rocketSpe
     const Rendezvous = global.Test1RendezvousProblems;
     const { math, prose, calc, note } = global.PracticeMath;
 
-    const G0 = global.TestReviewMath.course.G0;
+    const G0 = global.TestReviewMath.otc.G0;
     // Practice uses SI m/s and m/s²; the canonical API uses km/s and km/s².
     // Equations (157–159), (205–206); ignition estimates are deliberately not
     // the ideal changing-mass burn duration.

@@ -16,7 +16,7 @@ for(const [i,c] of data.hops.entries())test(`Bar hop independent planar solve ${
 for(const c of data.planes)test(`Chase plane-angle convention ${c.profile} ${c.target.i}`,async()=>{
  const m=await api,p=m.chaseOrbitCharacteristics(c.target,c.chase,m.getProfile(c.profile).mu);close(p.xc,12,0);close(p.C,7.012,1e-14);close(p.theta,c.theta,1e-14);close(p.zmax,c.zmax,1e-10);
 });
-for(const profile of ['course','wgs84']){
+for(const profile of ['otc','wgs84']){
  test(`Four NMC phase boundaries and strict next passage ${profile}`,async()=>{
   const m=await api,n=m.circularMeanMotion(7000,m.getProfile(profile).mu),mode={xc:0,yc0:1,C:5,zmax:2,M0:0,dM0:0},s=m.stateFromRmoe(mode,n),P=2*Math.PI/n;
   for(let k=0;k<4;k++){const phase=k*Math.PI/2,p=m.planBurnAtPhase(s,n,phase,[.001,0,0],{count:2});close(p.time,k*P/4);near(p.before,[[ -5,1,0,0,10*n,2*n],[0,11,2,5*n,0,0],[5,1,0,0,-10*n,-2*n],[0,-9,-2,-5*n,0,0]][k]);}
@@ -54,7 +54,7 @@ for(const profile of ['course','wgs84']){
   assert.throws(()=>m.previewRelativeImpulse(target,chase,t,dv,opts,{...opts,epoch:epoch+1}));
  });
 }
-for(const profile of ['course','wgs84'])test(`Nonlinear trajectory preview and independent replay ${profile}`,async()=>{
+for(const profile of ['otc','wgs84'])test(`Nonlinear trajectory preview and independent replay ${profile}`,async()=>{
  const m=await api,earth=m.getProfile(profile),mu=earth.mu,n=m.circularMeanMotion(7000,mu),epoch=Date.parse('2026-01-01T00:00:00Z'),opts={mu,epoch,earth,forces:{j2:true}},target={r:[7000,0,0],v:[0,n*7000*Math.cos(.6),n*7000*Math.sin(.6)]},chase=m.chaseInitialFromRelative(m.propagateState(target,0,opts),[-.02,0,0,0,.04*n,0]),t=400,dv=[.001,-.002,.003];
  const p=m.previewRelativeImpulse(target,chase,t,dv,opts,opts,{duration:600,count:3});assert.equal(p.status,'ok');assert.equal(p.trajectory.complete,true);near(p.trajectory.burned[0].rect,p.after,1e-13);
  const t1=p.trajectory.times.at(-1),e=m.executeRelativeManeuvers(target,chase,[{t,dv}],t1,opts);assert.equal(e.status,'ok');near(e.relative,p.trajectory.burned.at(-1).rect,1e-10);assert.ok(m.norm(m.subtract(p.trajectory.burned.at(-1).rho,p.trajectory.unburned.at(-1).rho))>.1);

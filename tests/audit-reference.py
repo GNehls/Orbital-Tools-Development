@@ -8,7 +8,7 @@ from scipy.integrate import solve_ivp
 import scipy
 mp.mp.dps=65
 out={'provenance':{'mpmath':mp.__version__,'scipy':scipy.__version__,'digits':mp.mp.dps},'elliptic':[],'j2':[]}
-for name,mu,j2 in [('course',398600.44,.00108263),('wgs84',398600.4418,.00108262668)]:
+for name,mu,j2 in [('otc',398600.44,.00108263),('wgs84',398600.4418,.00108262668)]:
  for label,r0,v0 in [('circular',7000.,math.sqrt(mu/7000.)),('eccentric',7500.,math.sqrt(mu*(2/7500.-1/10000.))),('high-e',6916.,math.sqrt(mu*(2/6916.-1/26600.)))]:
   r,v,m=map(mp.mpf,(r0,v0,mu));a=1/(2/r-v*v/m);e=1-r/a;n=mp.sqrt(m/a**3);P=float(2*mp.pi/n)
   for rev in [1,10,100,1000]:

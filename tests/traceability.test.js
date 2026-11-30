@@ -6,10 +6,13 @@ test('Traceability: source hashes, exact ranges, tests, draft equation numbers a
  assert.equal(matrix.sourceArchiveSha256,manifest.archiveSha256);const ids=new Set(), numbers=new Set();
  const science=fs.readFileSync(path.join(__dirname,'scientific-regression.test.js'),'utf8');
  const foundations=fs.readFileSync(path.join(__dirname,'foundations.test.js'),'utf8');
- const doc=fs.readFileSync(path.join(root,matrix.draftManuscript),'utf8');
- const equations=new Map([...doc.matchAll(/<!-- @eq ([\w-]+) -->\s*(?:\$\$|```math)\s*([\s\S]*?)\\tag\{(\d+)\}\s*(?:\$\$|```)/g)].map(m=>[m[1],Number(m[3])]));
- for(const row of matrix.records){assert.ok(!ids.has(row.id),row.id);ids.add(row.id);
-  if(row.equationNumber!==null){assert.ok(!numbers.has(row.equationNumber),row.id);numbers.add(row.equationNumber);assert.equal(equations.get(row.id),row.equationNumber);assert.ok(doc.includes(`Implementation Reference — ${row.id}, Equation (${row.equationNumber})`));}
+ const docs=new Map([matrix.draftManuscript,matrix.educationalManuscript].map(p=>[p,fs.readFileSync(path.join(root,p),'utf8')]));
+ const equationsByDoc=new Map([...docs].map(([p,doc])=>[p,new Map([...doc.matchAll(/<!-- @eq ([\w-]+) -->\s*(?:\$\$|```math)\s*([\s\S]*?)\\tag\{(\d+)\}\s*(?:\$\$|```)/g)].map(m=>[m[1],Number(m[3])]))]));
+ const equations=new Map([...equationsByDoc.values()].flatMap(m=>[...m]));
+ assert.equal(equationsByDoc.get(matrix.draftManuscript).size,matrix.draftEquationCount);
+ assert.equal(equationsByDoc.get(matrix.educationalManuscript).size,matrix.educationalEquationCount);
+ for(const row of matrix.records){const doc=docs.get(row.manuscript);assert.ok(doc,row.id);assert.ok(!ids.has(row.id),row.id);ids.add(row.id);
+  if(row.equationNumber!==null){assert.ok(!numbers.has(row.equationNumber),row.id);numbers.add(row.equationNumber);assert.equal(equationsByDoc.get(row.manuscript).get(row.id),row.equationNumber);assert.ok(doc.includes(`Implementation Reference — ${row.id}, Equation (${row.equationNumber})`));}
   let commented=false;
   for(const loc of [...row.implementation,...(row.legacyImplementation||[])]){
    const b=fs.readFileSync(path.join(root,loc.path));assert.equal(crypto.createHash('sha256').update(b).digest('hex'),loc.sha256,loc.path);const lines=b.toString().split('\n');
@@ -23,8 +26,8 @@ test('Traceability: source hashes, exact ranges, tests, draft equation numbers a
   if(row.verification.testSelector)assert.ok(foundations.includes(row.verification.testSelector),row.id);
   for(const id of row.verification.tests){if(id.startsWith('tests/'))assert.ok(fs.existsSync(path.join(root,id)),id);else assert.ok(science.includes(id),id);}
  }
- assert.equal(numbers.size,matrix.draftEquationCount);assert.equal(equations.size,numbers.size);assert.deepEqual([...numbers].sort((a,b)=>a-b),Array.from({length:numbers.size},(_,i)=>i+1));
+ assert.equal(numbers.size,matrix.draftEquationCount+matrix.educationalEquationCount);assert.equal(equations.size,numbers.size);assert.deepEqual([...numbers].sort((a,b)=>a-b),Array.from({length:numbers.size},(_,i)=>i+1));
  // Every comment in the new formula modules must have a matching registered ID and number.
  for(const file of require('../docs/module-registry.json').modules.map(m=>m.path))for(const m of fs.readFileSync(path.join(root,file),'utf8').matchAll(/@eq ([\w-]+) — Equation \((\d+)\)/g))assert.equal(equations.get(m[1]),Number(m[2]),file);
- console.log(`${ids.size} requirement records and ${numbers.size} draft equations checked; final manuscript/production integration remain open.`);
+ console.log(`${ids.size} requirement records and ${numbers.size} equations checked across engineering and educational references; final release validation remains open.`);
 });

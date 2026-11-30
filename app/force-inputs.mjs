@@ -12,7 +12,7 @@ export function createForceInputs(C, OC, T) {
         const G = OC.GRAVITY_FIELD, B = OC.THIRD_BODY;
 
         // Constants used when the caller's constants object does not give them. mu, re and J2 always
-        // come from the caller (the site's course / WGS-84 setting).
+        // come from the caller (the site's OTC/WGS-84 setting).
         const DEFAULT_CONSTANTS = {
             J3: G.J3, J4: G.J4, C22: G.C22, S22: G.S22,
             omegaE: C.omegaE,

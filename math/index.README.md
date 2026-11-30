@@ -4,6 +4,6 @@ Import named functions from `math/index.mjs`. The engine is independent of the w
 
 ```js
 import {getProfile, propagateKepler} from "./math/index.mjs";
-const {mu} = getProfile("course");
+const {mu} = getProfile("otc");
 const result = propagateKepler([7000,0,0], [0,8,0], 1800, mu);
 ```

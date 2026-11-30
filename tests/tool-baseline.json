@@ -13,7 +13,7 @@
         "math/settings.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "constants": 398600.44,
           "solver": "PD78"
         },
@@ -35,7 +35,7 @@
         "study/test-1-practice/test-1-practice-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "mu": 398600.44,
           "hohmann": {
             "type": "hohmann",
@@ -91,7 +91,7 @@
         "study/test-2-practice/test-2-practice-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "mu": 398600.44,
           "cw": [
             2.914470692987466,
@@ -136,7 +136,7 @@
         "tools/frames-and-time/frame-observatory/frame-observatory-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "r": [
             3527.551503382054,
             5062.291465750613,
@@ -217,7 +217,7 @@
         "tools/frames-and-time/solar-sidereal-day/solar-sidereal-day-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "sidereal": 86164.09053899306,
           "travel": 0.006844773139576971
         },
@@ -248,7 +248,7 @@
         "tools/inertial-frame/ground-track/ground-track-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "position": {
             "x": 613.790779899849,
             "y": 5074.866263778244,
@@ -289,7 +289,7 @@
         "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "mode": "coplanar",
           "constants": {
             "MU": 398600.44,
@@ -528,7 +528,7 @@
         "tools/inertial-frame/mechanical-energy/mechanical-energy-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "nu": 0.6,
           "R": 6893.100909685967,
           "V": 7.940608195282431,
@@ -573,7 +573,7 @@
         "tools/inertial-frame/orbit-equation/orbit-equation-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "r": 7261.852640371834,
           "rp": 7200,
           "ra": 8800,
@@ -610,7 +610,7 @@
         "tools/inertial-frame/orbital-elements/orbital-elements-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "r": 7261.852640371834,
           "hp": 821.8630000000003,
           "ha": 2421.8630000000003,
@@ -669,7 +669,7 @@
         "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "type": "hohmann",
           "R1": 7000,
           "R2": 14000,
@@ -728,7 +728,7 @@
         "tools/inertial-frame/perturbations/perturbations-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "rates": {
             "p": 7920,
             "n": 0.0008823358115677953,
@@ -787,7 +787,7 @@
         "tools/inertial-frame/sun-synchronous/sun-synchronous-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "inclination": 1.708222132158365,
           "raan": 31.97129466419817
         },
@@ -818,7 +818,7 @@
         "tools/relative-frame/burn-sandbox/burn-sandbox-math.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "path": [
             [
               9.184850993605148e-16,
@@ -2078,7 +2078,7 @@
         "math/relative-motion/rpo.js"
       ],
       "profiles": {
-        "course": {
+        "otc": {
           "cw": [
             2.914470692987466,
             2.232515873993873,
@@ -2286,7 +2286,7 @@
   "settings": {
     "switch": "wgs84",
     "reload": "wgs84",
-    "shared": "course",
+    "shared": "otc",
     "afterSharedReload": "wgs84"
   },
   "pilot": {
@@ -2300,7 +2300,7 @@
     }
   },
   "propagationModes": {
-    "course": {
+    "otc": {
       "kepler": {
         "rect": {
           "rho": [

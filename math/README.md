@@ -9,7 +9,7 @@ Native ECMAScript modules, no DOM or application state. Import named functions f
 | `foundations/vectors.mjs` | Vector/matrix operations, angle wrapping and unit conversion |
 | `foundations/numerics.mjs` | Numerical root solving and interpolation |
 | `foundations/constants/shared.mjs` | Common physical data, atmospheric table, ephemeris coefficients and educational constants |
-| `foundations/constants/profiles/course.mjs` | Original course constant values |
+| `foundations/constants/profiles/otc.mjs` | Original OTC constant values |
 | `foundations/constants/profiles/wgs84.mjs` | WGS84-based Earth values and documented supplementary EGM96 data |
 | `foundations/constants/profiles.mjs` | Immutable profile registry, explicit lookup and validation |
 | `time/time.mjs` | Julian date, sidereal angle and approximate solar/lunar ephemerides |
@@ -32,3 +32,5 @@ Native ECMAScript modules, no DOM or application state. Import named functions f
 
 Each module guide explains API, units, applicability and equation references. See `docs/module-registry.json` and `docs/traceability.json` for exact paths and tests.
 
+
+The engineering manuscript covers general-purpose engineering relationships. Educational-only variants (for example, ignition-mass burn-duration approximations) are scoped separately; their pre-existing equation IDs are preserved in `docs/EDUCATIONAL_MATHEMATICS.md` and `docs/traceability.json`.

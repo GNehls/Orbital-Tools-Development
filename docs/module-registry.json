@@ -56,7 +56,7 @@
       "path": "math/foundations/constants/profiles.mjs",
       "purpose": "Frozen constant profiles and gravitational parameter validation",
       "dependencies": [
-        "math/foundations/constants/profiles/course.mjs",
+        "math/foundations/constants/profiles/otc.mjs",
         "math/foundations/constants/profiles/wgs84.mjs",
         "math/foundations/constants/shared.mjs"
       ],
@@ -584,14 +584,14 @@
       "subsystem": "foundations"
     },
     {
-      "path": "math/foundations/constants/profiles/course.mjs",
-      "purpose": "Authoritative physical constant definitions and provenance",
+      "path": "math/foundations/constants/profiles/otc.mjs",
+      "purpose": "Frozen OTC Constants profile; numerical values unchanged",
       "dependencies": [],
       "tests": [
         "tests/foundations.test.js"
       ],
       "equationIds": [],
-      "guide": "math/foundations/constants/profiles/course.README.md",
+      "guide": "math/foundations/constants/profiles/otc.README.md",
       "subsystem": "foundations"
     },
     {

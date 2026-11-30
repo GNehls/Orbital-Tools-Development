@@ -35,8 +35,8 @@ Math.random = () => {
 };
 
 const COUNT = 200;
-// The course constants, which Test 1 Practice always uses (math/constants/course.js).
-const { mu: MU, re: R_EARTH } = require("../math/index.mjs").constants.SETS.course;
+// The OTC Constants, which Test 1 Practice always uses (math/foundations/constants/profiles/otc.mjs).
+const { mu: MU, re: R_EARTH } = require("../math/index.mjs").constants.SETS.otc;
 const G0 = 9.81;
 const D2R = Math.PI / 180;
 const R2D = 180 / Math.PI;

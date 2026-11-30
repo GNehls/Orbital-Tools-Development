@@ -4,9 +4,9 @@
 
 ## 3. Physical constants and model selection (initial inventory)
 
-The engine provides two named sets of Earth constants: the course values and the WGS84-labeled values. The new `profiles.mjs` file copies the original values without changing them. `getProfile(id)` selects a set. The engine requires an explicit positive gravitational parameter, rather than assuming Earth. The stored objects cannot be modified. The table lists initial constants; the force-model sections will explain the remaining parameters and their provenance. Matching original values is not the same as independently validating their physical sources.
+The engine provides two named sets of Earth constants: the OTC Constants and the WGS84-labeled values. The new `profiles.mjs` file copies the original values without changing them. `getProfile(id)` selects a set. The engine requires an explicit positive gravitational parameter, rather than assuming Earth. The stored objects cannot be modified. The table lists initial constants; the force-model sections will explain the remaining parameters and their provenance. Matching original values is not the same as independently validating their physical sources.
 
-| Parameter | Units | Course | WGS84-labeled profile |
+| Parameter | Units | OTC Constants | WGS84-labeled profile |
 |---|---|---:|---:|
 | $`\mu`$ central-body gravitational parameter | km³/s² | 398600.44 | 398600.4418 |
 | $`R_e`$ equatorial reference radius | km | 6378.137 | 6378.137 |
@@ -16,7 +16,7 @@ The engine provides two named sets of Earth constants: the course values and the
 | $`J_{22}`$ tesseral amplitude | 1 | 1.8e-6 | derived below |
 | $`\lambda_{22}`$ tesseral phase longitude | deg east | -15 | derived below |
 
-**Implementation Reference — CON-001 (configuration, not a numbered equation).** `math/foundations/constants/profiles/course.mjs` and `math/foundations/constants/profiles/wgs84.mjs`; `math/foundations/constants/profiles.mjs::getProfile / validateMu` lines 8–10; `tests/verify-constant-profiles.js` verifies the original constant values. **Status:** confirmed correct reproduction of legacy values; primary-source provenance and model appropriateness remain unverified. The WGS84-labeled set includes EGM96 coefficients and is not a full WGS84 geodetic/gravity realization.
+**Implementation Reference — CON-001 (configuration, not a numbered equation).** `math/foundations/constants/profiles/otc.mjs` and `math/foundations/constants/profiles/wgs84.mjs`; `math/foundations/constants/profiles.mjs::getProfile / validateMu` lines 8–10; `tests/verify-constant-profiles.js` verifies the original constant values. **Status:** confirmed correct reproduction of legacy values; primary-source provenance and model appropriateness remain unverified. The WGS84-labeled set includes EGM96 coefficients and is not a full WGS84 geodetic/gravity realization.
 
 Sunlight transfers momentum to a spacecraft. The reference irradiance $`S_0`$ is the solar energy received per unit area per second at one astronomical unit (AU, the conventional Earth–Sun distance). The light speed $`c`$ is in m/s. The radiation pressure $`P_\odot`$ is in N/m² for light striking and being absorbed by a surface directly facing the Sun. Reflection and distance are included later in the solar radiation pressure model.
 

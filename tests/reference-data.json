@@ -10,7 +10,7 @@
     "atol": 1e-13
   },
   "profiles": {
-    "course": {
+    "otc": {
       "mu": 398600.44,
       "re": 6378.137,
       "J2": 0.00108263
@@ -33,8 +33,8 @@
   },
   "twoBody": [
     {
-      "id": "course-circular-0",
-      "profile": "course",
+      "id": "otc-circular-0",
+      "profile": "otc",
       "kind": "circular",
       "r": [
         7000.0,
@@ -65,8 +65,8 @@
       }
     },
     {
-      "id": "course-circular-1",
-      "profile": "course",
+      "id": "otc-circular-1",
+      "profile": "otc",
       "kind": "circular",
       "r": [
         7000.0,
@@ -97,8 +97,8 @@
       }
     },
     {
-      "id": "course-circular-2",
-      "profile": "course",
+      "id": "otc-circular-2",
+      "profile": "otc",
       "kind": "circular",
       "r": [
         7000.0,
@@ -129,8 +129,8 @@
       }
     },
     {
-      "id": "course-circular-3",
-      "profile": "course",
+      "id": "otc-circular-3",
+      "profile": "otc",
       "kind": "circular",
       "r": [
         7000.0,
@@ -161,8 +161,8 @@
       }
     },
     {
-      "id": "course-example-4",
-      "profile": "course",
+      "id": "otc-example-4",
+      "profile": "otc",
       "kind": "example",
       "r": [
         7000.0,
@@ -193,8 +193,8 @@
       }
     },
     {
-      "id": "course-example-5",
-      "profile": "course",
+      "id": "otc-example-5",
+      "profile": "otc",
       "kind": "example",
       "r": [
         7000.0,
@@ -225,8 +225,8 @@
       }
     },
     {
-      "id": "course-example-6",
-      "profile": "course",
+      "id": "otc-example-6",
+      "profile": "otc",
       "kind": "example",
       "r": [
         7000.0,
@@ -257,8 +257,8 @@
       }
     },
     {
-      "id": "course-high-e-7",
-      "profile": "course",
+      "id": "otc-high-e-7",
+      "profile": "otc",
       "kind": "high-e",
       "r": [
         7000.0,
@@ -289,8 +289,8 @@
       }
     },
     {
-      "id": "course-parabolic-8",
-      "profile": "course",
+      "id": "otc-parabolic-8",
+      "profile": "otc",
       "kind": "parabolic",
       "r": [
         7000.0,
@@ -321,8 +321,8 @@
       }
     },
     {
-      "id": "course-parabolic-9",
-      "profile": "course",
+      "id": "otc-parabolic-9",
+      "profile": "otc",
       "kind": "parabolic",
       "r": [
         7000.0,
@@ -353,8 +353,8 @@
       }
     },
     {
-      "id": "course-hyperbolic-10",
-      "profile": "course",
+      "id": "otc-hyperbolic-10",
+      "profile": "otc",
       "kind": "hyperbolic",
       "r": [
         7000.0,
@@ -385,8 +385,8 @@
       }
     },
     {
-      "id": "course-hyperbolic-11",
-      "profile": "course",
+      "id": "otc-hyperbolic-11",
+      "profile": "otc",
       "kind": "hyperbolic",
       "r": [
         7000.0,
@@ -417,8 +417,8 @@
       }
     },
     {
-      "id": "course-radial-out-12",
-      "profile": "course",
+      "id": "otc-radial-out-12",
+      "profile": "otc",
       "kind": "radial-out",
       "r": [
         7000.0,
@@ -867,7 +867,7 @@
   ],
   "ric": [
     {
-      "profile": "course",
+      "profile": "otc",
       "target": {
         "r": [
           5362.311101832846,
@@ -979,7 +979,7 @@
   ],
   "conics": [
     {
-      "profile": "course",
+      "profile": "otc",
       "kind": "circular",
       "r": [
         7000.0,
@@ -993,7 +993,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "kind": "elliptical",
       "r": [
         7000.0,
@@ -1007,7 +1007,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "kind": "parabolic",
       "r": [
         7000.0,
@@ -1021,7 +1021,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "kind": "hyperbolic",
       "r": [
         7000.0,
@@ -1035,7 +1035,7 @@
       ]
     },
     {
-      "profile": "course",
+      "profile": "otc",
       "kind": "radial",
       "r": [
         7000.0,
@@ -4452,7 +4452,7 @@
     "method": "SciPy intrinsic ZXZ rotations; radial/transverse velocity and conic energy; DOP853 basis differentiation; Decimal GMST model",
     "conics": [
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "circular",
         "el": {
           "p": 12000.0,
@@ -4503,7 +4503,7 @@
         "a": 12000.0
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "circular",
         "el": {
           "p": 12000.0,
@@ -4554,7 +4554,7 @@
         "a": 12000.0
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "circular",
         "el": {
           "p": 12000.0,
@@ -4605,7 +4605,7 @@
         "a": 12000.0
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "elliptical",
         "el": {
           "p": 12000.0,
@@ -4656,7 +4656,7 @@
         "a": 12500.0
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "elliptical",
         "el": {
           "p": 12000.0,
@@ -4707,7 +4707,7 @@
         "a": 12500.0
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "elliptical",
         "el": {
           "p": 12000.0,
@@ -4758,7 +4758,7 @@
         "a": 14285.714285714286
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "elliptical",
         "el": {
           "p": 12000.0,
@@ -4809,7 +4809,7 @@
         "a": 6000002999.762601
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "parabolic",
         "el": {
           "p": 12000.0,
@@ -4860,7 +4860,7 @@
         "a": null
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "parabolic",
         "el": {
           "p": 12000.0,
@@ -4911,7 +4911,7 @@
         "a": null
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "hyperbolic",
         "el": {
           "p": 12000.0,
@@ -4962,7 +4962,7 @@
         "a": -9600.0
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "hyperbolic",
         "el": {
           "p": 12000.0,
@@ -5013,7 +5013,7 @@
         "a": -4000.0
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "elliptical",
         "el": {
           "p": 12000.0,
@@ -5064,7 +5064,7 @@
         "a": 12000.000000000002
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "hyperbolic",
         "el": {
           "p": 12000.0,
@@ -5780,7 +5780,7 @@
     ],
     "ric": [
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": false,
         "target": {
           "r": [
@@ -5845,7 +5845,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": true,
         "target": {
           "r": [
@@ -6339,7 +6339,7 @@
     ],
     "states": [
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "near-parabolic-bound",
         "r": [
           7000.0,
@@ -6366,7 +6366,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "near-parabolic-open",
         "r": [
           7000.0,
@@ -6393,7 +6393,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "inclined",
         "r": [
           7000.0,
@@ -6420,7 +6420,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "radial-in",
         "r": [
           7000.0,
@@ -6447,7 +6447,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "radial-rest",
         "r": [
           7000.0,
@@ -6474,7 +6474,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "radial-escape",
         "r": [
           7000.0,
@@ -6501,7 +6501,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "radial-escape-back",
         "r": [
           7000.0,
@@ -6528,7 +6528,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "radial-bound-back",
         "r": [
           7000.0,
@@ -6555,7 +6555,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "radial-parabolic",
         "r": [
           7000.0,
@@ -6582,7 +6582,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "kind": "tiny-time",
         "r": [
           7000.0,
@@ -6881,7 +6881,7 @@
     ],
     "collisions": [
       {
-        "profile": "course",
+        "profile": "otc",
         "r": [
           7000.0,
           0.0,
@@ -6895,7 +6895,7 @@
         "dt": 920.6022008323591
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "r": [
           7000.0,
           0.0,
@@ -6909,7 +6909,7 @@
         "dt": 1031.3762579300083
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "r": [
           7000.0,
           0.0,
@@ -6923,7 +6923,7 @@
         "dt": 407.2146189630008
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "r": [
           7000.0,
           0.0,
@@ -6998,7 +6998,7 @@
     "method": "Complex-step potential gradients, SI drag/radiation, 60-digit direct tidal acceleration, independently evaluated legacy ephemeris series, DOP853 tolerance cross-check",
     "forces": [
       {
-        "profile": "course",
+        "profile": "otc",
         "r": [
           6700.0,
           1200.0,
@@ -7064,7 +7064,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "r": [
           -7000.0,
           0.0,
@@ -7130,7 +7130,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "r": [
           0.0,
           0.0,
@@ -7396,7 +7396,7 @@
     ],
     "trajectories": [
       {
-        "profile": "course",
+        "profile": "otc",
         "forces": [
           "j2"
         ],
@@ -7430,7 +7430,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "forces": [
           "j34"
         ],
@@ -7464,7 +7464,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "forces": [
           "j22"
         ],
@@ -7498,7 +7498,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "forces": [
           "drag"
         ],
@@ -7532,7 +7532,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "forces": [
           "sun",
           "moon"
@@ -7567,7 +7567,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "forces": [
           "srp"
         ],
@@ -7601,7 +7601,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "forces": [
           "j2",
           "j34",
@@ -7641,7 +7641,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "forces": [
           "j2",
           "j22"
@@ -8002,7 +8002,7 @@
     "method": "DOP853 independent central/J2 trajectories and terminal spherical radius events; no production JS",
     "cases": [
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "elliptical",
         "r": [
           7000.0,
@@ -8035,7 +8035,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "elliptical",
         "r": [
           7000.0,
@@ -8068,7 +8068,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "elliptical",
         "r": [
           7000.0,
@@ -8101,7 +8101,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "elliptical",
         "r": [
           7000.0,
@@ -8134,7 +8134,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "elliptical",
         "r": [
           7000.0,
@@ -8167,7 +8167,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "inclined-j2",
         "r": [
           6700.0,
@@ -8200,7 +8200,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "inclined-j2",
         "r": [
           6700.0,
@@ -8233,7 +8233,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "inclined-j2",
         "r": [
           6700.0,
@@ -8266,7 +8266,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "inclined-j2",
         "r": [
           6700.0,
@@ -8299,7 +8299,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "inclined-j2",
         "r": [
           6700.0,
@@ -8332,7 +8332,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "hyperbolic",
         "r": [
           7000.0,
@@ -8365,7 +8365,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "hyperbolic",
         "r": [
           7000.0,
@@ -8398,7 +8398,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "hyperbolic",
         "r": [
           7000.0,
@@ -8431,7 +8431,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "hyperbolic",
         "r": [
           7000.0,
@@ -8464,7 +8464,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "hyperbolic",
         "r": [
           7000.0,
@@ -8497,7 +8497,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "high-e",
         "r": [
           7000.0,
@@ -8530,7 +8530,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "high-e",
         "r": [
           7000.0,
@@ -8563,7 +8563,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "high-e",
         "r": [
           7000.0,
@@ -8596,7 +8596,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "high-e",
         "r": [
           7000.0,
@@ -8629,7 +8629,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "high-e",
         "r": [
           7000.0,
@@ -9324,7 +9324,7 @@
     ],
     "events": [
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "elliptical",
         "r": [
           7000.0,
@@ -9353,7 +9353,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "elliptical",
         "r": [
           7000.0,
@@ -9382,7 +9382,7 @@
         }
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "radial",
         "r": [
           7000.0,
@@ -9500,7 +9500,7 @@
     ],
     "longArcs": [
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "LEO",
         "turns": 5,
         "r": [
@@ -9735,7 +9735,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "GPS",
         "turns": 2,
         "r": [
@@ -9970,7 +9970,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "Molniya",
         "turns": 2,
         "r": [
@@ -10205,7 +10205,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "GEO",
         "turns": 3,
         "r": [
@@ -10440,7 +10440,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "label": "transfer",
         "turns": 1,
         "r": [
@@ -11855,7 +11855,7 @@
     "method": "SciPy expm of dimensionless CW dynamics, DOP853 independent trajectories, five-point coordinate derivatives, independent SciPy Euler rotations and shrinking-offset linearization",
     "cw": [
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 7000.0,
         "n": 0.0010780076104384723,
         "t": 0.0,
@@ -11927,7 +11927,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 7000.0,
         "n": 0.0010780076104384723,
         "t": 9.276372358755953e-06,
@@ -11999,7 +11999,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 7000.0,
         "n": 0.0010780076104384723,
         "t": -0.27829117076267856,
@@ -12071,7 +12071,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 7000.0,
         "n": 0.0010780076104384723,
         "t": 417.4367561440179,
@@ -12143,7 +12143,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 7000.0,
         "n": 0.0010780076104384723,
         "t": -1113.1646830507143,
@@ -12215,7 +12215,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 7000.0,
         "n": 0.0010780076104384723,
         "t": 2914.258325423112,
@@ -12287,7 +12287,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 7000.0,
         "n": 0.0010780076104384723,
         "t": 5828.516650846224,
@@ -12359,7 +12359,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 7000.0,
         "n": 0.0010780076104384723,
         "t": 12708.630131495654,
@@ -12431,7 +12431,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 42164.0,
         "n": 7.292159845331075e-05,
         "t": 0.0,
@@ -12503,7 +12503,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 42164.0,
         "n": 7.292159845331075e-05,
         "t": 0.0001371335819853519,
@@ -12575,7 +12575,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 42164.0,
         "n": 7.292159845331075e-05,
         "t": -4.114007459560557,
@@ -12647,7 +12647,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 42164.0,
         "n": 7.292159845331075e-05,
         "t": 6171.011189340836,
@@ -12719,7 +12719,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 42164.0,
         "n": 7.292159845331075e-05,
         "t": -16456.029838242226,
@@ -12791,7 +12791,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 42164.0,
         "n": 7.292159845331075e-05,
         "t": 43081.78537256351,
@@ -12863,7 +12863,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 42164.0,
         "n": 7.292159845331075e-05,
         "t": 86163.57074512701,
@@ -12935,7 +12935,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "radius": 42164.0,
         "n": 7.292159845331075e-05,
         "t": 187873.00731993208,
@@ -14161,7 +14161,7 @@
     ],
     "exact": [
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": false,
         "t": -600.0,
         "target": {
@@ -14208,7 +14208,7 @@
         "sensitivity": 2.2303888483837488e-11
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": false,
         "t": 0.0,
         "target": {
@@ -14255,7 +14255,7 @@
         "sensitivity": 1.1020978426874099e-11
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": false,
         "t": 37.5,
         "target": {
@@ -14302,7 +14302,7 @@
         "sensitivity": 3.3931463210090767e-12
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": false,
         "t": 800.0,
         "target": {
@@ -14349,7 +14349,7 @@
         "sensitivity": 1.0155071278336799e-11
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": true,
         "t": -600.0,
         "target": {
@@ -14396,7 +14396,7 @@
         "sensitivity": 4.721905286789811e-12
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": true,
         "t": 0.0,
         "target": {
@@ -14443,7 +14443,7 @@
         "sensitivity": 6.147964095108519e-12
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": true,
         "t": 37.5,
         "target": {
@@ -14490,7 +14490,7 @@
         "sensitivity": 5.4529275846280605e-12
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "j2": true,
         "t": 800.0,
         "target": {
@@ -14915,7 +14915,7 @@
     ],
     "mappings": [
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -14944,7 +14944,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -14973,7 +14973,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -15002,7 +15002,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -15031,7 +15031,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -15060,7 +15060,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -15089,7 +15089,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -15118,7 +15118,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -15147,7 +15147,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "target": {
           "a": 7000.0,
           "e": 0,
@@ -15439,7 +15439,7 @@
     ],
     "linear": [
       {
-        "profile": "course",
+        "profile": "otc",
         "f": 1.0,
         "n": 0.0010780076104384723,
         "t": 1000.0,
@@ -15493,7 +15493,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "f": 0.1,
         "n": 0.0010780076104384723,
         "t": 1000.0,
@@ -15547,7 +15547,7 @@
         ]
       },
       {
-        "profile": "course",
+        "profile": "otc",
         "f": 0.01,
         "n": 0.0010780076104384723,
         "t": 1000.0,

@@ -1,7 +1,7 @@
 import * as math from '../../math/index.mjs';
 // test-1-practice-math.js
 // Test 1 Practice's own math, written as the course teaches it: constants for the problem sections, Kepler's equation that keeps whole turns, COEs from r and v, Hohmann transfers and plane changes, ground tracks with the course 15 deg/h Earth, coplanar and co-orbital rendezvous with universal-variable Kepler, and the scene geometry.
-// It joins TestReviewMath (study/practice-common.js), built from the course constants whatever the
+// It joins TestReviewMath (study/practice-common.js), built from the OTC Constants whatever the
 // site's settings say, and uses canonical scientific functions and retains documented course-specific conventions.
 // No DOM. Load after study/practice-common.js.
 (function (global) {
@@ -11,7 +11,7 @@ import * as math from '../../math/index.mjs';
     if (!TRM) throw new Error('test-1-practice-math.js: load study/practice-common.js first');
 
     /* Constants for the problem sections ---------------------------------------------------------- */
-    TRM.define('course', [], function (C, OC) {
+    TRM.define('otc', [], function (C, OC) {
         const MU = C.mu;                              // km^3/s^2
         const R_EARTH = C.re;                         // km
         const G0 = C.g0;                              // m/s^2

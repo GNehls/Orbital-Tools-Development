@@ -31,9 +31,9 @@ function check(name, fn) {
 }
 const saved = () => (stored.has(KEY) ? JSON.parse(stored.get(KEY)) : null);
 
-check('starts on the defaults: course constants, Kepler, PD78, no forces, CW, rectilinear, clock time', () => {
+check('starts on the defaults: OTC Constants, Kepler, PD78, no forces, CW, rectilinear, clock time', () => {
     const s = S.get();
-    assert.strictEqual(s.constants, 'course');
+    assert.strictEqual(s.constants, 'otc');
     assert.strictEqual(s.propagator, 'kepler');
     assert.strictEqual(s.solver, 'PD78');
     assert.deepStrictEqual(s.forces, { j2: false, j34: false, j22: false, drag: false, sun: false, moon: false, srp: false });
@@ -41,13 +41,13 @@ check('starts on the defaults: course constants, Kepler, PD78, no forces, CW, re
     assert.strictEqual(s.ricAxes, 'rectilinear');
     assert.strictEqual(s.cwOverlay, false);
     assert.strictEqual(s.startMs, null);
-    assert.strictEqual(S.active(), OC.SETS.course);
+    assert.strictEqual(S.active(), OC.SETS.otc);
     assert.ok(S.isDefault());
 });
 
 check('unknown or damaged values fall back to the defaults', () => {
     const n = S.normalize({ constants: 'moon', propagator: 7, solver: 'RK9', forces: { j2: 'yes', drag: true, bogus: true }, ricModel: null, startMs: 'not a date' });
-    assert.strictEqual(n.constants, 'course');
+    assert.strictEqual(n.constants, 'otc');
     assert.strictEqual(n.propagator, 'kepler');
     assert.strictEqual(n.solver, 'PD78');
     assert.strictEqual(n.forces.j2, false);
@@ -76,10 +76,10 @@ check('set saves to storage, tells listeners which keys changed, and never saves
 check('OrbitMath follows the constants setting', () => {
     assert.strictEqual(OM.constants.mu, OC.SETS.wgs84.mu);
     assert.strictEqual(OM.rpo.MU, OC.SETS.wgs84.mu);
-    S.set({ constants: 'course' });
-    assert.strictEqual(OM.constants.mu, OC.SETS.course.mu);
-    assert.strictEqual(OM.rpo.MU, OC.SETS.course.mu);
-    assert.strictEqual(OM.frames.GEO_RADIUS, Math.cbrt(OC.SETS.course.mu / OC.SETS.course.omegaE ** 2));
+    S.set({ constants: 'otc' });
+    assert.strictEqual(OM.constants.mu, OC.SETS.otc.mu);
+    assert.strictEqual(OM.rpo.MU, OC.SETS.otc.mu);
+    assert.strictEqual(OM.frames.GEO_RADIUS, Math.cbrt(OC.SETS.otc.mu / OC.SETS.otc.omegaE ** 2));
 });
 
 check('forces merge one at a time', () => {
@@ -128,7 +128,16 @@ check('damaged or old links are refused, so the page falls back to its own setti
     assert.throws(() => Panel.decodeShare(old), /version/);
     // A link with nonsense values decodes, and the store cleans it up.
     const odd = Panel.decodeShare(Buffer.from(JSON.stringify({ v: Panel.VERSION, s: { constants: 'mars' }, p: null })).toString('base64url'));
-    assert.strictEqual(S.normalize(odd.settings).constants, 'course');
+    assert.strictEqual(S.normalize(odd.settings).constants, 'otc');
+});
+
+check('OTC profile naming and retired persisted identifier normalization', () => {
+    assert.deepStrictEqual(Object.keys(OC.SETS), ['otc', 'wgs84']);
+    assert.strictEqual(OC.SETS.otc.name, 'OTC Constants');
+    assert.strictEqual(S.normalize({ constants: 'course', solver: 'RK4' }).constants, 'otc');
+    assert.strictEqual(S.normalize({ constants: 'course', solver: 'RK4' }).solver, 'RK4');
+    assert.strictEqual(S.normalize({ constants: 'wgs84' }).constants, 'wgs84');
+    S.reset();
 });
 
 console.log(`\n${passed} passed, ${failed} failed`);

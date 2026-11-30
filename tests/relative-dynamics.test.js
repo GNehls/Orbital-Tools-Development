@@ -30,7 +30,7 @@ for(const c of data.mappings)test(`Course element mapping ${c.profile} i=${c.tar
  stateNear(m.stateFromRmoe(r2,c.n),s,1e-8,1e-11);
  console.log({profile:c.profile,i:c.target.i,f:c.f,mapErrorKm:dist(s.slice(0,3),c.exact.slice(0,3)),mapRateErrorKmS:dist(s.slice(3),c.exact.slice(3))});
 });
-for(const profile of ['course','wgs84'])test(`CW linearization error reduces quadratically ${profile}`,async()=>{
+for(const profile of ['otc','wgs84'])test(`CW linearization error reduces quadratically ${profile}`,async()=>{
  const m=await api,C=m.getProfile(profile),cases=data.linear.filter(x=>x.profile===profile),errors=[];
  for(const c of cases){const opts={mu:C.mu,epoch};const s=m.createRelativeMotionService(c.target,c.chase,opts).stateAt(c.t),cw=m.cwPropagate(c.state,c.n,c.t);stateNear(cw,c.cw,1e-9,1e-12);stateNear([...s.rho,...s.rhoDot],c.nonlinear);errors.push(dist(cw.slice(0,3),s.rho));}
  assert.ok(errors[0]/errors[1]>90&&errors[1]/errors[2]>90);console.log({profile,positionLinearizationErrorsKm:errors});

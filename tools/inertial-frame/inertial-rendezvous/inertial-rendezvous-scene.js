@@ -31,7 +31,7 @@ import {getRendezvousGeometryModel, getRendezvousModel} from "./inertial-rendezv
     function segments(model) {
         if (!model) return [{ key: 'overview', from: 0, to: 1, t0: 0, t1: 1 }];
 
-        const mu = (model.constants && model.constants.MU) || modelInputs.SETS.course.mu;
+        const mu = (model.constants && model.constants.MU) || modelInputs.SETS.otc.mu;
         const T_target = circularPeriod(model.Rtarget || model.Rchase, mu);
         const t_together = 0.08 * T_target;
 
@@ -97,7 +97,7 @@ import {getRendezvousGeometryModel, getRendezvousModel} from "./inertial-rendezv
     /* 3D Scene Constructor                                               */
     /* ------------------------------------------------------------------ */
     function create(THREE, dom, constants = {}) {
-        const R_E = constants.R_EARTH || modelInputs.SETS.course.re;
+        const R_E = constants.R_EARTH || modelInputs.SETS.otc.re;
         const FOV_DEG = 40;
         const TAN_HALF_FOV = Math.tan((FOV_DEG / 2) * D2R);
         const MIN_CAMERA_DISTANCE = 1.8;

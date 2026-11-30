@@ -11,7 +11,7 @@ from scipy.interpolate import BPoly
 from scipy.optimize import brentq
 
 OUT = Path(__file__).with_name('reference-data.json')
-PROFILES = {'course': dict(mu=398600.44, re=6378.137, J2=1.08263e-3),
+PROFILES = {'otc': dict(mu=398600.44, re=6378.137, J2=1.08263e-3),
             'wgs84': dict(mu=398600.4418, re=6378.137, J2=1.08262668e-3)}
 
 def integrate(r, v, dt, c, j2=False, rtol=2.5e-14, atol=1e-13):
@@ -131,9 +131,9 @@ def cowell_cases():
     from scipy.special import eval_legendre
     # Explicit original model constants. Only the required altitude bands for these cases.
     earths={name:{**p,'J3':-2.5327e-6,'J4':-1.6196e-6,
-      'J22':1.8e-6 if name=='course' else 1.8154298665865448e-6,
-      'LON22':-15 if name=='course' else -14.92878457844176,
-      'omegaE':7.2921e-5 if name=='course' else 7.292115e-5} for name,p in PROFILES.items()}
+      'J22':1.8e-6 if name=='otc' else 1.8154298665865448e-6,
+      'LON22':-15 if name=='otc' else -14.92878457844176,
+      'omegaE':7.2921e-5 if name=='otc' else 7.292115e-5} for name,p in PROFILES.items()}
     au=149597870.7; mu_s=132712440018.;mu_m=4902.800066;pressure=1361/299792458
     # Use literal inputs as specified in shared.js. Density bands for independent trajectories.
     density_rows=np.array([[250,7.248e-11,45.546],[300,2.418e-11,53.628],[350,9.518e-12,53.298],[400,3.725e-12,58.515],[450,1.585e-12,60.828],[500,6.967e-13,63.822],[600,1.454e-13,71.835],[700,3.614e-14,88.667],[800,1.17e-14,124.64],[900,5.245e-15,181.05],[1000,3.019e-15,268]])

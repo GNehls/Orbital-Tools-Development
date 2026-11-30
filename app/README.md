@@ -22,3 +22,5 @@ These are not interchangeable with the mathematical public API. Some existing se
 
 
 See [architecture](../ARCHITECTURE.md). The scientific library must not import application modules.
+
+`tool-capabilities.mjs` defines the engineering options for each standalone tool. `settings.mjs` distinguishes persisted requested choices from effective page-scoped choices. Unsupported edits and shared-link options cannot enable incompatible mathematical models; inactive choices are retained for compatible tools. Educational problem generation reads its own model and constants, not this settings store.

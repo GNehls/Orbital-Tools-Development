@@ -3,7 +3,7 @@ import {createCwDisplay} from '../../app/cw-display.mjs';
 import {angles} from '../../app/orbit-units.mjs';
 // test-2-practice-math.js
 // Test 2 Practice's own math, written as the course teaches it: relative motion with CW, RMOEs, the element-difference method and the names of the motions.
-// It joins TestReviewMath (study/practice-common.js), built from the course constants whatever the
+// It joins TestReviewMath (study/practice-common.js), built from the OTC Constants whatever the
 // site's settings say, and uses canonical scientific functions and retains documented course-specific conventions.
 // No DOM. Load after study/practice-common.js.
 (function (global) {

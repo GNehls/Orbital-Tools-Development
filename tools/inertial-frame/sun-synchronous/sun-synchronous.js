@@ -304,7 +304,7 @@ import {getSunSyncModel} from "./sun-synchronous-math.js";
         setText($('eq-a'), `a = ${Math.round(a).toLocaleString('en-US')} km`);
         setText($('eq-i'), `${(sunSyncInclination(a) * R2D).toFixed(2)}°`);
         setText($('eq-cos'), `= ${cosI.toFixed(4).replace('-', '−')}`);
-        // The constants line follows the constants setting (the HTML holds the course values).
+        // The constants line follows the constants setting (the HTML holds the OTC values).
         const plain = (v) => v.toLocaleString('en-US', { maximumFractionDigits: 6 });
         setText($('eq-year'), `Ω̇ = 360° / ${YEAR_DAYS} days`);
         setText($('eq-constants'), `J₂ = ${plain(J2 * 1000)} × 10⁻³, Rₑ = ${plain(RE)} km, μ = ${plain(MU)} km³/s². Circular orbit.`);

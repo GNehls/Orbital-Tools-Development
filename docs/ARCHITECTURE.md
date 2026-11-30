@@ -102,7 +102,7 @@ No new directory per force or per function. Split a file only when it contains i
 
 | Module | Direct dependencies permitted | Responsibility |
 |---|---|---|
-| constants | none | immutable, source-attributed physical and course constants |
+| constants | none | immutable, source-attributed physical and OTC Constants |
 | vectors | none | generic vector and small-matrix operations; no orbital semantics |
 | numerics | vectors if needed | root solving, polynomial interpolation, linear solves; no website settings |
 | time | constants | explicit UTC/UT1/TT inputs according to supported fidelity; approximate ephemeris functions |
@@ -271,7 +271,7 @@ Template `tools/_template/tool-template/tool-template-math.js` remains protected
 | CW | closed-form vs independently integrated linear ODE, STM composition/inverse, cross-track harmonic, bounded NMC, secular drift, transfer endpoint and singular times, velocity impulse | `rpo-math.test.js`, `relative-motion-explorer.test.js`, `cw-error-table.js` |
 | REL / RMOE | independent target/chase inertial differences, finite-differenced rotating axes and coordinate rates with J2, moving target epoch, rectilinear/curvilinear round trips away from singularities, CW nonlinear small-separation convergence, local COE approximation bounds, drift/phase sign | `ric-model.test.js`, `rpo-math.test.js`, `relative-motion-explorer.test.js` |
 | MAN / GND / SEC | Hohmann energy/time/Δv, plane-change vector geometry, rendezvous arrival, ground-track longitude sign and wrapping, sun-sync secular node rate, averaged drag quadrature convergence, GEO libration/AGM independent quadrature and limiting periods, distinguish approximate from integrated force models | `orbits-math.test.js`, `perturbations.test.js` |
-| EDU | original course constants, seeded generated questions, answer rounding and units, compare equivalent practice/shared formulas; verify intentional differences | `review-math-cross-check.test.js`, `test-1-problems.test.js`, `test-2-problems.test.js`, `_tests/golden/` |
+| EDU | original OTC Constants, seeded generated questions, answer rounding and units, compare equivalent practice/shared formulas; verify intentional differences | `review-math-cross-check.test.js`, `test-1-problems.test.js`, `test-2-problems.test.js`, `_tests/golden/` |
 | APP | all 12 tool pages, home settings, two practice pages, template/loader, changed constants and model settings, saved links, no console errors, deterministic epoch and animations, user controls, visual axes and burn controls, cache invalidation | `cache-busting.test.js`, `settings.test.js`, `propagator-setting.test.js`, `_tests/views-check.html`; add automated real-browser tests |
 
 All test families must specify an input envelope and expected outcomes, including expected rejections. Cover ordinary classroom cases first, then boundary cases independent of UI slider limits. Seed randomized tests using specified ranges over conic type, inclination, orientation, anomaly, epoch, separation, propagation time and force combinations; record seeds and reproducible failing states. Include deliberately incorrect sign/coefficient mutants to demonstrate sensitivity of key scientific tests. Track requirement coverage, not just statement/branch coverage.
@@ -400,7 +400,7 @@ Status assignments for CE and PC items follow the initial audit; this step re-ra
 | D5 core units and angle API | km/s, radians at portable boundary; explicit legacy degree conversion | preserves existing pages; no silent angle inference |
 | D6 independent verification | existing `_tests/`, Python reference script/fixtures, GMAT/Orekit where appropriate | pin versions, obtain executable references, define case budgets at M2 |
 | D7 report generation | canonical root `MATHEMATICS.md`, JSON traceability, generated LaTeX/PDF | pilot conversion before final generator choice; owner approves styling |
-| D8 scientific teaching scope | keep course/WGS84 choices, existing UI limits and distinct averaged/practice models; no arbitrary UI restrictions in portable math | decide which teaching approximations merit their own model names; J3/J4 stays hidden unless owner approves display |
+| D8 scientific teaching scope | keep OTC/WGS84 choices, existing UI limits and distinct averaged/practice models; no arbitrary UI restrictions in portable math | decide which teaching approximations merit their own model names; J3/J4 stays hidden unless owner approves display |
 | D9 Burn portability/license | explicit parameters, no DOM/settings; defer publishing a separate package; review GPL-3.0 and third-party licensing before distributing reused engine | archive includes GPL-3.0 license; ownership/contributor and future Burn distribution/licensing intentions not established; seek qualified advice if necessary |
 | D10 project process | isolated commits and review gates, no production edits until approval | original archive preserved; baseline fixtures before migration |
 | D11 protected application | binding: no changes to visualization/tools, loaders, controls or protected files without explicit path-specific approval | checksum manifest plus browser regression; embedded mathematics may block full migration |

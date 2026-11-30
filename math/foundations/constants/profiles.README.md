@@ -4,7 +4,7 @@ Source: `math/foundations/constants/profiles.mjs`. Frozen constant profiles and 
 
 ## Mathematical responsibilities and inputs/outputs
 
-Explicit frozen course and WGS84-labeled model constants; select a profile by ID or pass a positive gravitational parameter.
+Explicit frozen OTC and WGS84-labeled model constants; select a profile by ID or pass a positive gravitational parameter.
 
 Use the explicit function signatures in the source for the required input fields and options. Unless a name or documentation states otherwise, the engine uses km, km/s, seconds, radians and km³/s² for mu; absolute epochs use POSIX milliseconds. Output arrays follow the input frame unless a transformation explicitly changes it.
 
@@ -20,7 +20,7 @@ The WGS84 label does not imply a complete gravity or geodetic model. Keep SI phy
 
 ## Dependencies
 
-- `math/foundations/constants/profiles/course.mjs`
+- `math/foundations/constants/profiles/otc.mjs`
 - `math/foundations/constants/profiles/wgs84.mjs`
 - `math/foundations/constants/shared.mjs`
 

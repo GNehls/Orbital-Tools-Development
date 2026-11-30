@@ -26,22 +26,22 @@
       "path": "_tests/cowell.test.js",
       "destination": "tests/cowell.test.js",
       "originalSha256": "8710772d382ba17e64779cce79671eaa912a05c689889ec64e0306e9bfeb58de",
-      "sha256": "d271c372eaf814d01103f2d7cc338f3083234c34795a2e4e666c94adbcd41ab7",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "6bfde7008393782274c7e002aa706658aedb42b7f34bffacf659e204916adf1b",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/cw-error-table.js",
       "destination": "tests/cw-error-table.js",
       "originalSha256": "3de0a4c782afd342007749717eae7d4ce973db569abd6b6c0c914103e6277cd0",
-      "sha256": "c65f6f77f24e5bacd01318bd9af4d3df003224c1835b57ac71ebafc98c7e2c44",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "5da9a2772c96b65a9627d1a7cec6cfa98c377975a1d4dbd8dc2467f64e6ca52e",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/elements-propagate.test.js",
       "destination": "tests/elements-propagate.test.js",
       "originalSha256": "a3d8efe1abdf1a17ad622cadf1162bfef78a5c3d39fd65c1619082d85a471bba",
-      "sha256": "bcb5563fbae515114d0db871570318d306d72f45c7db6b2c3f0d79754d666058",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "520f6aaccd5c31600f17b4bfd34fff3767bba33cdb1c73b3dceb32ccef2ded06",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/gmat-cases.test.js",
@@ -75,29 +75,29 @@
       "path": "_tests/orbits-math.test.js",
       "destination": "tests/orbits-math.test.js",
       "originalSha256": "325a564d3db72d604fc167b1ea9eeb7f476635c91166c13177c6c701d685c8a2",
-      "sha256": "e1a5f5285255c213a6271db87419857f6c7b6a17bc18c19de8b2549062142a1a",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "b0e7656c1d441d945212f6b7cc7bca66913f27a75ed114ca07cba7f6403bcfb5",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/perturbations.test.js",
       "destination": "tests/perturbations.test.js",
       "originalSha256": "fb660dbd4bbd50532ac62a587565de0f5630502c3f29b7e69968a8c2e3c5fba5",
-      "sha256": "610b4d814d14bef7bb2cc90129a3298e0e232a5f3f809c057a5fb9a32df853f1",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "54a395c85aa5768f3c607f4971499a50f7d06f1abf513653ec1fc3468b5e8c2e",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/propagator-setting.test.js",
       "destination": "tests/propagator-setting.test.js",
       "originalSha256": "6368833cb21668db9d836c0c04a150e912cac0abcc93853addfcb87f40d04974",
-      "sha256": "bab205849abfe25d15e88418b9d03ed7fab87fe297d0acdf266d629e1d4df2b2",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "eb5fbd7cf8e131779302ad27d3c3fd51e46534a383da1652899cdc0a8b2dfb2d",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/relative-motion-explorer.test.js",
       "destination": "tests/relative-motion-explorer.test.js",
       "originalSha256": "6494159738c0b82b2744766a3df8ee8ae04aa7dfce01fc1ae93d3fa854ff294b",
-      "sha256": "4cb340bd2265f11750183cf686cf0f1bac9c89a52e1ec8b4f618091c4886aaab",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "a919cdd9fa0fbd17b8c729cffb1adc8478a13146183e333676d930892c1faafb",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/review-math-cross-check.test.js",
@@ -110,36 +110,36 @@
       "path": "_tests/ric-model.test.js",
       "destination": "tests/ric-model.test.js",
       "originalSha256": "180c2fea0dbffb8af8aecc595c1c631fde72ba5785b3f6f29c2ae1b6494da6f2",
-      "sha256": "002f9c8d492d760ab10414c7bbb809aeb52c3b6b9cafea6ab42261b763da0024",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "13150c1ae8dad20ca03373872fc09fc5837ecf591344272940864fbddf82d5a8",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/rpo-math.test.js",
       "destination": "tests/rpo-math.test.js",
       "originalSha256": "98943d59484d6f4abed9b8c00e03230145e69705fd02dfb08b6099ccef3e3679",
-      "sha256": "fec3920205ff9f79bb3b943bed4d6f8e980cdce3cb947bce7f842e79295b211b",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "c6a730d8f773d0dd1384be91d71ccf56f39801fe9871235428b2f55f4a610ec4",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/settings.test.js",
       "destination": "tests/settings.test.js",
       "originalSha256": "29ccc9ef7755cc4d09b28cb7e33f35f900ebf9b875130d44dce2abd613f0fabe",
-      "sha256": "47215ad89f0737156aec2d108bf394976058856dd3ecd8a0ead6ec4b664b5f48",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "7e6af072f1f31cd3644fa4d5749929c564156974d2377c5ed15685d739d19616",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/test-1-problems.test.js",
       "destination": "tests/test-1-problems.test.js",
       "originalSha256": "51382ae86bb230a620c6f384a884deabbd1e7528da8da1bdab05feff6f27b004",
-      "sha256": "bf43309b41d4759516b566e33833727f912345b4a542c7922b4042b578d63256",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "01b8417d790148d58c363f7eba34b7244606e3cfd928159b1d85f26cbecc6fa7",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/test-2-problems.test.js",
       "destination": "tests/test-2-problems.test.js",
       "originalSha256": "a559d0e35759ac3b22e1b0f3eebef703a948da6181e066bc397f56429e3a0c2b",
-      "sha256": "c871495a6a64382151fc8c04c7e0f02b8fce82646abee44d60054de5abf692df",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "2d1c4666ec9efe081f6bc805735291c4cf67d3d4b2677cbab5a064e2789100aa",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "_tests/views-check.html",
@@ -152,8 +152,8 @@
       "path": "assets/orbit-settings-panel.js",
       "destination": "assets/orbit-settings-panel.js",
       "originalSha256": "a0200f3860d0fd258f16682c5069ba99429916eda2b114f0540d0234820a03a4",
-      "sha256": "c802073591e339477729c2b9ac8ff1806e7e9bfe19bb5cb7e0dffa93362883e2",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "4a6968671d1e7e82616ff3f1a238a3723837aea0433d6c9aa33c130f57eb6c22",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. OTC profile naming update; values and layout unchanged. M11D: engineering/educational model boundary and associated documentation or tests."
     },
     {
       "path": "assets/rpo-views.js",
@@ -180,8 +180,8 @@
       "path": "math/README.md",
       "destination": "math/README.md",
       "originalSha256": "ec5907730c37b342d386e582d6331eca914a5e60dda038b6636c3ddd42878fb2",
-      "sha256": "86d2309db4bf2ff5a29ebd3215e4d8d483da0b05f77918dd1fcb803f225c146b",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "60de5208f8be59804200bf51935c5dfc84427298c250c266348ae658fafa354b",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. OTC profile naming update; values and layout unchanged. M11D: engineering/educational model boundary and associated documentation or tests."
     },
     {
       "path": "math/SETTINGS-EFFECTS.md",
@@ -411,22 +411,22 @@
       "path": "study/test-1-practice/index.html",
       "destination": "study/test-1-practice/index.html",
       "originalSha256": "6dff0b95d679fd3b058c9ebbf3380d8cdd66f6708c0b92f0f2a03495d3e23b17",
-      "sha256": "d8cf6eb9055e9f9dd62e511cff3f4e7bf1162beb8532e57c2bd8181fbd78223a",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged."
+      "sha256": "6aa874788cbc1f98f37aac4d4487aa74a511085a3d9988d1090bccb485b15c29",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "study/test-1-practice/maneuvers-problems.js",
       "destination": "study/test-1-practice/maneuvers-problems.js",
       "originalSha256": "01859481c75df20d794d7ce9c420554ab95a4ae0903068fac8006941c7a46615",
-      "sha256": "7585389d8fe55f6e2fd9a67c2677746c4af759562f3873975a95e5bfe9de539f",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "406263ddbab4d0df97a56c14d2f0bbe7d868bf9a4cb0c7328ea2cfd5ee0fd66f",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11D: engineering/educational model boundary and associated documentation or tests."
     },
     {
       "path": "study/test-1-practice/test-1-practice-math.js",
       "destination": "study/test-1-practice/test-1-practice-math.js",
       "originalSha256": "8c000fec0d17d211ffde996a6a3714384be9ba615587b39fb7f1f112564fe78f",
-      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. M11C.1 canonical delegation or verification-comment correction. M11C scientific correction and canonical delegation; no visual redesign.",
-      "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. M11C.1 canonical delegation or verification-comment correction. M11C scientific correction and canonical delegation; no visual redesign. OTC profile naming update; values and layout unchanged.",
+      "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
     },
     {
       "path": "study/test-2-practice/index.html",
@@ -439,8 +439,8 @@
       "path": "study/test-2-practice/test-2-practice-math.js",
       "destination": "study/test-2-practice/test-2-practice-math.js",
       "originalSha256": "7bae783bf6643335338e048f4896cb13dc76040c928acb70070922cadf82f83e",
-      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged.",
-      "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
+      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. OTC profile naming update; values and layout unchanged.",
+      "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
     },
     {
       "path": "time/solar-sidereal-day.html",
@@ -453,8 +453,8 @@
       "path": "tools/_template/README.md",
       "destination": "tools/_template/README.md",
       "originalSha256": "af5564d741e4581062da1787a1f31efb3e9292f71e4299b53cbf9a6e1a82e601",
-      "reason": "Native module migration documentation and integration instructions.",
-      "sha256": "97f147529bdcdfe9374693dfd499e206d41400a4a4c4649341a10034d7927ee5"
+      "reason": "Native module migration documentation and integration instructions. OTC profile naming update; values and layout unchanged. M11D: engineering/educational model boundary and related tests or documentation.",
+      "sha256": "053452c7cf50e39efe16bff202ee8eeeedd990d17937384e1cdf0a43fbc42d8d"
     },
     {
       "path": "tools/_template/tool-template/index.html",
@@ -558,22 +558,22 @@
       "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
       "destination": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
       "originalSha256": "7257bf7a5a193284e34101fed79d1c623b4e764076b13107aa7dd293ebef43f1",
-      "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C scientific correction and canonical delegation; no visual redesign."
+      "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C scientific correction and canonical delegation; no visual redesign. M11D: engineering/educational model boundary and associated documentation or tests."
     },
     {
       "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-scene.js",
       "destination": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-scene.js",
       "originalSha256": "5cf8fbcb2292851793fdd073c000f0c91bd53029a77eb0bd308b29acdb6891de",
-      "sha256": "d5b7a17e3c5d2e534c8636f6681cbf007d31185338c0e081373114a9e1992360",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "bcdee4796d3c3067bdba614fb2c9ce2956bf15cba38937e944b59310fb21015d",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous.js",
       "destination": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous.js",
       "originalSha256": "32a4ffd1083ed6b398ed098d2fc2d187c35184f551cc56fbacb0b88d73ed7f4e",
-      "sha256": "25efbd1d931c5b2821dd2f75cc98c872a7ea1c4aae86748a4cd5d8f0e57fbf78",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "0b11af0390fce6b395b32e58268318dc8d3d6215c448f637811ddbae952f6af9",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11D: engineering/educational model boundary and associated documentation or tests."
     },
     {
       "path": "tools/inertial-frame/mechanical-energy/index.html",
@@ -705,7 +705,7 @@
       "path": "tools/inertial-frame/sun-synchronous/sun-synchronous.js",
       "destination": "tools/inertial-frame/sun-synchronous/sun-synchronous.js",
       "originalSha256": "116123e64d15f5dcdaff32a1907962e1e04e8e19583367224881745f30b360d4",
-      "sha256": "f661c951211b7b33585604bf07fdbb67dd9e37df344315f4ae00a256bd3be04a",
+      "sha256": "378d1e00768907e76213afbf7d032daa2eef7e02beb37963a5ff84016dfba51a",
       "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
     },
     {
@@ -740,29 +740,50 @@
       "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
       "destination": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
       "originalSha256": "88d5f9dcc7828e54635459de2a911a07337bf4da5c8bed3c9e482d4bf4de0ed4",
-      "sha256": "9e5a10d5c34572976590d3531c5cbeb1576dd9b59996e28d933ddc0823c7a2b7",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C scientific correction and canonical delegation; no visual redesign."
+      "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C scientific correction and canonical delegation; no visual redesign. M11D: clarified engineering model label."
     },
     {
       "path": "study/test-1-practice/test-1-propulsion-problems.js",
       "destination": "study/test-1-practice/test-1-propulsion-problems.js",
       "originalSha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43",
-      "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558",
-      "reason": "M11C.1 authorized scientific consolidation; no visual design change."
+      "sha256": "833fff4b47fbd51a2c1066f0f0136fd163483d068e2c2c8ae256688fc6056956",
+      "reason": "M11C.1 authorized scientific consolidation; no visual design change. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "study/test-1-practice/test-1-coe-box-problems.js",
       "destination": "study/test-1-practice/test-1-coe-box-problems.js",
       "originalSha256": "b3bd99edba3cc3817f9b619d8245166b7e33b22716df97d8adcfc86e703daa92",
-      "sha256": "6529bd4b75ffc9c2127ee4b8707b18bbaf30b75b008c867b0f20c1a6fa106e73",
-      "reason": "M11C scientific correction and canonical delegation; no visual redesign."
+      "sha256": "7c2b1e8a653e48278fe07b2d2586d256ba82eda2877ecc8bfff7714a9e42711c",
+      "reason": "M11C scientific correction and canonical delegation; no visual redesign. OTC profile naming update; values and layout unchanged."
     },
     {
       "path": "study/test-1-practice/test-1-ground-track-problems.js",
       "destination": "study/test-1-practice/test-1-ground-track-problems.js",
       "originalSha256": "95ea8a51139796f191f1182d6e9fb0b69adfe023f300066a640b30447dd17643",
-      "sha256": "73d153862b537e8a69fb2003ef9cac1910fd60d66f3cda17ffffb734606301e7",
-      "reason": "M11C scientific correction and canonical delegation; no visual redesign."
+      "sha256": "8a5a4ef6a2bb31f02b19a8a89a41cbceae49dc069b0f891ed5e1c04e81fc8177",
+      "reason": "M11C scientific correction and canonical delegation; no visual redesign. OTC profile naming update; values and layout unchanged."
+    },
+    {
+      "path": "study/test-1-practice/rv-coe-problems.js",
+      "destination": "study/test-1-practice/rv-coe-problems.js",
+      "originalSha256": "b738b83ffca39e0176078a00ff40a4ecc5a168d127e9c580ef85b41c72d43d86",
+      "sha256": "5342e07c7e86f11b6bb2f26876a839f4c7ee771952c28cf71eb039b93d01efe5",
+      "reason": "OTC profile naming update; values and layout unchanged."
+    },
+    {
+      "path": "study/test-1-practice/test-1-rendezvous-problems.js",
+      "destination": "study/test-1-practice/test-1-rendezvous-problems.js",
+      "originalSha256": "5ff027388f07922990b301ed380ab4c8c351ef35eda27f4385cee38e2bc6667a",
+      "sha256": "bb31c121667d404298c7b917d053eb8a681541ee456366fec9f6a1cf14adf4e0",
+      "reason": "OTC profile naming update; values and layout unchanged."
+    },
+    {
+      "path": "study/test-1-practice/test-1-tof-problems.js",
+      "destination": "study/test-1-practice/test-1-tof-problems.js",
+      "originalSha256": "e719476cba5447093442974d7dc2f179de9a72e58271dbc5a007cf743e79411a",
+      "sha256": "78ad743c02e7b66fe94bd2b541bfacdb070a48c622ca513bd85b67c54a188e4f",
+      "reason": "OTC profile naming update; values and layout unchanged."
     }
   ],
   "protectedMarkup": [
@@ -824,7 +845,8 @@
     },
     {
       "path": "study/test-1-practice/index.html",
-      "sha256": "5f22a3c73513d82f39099fde8e665007770493a5a346ad69478eb3c6bcdedb1d"
+      "sha256": "0d5ffb3889e8e7fb4ea8e8762c2a7a3b784029bc5148455d483f0d2873fce4c8",
+      "reason": "Approved OTC Constants caption rename only; layout unchanged."
     },
     {
       "path": "study/test-2-practice/index.html",

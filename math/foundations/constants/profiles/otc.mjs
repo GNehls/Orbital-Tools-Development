@@ -1,8 +1,8 @@
-// Course constants. Values from the original course sheet / WGS84-based model (see README).
+// OTC Constants. Values from the original course sheet / WGS84-based model (see README).
 // mu [km^3/s^2], re [km], omegaE [rad/s], g0 [m/s^2], LON22 [deg east].
-export const course = {
-  "id": "course",
-  "name": "Course constants",
+export const otc = {
+  "id": "otc",
+  "name": "OTC Constants",
   "mu": 398600.44,
   "re": 6378.137,
   "J2": 0.00108263,

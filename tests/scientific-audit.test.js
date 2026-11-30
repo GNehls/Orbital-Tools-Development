@@ -50,7 +50,7 @@ test('Practice arrival replays an imperfect final impulse rather than teleportin
 });
 test('Frame observatory exact speeds use the physical state and uniform rotation',()=>{
  const O=require('./load-math.js'),S=O.OC.Settings,prev=S.get();try{S.set({propagator:'kepler'});
- const m=O.bind(K.getProfile('course')),F=m.frames,s=F.makeScenario({radius:7000,inclination:.4,raan:.2,startAngle:.5,separation:20,tiltOffset:.003,siteLongitude:.2}),t=600;
+ const m=O.bind(K.getProfile('otc')),F=m.frames,s=F.makeScenario({radius:7000,inclination:.4,raan:.2,startAngle:.5,separation:20,tiltOffset:.003,siteLongitude:.2}),t=600;
  close(F.speedInFrame('ECI','target',t,s),Math.sqrt(m.constants.mu/7000),1e-12);
  close(F.speedInFrame('ECI','site',t,s),m.constants.re*m.constants.omegaE,1e-12);
  close(F.speedInFrame('ECEF','site',t,s),0,1e-12);close(F.speedInFrame('RIC','target',t,s),0,1e-12);

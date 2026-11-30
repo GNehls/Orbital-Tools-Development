@@ -1,14 +1,16 @@
 // Application preferences and persistence, not scientific equations.
 import {constants} from '../math/foundations/constants/profiles.mjs';
+import {capabilitiesForPath,effectiveSettings,permittedPatch} from './tool-capabilities.mjs';
 import {TABLEAUS} from '../math/propagation/integrators.mjs';
 const {SETS, ATMOSPHERE}=constants;
+export const PAGE_CAPABILITIES = capabilitiesForPath(typeof document === 'undefined' ? '' : globalThis.location?.pathname);
 const SOLVER_IDS=Object.freeze(Object.keys(TABLEAUS));
 export const LOAD_TIME_MS=Date.now();
 /* 10. Spacecraft and setting defaults ------------------------------------- */
 const SPACECRAFT = { cd: 2.2, cr: 1.3, areaToMass: 0.01, solar: 'mean' };
 const FORCE_IDS = ['j2', 'j34', 'j22', 'drag', 'sun', 'moon', 'srp'];
 const DEFAULTS = {
-    constants: 'course',
+    constants: 'otc',
     propagator: 'kepler',
     solver: 'PD78',
     forces: { j2: false, j34: false, j22: false, drag: false, sun: false, moon: false, srp: false },
@@ -36,7 +38,7 @@ const CHOICES = {
 // reader keeps them. The start time is never saved: each visit starts at the computer clock
 // (null) unless one is typed or comes from a link.
 function normalizeSettings(raw) {
-    const src = raw && typeof raw === 'object' ? raw : {};
+    const src = raw && typeof raw === 'object' ? raw : {}; // Retired profile IDs fall back to OTC; saved preferences retain other valid choices.
     const out = {};
     for (const [key, allowed] of Object.entries(CHOICES)) {
         out[key] = allowed.includes(src[key]) ? src[key] : DEFAULTS[key];
@@ -90,22 +92,26 @@ const Settings = (function () {
 
     // Calls each listener with (settings, changedKeys).
     function emit(before) {
-        const changed = Object.keys(current).filter((k) => JSON.stringify(current[k]) !== JSON.stringify(before[k]));
-        if (!changed.length) return;
         const copy = get();
+        const previous = effectiveSettings(PAGE_CAPABILITIES,before);
+        const changed = Object.keys(copy).filter((k) => JSON.stringify(copy[k]) !== JSON.stringify(previous[k]));
+        if (!changed.length) return;
         for (const fn of listeners.slice()) {
             try { fn(copy, changed); } catch (err) { console.error(err); }
         }
     }
-    function get() { return JSON.parse(JSON.stringify(current)); }
+    function get() { return effectiveSettings(PAGE_CAPABILITIES,current); }
     function set(patch) {
+        if (PAGE_CAPABILITIES.kind === 'educational') return;
         const before = current;
+        patch = permittedPatch(PAGE_CAPABILITIES,current,patch);
         const forces = { ...current.forces, ...((patch && patch.forces) || {}) };
         current = normalizeSettings({ ...current, ...patch, forces });
         save();
         emit(before);
     }
     function reset() {
+        if (PAGE_CAPABILITIES.kind === 'educational') return;
         const before = current;
         current = normalizeSettings({ ...DEFAULTS, startMs: null });
         save();
@@ -117,15 +123,18 @@ const Settings = (function () {
     }
     // A shared link's settings, for this visit only.
     function useShared(raw) {
+        if (PAGE_CAPABILITIES.kind === 'educational') return;
         const before = current;
         shared = true;
-        current = normalizeSettings(raw);
+        const incoming = normalizeSettings(raw);
+        const patch = permittedPatch(PAGE_CAPABILITIES,current,incoming);
+        current = normalizeSettings({ ...current, ...patch, forces: { ...current.forces, ...patch.forces } });
         emit(before);
     }
-    function keepShared() { shared = false; save(); }
+    function keepShared() { if (PAGE_CAPABILITIES.kind !== 'educational') { shared = false; save(); } }
     const isShared = () => shared;
-    const isDefault = () => sameSettings(normalizeSettings({ ...DEFAULTS, startMs: current.startMs }), current);
-    const active = () => SETS[current.constants];
+    const isDefault = () => sameSettings(effectiveSettings(PAGE_CAPABILITIES,normalizeSettings({ ...DEFAULTS, startMs: current.startMs })), get());
+    const active = () => SETS[PAGE_CAPABILITIES.profile ? current.constants : 'otc'];
     const startMs = () => current.startMs;
     return { get, set, reset, onChange, useShared, keepShared, isShared, isDefault, active, startMs, normalize: normalizeSettings };
 })();

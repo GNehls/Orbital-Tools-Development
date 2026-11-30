@@ -18,7 +18,7 @@ test('Scalar Kepler: residual, revolution count, independent true-anomaly geomet
  }
  for(const e of [-.01,1,2])assert.throws(()=>K.solveEllipticAnomaly(1,e));
 });
-for(const profile of ['course','wgs84']){
+for(const profile of ['otc','wgs84']){
  test(`${profile}: valid COE/RMOE adapters and invalid editor candidate path`,async()=>{
   const K=await api,C=OM.OC.SETS[profile],M=OM.bind(C).rpo;
   for(const i of [0,.5,51.6,90,179.5,180]){
@@ -53,7 +53,7 @@ for(const profile of ['course','wgs84']){
   near(M.perturbation.thirdBodyAccel(mu,s,r),K.thirdBodyAcceleration(r,s,mu).map(x=>1000*x),1e-15);
  });
 }
-for(const profile of ['course','wgs84'])test(`${profile}: lesson phasing, averaged drag and GEO longitude adapters`,async()=>{
+for(const profile of ['otc','wgs84'])test(`${profile}: lesson phasing, averaged drag and GEO longitude adapters`,async()=>{
  const K=await api,C=OM.OC.SETS[profile],M=OM.bind(C),P=M.perturbation;
  for(const phi of [-60,0,60]){
   const q=M.rendezvous.solveCoOrbital({Rchase:10000,phi0:phi,k:3}),r=K.coorbitalPhasing(10000,phi*rad,3,C.mu);
