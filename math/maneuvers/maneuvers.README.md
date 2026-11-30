@@ -10,6 +10,8 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Public functions and constants
 
+- `circularRendezvousTiming`: Stable differential circular mean motion and phase; no achieved-arrival certification. MAN-021, Equation (214).
+
 - `applyImpulse`
 - `gaussVariation`
 - `targetOrbitImpulse`
@@ -32,12 +34,12 @@ Position is continuous across impulses. Gauss equations are local approximations
 ## Dependencies
 
 - `math/foundations/constants/profiles.mjs`
-- `math/orbital-elements/elements.mjs`
-- `math/frames/frames.mjs`
 - `math/foundations/numerics.mjs`
+- `math/foundations/vectors.mjs`
+- `math/frames/frames.mjs`
+- `math/orbital-elements/elements.mjs`
 - `math/propagation/propagate.mjs`
 - `math/propulsion/propulsion.mjs`
-- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

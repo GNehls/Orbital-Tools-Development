@@ -106,9 +106,9 @@ export function coeFromDifference(target,d){
  */
 export function chaseOrbitCharacteristics(target,chase,mu){
     coe(target,true);coe(chase);const n=circularMeanMotion(target.a,mu);
-    const ht=planeNormal(target),hc=planeNormal(chase);
+    const theta=orbitalPlaneAngle(target,chase);
     // @eq NMC-001 — Equation (160)
-    const theta=Math.atan2(norm(cross(ht,hc)),dot(ht,hc));
+
     return {xc:finite(chase.a-target.a),C:finite(chase.a*chase.e),theta,zmax:finite(chase.a*theta),n,approximation:'circular-reference-small-separation'};
 }
 /** Advance to the next occurrence of an in-plane or cross-track phase. Radians. */
@@ -123,3 +123,11 @@ export function nextNmcPhase(m,n,target,{axis='in-plane',strictFuture=false}={})
     return {status:'ok',time,mode:rmoeAt(m,n,time),state:stateFromRmoe(m,n,time)};
 }
 import {norm,cross} from '../foundations/vectors.mjs';
+
+/** Angle between two orbit normals, radians. Does not require circular reference. */
+export function orbitalPlaneAngle(target,chase){
+    for(const c of [target,chase]){finite(c.i);finite(c.raan);if(c.i<0||c.i>Math.PI)throw new RangeError('Physical inclination required');}
+    const ht=planeNormal(target),hc=planeNormal(chase);
+    // @eq NMC-001 — Equation (160)
+    return Math.atan2(norm(cross(ht,hc)),dot(ht,hc));
+}

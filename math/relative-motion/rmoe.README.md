@@ -10,6 +10,8 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Public functions and constants
 
+- `orbitalPlaneAngle`: Robust plane angle from dot and cross products of normals. NMC-001, Equation (160).
+
 - `rmoeFromState`
 - `stateFromRmoe`
 - `rmoeAt`
@@ -33,10 +35,10 @@ Bounded NMC requires zero radial-center offset; zero oscillation amplitude makes
 
 ## Dependencies
 
+- `math/foundations/vectors.mjs`
 - `math/frames/frames.mjs`
 - `math/propagation/kepler.mjs`
 - `math/relative-motion/cw.mjs`
-- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

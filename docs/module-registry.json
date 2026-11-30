@@ -35,9 +35,11 @@
         "math/foundations/vectors.mjs"
       ],
       "tests": [
-        "tests/foundations.test.js"
+        "tests/foundations.test.js",
+        "tests/scientific-audit.test.js"
       ],
       "equationIds": [
+        "EVT-001",
         "NUM-001",
         "NUM-002",
         "NUM-003",
@@ -123,7 +125,8 @@
       "tests": [
         "tests/frames-elements.test.js",
         "tests/lesson-models.test.js",
-        "tests/consolidation.test.js"
+        "tests/consolidation.test.js",
+        "tests/scientific-audit.test.js"
       ],
       "equationIds": [
         "COE-001",
@@ -211,7 +214,8 @@
       ],
       "tests": [
         "tests/cowell-integration.test.js",
-        "tests/remaining-integration.test.js"
+        "tests/remaining-integration.test.js",
+        "tests/scientific-audit.test.js"
       ],
       "equationIds": [
         "FOR-001",
@@ -235,6 +239,7 @@
       "purpose": "Numerical Cowell propagation",
       "dependencies": [
         "math/foundations/constants/profiles.mjs",
+        "math/foundations/numerics.mjs",
         "math/foundations/vectors.mjs",
         "math/propagation/forces.mjs",
         "math/propagation/integrators.mjs",
@@ -243,9 +248,11 @@
       "tests": [
         "tests/cowell-integration.test.js",
         "tests/orbital-closure.test.js",
-        "tests/remaining-integration.test.js"
+        "tests/remaining-integration.test.js",
+        "tests/scientific-audit.test.js"
       ],
       "equationIds": [
+        "EVT-002",
         "INT-007",
         "INT-008",
         "INT-009",
@@ -270,7 +277,8 @@
       ],
       "tests": [
         "tests/propagation-services.test.js",
-        "tests/remaining-integration.test.js"
+        "tests/remaining-integration.test.js",
+        "tests/scientific-audit.test.js"
       ],
       "equationIds": [
         "SVC-001",
@@ -349,7 +357,8 @@
       ],
       "tests": [
         "tests/nmc-targeting.test.js",
-        "tests/remaining-integration.test.js"
+        "tests/remaining-integration.test.js",
+        "tests/scientific-audit.test.js"
       ],
       "equationIds": [
         "NMC-001",
@@ -409,7 +418,8 @@
       "tests": [
         "tests/maneuvers.test.js",
         "tests/remaining-integration.test.js",
-        "tests/lesson-models.test.js"
+        "tests/lesson-models.test.js",
+        "tests/scientific-audit.test.js"
       ],
       "equationIds": [
         "MAN-001",
@@ -430,7 +440,8 @@
         "MAN-016",
         "MAN-017",
         "MAN-018",
-        "MAN-019"
+        "MAN-019",
+        "MAN-021"
       ],
       "guide": "math/maneuvers/maneuvers.README.md",
       "subsystem": "maneuvers"
@@ -486,9 +497,11 @@
       "tests": [
         "tests/supplementary.test.js",
         "tests/remaining-integration.test.js",
-        "tests/lesson-models.test.js"
+        "tests/lesson-models.test.js",
+        "tests/scientific-audit.test.js"
       ],
       "equationIds": [
+        "EDU-006",
         "GND-001",
         "GND-002",
         "GND-003",

@@ -93,6 +93,9 @@ export function createAcceleration({mu,earth,forces={},spacecraft={},dut1=0}={})
     if(forces.srp){positive(sc.areaToMass);if(finite(sc.cr)<0)throw new RangeError('Invalid radiation coefficient');}
     if(forces.sun||forces.srp)positive(C.AU);
     if(forces.sun)validateMu(C.muSun);if(forces.moon)validateMu(C.muMoon);
+    // Reuse ephemerides for repeated stage epochs (e.g. PD78 endpoint stages).
+    // Values are immutable within this prepared force model and depend only on epoch.
+    let sunEpoch,moonEpoch,sunValue,moonValue;
     return (r,v,epoch)=>{
         vector3(v);const a=centralAcceleration(r,mu);const append=x=>{a[0]=finite(a[0]+x[0]);a[1]=finite(a[1]+x[1]);a[2]=finite(a[2]+x[2]);};
         // @eq FOR-012 — Equation (82)
@@ -100,9 +103,9 @@ export function createAcceleration({mu,earth,forces={},spacecraft={},dut1=0}={})
         if(forces.j34){append(zonalAcceleration(r,mu,C.re,C.J3,3));append(zonalAcceleration(r,mu,C.re,C.J4,4));}
         if(forces.j22)append(sectoralAcceleration(r,epoch,mu,C.re,c22,s22,dut1));
         if(forces.drag)append(dragAcceleration(r,v,C.re,C.omegaE,sc));
-        const sun=forces.sun||forces.srp?approximateSun(epoch,C.AU):null;
+        const sun=forces.sun||forces.srp?(typeof epoch==='number'&&sunEpoch===epoch&&sunValue?sunValue:(sunValue=approximateSun(epoch,C.AU),sunEpoch=epoch,sunValue)):null;
         if(forces.sun)append(thirdBodyAcceleration(r,sun,C.muSun));
-        if(forces.moon)append(thirdBodyAcceleration(r,approximateMoon(epoch),C.muMoon));
+        if(forces.moon)append(thirdBodyAcceleration(r,typeof epoch==='number'&&moonEpoch===epoch&&moonValue?moonValue:(moonValue=approximateMoon(epoch),moonEpoch=epoch,moonValue),C.muMoon));
         if(forces.srp)append(radiationAcceleration(r,sun,C.re,C.P_SUN??R.P_SUN,C.AU,sc));
         return a;
     };

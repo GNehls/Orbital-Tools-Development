@@ -131,3 +131,10 @@ export function reciprocalSemimajorAxis(r,v,mu){
     // @eq EDU-005 — Equation (202)
     return finite(2/r-v*v/mu);
 }
+
+/** Inverse of the two-body period relation, period [s], semimajor axis [km]. */
+export function semimajorAxisFromPeriod(period,mu){
+    validateMu(mu);finite(period);if(!(period>0))throw new RangeError('Positive period required');
+    // @eq EDU-001 — Equation (198)
+    return finite(Math.cbrt(mu)*Math.pow(period/(2*Math.PI),2/3));
+}

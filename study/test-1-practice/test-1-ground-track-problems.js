@@ -137,7 +137,7 @@
         const periodH = shift / EARTH_DEG_PER_HOUR;
         const P = periodH * 3600;
         const n = TWO_PI / P;
-        const a = Math.cbrt(MU * (P / TWO_PI) ** 2);
+        const a = GT.semimajorAxisFromPeriod(P, MU); // Equation (198), same course constants
         const elliptical = entry.family === 'elliptical';
         const e = elliptical ? eccentricityFor(entry.apsisHours, P) : 0;
         const i = Array.isArray(entry.i) ? pick(entry.i) : entry.i;

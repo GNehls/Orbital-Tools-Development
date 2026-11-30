@@ -186,7 +186,7 @@ Let $`h`$ be the signed interval duration in seconds. The dimensionless fraction
 h=t_1-t_0,\qquad s=(t-t_0)/h,\quad s\in[0,1] \tag{16}
 ```
 
-**Implementation Reference — NUM-003, Equation (16).** `math/foundations/numerics.mjs::quinticHermite` (lines 37–45). Normalized time, interval checks and endpoint copies. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — NUM-003, Equation (16).** `math/foundations/numerics.mjs::quinticHermite` (lines 37–45). Normalized time, interval checks and endpoint copies. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 78–81).
 
 The coefficient vectors $`\mathbf c_0`$ through $`\mathbf c_5`$ all have units km. The first three match position, velocity and acceleration at the first endpoint. At the second endpoint the remaining differences are $`\mathbf d_0,\mathbf d_1,\mathbf d_2`$. Matching the value and first two derivatives gives three linear equations: $`\mathbf c_3+\mathbf c_4+\mathbf c_5=\mathbf d_0`$, $`3\mathbf c_3+4\mathbf c_4+5\mathbf c_5=\mathbf d_1`$ and $`6\mathbf c_3+12\mathbf c_4+20\mathbf c_5=\mathbf d_2`$. Solving gives the coefficients below.
 
@@ -202,7 +202,7 @@ The coefficient vectors $`\mathbf c_0`$ through $`\mathbf c_5`$ all have units k
 \end{aligned} \tag{17}
 ```
 
-**Implementation Reference — NUM-004, Equation (17).** `math/foundations/numerics.mjs::quinticHermite` (lines 46–50). Monomial coefficients, independently compared to SciPy Bernstein polynomial. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — NUM-004, Equation (17).** `math/foundations/numerics.mjs::quinticHermite` (lines 46–50). Monomial coefficients, independently compared to SciPy Bernstein polynomial. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 78–81).
 
 Position is the polynomial in $`s`$. Since $`ds/dt=1/h`$, differentiate once for velocity and twice for acceleration. The code evaluates nested polynomials to reduce repeated arithmetic. It returns exact copies of the endpoint values at the endpoint times. Accuracy depends on how far apart the samples are, their accuracy, and how smoothly the trajectory changes.
 
@@ -211,7 +211,7 @@ Position is the polynomial in $`s`$. Since $`ds/dt=1/h`$, differentiate once for
 \mathbf r=\sum_{k=0}^{5}\mathbf c_k s^k,\quad \mathbf v=\frac{1}{h}\sum_{k=1}^{5}k\mathbf c_k s^{k-1},\quad \mathbf a=\frac{1}{h^2}\sum_{k=2}^{5}k(k-1)\mathbf c_k s^{k-2} \tag{18}
 ```
 
-**Implementation Reference — NUM-005, Equation (18).** `math/foundations/numerics.mjs::quinticHermite` (lines 42–56). Position and analytic derivatives compared to SciPy BPoly, including reversed intervals. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — NUM-005, Equation (18).** `math/foundations/numerics.mjs::quinticHermite` (lines 42–56). Position and analytic derivatives compared to SciPy BPoly, including reversed intervals. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 78–81).
 
 ### 2.3 Linear systems and scaled partial pivoting
 
@@ -911,7 +911,7 @@ Kepler propagation assumes that only the central body's point-mass gravity acts.
 \mathbf y=\begin{bmatrix}\mathbf r\\\mathbf v\end{bmatrix},\qquad \frac{d\mathbf y}{dt}=\mathbf F(t,\mathbf y)=\begin{bmatrix}\mathbf v\\\mathbf a(\mathbf r,\mathbf v,t_0+t)\end{bmatrix}\tag{66}
 ```
 
-**Implementation Reference — INT-007, Equation (66).** `math/propagation/cowell.mjs::cowellDerivative` (lines 7–11). Combines velocity and acceleration into the derivative. The epoch argument is converted from seconds to POSIX milliseconds. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeDerivative` (lines 28–31).
+**Implementation Reference — INT-007, Equation (66).** `math/propagation/cowell.mjs::cowellDerivative` (lines 8–12). Combines velocity and acceleration into the derivative. The epoch argument is converted from seconds to POSIX milliseconds. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeDerivative` (lines 28–31).
 
 
 ### 9.2 Numerical integration with Runge–Kutta methods
@@ -976,7 +976,7 @@ Position and velocity have different units and different typical magnitudes. Com
 e=\max_{i=1,\ldots,6}\frac{|\delta_i|}{A_i+B\max(|y_{n,i}|,|y_{n+1,i}|)}\tag{69}
 ```
 
-**Implementation Reference — INT-005, Equation (69).** `math/propagation/integrators.mjs::errorRatio` (lines 78–82); `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Uses the infinity norm of the normalized error. Accepts a trial if e is at most one; otherwise leaves time and state unchanged. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::rkStep` (lines 32–38); `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-005, Equation (69).** `math/propagation/integrators.mjs::errorRatio` (lines 78–82); `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Uses the infinity norm of the normalized error. Accepts a trial if e is at most one; otherwise leaves time and state unchanged. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::rkStep` (lines 32–38); `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
 The error estimate approximately obeys $`e\propto |h|^8`$. Solving for a new step that would give an error near one yields the eighth root of the reciprocal error. A factor of 0.9 gives a safety margin. The limits prevent excessively large changes, and the positive floor avoids division by zero when the estimate rounds to zero. The signed direction is restored when the next trial is made.
@@ -987,7 +987,7 @@ The error estimate approximately obeys $`e\propto |h|^8`$. Solving for a new ste
 |h_{\rm next}|=|h|\min\left(5,\max\left(0.2,\ 0.9[\max(e,10^{-16})]^{-1/8}\right)\right)\tag{70}
 ```
 
-**Implementation Reference — INT-006, Equation (70).** `math/propagation/integrators.mjs::stepFactor` (lines 83–87); `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Applies the bounded eighth-root controller to both accepted and rejected trials. Remaining interval and local motion impose additional limits in Equation (86). **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::rkStep` (lines 32–38); `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-006, Equation (70).** `math/propagation/integrators.mjs::stepFactor` (lines 83–87); `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Applies the bounded eighth-root controller to both accepted and rejected trials. Remaining interval and local motion impose additional limits in Equation (86). **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::rkStep` (lines 32–38); `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
 ### 9.4 Central gravity and accelerations due to perturbations
@@ -1043,7 +1043,7 @@ This correction describes a gravity pattern fixed to Earth as it rotates. Use th
 \begin{aligned}F&=C_{22}(u_x^2-u_y^2)+2S_{22}u_xu_y\\\mathbf a_{22}&=Q^T\frac{3\mu R_e^2}{R^4}\left(\begin{bmatrix}2(C_{22}u_x+S_{22}u_y)\\2(S_{22}u_x-C_{22}u_y)\\0\end{bmatrix}-5F\mathbf u\right)\end{aligned}\tag{74}
 ```
 
-**Implementation Reference — FOR-004, Equation (74).** `math/propagation/forces.mjs::sectoralAcceleration` (lines 24–30); `math/propagation/forces.mjs::createAcceleration` (lines 79–109). Uses the simplified sidereal rotation; reconstructs C22 and S22 from the profile amplitude and phase if both explicit coefficients are absent. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::j22Accel` (lines 36–36).
+**Implementation Reference — FOR-004, Equation (74).** `math/propagation/forces.mjs::sectoralAcceleration` (lines 24–30); `math/propagation/forces.mjs::createAcceleration` (lines 79–112). Uses the simplified sidereal rotation; reconstructs C22 and S22 from the profile amplitude and phase if both explicit coefficients are absent. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::j22Accel` (lines 36–36).
 
 
 #### Atmospheric density and drag
@@ -1170,7 +1170,7 @@ Gravity, drag and radiation accelerations add as vectors. Each switch $`I_j`$ eq
 \mathbf a=\mathbf a_0+I_{J2}\mathbf a_2+I_{J34}(\mathbf a_3+\mathbf a_4)+I_{22}\mathbf a_{22}+I_D\mathbf a_D+I_S\mathbf a_S+I_M\mathbf a_M+I_{SRP}\mathbf a_{SRP}\tag{82}
 ```
 
-**Implementation Reference — FOR-012, Equation (82).** `math/propagation/forces.mjs::createAcceleration` (lines 79–109). The Sun and Moon accelerations use Equation (77) with their respective body positions and gravitational parameters. All six perturbation switches are explicit. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::makeAcceleration` (lines 46–66).
+**Implementation Reference — FOR-012, Equation (82).** `math/propagation/forces.mjs::createAcceleration` (lines 79–112). The Sun and Moon accelerations use Equation (77) with their respective body positions and gravitational parameters. All six perturbation switches are explicit. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::makeAcceleration` (lines 46–66).
 
 
 ### 9.5 Selecting numerical time steps
@@ -1183,7 +1183,7 @@ A spacecraft moves much faster near periapsis than near apoapsis in a highly ecc
 \tau_{loc}=\min\left(\sqrt{\frac{R^3}{\mu}},\frac{R}{V}\right)\tag{83}
 ```
 
-**Implementation Reference — INT-008, Equation (83).** `math/propagation/cowell.mjs::dynamicalTime` (lines 12–16). Computes the circular timescale as R divided by circular speed, and compares it with the travel time. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-008, Equation (83).** `math/propagation/cowell.mjs::dynamicalTime` (lines 13–17). Computes the circular timescale as R divided by circular speed, and compares it with the travel time. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
 For nonradial motion, the instantaneous state defines an osculating two-body conic, meaning the orbit that would follow if perturbations were switched off at that instant. The periapsis radius $`r_p`$ follows from the semilatus rectum and eccentricity (Equations (41) and (46)). At periapsis, speed $`v_p`$ follows from the angular momentum or vis-viva relation. This gives a second characteristic time. For exactly radial motion no nonzero periapsis exists; use the local timescale instead.
@@ -1194,7 +1194,7 @@ For nonradial motion, the instantaneous state defines an osculating two-body con
 r_p=\frac{p}{1+e},\qquad v_p=\sqrt{\frac{\mu(1+e)}{r_p}},\qquad \tau_p=\frac{r_p}{v_p}\tag{84}
 ```
 
-**Implementation Reference — INT-009, Equation (84).** `math/propagation/cowell.mjs::periapsisTime` (lines 17–22). Computes p and e from a dimensionless form of the state; falls back to local motion for zero computed periapsis. This is a heuristic, not an error bound. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-009, Equation (84).** `math/propagation/cowell.mjs::periapsisTime` (lines 18–23). Computes p and e from a dimensionless form of the state; falls back to local motion for zero computed periapsis. This is a heuristic, not an error bound. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
 For RK4, choose a nominal step magnitude from the smaller of the periapsis and local time scales, multiplied by $`2\pi/N_c`$. The default $`N_c=1000`$ is the number of steps per corresponding equivalent circular timescale, not necessarily per actual orbit. The option retains the name `stepsPerOrbit` for compatibility planning. A user may also set a smaller maximum step $`h_{max}`$ (s). Divide the full interval into an integer number of equal steps so the last step ends exactly at the requested time. Let $`N`$ be the number of steps and $`\Delta t`$ the requested signed duration.
@@ -1205,10 +1205,10 @@ For RK4, choose a nominal step magnitude from the smaller of the periapsis and l
 \begin{aligned}H&=\min\left(h_{max},\frac{2\pi\tau_p}{N_c},\frac{2\pi\tau_{loc,0}}{N_c}\right)\\N&=\left\lceil\frac{|\Delta t|}{H}\right\rceil,\qquad h=\frac{\Delta t}{N}\end{aligned}\tag{85}
 ```
 
-**Implementation Reference — INT-010, Equation (85).** `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Chooses the fixed grid once. The grid is evaluated from its integer index to avoid accumulated time roundoff; zero duration returns before step selection. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-010, Equation (85).** `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Chooses the nominal fixed grid once. Without surface protection it is evaluated from its integer index to avoid accumulated time roundoff; surface-protected trials can be shortened. Zero duration returns before step selection. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
-The initial osculating conic can change when perturbations act. Before each RK4 step, check the current local time scale. If the fixed step would exceed the current limit (allowing a small 10⁻¹⁰ relative roundoff margin), stop with a diagnostic instead of silently using an inadequate step. The caller can repeat with a smaller maximum step. PD78 begins with a trial no larger than one tenth of the initial local time scale. Before each subsequent trial, cap the step by one fourth of the current local time scale, the maximum step, and the remaining interval. Its error control may reduce the step further. The sign of $`\Delta t`$ determines propagation direction.
+The initial osculating conic can change when perturbations act. Before each RK4 step, check the current local time scale. If the fixed step would exceed the current limit (allowing a small 10⁻¹⁰ relative roundoff margin), stop with a diagnostic instead of silently using an inadequate step. For a positive minimum radius, the step is instead shortened to resolve local motion. Otherwise the caller can repeat with a smaller maximum step. PD78 begins with a trial no larger than one tenth of the initial local time scale. Before each subsequent trial, cap the step by one fourth of the current local time scale, the maximum step, and the remaining interval. Its error control may reduce the step further. The sign of $`\Delta t`$ determines propagation direction.
 
 
 <!-- @eq INT-011 -->
@@ -1216,10 +1216,10 @@ The initial osculating conic can change when perturbations act. Before each RK4 
 \begin{aligned}\text{RK4: }& |h|\le(1+10^{-10})\frac{2\pi\tau_{loc}}{N_c}\\\text{PD78: }&|h_0|\le\tau_{loc,0}/10,\quad |h_{trial}|\le\min(h_{max},|\Delta t-t|,\tau_{loc}/4)\end{aligned}\tag{86}
 ```
 
-**Implementation Reference — INT-011, Equation (86).** `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Applies the fixed-step local guard and adaptive caps. Enforces finite arithmetic, step budget and time progress. Radius checks apply at trial stages and accepted endpoints, not continuously. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-011, Equation (86).** `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Applies the fixed-step local guard and adaptive caps. Enforces finite arithmetic, step budget and time progress. For a positive minimum radius, trial stages and endpoints are checked, and accepted interpolants must satisfy Equations (212)–(213). **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
-The new implementation can propagate forward or backward. A backward integration with drag mathematically reverses the dissipative differential equation, but should not be interpreted as a physically realizable forward trajectory. A configurable minimum radius can reject evaluated states below a chosen limit. This is not continuous collision or reentry detection. The propagation service will need an explicit event policy, particularly for radial collision, Earth intersection and eclipse transitions. Close approaches, very long intervals and nearly radial conics can exhaust the step budget. No global error guarantee follows solely from an accepted PD78 error estimate or the RK4 step heuristic.
+The new implementation can propagate forward or backward. A backward integration with drag mathematically reverses the dissipative differential equation, but should not be interpreted as a physically realizable forward trajectory. A configurable minimum radius can reject evaluated states below a chosen limit. With a positive radius, the exterior test and conservative refinement in Equations (212)–(213) protect the numerical interpolant; they are not an exact collision-time or atmospheric reentry model. Eclipse transitions are not located by this test. Close approaches, very long intervals and nearly radial conics can exhaust the step budget. No global error guarantee follows solely from an accepted PD78 error estimate or the RK4 step heuristic.
 
 ### 9.6 Worked example — one orbit, both numerical integrators
 
@@ -1328,7 +1328,7 @@ Store forward and backward nodes separately. In either list, the distance in tim
 d t_i\le d t\le d t_{i+1},\qquad d\in\{-1,+1\} \tag{88}
 ```
 
-**Implementation Reference — SVC-002, Equation (88).** `math/propagation/propagate.mjs::sampleBracket` (lines 26–34). Verified exact nodes, positive/negative bracketing and rejection of extrapolation. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::cowell` (lines 77–96).
+**Implementation Reference — SVC-002, Equation (88).** `math/propagation/propagate.mjs::sampleBracket` (lines 26–34). Verified exact nodes, positive/negative bracketing and rejection of extrapolation. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::cowell` (lines 82–109).
 
 ### 10.3 Using the correct time for the force model
 
@@ -1339,7 +1339,7 @@ The base epoch is supplied explicitly as a POSIX UTC timestamp in milliseconds (
 T_{\mathrm{ms}}(t)=T_{\mathrm{base}}+1000t \tag{89}
 ```
 
-**Implementation Reference — SVC-003, Equation (89).** `math/propagation/propagate.mjs::createPropagationService` (lines 44–64). Explicit base epoch verified with time-dependent sectoral gravity. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::gridFor` (lines 42–57).
+**Implementation Reference — SVC-003, Equation (89).** `math/propagation/propagate.mjs::createPropagationService` (lines 44–64). Explicit base epoch verified with time-dependent sectoral gravity. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::gridFor` (lines 42–58).
 
 ### 10.4 Checking whether a Kepler orbit can approach a protected radius
 
@@ -1372,7 +1372,7 @@ Each propagation call begins with a known position and velocity at time $`t_{\ma
 \Delta t=t_{\mathrm{request}}-t_{\mathrm{node}} \tag{92}
 ```
 
-**Implementation Reference — SVC-006, Equation (92).** `math/propagation/propagate.mjs::advance` (lines 82–93). Verified with forward/backward cases, nonzero anchor time and failure metadata. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::stateAt` (lines 108–114).
+**Implementation Reference — SVC-006, Equation (92).** `math/propagation/propagate.mjs::advance` (lines 82–93). Verified with forward/backward cases, nonzero anchor time and failure metadata. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::stateAt` (lines 121–127).
 
 ### 10.6 Limiting the analytical step near a physical surface
 
@@ -1385,7 +1385,7 @@ h_g=\min\left(h_s,\frac{r-R_{\min}}{2V_b}\right) \tag{93}
 
 **Implementation Reference — SVC-007, Equation (93).** `math/propagation/propagate.mjs::cached` (lines 98–124). Independent DOP853 radius events for six controlled cases; approximate last exterior state, not exact event time. **Status:** Confirmed Correct (stated scope; portable implementation).
 
-Stop when the clearance falls to the configured tolerance (default $`10^{-6}`$ km, or 1 mm), or a resource/numerical limit prevents further progress. A surface-proximity stop is not an exact collision time: a tangential or outward-moving state very close to the surface can also stop. In the tested inbound examples the returned state is just outside the surface, but finite-precision arithmetic does not provide a formal no-crossing certificate. A guarded Kepler query does not use interpolation. For Cowell propagation, a positive minimum radius is checked at Runge–Kutta stages, accepted endpoints and returned interpolated positions. These checks can miss a crossing between the evaluated points and can reject a stage before the actual trajectory would reach the surface. Continuous event location for perturbed motion (including eclipse boundaries) is not implemented. `minRadius=0` retains the point-mass singularity checks; radial Kepler collision is handled by Equation (57).
+Stop when the clearance falls to the configured tolerance (default $`10^{-6}`$ km, or 1 mm), or a resource/numerical limit prevents further progress. A surface-proximity stop is not an exact collision time: a tangential or outward-moving state very close to the surface can also stop. In the tested inbound examples the returned state is just outside the surface, but finite-precision arithmetic does not provide a formal no-crossing certificate. A guarded Kepler query does not use interpolation. For Cowell propagation with a positive minimum radius, the stepper and interpolation service apply the sufficient exterior test in Equations (212)–(213), subdividing uncertain trials or using direct propagation. The test protects the interpolant, not the exact differential-equation solution; it can stop conservatively and does not locate eclipse events. `minRadius=0` retains the point-mass singularity checks; radial Kepler collision is handled by Equation (57).
 
 ### 10.7 Obtaining the requested state and acceleration
 
@@ -1396,7 +1396,7 @@ For sampled Cowell motion, use the quintic polynomial in Equations (16)–(18) b
 \mathbf a_{\mathrm{force}}=\mathbf a_{\mathrm{total}}(\mathbf r_H,\mathbf v_H,T_{\mathrm{ms}}(t)),\qquad \mathbf a_H=\frac{d^2\mathbf r_H}{dt^2} \tag{94}
 ```
 
-**Implementation Reference — SVC-008, Equation (94).** `math/propagation/propagate.mjs::node` (lines 59–60); `math/propagation/propagate.mjs::cached` (lines 98–135). Verified against independent acceleration fixtures and derivative consistency; polynomial and physical accelerations are separately exposed. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — SVC-008, Equation (94).** `math/propagation/propagate.mjs::node` (lines 59–60); `math/propagation/propagate.mjs::cached` (lines 98–135). Verified against independent acceleration fixtures and derivative consistency; polynomial and physical accelerations are separately exposed. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::hermite` (lines 78–81).
 
 A cache belongs to one copied initial state and one configuration. Changing the initial state or force settings requires a new service. Arrays returned to the caller are copies; mutating them does not modify stored nodes. A sample budget limits storage to 20,000 nodes in each direction by default, including the initial node. The caller can set a different budget, change the sample spacing, clear the cache or request direct propagation. The service maintains the supplied order of trajectory times, including repeated or negative requests. Interpolation error is not automatically bounded by the integrator tolerance; check representative arcs and use tighter spacing or direct propagation when necessary. Each sampled segment also restarts the numerical integration; in particular, RK4 has a fixed nominal step *within* a segment, not necessarily the same step over all segments. Backward integration with dissipative forces is a mathematical reversal of the modeled differential equation, not a guarantee of reliable historical reconstruction.
 
@@ -1914,7 +1914,7 @@ In the Relative Motion Explorer, the CW path starts from either a relative state
 \mathbf s(t)=\Phi(t-t_0)\mathbf s_0,\qquad \mathbf r_C(t)=\mathbf r_T(t)+Q(t)^T\vec{\rho}(t),\qquad \mathbf v_C(t)=\mathbf v_T(t)+Q(t)^T[\dot{\vec{\rho}}(t)+\vec{\varpi}(t)\times\vec{\rho}(t)]\tag{130}
 ```
 
-**Implementation Reference — CW-010, Equation (130).** `math/relative-motion/exact.mjs::createCwMotionService` (lines 66–80). Uses a checked circular reference (default eccentricity tolerance 1e-10), unperturbed Kepler propagation, CW STM and chaseFromRic. The reconstructed chase is a CW prediction, not a second independently propagated orbit. **Status:** Confirmed Correct (portable implementation; stated scope). Selected planar circular-reference reconstruction tests pass; no physical chase collision guarantee for CW.  Tool call site: `tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js::drawAll` (lines 337–358).
+**Implementation Reference — CW-010, Equation (130).** `math/relative-motion/exact.mjs::createCwMotionService` (lines 66–80). Uses a checked circular reference (default eccentricity tolerance 1e-10), unperturbed Kepler propagation, CW STM and chaseFromRic. The reconstructed chase is a CW prediction, not a second independently propagated orbit. **Status:** Confirmed Correct (portable implementation; stated scope). Selected planar circular-reference reconstruction tests pass; no physical chase collision guarantee for CW.  Tool call site: `tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js::drawAll` (lines 338–359).
 
 
 The nonlinear path instead starts with two inertial states and propagates both. It calculates their separation in ECI, then rotates the relative state into RIC, including the velocity transport term. Curvilinear conversion, when selected, is performed after that transformation. The CW result can be used as a teaching comparison but does not drive the nonlinear propagation.
@@ -2038,7 +2038,7 @@ A transfer changes orbits. A rendezvous also requires the two spacecraft to arri
 \begin{aligned}\phi_d&=\mathrm{wrap}(n_t t_f-\pi,2\pi),\quad q=n_c-n_t,\\t_w&=\frac{\mathrm{wrap}(\mathrm{sign}(q)(\phi_d-\phi),2\pi)}{|q|},\quad t_a=t_w+t_f.\end{aligned} \tag{140}
 ```
 
-**Implementation Reference — MAN-010, Equation (140).** `math/maneuvers/maneuvers.mjs::rendezvousPhaseTiming` (lines 177–188). Shared mathematical operation. `math/maneuvers/maneuvers.mjs::coplanarRendezvous` (lines 67–73). Equal or numerically indistinguishable angular rates return a same-rate diagnostic; no finite wait is inferred. Applies to same-direction coplanar circular orbits. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 149–250). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 507–614).
+**Implementation Reference — MAN-010, Equation (140).** `math/maneuvers/maneuvers.mjs::circularRendezvousTiming` (lines 195–202). `math/maneuvers/maneuvers.mjs::rendezvousPhaseTiming` (lines 177–189). Shared mathematical operation. `math/maneuvers/maneuvers.mjs::coplanarRendezvous` (lines 67–73). Equal or numerically indistinguishable angular rates return a same-rate diagnostic; no finite wait is inferred. Applies to same-direction coplanar circular orbits. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 149–250). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 503–608).
 
 When both spacecraft are on the same circular orbit, their phase does not change naturally. A phasing maneuver temporarily changes the chase orbital period. The chase completes k revolutions on a tangent ellipse and returns to the departure point. The target must move through $`2\pi k+\phi`$ during this time, so the phasing period follows by dividing by k and the target's angular rate. Choose the signed phase in the interval (-pi, pi]. Other choices of complete target revolutions can produce other phasing solutions.
 
@@ -2047,14 +2047,14 @@ When both spacecraft are on the same circular orbit, their phase does not change
 P_p=\frac{2\pi+\phi/k}{n_t},\qquad t_f=kP_p,\qquad a_p=\sqrt[3]{\mu(P_p/2\pi)^2},\qquad r_p=\min(r,2a_p-r) \tag{141}
 ```
 
-**Implementation Reference — MAN-011, Equation (141).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 75–84). k is a positive integer. Rejects a phasing orbit whose periapsis is at or below the specified minimum radius. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 255–373). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 619–735).
+**Implementation Reference — MAN-011, Equation (141).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 75–84). k is a positive integer. Rejects a phasing orbit whose periapsis is at or below the specified minimum radius. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 255–373). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 613–729).
 
 <!-- @eq MAN-012 -->
 ```math
 v_p=\sqrt{\mu(2/r-1/a_p)},\quad \Delta v_1=v_p-\sqrt{\mu/r},\quad \Delta v_2=-\Delta v_1,\quad \Delta V=2|\Delta v_1| \tag{142}
 ```
 
-**Implementation Reference — MAN-012, Equation (142).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 75–84). A positive phase increases the period so the target can catch up; a negative phase decreases it. The second burn restores the initial circular speed. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 255–373). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 619–735).
+**Implementation Reference — MAN-012, Equation (142).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 75–84). A positive phase increases the period so the target can catch up; a negative phase decreases it. The second burn restores the initial circular speed. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 255–373). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 613–729).
 
 ### 12.6 Executing a sequence of impulses
 
@@ -2280,7 +2280,7 @@ A nearby elliptical chase orbit around a circular target can be described using 
 \begin{aligned}\theta&=\mathrm{atan2}(\|\hat{\mathbf h}_{tgt}\times\hat{\mathbf h}_{chase}\|,\hat{\mathbf h}_{tgt}\cdot\hat{\mathbf h}_{chase})\\x_C&\approx a_{chase}-a_{tgt},\quad C\approx a_{chase}e_{chase},\quad z_{\max}\approx a_{chase}\theta\end{aligned} \tag{160}
 ```
 
-**Implementation Reference — NMC-001, Equation (160).** `math/relative-motion/rmoe.mjs::chaseOrbitCharacteristics` (lines 107–113). Returns the course chase-radius approximation, using the actual angle between orbital normals. Verified against independent three-dimensional rotations, including equatorial and retrograde equatorial references. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — NMC-001, Equation (160).** `math/relative-motion/rmoe.mjs::orbitalPlaneAngle` (lines 128–133). `math/relative-motion/rmoe.mjs::chaseOrbitCharacteristics` (lines 107–113). Returns the course chase-radius approximation, using the actual angle between orbital normals. Verified against independent three-dimensional rotations, including equatorial and retrograde equatorial references. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 These estimates describe the course geometry. The element-difference map in Equations (122)–(125) instead scales its cross-track components with the target radius. The two conventions agree to first order when the relative orbit is small. Neither should be treated as an exact nonlinear cross-track amplitude. For example, the exact height above the target orbital plane for a circular tilted chase orbit of radius $`a_{chase}`$ reaches $`a_{chase}\sin\theta`$, not $`a_{chase}\theta`$; the latter replaces sine by its small-angle approximation. For an actual propagated state, calculate the instantaneous RIC coordinates and use Equation (112) if a CW description is appropriate.
 
@@ -2680,7 +2680,7 @@ Kepler's first law describes the conic shape in inverse-square gravity; a bound 
 \frac{dA}{dt}=\frac12\|\mathbf r\times\mathbf v\|=h/2,\qquad P^2=4\pi^2a^3/\mu \tag{198}
 ```
 
-**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 115–119). Shared mathematical operation. `study/test-1-practice/test-1-law-matching.js::LAWS` (lines 18–68). Area rate in km²/s, period in s; law card text/formulas, not a new numerical method. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::semimajorAxisFromPeriod` (lines 136–140). `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 115–119). Shared mathematical operation. `study/test-1-practice/test-1-law-matching.js::LAWS` (lines 18–68). Area rate in km²/s, period in s; law card text/formulas, not a new numerical method. **Status:** Confirmed Correct (stated scope).
 
 Newton’s laws express the relation between force and motion. For constant mass the net applied force is mass times acceleration; interaction forces between two bodies are equal and opposite. In the force expression below, the unit direction points from the attracting body to the attracted body, so the gravitational force is inward. Masses are in kg, force in N when distance and G use SI units. The constant-mass form must not be used to describe variable-mass rocket dynamics without accounting for momentum carried by expelled mass.
 
@@ -2731,7 +2731,7 @@ The ground-track exercise generator uses a uniform 15-degree-per-hour Earth rate
 t_{90}=\frac{P}{2\pi}(\arccos e-e\sqrt{1-e^2}) \tag{203}
 ```
 
-**Implementation Reference — EDU-006, Equation (203).** `study/test-1-practice/test-1-practice-math.js::eccentricityFor` (lines 344–353). Uses 60 bisection iterations over 0 ≤ e ≤ 0.95; generated inputs are restricted to the intended range. A general inverse solver would need explicit bracketing validation. **Status:** Potential Concern (stated scope).
+**Implementation Reference — EDU-006, Equation (203).** `math/ground-track/ground-track.mjs::eccentricityFromQuarterAnomalyTime` (lines 54–63). `study/test-1-practice/test-1-practice-math.js::eccentricityFor` (lines 344–346). Uses 60 bisection iterations over 0 ≤ e ≤ 0.95; endpoints and bracket are validated by the canonical function. **Status:** Confirmed Correct (stated scope).
 
 The latitude and longitude of the practice orbit can be calculated directly from the orbital argument of latitude u and inclination i. The longitude reference λ₁ is the first ascending node, t is elapsed seconds from that node. Use radians for trigonometric functions; the practice display converts to degrees. For a positive westward shift Δλ_deg in degrees, the period in hours is the shift divided by 15. This intentionally differs from precision sidereal-day calculations.
 
@@ -2740,7 +2740,7 @@ The latitude and longitude of the practice orbit can be calculated directly from
 \phi=\arcsin(\sin i\sin u),\quad\lambda=\lambda_1+\mathrm{atan2}(\cos i\sin u,\cos u)-\omega_E t,\quad P_{hours}=\Delta\lambda_{deg}/15 \tag{204}
 ```
 
-**Implementation Reference — EDU-007, Equation (204).** `study/test-1-practice/test-1-practice-math.js::trackPoint` (lines 368–382); `study/test-1-practice/test-1-ground-track-problems.js::build` (lines 135–358). Course longitude wraps to ±180 degrees. Geostationary geometry is a point with no distinct nodes. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-007, Equation (204).** `study/test-1-practice/test-1-practice-math.js::trackPoint` (lines 361–375); `study/test-1-practice/test-1-ground-track-problems.js::build` (lines 135–358). Course longitude wraps to ±180 degrees. Geostationary geometry is a point with no distinct nodes. **Status:** Confirmed Correct (stated scope).
 
 ### 17.4 Propulsion practice
 
@@ -2776,8 +2776,8 @@ The practice library calls the shared canonical CW solution and separately evalu
 | `study/test-1-practice/test-1-practice-math.js::solveInclinationChange` (lines 139–190) | (136), (137) |
 | `study/test-1-practice/test-1-practice-math.js::solvePolarRaanChange` (lines 193–245) | (136), (137) |
 | `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 248–276) | (137), (138), (139) |
-| `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 507–614) | (140) |
-| `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 619–735) | (141), (142) |
+| `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 503–608) | (140) |
+| `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 613–729) | (141), (142) |
 | `study/test-2-practice/test-2-practice-math.js::rmoeFromState` (lines 52–54) | (112) |
 | `study/test-2-practice/test-2-practice-math.js::stateFromRmoe` (lines 52–54) | (113) |
 | `study/test-2-practice/test-2-practice-math.js::rmoeAt` (lines 52–54) | (114) |
@@ -2859,3 +2859,45 @@ For the idealized mean Sun, elapsed time $`t`$ and year duration $`Y`$ are in se
 ```
 
 **Implementation Reference — CEL-006, Equation (211).** `math/celestial/celestial.mjs::uniformSunDirection` (lines 59–63). Uniform longitude, fixed obliquity and equinox origin are educational approximations, not an epoch-dependent precision ephemeris. **Status:** Confirmed Correct (stated test domain).
+
+
+## 19. Spherical surface protection and stable circular rendezvous timing
+
+### 19.1 Exterior test for a numerical trajectory segment
+
+A step can pass outside a minimum spherical radius at both endpoints while its interior intersects the sphere. A positive exclusion radius R (km) therefore requires an interior check. Let h be signed segment duration in seconds and let the initial and final position, velocity and acceleration be the endpoint states used by the quintic Hermite interpolant. Project onto the fixed unit vector q along the initial position. Define p0 and p5 as projected endpoint positions, v0 and v1 as projected velocities multiplied by h, and a0 and a1 as projected accelerations multiplied by h squared. All six scaled quantities are in km. Matching endpoint values and the first two derivatives gives six scalar Bezier control points b0 through b5; their convex hull contains every projected point of the polynomial for normalized time between zero and one. If every control point exceeds R plus a roundoff margin, then the projection, and hence the interpolated position magnitude, exceeds R throughout the segment.
+
+<!-- @eq EVT-001 -->
+```math
+\begin{aligned}q&=\vec r_0/\|\vec r_0\|,\quad p_i=q\cdot\vec r_i,\quad v_i=hq\cdot\vec v_i,\quad a_i=h^2q\cdot\vec a_i\quad(i=0,1;\ p_5=p_1)\\(b_0,\ldots,b_5)&=(p_0,\ p_0+v_0/5,\ p_0+2v_0/5+a_0/20,\ p_5-2v_1/5+a_1/20,\ p_5-v_1/5,\ p_5)\\\min_j b_j&>R+64\epsilon_{mach}\max(R,\max_j|b_j|)\end{aligned}\tag{212}
+```
+
+**Implementation Reference — EVT-001, Equation (212).** `math/foundations/numerics.mjs::exteriorHermiteSegment` (lines 92–102). Sufficient convex-hull condition for the numerical interpolant, not an exact-ODE enclosure. **Status:** Confirmed Correct (stated scope).
+
+The sufficient condition may fail even when the interpolant is exterior. It is not an enclosure of the true differential-equation solution; it does not guarantee the absence of a physical collision in a poorly resolved numerical trajectory.
+
+### 19.2 Conservative step refinement
+
+A Cowell trial failing a radius check at a stage or endpoint, or failing the exterior test, is discarded. Repeat with half the trial magnitude, keeping the sign of the original step. Stop at the last accepted state when the clearance reaches the positive configured tolerance or the trial duration reaches the time resolution floor. The default clearance tolerance is one millimeter. The time floor combines a one-nanosecond absolute floor and a floating-point relative floor; t is elapsed time in seconds. Neither quantity is a certified error bound on the true impact time.
+
+<!-- @eq EVT-002 -->
+```math
+|h_{new}|=|h|/2,\qquad \text{stop if }\|\vec r\|-R\le\epsilon_r\ \text{or } |h|\le\max(10^{-9}\ \mathrm{s},16\epsilon_{mach}|t|)\tag{213}
+```
+
+**Implementation Reference — EVT-002, Equation (213).** `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Step refinement can stop before an actual crossing; exact impact epoch and eclipse events not certified. **Status:** Confirmed Correct (stated scope).
+
+For sampled propagation the same exterior test is applied to the proposed interpolated segment; if uncertain, use direct propagation. Signed backward integration is handled by signed endpoint derivatives. The condition is conservative for the numerical path only. A tangential near approach can trigger a proximity stop; neither an exact crossing epoch nor eclipse boundary location is inferred. RK4 may depart from its nominal fixed grid when surface protection is enabled.
+
+### 19.3 Nearly equal circular orbital radii
+
+In Equation (140), directly subtracting two nearly identical mean motions can lose significant digits. For chase radius Rc and target radius Rt in km, the mean motions nc and nt are in rad/s. Factoring nc out of their difference and using the logarithm of one plus a small argument and the exponential minus one preserves small relative radial differences. The desired phase is chase minus target at departure. For a Hohmann half-ellipse, the target travels nt times the transfer time; subtract pi. Substituting the mean motions and transfer semimajor axis (Rc+Rt)/2 into the target travel gives the stable expression below. The phase is subsequently reduced modulo a full revolution, as in Equation (140).
+
+<!-- @eq MAN-021 -->
+```math
+\begin{aligned}n_c-n_t&=-n_c\,\mathrm{expm1}\left[-\tfrac32\,\mathrm{log1p}\left(\frac{R_t-R_c}{R_c}\right)\right]\\\phi_{d,raw}&=\pi\,\mathrm{expm1}\left[\tfrac32\,\mathrm{log1p}\left(\frac{R_c-R_t}{2R_t}\right)\right]\end{aligned}\tag{214}
+```
+
+**Implementation Reference — MAN-021, Equation (214).** `math/maneuvers/maneuvers.mjs::circularRendezvousTiming` (lines 195–202). Circular coplanar phase matching only; very long waiting times can lose absolute epoch/phase precision. **Status:** Confirmed Correct (stated scope).
+
+The equal-radius limit has zero relative angular rate; a nonzero phase cannot be removed by waiting in identical circular orbits. For nearly equal but distinct radii a finite synodic wait may be extremely long. Finite arithmetic and epoch representation then limit the precision of the absolute maneuver time. The timing calculation assumes same-direction circular coplanar two-body motion and does not independently establish achieved arrival under perturbations.

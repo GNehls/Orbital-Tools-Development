@@ -38,7 +38,7 @@ Vector normalization requires a nonzero finite vector. Angle wrappers use their 
 
 ## Dependencies
 
-None.
+
 
 ## Mathematical references
 

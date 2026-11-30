@@ -28,7 +28,7 @@ Store forward and backward nodes separately. In either list, the distance in tim
 d t_i\le d t\le d t_{i+1},\qquad d\in\{-1,+1\} \tag{88}
 ```
 
-**Implementation Reference — SVC-002, Equation (88).** `math/propagation/propagate.mjs::sampleBracket` (lines 26–34). Verified exact nodes, positive/negative bracketing and rejection of extrapolation. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::cowell` (lines 77–96).
+**Implementation Reference — SVC-002, Equation (88).** `math/propagation/propagate.mjs::sampleBracket` (lines 26–34). Verified exact nodes, positive/negative bracketing and rejection of extrapolation. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::cowell` (lines 82–109).
 
 ### 10.3 Using the correct time for the force model
 
@@ -39,7 +39,7 @@ The base epoch is supplied explicitly as a POSIX UTC timestamp in milliseconds (
 T_{\mathrm{ms}}(t)=T_{\mathrm{base}}+1000t \tag{89}
 ```
 
-**Implementation Reference — SVC-003, Equation (89).** `math/propagation/propagate.mjs::createPropagationService` (lines 44–64). Explicit base epoch verified with time-dependent sectoral gravity. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::gridFor` (lines 42–57).
+**Implementation Reference — SVC-003, Equation (89).** `math/propagation/propagate.mjs::createPropagationService` (lines 44–64). Explicit base epoch verified with time-dependent sectoral gravity. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::gridFor` (lines 42–58).
 
 ### 10.4 Checking whether a Kepler orbit can approach a protected radius
 
@@ -72,7 +72,7 @@ Each propagation call begins with a known position and velocity at time $`t_{\ma
 \Delta t=t_{\mathrm{request}}-t_{\mathrm{node}} \tag{92}
 ```
 
-**Implementation Reference — SVC-006, Equation (92).** `math/propagation/propagate.mjs::advance` (lines 82–93). Verified with forward/backward cases, nonzero anchor time and failure metadata. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::stateAt` (lines 108–114).
+**Implementation Reference — SVC-006, Equation (92).** `math/propagation/propagate.mjs::advance` (lines 82–93). Verified with forward/backward cases, nonzero anchor time and failure metadata. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::stateAt` (lines 121–127).
 
 ### 10.6 Limiting the analytical step near a physical surface
 
@@ -85,7 +85,7 @@ h_g=\min\left(h_s,\frac{r-R_{\min}}{2V_b}\right) \tag{93}
 
 **Implementation Reference — SVC-007, Equation (93).** `math/propagation/propagate.mjs::cached` (lines 98–124). Independent DOP853 radius events for six controlled cases; approximate last exterior state, not exact event time. **Status:** Confirmed Correct (stated scope; portable implementation).
 
-Stop when the clearance falls to the configured tolerance (default $`10^{-6}`$ km, or 1 mm), or a resource/numerical limit prevents further progress. A surface-proximity stop is not an exact collision time: a tangential or outward-moving state very close to the surface can also stop. In the tested inbound examples the returned state is just outside the surface, but finite-precision arithmetic does not provide a formal no-crossing certificate. A guarded Kepler query does not use interpolation. For Cowell propagation, a positive minimum radius is checked at Runge–Kutta stages, accepted endpoints and returned interpolated positions. These checks can miss a crossing between the evaluated points and can reject a stage before the actual trajectory would reach the surface. Continuous event location for perturbed motion (including eclipse boundaries) is not implemented. `minRadius=0` retains the point-mass singularity checks; radial Kepler collision is handled by Equation (57).
+Stop when the clearance falls to the configured tolerance (default $`10^{-6}`$ km, or 1 mm), or a resource/numerical limit prevents further progress. A surface-proximity stop is not an exact collision time: a tangential or outward-moving state very close to the surface can also stop. In the tested inbound examples the returned state is just outside the surface, but finite-precision arithmetic does not provide a formal no-crossing certificate. A guarded Kepler query does not use interpolation. For Cowell propagation with a positive minimum radius, the stepper and interpolation service apply the sufficient exterior test in Equations (212)–(213), subdividing uncertain trials or using direct propagation. The test protects the interpolant, not the exact differential-equation solution; it can stop conservatively and does not locate eclipse events. `minRadius=0` retains the point-mass singularity checks; radial Kepler collision is handled by Equation (57).
 
 ### 10.7 Obtaining the requested state and acceleration
 
@@ -96,7 +96,7 @@ For sampled Cowell motion, use the quintic polynomial in Equations (16)–(18) b
 \mathbf a_{\mathrm{force}}=\mathbf a_{\mathrm{total}}(\mathbf r_H,\mathbf v_H,T_{\mathrm{ms}}(t)),\qquad \mathbf a_H=\frac{d^2\mathbf r_H}{dt^2} \tag{94}
 ```
 
-**Implementation Reference — SVC-008, Equation (94).** `math/propagation/propagate.mjs::node` (lines 59–60); `math/propagation/propagate.mjs::cached` (lines 98–135). Verified against independent acceleration fixtures and derivative consistency; polynomial and physical accelerations are separately exposed. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — SVC-008, Equation (94).** `math/propagation/propagate.mjs::node` (lines 59–60); `math/propagation/propagate.mjs::cached` (lines 98–135). Verified against independent acceleration fixtures and derivative consistency; polynomial and physical accelerations are separately exposed. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::hermite` (lines 78–81).
 
 A cache belongs to one copied initial state and one configuration. Changing the initial state or force settings requires a new service. Arrays returned to the caller are copies; mutating them does not modify stored nodes. A sample budget limits storage to 20,000 nodes in each direction by default, including the initial node. The caller can set a different budget, change the sample spacing, clear the cache or request direct propagation. The service maintains the supplied order of trajectory times, including repeated or negative requests. Interpolation error is not automatically bounded by the integrator tolerance; check representative arcs and use tighter spacing or direct propagation when necessary. Each sampled segment also restarts the numerical integration; in particular, RK4 has a fixed nominal step *within* a segment, not necessarily the same step over all segments. Backward integration with dissipative forces is a mathematical reversal of the modeled differential equation, not a guarantee of reliable historical reconstruction.
 

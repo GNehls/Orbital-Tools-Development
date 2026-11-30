@@ -23,11 +23,11 @@ Nonlinear service requires valid synchronized states and target acceleration. Cu
 
 ## Dependencies
 
-- `math/orbital-elements/elements.mjs`
+- `math/foundations/vectors.mjs`
 - `math/frames/frames.mjs`
+- `math/orbital-elements/elements.mjs`
 - `math/propagation/propagate.mjs`
 - `math/relative-motion/cw.mjs`
-- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

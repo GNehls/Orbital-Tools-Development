@@ -4,7 +4,7 @@ import {finite,vector3,norm} from '../foundations/vectors.mjs';
 import {validateMu} from '../foundations/constants/profiles.mjs';
 import {epochMilliseconds} from '../time/time.mjs';
 import {orbitalInvariants} from '../orbital-elements/elements.mjs';
-import {quinticHermite} from '../foundations/numerics.mjs';
+import {quinticHermite,exteriorHermiteSegment} from '../foundations/numerics.mjs';
 import {propagateKepler,propagateElliptical,propagateUniversal} from './kepler.mjs';
 import {propagateCowell,dynamicalTime} from './cowell.mjs';
 import {createAcceleration} from './forces.mjs';
@@ -39,7 +39,7 @@ export function sampleBracket(nodes,t,direction){
  * a is the physical force-model acceleration, not the polynomial second derivative.
  * Invalid configuration throws; propagation RangeErrors yield a stopped state.
  * minRadius=0 is point-mass only. Positive radius is a conservative Kepler guard
- * and a sampled/stage Cowell guard, NOT a continuous Cowell event locator.
+ * and a conservative dense-interpolant Cowell guard, not a certified exact ODE event locator.
  */
 export function createPropagationService(initial,options={}){
     const {r,v,t=0}=initial;vector3(r);vector3(v);finite(t);const mu=validateMu(options.mu);
@@ -53,7 +53,7 @@ export function createPropagationService(initial,options={}){
     const selected=method==='auto'?(Object.values(forceSnapshot).some(Boolean)?'cowell':'kepler'):method;
     if(selected!=='cowell'&&Object.values(forceSnapshot).some(Boolean))throw new RangeError('Kepler cannot include perturbations');
     const physics={mu,earth:earthSnapshot,forces:forceSnapshot,spacecraft:scSnapshot,dut1};
-    const accel=createAcceleration(physics),cowellOptions={...physics,solver,rtol,atolPosition,atolVelocity,stepsPerOrbit,maxStep,maxSteps,minRadius};
+    const accel=createAcceleration(physics),cowellOptions={...physics,solver,rtol,atolPosition,atolVelocity,stepsPerOrbit,maxStep,maxSteps,minRadius,surfaceTolerance};
     // @eq SVC-003 — Equation (89)
     const atEpoch=tt=>finite(base+1000*tt,'state epoch milliseconds');
     // @eq SVC-008 — Equation (94) (physical acceleration at the returned state)
@@ -124,7 +124,7 @@ export function createPropagationService(initial,options={}){
         }
         const [i,j]=sampleBracket(list,target,dir);
         if(i===j)return result(list[i],target,'sample-node');
-        if(guarded){const x=advance(list[i],target);return x.code?stopped(x.last,target,x.code,x.message):result(x.last,target,'guarded-direct');}
+        if(guarded||(minRadius>0&&!exteriorHermiteSegment(list[i],list[j],minRadius))){const x=advance(list[i],target);return x.code?stopped(x.last,target,x.code,x.message):result(x.last,target,'guarded-direct');}
         // @eq SVC-008 — Equation (94)
         let p;
         try{p=quinticHermite(list[i],list[j],target);interpolations++;}

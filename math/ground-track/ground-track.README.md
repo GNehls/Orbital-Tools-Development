@@ -10,6 +10,8 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Public functions and constants
 
+- `eccentricityFromQuarterAnomalyTime`: Validated course bracket; boundary tolerance 1e-10 times period, with 60 bisections. EDU-006, Equation (203).
+
 - `groundTrackPoint`
 - `uniformEarthAngle`
 - `groundTrackNodes`
@@ -23,10 +25,10 @@ Spherical geocentric latitude is not geodetic latitude. Node times use bound con
 ## Dependencies
 
 - `math/foundations/constants/profiles.mjs`
-- `math/frames/frames.mjs`
-- `math/propagation/propagate.mjs`
-- `math/propagation/kepler.mjs`
 - `math/foundations/vectors.mjs`
+- `math/frames/frames.mjs`
+- `math/propagation/kepler.mjs`
+- `math/propagation/propagate.mjs`
 - `math/time/time.mjs`
 
 ## Mathematical references

@@ -1155,7 +1155,8 @@ import {getFramesModel} from "./frame-observatory-math.js";
             const c = FM.coordinates(key, p, state.t, scenario);
             const cells = coordCells[key];
             for (let i = 0; i < 3; i++) cells.c[i].textContent = formatKm(c[i]);
-            cells.speed.textContent = FM.speedInFrame(key, positionAt, state.t, scenario).toFixed(2);
+            const speed=FM.speedInFrame(key,state.object,state.t,scenario);
+            cells.speed.textContent = speed===null ? "—" : speed.toFixed(2);
         }
         const elapsedMin = Math.floor(state.t / 60);
         const days = Math.floor(elapsedMin / 1440);

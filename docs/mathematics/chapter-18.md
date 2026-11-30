@@ -1,4 +1,4 @@
-[Previous chapter](chapter-17.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md)
+[Previous chapter](chapter-17.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-19.md)
 
 <!-- Generated from MATHEMATICS.md; edit the master, then regenerate. -->
 
@@ -50,4 +50,4 @@ For the idealized mean Sun, elapsed time $`t`$ and year duration $`Y`$ are in se
 
 **Implementation Reference — CEL-006, Equation (211).** `math/celestial/celestial.mjs::uniformSunDirection` (lines 59–63). Uniform longitude, fixed obliquity and equinox origin are educational approximations, not an epoch-dependent precision ephemeris. **Status:** Confirmed Correct (stated test domain).
 
-[Previous chapter](chapter-17.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md)
+[Previous chapter](chapter-17.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-19.md)

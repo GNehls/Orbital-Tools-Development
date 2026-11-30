@@ -17,18 +17,18 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Assumptions and limitations
 
-Do not treat a last-valid state as the requested state. Spherical termination and sampled accuracy have finite resolution; continuous Cowell events remain unsupported.
+Do not treat a last-valid state as the requested state. Spherical termination and sampled accuracy have finite resolution; the Cowell guard checks the numerical interpolant and may conservatively stop; rigorous ODE enclosure and exact collision/eclipses remain unsupported.
 
 ## Dependencies
 
 - `math/foundations/constants/profiles.mjs`
-- `math/orbital-elements/elements.mjs`
 - `math/foundations/numerics.mjs`
+- `math/foundations/vectors.mjs`
+- `math/orbital-elements/elements.mjs`
 - `math/propagation/cowell.mjs`
 - `math/propagation/forces.mjs`
 - `math/propagation/kepler.mjs`
 - `math/time/time.mjs`
-- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

@@ -91,3 +91,7 @@ The old classic `math/index.js`, `common.js`, `settings.js`, constant scripts, e
 ## Acceptance and deferred work
 
 Model-availability restrictions are explicitly deferred; no change to supported tool choices is introduced here. Existing trajectory event handling, cache policy, near-equal-radius rendezvous timing, practice-specific approximations and embedded scientific display calculations require the next scientific audit. Full hosted visual/interaction acceptance is required before merging to `main`. Preserve existing UI layouts, styling, current tool URLs and mathematical model assumptions unless explicitly approved. Architecture is the stable target, not a claim that all future scientific work is finished.
+
+## Scientific safeguards
+
+M11C retains the native architecture. Positive spherical exclusion radii trigger conservative Cowell trial refinement and interpolant checks; actual stopped time/state must not be replaced by requested time/state. The application uses this protection for drag-enabled Cowell trajectories. Course practice keeps the prescribed educational models. See `docs/M11C_SCIENTIFIC_AUDIT.md` for test scope and limitations. Tool-specific capability controls and local Three.js vendoring remain deferred.

@@ -107,12 +107,23 @@ export function createFramesModel(C, OC, V, K, EL, PR){
         return { rows: [b.I, b.C, b.R], origin: positionEci(s.target, t) };
     }
 
-    // Speed of a moving point as measured inside a frame, km/s.
-    function speedInFrame(frame, positionAt, t, s) {
-        const h = 1;
-        const a = coordinates(frame, positionAt(t - h), t - h, s);
-        const b = coordinates(frame, positionAt(t + h), t + h, s);
-        return Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) / (2 * h);
+    // Equation (31), (35), (36): use the actual inertial state and frame angular velocity.
+    // The site is stationary in the uniformly rotating Earth frame. A stopped spacecraft
+    // cannot be combined with a target at another epoch; return no speed in that case.
+    function speedInFrame(frame, object, t, s) {
+        let state;
+        if(object==='site'){
+            const r=sitePositionEci(s,t);state={r,v:API.cross([0,0,OMEGA_E],r),t};
+        }else{
+            if(!['target','second'].includes(object))throw new RangeError('Unknown observatory object');
+            state=PR.stateAt(s[object].sat,t);
+        }
+        if(state.stopped||state.t!==t)return null;
+        if(frame==='ECI')return API.norm(state.v);
+        if(frame==='ECEF')return API.norm(API.rotatingState(state.r,state.v,API.rotationZ(-earthAngle(t)),[0,0,OMEGA_E]).v);
+        const target=PR.stateAt(s.target.sat,t);
+        if(target.stopped||target.t!==t)return null;
+        return API.norm(API.relativeRic({...target,a:PR.accelerationAt(target)},state).v);
     }
 
     // Unit vector toward the Sun in ECI. At t = 0 the simulation is at the March

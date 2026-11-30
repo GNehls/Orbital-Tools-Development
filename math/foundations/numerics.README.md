@@ -10,6 +10,8 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Public functions and constants
 
+- `exteriorHermiteSegment`: Sufficient convex-hull exterior test for the quintic Hermite interpolant, not the exact ODE. EVT-001, Equation (212).
+
 - `solveBracketed`
 - `quinticHermite`
 - `solveLinear`

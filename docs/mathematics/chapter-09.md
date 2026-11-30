@@ -20,7 +20,7 @@ Kepler propagation assumes that only the central body's point-mass gravity acts.
 \mathbf y=\begin{bmatrix}\mathbf r\\\mathbf v\end{bmatrix},\qquad \frac{d\mathbf y}{dt}=\mathbf F(t,\mathbf y)=\begin{bmatrix}\mathbf v\\\mathbf a(\mathbf r,\mathbf v,t_0+t)\end{bmatrix}\tag{66}
 ```
 
-**Implementation Reference — INT-007, Equation (66).** `math/propagation/cowell.mjs::cowellDerivative` (lines 7–11). Combines velocity and acceleration into the derivative. The epoch argument is converted from seconds to POSIX milliseconds. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeDerivative` (lines 28–31).
+**Implementation Reference — INT-007, Equation (66).** `math/propagation/cowell.mjs::cowellDerivative` (lines 8–12). Combines velocity and acceleration into the derivative. The epoch argument is converted from seconds to POSIX milliseconds. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeDerivative` (lines 28–31).
 
 
 ### 9.2 Numerical integration with Runge–Kutta methods
@@ -85,7 +85,7 @@ Position and velocity have different units and different typical magnitudes. Com
 e=\max_{i=1,\ldots,6}\frac{|\delta_i|}{A_i+B\max(|y_{n,i}|,|y_{n+1,i}|)}\tag{69}
 ```
 
-**Implementation Reference — INT-005, Equation (69).** `math/propagation/integrators.mjs::errorRatio` (lines 78–82); `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Uses the infinity norm of the normalized error. Accepts a trial if e is at most one; otherwise leaves time and state unchanged. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::rkStep` (lines 32–38); `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-005, Equation (69).** `math/propagation/integrators.mjs::errorRatio` (lines 78–82); `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Uses the infinity norm of the normalized error. Accepts a trial if e is at most one; otherwise leaves time and state unchanged. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::rkStep` (lines 32–38); `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
 The error estimate approximately obeys $`e\propto |h|^8`$. Solving for a new step that would give an error near one yields the eighth root of the reciprocal error. A factor of 0.9 gives a safety margin. The limits prevent excessively large changes, and the positive floor avoids division by zero when the estimate rounds to zero. The signed direction is restored when the next trial is made.
@@ -96,7 +96,7 @@ The error estimate approximately obeys $`e\propto |h|^8`$. Solving for a new ste
 |h_{\rm next}|=|h|\min\left(5,\max\left(0.2,\ 0.9[\max(e,10^{-16})]^{-1/8}\right)\right)\tag{70}
 ```
 
-**Implementation Reference — INT-006, Equation (70).** `math/propagation/integrators.mjs::stepFactor` (lines 83–87); `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Applies the bounded eighth-root controller to both accepted and rejected trials. Remaining interval and local motion impose additional limits in Equation (86). **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::rkStep` (lines 32–38); `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-006, Equation (70).** `math/propagation/integrators.mjs::stepFactor` (lines 83–87); `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Applies the bounded eighth-root controller to both accepted and rejected trials. Remaining interval and local motion impose additional limits in Equation (86). **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::rkStep` (lines 32–38); `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
 ### 9.4 Central gravity and accelerations due to perturbations
@@ -152,7 +152,7 @@ This correction describes a gravity pattern fixed to Earth as it rotates. Use th
 \begin{aligned}F&=C_{22}(u_x^2-u_y^2)+2S_{22}u_xu_y\\\mathbf a_{22}&=Q^T\frac{3\mu R_e^2}{R^4}\left(\begin{bmatrix}2(C_{22}u_x+S_{22}u_y)\\2(S_{22}u_x-C_{22}u_y)\\0\end{bmatrix}-5F\mathbf u\right)\end{aligned}\tag{74}
 ```
 
-**Implementation Reference — FOR-004, Equation (74).** `math/propagation/forces.mjs::sectoralAcceleration` (lines 24–30); `math/propagation/forces.mjs::createAcceleration` (lines 79–109). Uses the simplified sidereal rotation; reconstructs C22 and S22 from the profile amplitude and phase if both explicit coefficients are absent. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::j22Accel` (lines 36–36).
+**Implementation Reference — FOR-004, Equation (74).** `math/propagation/forces.mjs::sectoralAcceleration` (lines 24–30); `math/propagation/forces.mjs::createAcceleration` (lines 79–112). Uses the simplified sidereal rotation; reconstructs C22 and S22 from the profile amplitude and phase if both explicit coefficients are absent. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::j22Accel` (lines 36–36).
 
 
 #### Atmospheric density and drag
@@ -279,7 +279,7 @@ Gravity, drag and radiation accelerations add as vectors. Each switch $`I_j`$ eq
 \mathbf a=\mathbf a_0+I_{J2}\mathbf a_2+I_{J34}(\mathbf a_3+\mathbf a_4)+I_{22}\mathbf a_{22}+I_D\mathbf a_D+I_S\mathbf a_S+I_M\mathbf a_M+I_{SRP}\mathbf a_{SRP}\tag{82}
 ```
 
-**Implementation Reference — FOR-012, Equation (82).** `math/propagation/forces.mjs::createAcceleration` (lines 79–109). The Sun and Moon accelerations use Equation (77) with their respective body positions and gravitational parameters. All six perturbation switches are explicit. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::makeAcceleration` (lines 46–66).
+**Implementation Reference — FOR-012, Equation (82).** `math/propagation/forces.mjs::createAcceleration` (lines 79–112). The Sun and Moon accelerations use Equation (77) with their respective body positions and gravitational parameters. All six perturbation switches are explicit. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::makeAcceleration` (lines 46–66).
 
 
 ### 9.5 Selecting numerical time steps
@@ -292,7 +292,7 @@ A spacecraft moves much faster near periapsis than near apoapsis in a highly ecc
 \tau_{loc}=\min\left(\sqrt{\frac{R^3}{\mu}},\frac{R}{V}\right)\tag{83}
 ```
 
-**Implementation Reference — INT-008, Equation (83).** `math/propagation/cowell.mjs::dynamicalTime` (lines 12–16). Computes the circular timescale as R divided by circular speed, and compares it with the travel time. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-008, Equation (83).** `math/propagation/cowell.mjs::dynamicalTime` (lines 13–17). Computes the circular timescale as R divided by circular speed, and compares it with the travel time. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
 For nonradial motion, the instantaneous state defines an osculating two-body conic, meaning the orbit that would follow if perturbations were switched off at that instant. The periapsis radius $`r_p`$ follows from the semilatus rectum and eccentricity (Equations (41) and (46)). At periapsis, speed $`v_p`$ follows from the angular momentum or vis-viva relation. This gives a second characteristic time. For exactly radial motion no nonzero periapsis exists; use the local timescale instead.
@@ -303,7 +303,7 @@ For nonradial motion, the instantaneous state defines an osculating two-body con
 r_p=\frac{p}{1+e},\qquad v_p=\sqrt{\frac{\mu(1+e)}{r_p}},\qquad \tau_p=\frac{r_p}{v_p}\tag{84}
 ```
 
-**Implementation Reference — INT-009, Equation (84).** `math/propagation/cowell.mjs::periapsisTime` (lines 17–22). Computes p and e from a dimensionless form of the state; falls back to local motion for zero computed periapsis. This is a heuristic, not an error bound. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-009, Equation (84).** `math/propagation/cowell.mjs::periapsisTime` (lines 18–23). Computes p and e from a dimensionless form of the state; falls back to local motion for zero computed periapsis. This is a heuristic, not an error bound. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
 For RK4, choose a nominal step magnitude from the smaller of the periapsis and local time scales, multiplied by $`2\pi/N_c`$. The default $`N_c=1000`$ is the number of steps per corresponding equivalent circular timescale, not necessarily per actual orbit. The option retains the name `stepsPerOrbit` for compatibility planning. A user may also set a smaller maximum step $`h_{max}`$ (s). Divide the full interval into an integer number of equal steps so the last step ends exactly at the requested time. Let $`N`$ be the number of steps and $`\Delta t`$ the requested signed duration.
@@ -314,10 +314,10 @@ For RK4, choose a nominal step magnitude from the smaller of the periapsis and l
 \begin{aligned}H&=\min\left(h_{max},\frac{2\pi\tau_p}{N_c},\frac{2\pi\tau_{loc,0}}{N_c}\right)\\N&=\left\lceil\frac{|\Delta t|}{H}\right\rceil,\qquad h=\frac{\Delta t}{N}\end{aligned}\tag{85}
 ```
 
-**Implementation Reference — INT-010, Equation (85).** `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Chooses the fixed grid once. The grid is evaluated from its integer index to avoid accumulated time roundoff; zero duration returns before step selection. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-010, Equation (85).** `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Chooses the nominal fixed grid once. Without surface protection it is evaluated from its integer index to avoid accumulated time roundoff; surface-protected trials can be shortened. Zero duration returns before step selection. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
-The initial osculating conic can change when perturbations act. Before each RK4 step, check the current local time scale. If the fixed step would exceed the current limit (allowing a small 10⁻¹⁰ relative roundoff margin), stop with a diagnostic instead of silently using an inadequate step. The caller can repeat with a smaller maximum step. PD78 begins with a trial no larger than one tenth of the initial local time scale. Before each subsequent trial, cap the step by one fourth of the current local time scale, the maximum step, and the remaining interval. Its error control may reduce the step further. The sign of $`\Delta t`$ determines propagation direction.
+The initial osculating conic can change when perturbations act. Before each RK4 step, check the current local time scale. If the fixed step would exceed the current limit (allowing a small 10⁻¹⁰ relative roundoff margin), stop with a diagnostic instead of silently using an inadequate step. For a positive minimum radius, the step is instead shortened to resolve local motion. Otherwise the caller can repeat with a smaller maximum step. PD78 begins with a trial no larger than one tenth of the initial local time scale. Before each subsequent trial, cap the step by one fourth of the current local time scale, the maximum step, and the remaining interval. Its error control may reduce the step further. The sign of $`\Delta t`$ determines propagation direction.
 
 
 <!-- @eq INT-011 -->
@@ -325,10 +325,10 @@ The initial osculating conic can change when perturbations act. Before each RK4 
 \begin{aligned}\text{RK4: }& |h|\le(1+10^{-10})\frac{2\pi\tau_{loc}}{N_c}\\\text{PD78: }&|h_0|\le\tau_{loc,0}/10,\quad |h_{trial}|\le\min(h_{max},|\Delta t-t|,\tau_{loc}/4)\end{aligned}\tag{86}
 ```
 
-**Implementation Reference — INT-011, Equation (86).** `math/propagation/cowell.mjs::createCowellStepper` (lines 24–60). Applies the fixed-step local guard and adaptive caps. Enforces finite arithmetic, step budget and time progress. Radius checks apply at trial stages and accepted endpoints, not continuously. **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
+**Implementation Reference — INT-011, Equation (86).** `math/propagation/cowell.mjs::createCowellStepper` (lines 25–82). Applies the fixed-step local guard and adaptive caps. Enforces finite arithmetic, step budget and time progress. For a positive minimum radius, trial stages and endpoints are checked, and accepted interpolants must satisfy Equations (212)–(213). **Status:** Confirmed Correct (stated scope). Application calls: `app/cowell-service.mjs::makeStepper` (lines 46–54).
 
 
-The new implementation can propagate forward or backward. A backward integration with drag mathematically reverses the dissipative differential equation, but should not be interpreted as a physically realizable forward trajectory. A configurable minimum radius can reject evaluated states below a chosen limit. This is not continuous collision or reentry detection. The propagation service will need an explicit event policy, particularly for radial collision, Earth intersection and eclipse transitions. Close approaches, very long intervals and nearly radial conics can exhaust the step budget. No global error guarantee follows solely from an accepted PD78 error estimate or the RK4 step heuristic.
+The new implementation can propagate forward or backward. A backward integration with drag mathematically reverses the dissipative differential equation, but should not be interpreted as a physically realizable forward trajectory. A configurable minimum radius can reject evaluated states below a chosen limit. With a positive radius, the exterior test and conservative refinement in Equations (212)–(213) protect the numerical interpolant; they are not an exact collision-time or atmospheric reentry model. Eclipse transitions are not located by this test. Close approaches, very long intervals and nearly radial conics can exhaust the step budget. No global error guarantee follows solely from an accepted PD78 error estimate or the RK4 step heuristic.
 
 ### 9.6 Worked example — one orbit, both numerical integrators
 

@@ -31,8 +31,8 @@ RIC requires nonzero radius and nonradial motion; perturbed RIC needs actual tar
 
 ## Dependencies
 
-- `math/time/time.mjs`
 - `math/foundations/vectors.mjs`
+- `math/time/time.mjs`
 
 ## Mathematical references
 

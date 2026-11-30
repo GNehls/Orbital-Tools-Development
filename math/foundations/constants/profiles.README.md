@@ -20,7 +20,9 @@ The WGS84 label does not imply a complete gravity or geodetic model. Keep SI phy
 
 ## Dependencies
 
-None.
+- `math/foundations/constants/profiles/course.mjs`
+- `math/foundations/constants/profiles/wgs84.mjs`
+- `math/foundations/constants/shared.mjs`
 
 ## Mathematical references
 

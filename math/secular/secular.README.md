@@ -37,9 +37,9 @@ Models use the stated small-perturbation/averaging assumptions; Earth-specific i
 ## Dependencies
 
 - `math/foundations/constants/profiles.mjs`
+- `math/foundations/vectors.mjs`
 - `math/propagation/forces.mjs`
 - `math/propagation/integrators.mjs`
-- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

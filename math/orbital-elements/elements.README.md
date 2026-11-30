@@ -10,6 +10,8 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Public functions and constants
 
+- `semimajorAxisFromPeriod`: Inverse two-body period relation. EDU-001, Equation (198).
+
 - `orbitalInvariants`
 - `angleAbout`
 - `elementsFromState`
@@ -22,8 +24,8 @@ Classical angles can be undefined at circular, equatorial or radial states; use 
 ## Dependencies
 
 - `math/foundations/constants/profiles.mjs`
-- `math/frames/frames.mjs`
 - `math/foundations/vectors.mjs`
+- `math/frames/frames.mjs`
 
 ## Mathematical references
 

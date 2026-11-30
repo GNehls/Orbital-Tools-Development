@@ -134,7 +134,7 @@
             32,
             38
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178"
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714"
         },
         {
           "path": "app/cowell-service.mjs",
@@ -143,7 +143,7 @@
             55,
             55
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178"
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714"
         }
       ],
       "verification": {
@@ -168,7 +168,7 @@
             32,
             38
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178"
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714"
         },
         {
           "path": "app/cowell-service.mjs",
@@ -177,7 +177,7 @@
             55,
             55
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178"
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714"
         },
         {
           "path": "math/propagation/integrators.mjs",
@@ -786,7 +786,7 @@
             8,
             23
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 8
         },
         {
@@ -796,7 +796,7 @@
             28,
             31
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 8
         }
       ],
@@ -825,7 +825,7 @@
             8,
             31
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 8
         }
       ],
@@ -854,7 +854,7 @@
             37,
             45
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 37
         }
       ],
@@ -873,10 +873,10 @@
           "path": "app/trajectory.mjs",
           "function": "hermite",
           "lines": [
-            73,
-            76
+            78,
+            81
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a",
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -896,7 +896,7 @@
             46,
             50
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 37
         }
       ],
@@ -915,10 +915,10 @@
           "path": "app/trajectory.mjs",
           "function": "hermite",
           "lines": [
-            73,
-            76
+            78,
+            81
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a",
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -938,7 +938,7 @@
             42,
             56
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 37
         }
       ],
@@ -957,10 +957,10 @@
           "path": "app/trajectory.mjs",
           "function": "hermite",
           "lines": [
-            73,
-            76
+            78,
+            81
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a",
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -980,7 +980,7 @@
             62,
             74
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 62
         }
       ],
@@ -1009,7 +1009,7 @@
             75,
             81
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 62
         }
       ],
@@ -1038,7 +1038,7 @@
             82,
             86
           ],
-          "sha256": "b15e2949ef14d143c22738479989a35a1313ddb0e17573869bf29c98c4825b12",
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
           "declarationLine": 62
         }
       ],
@@ -1688,7 +1688,7 @@
             6,
             10
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -1727,7 +1727,7 @@
             6,
             12
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -1736,7 +1736,7 @@
             103,
             107
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -1776,7 +1776,7 @@
             6,
             14
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -1815,7 +1815,7 @@
             6,
             16
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -1854,7 +1854,7 @@
             6,
             24
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -1893,7 +1893,7 @@
             26,
             30
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -1932,7 +1932,7 @@
             33,
             39
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -1971,7 +1971,7 @@
             33,
             47
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -2010,7 +2010,7 @@
             49,
             61
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -2019,7 +2019,7 @@
             72,
             77
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -2069,7 +2069,7 @@
             49,
             61
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -2078,7 +2078,7 @@
             89,
             93
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -2128,7 +2128,7 @@
             49,
             61
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -2823,10 +2823,10 @@
           "path": "math/propagation/cowell.mjs",
           "function": "cowellDerivative",
           "lines": [
-            7,
-            11
+            8,
+            12
           ],
-          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
+          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
         }
       ],
       "legacyImplementation": [
@@ -2837,7 +2837,7 @@
             28,
             31
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -2885,7 +2885,7 @@
             32,
             38
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         },
         {
@@ -2895,7 +2895,7 @@
             46,
             54
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -2943,7 +2943,7 @@
             32,
             38
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         },
         {
@@ -2953,7 +2953,7 @@
             46,
             54
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -2987,10 +2987,10 @@
           "path": "math/propagation/cowell.mjs",
           "function": "createCowellStepper",
           "lines": [
-            24,
-            60
+            25,
+            82
           ],
-          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
+          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
         }
       ],
       "legacyImplementation": [
@@ -3001,7 +3001,7 @@
             32,
             38
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         },
         {
@@ -3011,7 +3011,7 @@
             46,
             54
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3045,10 +3045,10 @@
           "path": "math/propagation/cowell.mjs",
           "function": "createCowellStepper",
           "lines": [
-            24,
-            60
+            25,
+            82
           ],
-          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
+          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
         }
       ],
       "legacyImplementation": [
@@ -3059,7 +3059,7 @@
             32,
             38
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         },
         {
@@ -3069,7 +3069,7 @@
             46,
             54
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3097,7 +3097,7 @@
             10,
             14
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3136,7 +3136,7 @@
             16,
             23
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3175,7 +3175,7 @@
             16,
             23
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3214,16 +3214,16 @@
             24,
             30
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         },
         {
           "path": "math/propagation/forces.mjs",
           "function": "createAcceleration",
           "lines": [
             79,
-            109
+            112
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3262,7 +3262,7 @@
             31,
             36
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3301,7 +3301,7 @@
             37,
             42
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3340,7 +3340,7 @@
             43,
             51
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3389,7 +3389,7 @@
             52,
             56
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3428,7 +3428,7 @@
             57,
             62
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3467,7 +3467,7 @@
             63,
             63
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         },
         {
           "path": "math/propagation/forces.mjs",
@@ -3476,7 +3476,7 @@
             64,
             69
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3515,7 +3515,7 @@
             63,
             63
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         },
         {
           "path": "math/propagation/forces.mjs",
@@ -3524,7 +3524,7 @@
             70,
             77
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3561,9 +3561,9 @@
           "function": "createAcceleration",
           "lines": [
             79,
-            109
+            112
           ],
-          "sha256": "2b7a6db001801de79cb089b63f231c00acb43625b6642e1aa1f8351d5fccc572"
+          "sha256": "9ec24097c9f2fe906aaaf2b93b1c4c370bb749136c860ad075d09b3c13b04c7f"
         }
       ],
       "legacyImplementation": [
@@ -3599,10 +3599,10 @@
           "path": "math/propagation/cowell.mjs",
           "function": "dynamicalTime",
           "lines": [
-            12,
-            16
+            13,
+            17
           ],
-          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
+          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
         }
       ],
       "legacyImplementation": [
@@ -3613,7 +3613,7 @@
             46,
             54
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3638,10 +3638,10 @@
           "path": "math/propagation/cowell.mjs",
           "function": "periapsisTime",
           "lines": [
-            17,
-            22
+            18,
+            23
           ],
-          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
+          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
         }
       ],
       "legacyImplementation": [
@@ -3652,7 +3652,7 @@
             46,
             54
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3677,10 +3677,10 @@
           "path": "math/propagation/cowell.mjs",
           "function": "createCowellStepper",
           "lines": [
-            24,
-            60
+            25,
+            82
           ],
-          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
+          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
         }
       ],
       "legacyImplementation": [
@@ -3691,7 +3691,7 @@
             46,
             54
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3716,10 +3716,10 @@
           "path": "math/propagation/cowell.mjs",
           "function": "createCowellStepper",
           "lines": [
-            24,
-            60
+            25,
+            82
           ],
-          "sha256": "135fa7e0e27db81f6e20bca5dd60b05ab4511ca596bc3636b31ae339bc076de0"
+          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
         }
       ],
       "legacyImplementation": [
@@ -3730,7 +3730,7 @@
             46,
             54
           ],
-          "sha256": "f99b7ea01676fda914c38472174f2bf36568653264aed4f75d19119451890178",
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -3739,7 +3739,7 @@
           "tests/cowell-integration.test.js"
         ],
         "status": "Confirmed Correct",
-        "remaining": "Known high-eccentricity regression passes in portable implementation; heuristics are not certified error bounds or continuous event detection. Production activation pending."
+        "remaining": "Heuristic local resolution and sufficient exterior-interpolant test; no certified global error or exact collision epoch."
       },
       "commentStatus": "Draft equation annotation in portable code."
     },
@@ -3758,7 +3758,7 @@
             17,
             23
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc"
         }
       ],
       "legacyImplementation": [
@@ -3769,7 +3769,7 @@
             41,
             41
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
         }
       ],
       "verification": {
@@ -3796,7 +3796,7 @@
             26,
             34
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc"
         }
       ],
       "legacyImplementation": [
@@ -3804,10 +3804,10 @@
           "path": "app/trajectory.mjs",
           "function": "cowell",
           "lines": [
-            77,
-            96
+            82,
+            109
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
         }
       ],
       "verification": {
@@ -3835,7 +3835,7 @@
             44,
             64
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc"
         }
       ],
       "legacyImplementation": [
@@ -3844,9 +3844,9 @@
           "function": "gridFor",
           "lines": [
             42,
-            57
+            58
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
         }
       ],
       "verification": {
@@ -3873,7 +3873,7 @@
             65,
             75
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01",
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc",
           "declarationLine": 44
         }
       ],
@@ -3902,7 +3902,7 @@
             65,
             75
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01",
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc",
           "declarationLine": 44
         }
       ],
@@ -3931,7 +3931,7 @@
             82,
             93
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc"
         }
       ],
       "legacyImplementation": [
@@ -3939,10 +3939,10 @@
           "path": "app/trajectory.mjs",
           "function": "stateAt",
           "lines": [
-            108,
-            114
+            121,
+            127
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
         }
       ],
       "verification": {
@@ -3969,7 +3969,7 @@
             98,
             124
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc"
         }
       ],
       "legacyImplementation": [],
@@ -3997,7 +3997,7 @@
             59,
             60
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc"
         },
         {
           "path": "math/propagation/propagate.mjs",
@@ -4006,7 +4006,7 @@
             98,
             135
           ],
-          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
+          "sha256": "cca4bbcb98eb1034dbc651cc3beef87175905a519ac33c2abc601ff2e48923fc"
         }
       ],
       "legacyImplementation": [
@@ -4014,10 +4014,10 @@
           "path": "app/trajectory.mjs",
           "function": "hermite",
           "lines": [
-            73,
-            76
+            78,
+            81
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
         }
       ],
       "verification": {
@@ -4039,28 +4039,28 @@
           "path": "app/trajectory.mjs",
           "function": "extend",
           "lines": [
-            59,
-            70
+            60,
+            75
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
         },
         {
           "path": "app/trajectory.mjs",
           "function": "cowell",
           "lines": [
-            77,
-            96
+            82,
+            109
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
         },
         {
           "path": "app/trajectory.mjs",
           "function": "stateAt",
           "lines": [
-            108,
-            114
+            121,
+            127
           ],
-          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
         }
       ],
       "verification": {
@@ -4796,7 +4796,7 @@
             8,
             13
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -4841,7 +4841,7 @@
             14,
             19
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -4886,7 +4886,7 @@
             20,
             24
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -4931,7 +4931,7 @@
             25,
             29
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -4976,7 +4976,7 @@
             31,
             35
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5012,7 +5012,7 @@
             36,
             40
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5057,7 +5057,7 @@
             41,
             45
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5102,7 +5102,7 @@
             46,
             50
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5186,7 +5186,7 @@
             38,
             42
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5195,7 +5195,7 @@
             44,
             48
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "tools/inertial-frame/ground-track/ground-track-math.js",
@@ -5268,7 +5268,7 @@
             38,
             42
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "app/orbit-units.mjs",
@@ -5303,7 +5303,7 @@
             65,
             74
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5349,7 +5349,7 @@
             65,
             74
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5395,7 +5395,7 @@
             75,
             85
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5441,7 +5441,7 @@
             75,
             85
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5487,7 +5487,7 @@
             86,
             91
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5532,7 +5532,7 @@
             51,
             57
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5577,7 +5577,7 @@
             93,
             97
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5623,7 +5623,7 @@
             98,
             102
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -5685,10 +5685,10 @@
           "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
           "function": "drawAll",
           "lines": [
-            337,
-            358
+            338,
+            359
           ],
-          "sha256": "420819c7b808ba79d5858b912b6878ac643865c07203369b267b42b40c97c741"
+          "sha256": "9e5a10d5c34572976590d3531c5cbeb1576dd9b59996e28d933ddc0823c7a2b7"
         }
       ]
     },
@@ -5705,7 +5705,7 @@
             12,
             22
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -5730,7 +5730,7 @@
             12,
             22
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -5755,7 +5755,7 @@
             25,
             36
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -5780,7 +5780,7 @@
             25,
             36
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -5805,7 +5805,7 @@
             38,
             43
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -5830,7 +5830,7 @@
             45,
             52
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -5849,7 +5849,7 @@
             139,
             190
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5858,7 +5858,7 @@
             193,
             245
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         }
       ]
     },
@@ -5875,7 +5875,7 @@
             53,
             57
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -5904,7 +5904,7 @@
             139,
             190
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5913,7 +5913,7 @@
             193,
             245
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5922,7 +5922,7 @@
             248,
             276
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
@@ -5948,7 +5948,7 @@
             58,
             65
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -5977,7 +5977,7 @@
             130,
             136
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5986,7 +5986,7 @@
             248,
             276
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -5995,7 +5995,7 @@
             149,
             250
           ],
-          "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889"
+          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
         }
       ]
     },
@@ -6012,7 +6012,7 @@
             58,
             65
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6041,7 +6041,7 @@
             130,
             136
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6050,7 +6050,7 @@
             248,
             276
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6059,7 +6059,7 @@
             149,
             250
           ],
-          "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889"
+          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
         }
       ]
     },
@@ -6076,27 +6076,37 @@
             67,
             73
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         },
         {
           "path": "math/maneuvers/maneuvers.mjs",
           "function": "rendezvousPhaseTiming",
           "lines": [
             177,
-            188
+            189
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+        },
+        {
+          "path": "math/maneuvers/maneuvers.mjs",
+          "function": "circularRendezvousTiming",
+          "lines": [
+            195,
+            202
+          ],
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
         "tests": [
           "tests/maneuvers.test.js",
-          "tests/lesson-models.test.js"
+          "tests/lesson-models.test.js",
+          "tests/scientific-audit.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Verified for selected cases; no universal numerical accuracy guarantee."
       },
-      "commentStatus": "Draft equation annotation in portable code.",
+      "commentStatus": "Draft equation annotation in canonical code.",
       "legacyImplementation": [
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6105,16 +6115,16 @@
             149,
             250
           ],
-          "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889"
+          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCoplanar",
           "lines": [
-            507,
-            614
+            503,
+            608
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         }
       ]
     },
@@ -6131,7 +6141,7 @@
             75,
             84
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6151,16 +6161,16 @@
             255,
             373
           ],
-          "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889"
+          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCoOrbital",
           "lines": [
-            619,
-            735
+            613,
+            729
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         }
       ]
     },
@@ -6177,7 +6187,7 @@
             75,
             84
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6197,16 +6207,16 @@
             255,
             373
           ],
-          "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889"
+          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCoOrbital",
           "lines": [
-            619,
-            735
+            613,
+            729
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         }
       ]
     },
@@ -6223,7 +6233,7 @@
             86,
             111
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6248,7 +6258,7 @@
             112,
             118
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6273,7 +6283,7 @@
             86,
             111
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6298,7 +6308,7 @@
             121,
             132
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6334,7 +6344,7 @@
             134,
             146
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6359,7 +6369,7 @@
             148,
             159
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6384,7 +6394,7 @@
             162,
             172
           ],
-          "sha256": "8ad2d6fa6922694ab5fa789a7d3fda5617f3313a9da31e9b247683662dc41818"
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
         }
       ],
       "verification": {
@@ -6705,7 +6715,7 @@
             65,
             89
           ],
-          "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889"
+          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6714,7 +6724,7 @@
             97,
             143
           ],
-          "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889"
+          "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17"
         }
       ],
       "verification": {
@@ -6740,17 +6750,27 @@
             107,
             113
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
+        },
+        {
+          "path": "math/relative-motion/rmoe.mjs",
+          "function": "orbitalPlaneAngle",
+          "lines": [
+            128,
+            133
+          ],
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
         "tests": [
-          "tests/nmc-targeting.test.js"
+          "tests/nmc-targeting.test.js",
+          "tests/scientific-audit.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Verified on selected cases; see NMC targeting verification report for scope and limitations."
       },
-      "commentStatus": "Draft equation annotation in portable code."
+      "commentStatus": "Draft equation annotation in canonical code."
     },
     {
       "id": "NMC-002",
@@ -6765,7 +6785,7 @@
             115,
             124
           ],
-          "sha256": "50c7b8f0cfda395a258e01c9da912675cf80a82bbd0258576b7e40ae18019e4a"
+          "sha256": "5a741709f7ba6f15d0b840a3f42b4bb85dec77e9fbbbfd01a55213b31d856acb"
         }
       ],
       "verification": {
@@ -6992,7 +7012,7 @@
             11,
             18
           ],
-          "sha256": "8ce4f0df8be77c43374ff2a5132a2a077530ba11f681c4978ef6cef8b920780e"
+          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
         }
       ],
       "verification": {
@@ -7028,7 +7048,7 @@
             20,
             23
           ],
-          "sha256": "8ce4f0df8be77c43374ff2a5132a2a077530ba11f681c4978ef6cef8b920780e"
+          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
         },
         {
           "path": "math/time/time.mjs",
@@ -7074,7 +7094,7 @@
             25,
             35
           ],
-          "sha256": "8ce4f0df8be77c43374ff2a5132a2a077530ba11f681c4978ef6cef8b920780e"
+          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
         }
       ],
       "verification": {
@@ -7119,7 +7139,7 @@
             37,
             41
           ],
-          "sha256": "8ce4f0df8be77c43374ff2a5132a2a077530ba11f681c4978ef6cef8b920780e"
+          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
         }
       ],
       "verification": {
@@ -7896,7 +7916,7 @@
             23,
             23
           ],
-          "sha256": "e9d080b9916f58df81795a81bedabd7ebd7104f93157ffab27e1737681dcc7d0"
+          "sha256": "01df5795eea1f55ff8f5a671e9566c6a434891973e5e55976d83f05b842326d7"
         }
       ]
     },
@@ -8070,19 +8090,29 @@
             115,
             119
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+        },
+        {
+          "path": "math/orbital-elements/elements.mjs",
+          "function": "semimajorAxisFromPeriod",
+          "lines": [
+            136,
+            140
+          ],
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
         "tests": [
           "tests/educational-math.test.js",
           "tests/test-1-problems.test.js",
-          "tests/lesson-models.test.js"
+          "tests/lesson-models.test.js",
+          "tests/scientific-audit.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Draft equation annotation in canonical code."
     },
     {
       "id": "EDU-002",
@@ -8158,7 +8188,7 @@
             70,
             114
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         }
       ],
       "verification": {
@@ -8184,7 +8214,7 @@
             118,
             118
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -8193,7 +8223,7 @@
             119,
             119
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8202,7 +8232,7 @@
             122,
             127
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8211,7 +8241,7 @@
             129,
             133
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -8236,20 +8266,30 @@
           "function": "eccentricityFor",
           "lines": [
             344,
-            353
+            346
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
+        },
+        {
+          "path": "math/ground-track/ground-track.mjs",
+          "function": "eccentricityFromQuarterAnomalyTime",
+          "lines": [
+            54,
+            63
+          ],
+          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
         }
       ],
       "verification": {
         "tests": [
           "tests/educational-math.test.js",
-          "tests/test-1-problems.test.js"
+          "tests/test-1-problems.test.js",
+          "tests/scientific-audit.test.js"
         ],
-        "status": "Potential Concern",
+        "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Draft equation annotation in canonical code."
     },
     {
       "id": "EDU-007",
@@ -8261,10 +8301,10 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "trackPoint",
           "lines": [
-            368,
-            382
+            361,
+            375
           ],
-          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+          "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
         },
         {
           "path": "study/test-1-practice/test-1-ground-track-problems.js",
@@ -8273,7 +8313,7 @@
             135,
             358
           ],
-          "sha256": "95ea8a51139796f191f1182d6e9fb0b69adfe023f300066a640b30447dd17643"
+          "sha256": "73d153862b537e8a69fb2003ef9cac1910fd60d66f3cda17ffffb734606301e7"
         }
       ],
       "verification": {
@@ -8506,7 +8546,7 @@
             65,
             70
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -8531,7 +8571,7 @@
             83,
             87
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -8556,7 +8596,7 @@
             109,
             113
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8565,7 +8605,7 @@
             95,
             99
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8574,7 +8614,7 @@
             101,
             101
           ],
-          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
         }
       ],
       "verification": {
@@ -8610,8 +8650,83 @@
         "remaining": "Uniform longitude, fixed obliquity and equinox origin are educational approximations, not an epoch-dependent precision ephemeris."
       },
       "commentStatus": "Draft equation annotation in portable code."
+    },
+    {
+      "id": "EVT-001",
+      "title": "Exterior Hermite segment certificate",
+      "equationNumber": 212,
+      "equationLabel": "EVT-001",
+      "implementation": [
+        {
+          "path": "math/foundations/numerics.mjs",
+          "function": "exteriorHermiteSegment",
+          "lines": [
+            92,
+            102
+          ],
+          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/scientific-audit.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Sufficient convex-hull condition for the numerical interpolant, not an exact-ODE enclosure."
+      },
+      "commentStatus": "Draft equation annotation in canonical code."
+    },
+    {
+      "id": "EVT-002",
+      "title": "Conservative spherical surface refinement",
+      "equationNumber": 213,
+      "equationLabel": "EVT-002",
+      "implementation": [
+        {
+          "path": "math/propagation/cowell.mjs",
+          "function": "createCowellStepper",
+          "lines": [
+            25,
+            82
+          ],
+          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/scientific-audit.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Step refinement can stop before an actual crossing; exact impact epoch and eclipse events not certified."
+      },
+      "commentStatus": "Draft equation annotation in canonical code."
+    },
+    {
+      "id": "MAN-021",
+      "title": "Cancellation-resistant circular rendezvous timing",
+      "equationNumber": 214,
+      "equationLabel": "MAN-021",
+      "implementation": [
+        {
+          "path": "math/maneuvers/maneuvers.mjs",
+          "function": "circularRendezvousTiming",
+          "lines": [
+            195,
+            202
+          ],
+          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/scientific-audit.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Circular coplanar phase matching only; very long waiting times can lose absolute epoch/phase precision."
+      },
+      "commentStatus": "Draft equation annotation in canonical code."
     }
   ],
   "draftManuscript": "MATHEMATICS.md",
-  "draftEquationCount": 211
+  "draftEquationCount": 214
 }

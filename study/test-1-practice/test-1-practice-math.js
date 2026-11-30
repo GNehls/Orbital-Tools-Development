@@ -342,14 +342,7 @@ import * as math from '../../math/index.mjs';
         // 90°, the ascending node when the argument of perigee is 270° (and, by symmetry, from the
         // node to perigee when it is 90°). The time shrinks as e grows, so bisection finds it.
         function eccentricityFor(hours, period) {
-            const timeTo90 = (e) => math.ellipticMeanFromTrue(Math.PI/2,e) / TWO_PI * period / 3600;
-            let low = 0, high = 0.95;
-            for (let k = 0; k < 60; k++) {
-                const mid = (low + high) / 2;
-                if (timeTo90(mid) > hours) low = mid;
-                else high = mid;
-            }
-            return (low + high) / 2;
+            return math.eccentricityFromQuarterAnomalyTime(hours*3600,period,.95);
         }
 
         function solveKepler(M, e) {
@@ -390,7 +383,7 @@ import * as math from '../../math/index.mjs';
             if (t <= after + 1e-6) t += period;
             return t;
         }
-        return { MU, R_EARTH, EARTH_DEG_PER_HOUR, D2R, R2D, TWO_PI, wrap360, wrap180, eccentricityFor, solveKepler, meanFromTrue, trackPoint, timeAtU };
+        return { MU, R_EARTH, EARTH_DEG_PER_HOUR, D2R, R2D, TWO_PI, wrap360, wrap180, eccentricityFor, solveKepler, meanFromTrue, trackPoint, timeAtU, semimajorAxisFromPeriod: math.semimajorAxisFromPeriod, circularOrbitGeometry: math.circularOrbitGeometry };
     });
 
     /* Coplanar and co-orbital rendezvous, universal-variable Kepler (Rendezvous) ------------------ */
@@ -468,10 +461,13 @@ import * as math from '../../math/index.mjs';
 
             // Chase
             let r_chase, v_chase;
-            if (t >= model.arrival) {
-                // Chase has arrived and flies with target
-                r_chase = [r_target[0], r_target[1], r_target[2]];
-                v_chase = [v_target[0], v_target[1], v_target[2]];
+            if (t >= model.arrival && model.events?.length >= 2) {
+                // Independently replay the transfer and apply the scheduled final impulse.
+                // Do not assume coincidence with the target; retain achieved residuals.
+                const last=model.events.at(-1),prior=model.events.at(-2);
+                const atBurn=propagate(prior.r,prior.vAfter,last.t-prior.t,mu);
+                const after=propagate(atBurn.r,math.add(atBurn.v,last.dv),t-last.t,mu);
+                r_chase=after.r;v_chase=after.v;
             } else if (!model.events || model.events.length === 0 || t < model.events[0].t) {
                 // Chase is on starting circular orbit
                 const chase = model.chase;
@@ -513,20 +509,18 @@ import * as math from '../../math/index.mjs';
                 warnings.push('same-orbit');
             }
 
-            const n_chase = Math.sqrt(mu / Math.pow(Rchase, 3));
-            const n_target = Math.sqrt(mu / Math.pow(Rtarget, 3));
-            const omega_drift = n_chase - n_target;
-            // Equal radii never drift: no synodic period, no wait time (the page sends the reader to Co-orbital)
-            const sameRate = Math.abs(omega_drift) < 1e-15;
-            const T_syn = sameRate ? Infinity : (2 * Math.PI) / Math.abs(omega_drift);
+            const n_chase = math.circularMeanMotion(Rchase,mu);
+            const n_target = math.circularMeanMotion(Rtarget,mu);
+
 
             // Equations (138–140): shared transfer and phase timing. Mean-motion arithmetic
             // remains aligned with the visualization until the near-equal-radius audit.
             const h=math.hohmannTransfer(Rchase,Rtarget,mu);
-            const a_transfer=h.a,Period_transfer=2*Math.PI*Math.sqrt(Math.pow(a_transfer,3)/mu),TOF=Period_transfer/2;
+            const a_transfer=h.a,Period_transfer=2*h.time,TOF=h.time;
             const V_chase=h.v1,V_target=h.v2,V_tx1=h.vt1,V_tx2=h.vt2;
             const dv1=h.dv1,dv2=h.dv2,dv_total=h.totalDv;
-            const q=math.rendezvousPhaseTiming(n_chase,n_target,TOF,phi0_rad,{rateTolerance:1e-15,lessonTimeWrap:true});
+            const q=math.circularRendezvousTiming(Rchase,Rtarget,phi0_rad,mu);
+            const omega_drift=q.rate,T_syn=q.synodicPeriod;
             const nu_travel=q.targetTravel,nu_travel_deg=nu_travel*R2D;
             const phi_desired=q.desired,phi_desired_deg=phi_desired*R2D,lead_angle_deg=360-phi_desired_deg;
             const raw_WT=q.rawWait??0,WT=q.wait??0,k_val=q.k;

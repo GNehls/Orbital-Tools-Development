@@ -48,3 +48,16 @@ export function sampleGroundTrack(initial,times,options,{uniformRotation}={}){
         out.push({t,epochMs:state.epochMs,r:state.r,v:state.v,...groundTrackPoint(state.r,state.epochMs,{dut1:options.dut1,rotationAngle})});}
     return {status:'ok',samples:out,stop:null};
 }
+
+/** Course inverse: elapsed pericenter-to-90° time [s] and period [s].
+ * Restrict to a stated elliptic bracket, preserving the exercise's 60 bisections. */
+export function eccentricityFromQuarterAnomalyTime(elapsed,period,maxE=.95){
+    finite(elapsed);finite(period);finite(maxE);if(!(elapsed>0&&period>0&&maxE>0&&maxE<1))throw new RangeError('Invalid quarter-anomaly time or eccentricity bracket');
+    // @eq EDU-006 — Equation (203)
+    const f=e=>ellipticMeanFromTrue(Math.PI/2,e)/TWO_PI*period;
+    const lowTime=f(maxE),highTime=f(0),tol=1e-10*period; // tolerate independently rounded endpoint times
+    if(elapsed<lowTime-tol||elapsed>highTime+tol)throw new RangeError('Quarter-anomaly time outside eccentricity bracket');
+    if(elapsed<=lowTime)return maxE;if(elapsed>=highTime)return 0;
+    let low=0,high=maxE;for(let k=0;k<60;k++){const mid=(low+high)/2;if(f(mid)>elapsed)low=mid;else high=mid;}
+    return (low+high)/2;
+}

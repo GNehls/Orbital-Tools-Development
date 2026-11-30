@@ -41,7 +41,7 @@ export function createCowellService(C, OC, FO) {
             const earth={...F.DEFAULT_CONSTANTS,...c};
             if(c.J22!==undefined&&c.LON22!==undefined&&c.C22===undefined){delete earth.C22;delete earth.S22;}
             return {mu:c.mu,earth,forces,spacecraft:{...F.DEFAULT_SPACECRAFT,...spacecraft},solver:id,
-                rtol:options.rtol??1e-12,atolPosition:options.atol??1e-12,atolVelocity:options.atol??1e-12,stepsPerOrbit:options.stepsPerOrbit||1000,maxSteps:MAX_STEPS};
+                rtol:options.rtol??1e-12,atolPosition:options.atol??1e-12,atolVelocity:options.atol??1e-12,stepsPerOrbit:options.stepsPerOrbit||1000,maxSteps:MAX_STEPS,minRadius:options.minRadius??0};
         }
         function makeStepper(options={}){
             const config=canonicalOptions(options),prepared=config.solver==='PD78'?K.createCowellStepper(config):null;

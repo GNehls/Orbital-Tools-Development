@@ -33,7 +33,7 @@ export function createTrajectory(C, OC, V, KP, EL, CW, FO) {
         const grids = new WeakMap();
         function cowellOptions(sat) {
             // RK4 has fixed steps: 2,000 per orbit keeps it within 1 mm of Kepler over a LEO orbit.
-            return { constants: C, forces: model.forces, spacecraft: sat.props || model.spacecraft, solver: model.solver, stepsPerOrbit: 2000 };
+            return { constants: C, forces: model.forces, spacecraft: sat.props || model.spacecraft, solver: model.solver, stepsPerOrbit: 2000, minRadius: model.forces.drag ? C.re : 0 };
         }
         // The time to the next sample: a share of the local time scale 2 pi sqrt(r^3 / mu), so samples
         // crowd together near perigee, where the motion bends fastest (one period / SAMPLES_PER_ORBIT
@@ -41,12 +41,13 @@ export function createTrajectory(C, OC, V, KP, EL, CW, FO) {
         const sampleStep = (r) => canonical.ellipsePeriod(norm(r),MU) / SAMPLES_PER_ORBIT;
         function gridFor(sat) {
             const opts = cowellOptions(sat);
-            const key = JSON.stringify([model.forces, model.solver, startMs(), opts.spacecraft]);
+            const key = JSON.stringify([model.forces, model.solver, startMs(), opts.spacecraft, sat.r, sat.v, sat.t]);
             let g = grids.get(sat);
             if (g && g.key === key) return g;
             const epoch0 = startMs() + sat.t * 1000;
             const f = CW.makeDerivative(C, model.forces, opts.spacecraft, epoch0);
-            const node = (tt, r, v) => {
+            const node = (tt, r, v, a) => {
+                if(a)return {t:tt,r,v,a};
                 const d = f(tt, [r[0], r[1], r[2], v[0], v[1], v[2]]);
                 return { t: tt, r, v, a: [d[3], d[4], d[5]] };
             };
@@ -58,13 +59,17 @@ export function createTrajectory(C, OC, V, KP, EL, CW, FO) {
         // Extends the samples in one direction until they pass the time span |dt|.
         function extend(g, list, span, dir) {
             while (Math.abs(list[list.length - 1].t) < span && !g.failed[dir]) {
+                if(list.length>=20000){g.failed[dir]={t:list.at(-1).t,message:"Directional sample budget exhausted"};break;}
                 const last = list[list.length - 1];
                 const h = sampleStep(last.r);
                 try {
                     const res = g.step(last.r,last.v,dir*h,g.epoch0+last.t*1000);
-                    list.push(g.node(last.t + dir * h, res.r, res.v));
+                    list.push(g.node(last.t + dir * h, res.r, res.v,res.a));
                 } catch (err) {
-                    g.failed[dir] = { t: last.t, message: err.message };   // for example, drag brought it down
+                    // A refined radius stop has its own actual accepted state, not the requested time.
+                    const x=err.lastState;
+                    if(x&&x.t!==0)list.push(g.node(last.t+x.t,x.r,x.v));
+                    g.failed[dir] = { t: list.at(-1).t, through:last.t+dir*h, message: err.message };
                 }
             }
         }
@@ -88,10 +93,18 @@ export function createTrajectory(C, OC, V, KP, EL, CW, FO) {
             if (Math.abs(list[list.length - 1].t) < span) {
                 // Past the last good sample (the integration failed): the satellite stays there.
                 const last = list[list.length - 1];
+                // Retry only to the requested time. A failed speculative longer arc does not
+                // prove that this shorter query fails (e.g. trial-stage surface rejection).
+                try{if(g.failed[dir]?.through!==undefined&&dir*(dt-g.failed[dir].through)<=0)return g.step(last.r,last.v,dt-last.t,g.epoch0+last.t*1000); }
+                catch(err){const x=err.lastState;if(x)return {r:x.r,v:x.v,stopped:{t:last.t+x.t,message:err.message}};}
                 return { r: last.r.slice(), v: last.v.slice(), stopped: g.failed[dir] };
             }
             const [lo,hi]=canonical.sampleBracket(list,dt,dir);
             if(lo===hi)return {r:list[lo].r.slice(),v:list[lo].v.slice()};
+            if(g.opts.minRadius>0&&!canonical.exteriorHermiteSegment(list[lo],list[hi],g.opts.minRadius)){
+                const n=list[lo];try{return g.step(n.r,n.v,dt-n.t,g.epoch0+n.t*1000);}
+                catch(err){const x=err.lastState;return {r:x?.r??n.r.slice(),v:x?.v??n.v.slice(),stopped:{t:n.t+(x?.t??0),message:err.message}};}
+            }
             return hermite(list[lo],list[hi],dt);
         }
 

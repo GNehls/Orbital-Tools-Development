@@ -1,3 +1,4 @@
+import {orbitalPlaneAngle} from "../../../math/index.mjs";
 import {modelInputs} from "../../../app/model-inputs.mjs";
 import {getOrbitDisplay} from "../../../app/orbit-display.mjs";
 import {getRelativeDisplay} from "../../../app/relative-display.mjs";
@@ -476,8 +477,9 @@ import {getRelativeDisplay} from "../../../app/relative-display.mjs";
         const c = sim.chase, t0 = sim.coe;
         $('co-da').textContent = fmt(c.a - t0.a, 3) + ' km';
         $('co-e').textContent = c.e.toExponential(3);
-        const cosTh = Math.cos(c.i * M.D2R) * Math.cos(t0.i * M.D2R) + Math.sin(c.i * M.D2R) * Math.sin(t0.i * M.D2R) * Math.cos((c.raan - t0.raan) * M.D2R);
-        $('co-th').textContent = fmt(Math.acos(Math.min(1, Math.max(-1, cosTh))) * M.R2D, 5) + '°';
+        // Equation (160): use atan2 of the normal cross/dot products, including small angles.
+        const theta=orbitalPlaneAngle({i:t0.i*M.D2R,raan:t0.raan*M.D2R},{i:c.i*M.D2R,raan:c.raan*M.D2R});
+        $('co-th').textContent = fmt(theta * M.R2D, 5) + '°';
         const P = sim.P;
         $('co-p').textContent = P > 7200 ? (P / 3600).toFixed(3) + ' h' : (P / 60).toFixed(2) + ' min';
         const row = state.mode === 'rmoe' ? ROWS.find(x => x.key === state.lastRow) : null;

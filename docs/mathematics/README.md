@@ -20,3 +20,4 @@
 - [16. Supplementary orbital mathematics](chapter-16.md)
 - [17. Educational and practice mathematics](chapter-17.md)
 - [18. Bound-orbit geometry and ideal mean Sun](chapter-18.md)
+- [19. Spherical surface protection and stable circular rendezvous timing](chapter-19.md)

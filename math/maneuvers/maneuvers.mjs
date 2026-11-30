@@ -67,7 +67,7 @@ export function hohmannTransfer(r1,r2,mu){
 export function coplanarRendezvous(rChase,rTarget,phase,mu){
     finite(phase);const h=hohmannTransfer(rChase,rTarget,mu),nc=h.v1/rChase,nt=h.v2/rTarget;
     // @eq MAN-010 — Equation (140)
-    const q=rendezvousPhaseTiming(nc,nt,h.time,phase);
+    const q=circularRendezvousTiming(rChase,rTarget,phase,mu);
     if(q.status==='same-rate')return {status:'same-rate',wait:null,desired:q.desired,transfer:h};
     return {status:'planned',wait:q.wait,desired:q.desired,arrivalTime:finite(q.wait+h.time),transfer:h};
 }
@@ -174,15 +174,29 @@ export function planGaussImpulse(state,changes,mu,{maxDeltaV,pivotTolerance=1e-1
 /** Circular coplanar phase matching, radians and seconds. Rates positive; phase = chase minus target.
  * Legacy time wrapping is provided only for reproducing the lesson's near-boundary policy;
  * the default reduces phase before dividing to avoid adding a large synodic period. */
-export function rendezvousPhaseTiming(nc,nt,tof,phase,{rateTolerance=32*Number.EPSILON*Math.max(nc,nt),lessonTimeWrap=false}={}){
+export function rendezvousPhaseTiming(nc,nt,tof,phase,{rateTolerance=32*Number.EPSILON*Math.max(nc,nt),lessonTimeWrap=false,rateOverride,desiredOverride}={}){
     pos(nc);pos(nt);nonneg(tof);finite(phase);nonneg(rateTolerance);
     // @eq MAN-010 — Equation (140)
-    const targetTravel=nt*tof,desired=wrapPositive(targetTravel-Math.PI,TWO_PI),rate=nc-nt;
+    const targetTravel=nt*tof,desired=desiredOverride===undefined?wrapPositive(targetTravel-Math.PI,TWO_PI):wrapPositive(finite(desiredOverride),TWO_PI),rate=rateOverride===undefined?nc-nt:finite(rateOverride);
     const sameRate=lessonTimeWrap?Math.abs(rate)<rateTolerance:Math.abs(rate)<=rateTolerance;
     if(sameRate||rate===0)return {status:'same-rate',desired,rate,targetTravel,synodicPeriod:Infinity,wait:null,rawWait:null,k:0};
     const synodicPeriod=TWO_PI/Math.abs(rate),delta=desired-wrapPositive(phase,TWO_PI),rawWait=delta/rate;
-    let wait=lessonTimeWrap?((rawWait%synodicPeriod)+synodicPeriod)%synodicPeriod:wrapPositive(Math.sign(rate)*delta,TWO_PI)/Math.abs(rate);
+    const stableDelta=(desiredOverride??desired)-phase%TWO_PI;
+    let wait=lessonTimeWrap?((rawWait%synodicPeriod)+synodicPeriod)%synodicPeriod:wrapPositive(Math.sign(rate)*stableDelta,TWO_PI)/Math.abs(rate);
     if(lessonTimeWrap&&Math.abs(wait-synodicPeriod)<1e-4)wait=0;
     const k=Math.round((wait*rate-delta)/TWO_PI);
     return {status:'planned',desired,rate,targetTravel,synodicPeriod,wait:finite(wait),rawWait,k};
+}
+
+/** Circular coplanar timing, including nearly equal radii. Phase = chase minus target [rad].
+ * log1p/expm1 avoid subtracting nearly equal mean motions and transfer angles.
+ * A nonzero representable radial separation can give a very long finite wait.
+ * This is phase matching, not certification of a propagated rendezvous. */
+export function circularRendezvousTiming(rChase,rTarget,phase,mu){
+    const h=hohmannTransfer(rChase,rTarget,mu),nc=h.v1/rChase,nt=h.v2/rTarget;
+    // @eq MAN-010 — Equation (140)
+    // @eq MAN-021 — Equation (214)
+    const rate=-nc*Math.expm1(-1.5*Math.log1p((rTarget-rChase)/rChase));
+    const desired=Math.PI*Math.expm1(1.5*Math.log1p((rChase-rTarget)/(2*rTarget)));
+    return rendezvousPhaseTiming(nc,nt,h.time,phase,{rateTolerance:0,rateOverride:rate,desiredOverride:desired});
 }

@@ -158,11 +158,11 @@ export function createRendezvousModel(C, OC, V, KP, PR){
         const h=API.hohmannTransfer(Rchase,Rtarget,mu);
         // Preserve phase/wait arithmetic: nearly equal radii can magnify roundoff in the
         // difference of mean motions over a very long synodic wait.
-        const n_chase=Math.sqrt(mu/Math.pow(Rchase,3)),n_target=Math.sqrt(mu/Math.pow(Rtarget,3));
-        const a_transfer=h.a,Period_transfer=2*Math.PI*Math.sqrt(Math.pow(a_transfer,3)/mu),TOF=Period_transfer/2;
+        const n_chase=API.circularMeanMotion(Rchase,mu),n_target=API.circularMeanMotion(Rtarget,mu);
+        const a_transfer=h.a,Period_transfer=2*h.time,TOF=h.time;
         const V_chase=h.v1,V_target=h.v2,V_tx1=h.vt1,V_tx2=h.vt2;
         const dv1=h.dv1,dv2=h.dv2,dv_total=h.totalDv;
-        const q=API.rendezvousPhaseTiming(n_chase,n_target,TOF,phi0_rad,{rateTolerance:1e-15,lessonTimeWrap:true});
+        const q=API.circularRendezvousTiming(Rchase,Rtarget,phi0_rad,mu);
         const omega_drift=q.rate,T_syn=q.synodicPeriod,nu_travel=q.targetTravel,nu_travel_deg=nu_travel*R2D;
         const phi_desired=q.desired,phi_desired_deg=phi_desired*R2D,lead_angle_deg=360-phi_desired_deg;
         const raw_WT=q.rawWait??0,WT=q.wait??0,k_val=q.k;

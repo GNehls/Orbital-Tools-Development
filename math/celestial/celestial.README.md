@@ -24,10 +24,10 @@ Not a coupled three-body solver or precision ephemeris. Mean period relations ar
 ## Dependencies
 
 - `math/foundations/constants/profiles.mjs`
+- `math/foundations/vectors.mjs`
 - `math/frames/frames.mjs`
 - `math/propagation/forces.mjs`
 - `math/time/time.mjs`
-- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

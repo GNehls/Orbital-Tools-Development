@@ -15,7 +15,7 @@ Kepler's first law describes the conic shape in inverse-square gravity; a bound 
 \frac{dA}{dt}=\frac12\|\mathbf r\times\mathbf v\|=h/2,\qquad P^2=4\pi^2a^3/\mu \tag{198}
 ```
 
-**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 115–119). Shared mathematical operation. `study/test-1-practice/test-1-law-matching.js::LAWS` (lines 18–68). Area rate in km²/s, period in s; law card text/formulas, not a new numerical method. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::semimajorAxisFromPeriod` (lines 136–140). `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 115–119). Shared mathematical operation. `study/test-1-practice/test-1-law-matching.js::LAWS` (lines 18–68). Area rate in km²/s, period in s; law card text/formulas, not a new numerical method. **Status:** Confirmed Correct (stated scope).
 
 Newton’s laws express the relation between force and motion. For constant mass the net applied force is mass times acceleration; interaction forces between two bodies are equal and opposite. In the force expression below, the unit direction points from the attracting body to the attracted body, so the gravitational force is inward. Masses are in kg, force in N when distance and G use SI units. The constant-mass form must not be used to describe variable-mass rocket dynamics without accounting for momentum carried by expelled mass.
 
@@ -66,7 +66,7 @@ The ground-track exercise generator uses a uniform 15-degree-per-hour Earth rate
 t_{90}=\frac{P}{2\pi}(\arccos e-e\sqrt{1-e^2}) \tag{203}
 ```
 
-**Implementation Reference — EDU-006, Equation (203).** `study/test-1-practice/test-1-practice-math.js::eccentricityFor` (lines 344–353). Uses 60 bisection iterations over 0 ≤ e ≤ 0.95; generated inputs are restricted to the intended range. A general inverse solver would need explicit bracketing validation. **Status:** Potential Concern (stated scope).
+**Implementation Reference — EDU-006, Equation (203).** `math/ground-track/ground-track.mjs::eccentricityFromQuarterAnomalyTime` (lines 54–63). `study/test-1-practice/test-1-practice-math.js::eccentricityFor` (lines 344–346). Uses 60 bisection iterations over 0 ≤ e ≤ 0.95; endpoints and bracket are validated by the canonical function. **Status:** Confirmed Correct (stated scope).
 
 The latitude and longitude of the practice orbit can be calculated directly from the orbital argument of latitude u and inclination i. The longitude reference λ₁ is the first ascending node, t is elapsed seconds from that node. Use radians for trigonometric functions; the practice display converts to degrees. For a positive westward shift Δλ_deg in degrees, the period in hours is the shift divided by 15. This intentionally differs from precision sidereal-day calculations.
 
@@ -75,7 +75,7 @@ The latitude and longitude of the practice orbit can be calculated directly from
 \phi=\arcsin(\sin i\sin u),\quad\lambda=\lambda_1+\mathrm{atan2}(\cos i\sin u,\cos u)-\omega_E t,\quad P_{hours}=\Delta\lambda_{deg}/15 \tag{204}
 ```
 
-**Implementation Reference — EDU-007, Equation (204).** `study/test-1-practice/test-1-practice-math.js::trackPoint` (lines 368–382); `study/test-1-practice/test-1-ground-track-problems.js::build` (lines 135–358). Course longitude wraps to ±180 degrees. Geostationary geometry is a point with no distinct nodes. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-007, Equation (204).** `study/test-1-practice/test-1-practice-math.js::trackPoint` (lines 361–375); `study/test-1-practice/test-1-ground-track-problems.js::build` (lines 135–358). Course longitude wraps to ±180 degrees. Geostationary geometry is a point with no distinct nodes. **Status:** Confirmed Correct (stated scope).
 
 ### 17.4 Propulsion practice
 
@@ -111,8 +111,8 @@ The practice library calls the shared canonical CW solution and separately evalu
 | `study/test-1-practice/test-1-practice-math.js::solveInclinationChange` (lines 139–190) | (136), (137) |
 | `study/test-1-practice/test-1-practice-math.js::solvePolarRaanChange` (lines 193–245) | (136), (137) |
 | `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 248–276) | (137), (138), (139) |
-| `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 507–614) | (140) |
-| `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 619–735) | (141), (142) |
+| `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 503–608) | (140) |
+| `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 613–729) | (141), (142) |
 | `study/test-2-practice/test-2-practice-math.js::rmoeFromState` (lines 52–54) | (112) |
 | `study/test-2-practice/test-2-practice-math.js::stateFromRmoe` (lines 52–54) | (113) |
 | `study/test-2-practice/test-2-practice-math.js::rmoeAt` (lines 52–54) | (114) |

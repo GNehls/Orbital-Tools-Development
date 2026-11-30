@@ -5,8 +5,8 @@
       "path": ".gitignore",
       "destination": ".gitignore",
       "originalSha256": "1b0d0e01741c12dcef1e5c85221b771cd015b8741f4f4a5160810eda8f72f9fb",
-      "sha256": "15250b510956d93263b0e00355453cea3ec9c9afea3d5fb8ad4d589373c26142",
-      "reason": "Development repository documentation and deployment configuration."
+      "sha256": "62aba7a994e0be025d1bf9326b08ae27b5c3c5f4bd329a564fce5c3f2217469d",
+      "reason": "Development repository documentation and deployment configuration. Ignore temporary root update patches; avoid committing installation artifacts."
     },
     {
       "path": "README.md",
@@ -425,8 +425,8 @@
       "path": "study/test-1-practice/test-1-practice-math.js",
       "destination": "study/test-1-practice/test-1-practice-math.js",
       "originalSha256": "8c000fec0d17d211ffde996a6a3714384be9ba615587b39fb7f1f112564fe78f",
-      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. M11C.1 canonical delegation or verification-comment correction.",
-      "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. M11C.1 canonical delegation or verification-comment correction. M11C scientific correction and canonical delegation; no visual redesign.",
+      "sha256": "b4ce85c39cef65599e65c56560ec430f2033d06692373b4f75e17be86f5d8b5a"
     },
     {
       "path": "study/test-2-practice/index.html",
@@ -488,15 +488,15 @@
       "path": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
       "destination": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
       "originalSha256": "a859d2e21e02cfae10dc7ce4d38fedc27d1ef9263c88bfa843d89bc7d7060c95",
-      "sha256": "e9d080b9916f58df81795a81bedabd7ebd7104f93157ffab27e1737681dcc7d0",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "01df5795eea1f55ff8f5a671e9566c6a434891973e5e55976d83f05b842326d7",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C scientific correction and canonical delegation; no visual redesign."
     },
     {
       "path": "tools/frames-and-time/frame-observatory/frame-observatory.js",
       "destination": "tools/frames-and-time/frame-observatory/frame-observatory.js",
       "originalSha256": "e29ab8655f714fda253923c0d3fe13ed75c17c1adae9347b3ccc4e840930ef6a",
-      "sha256": "7d0e0352e2a831ca75f2b9da9e30d4295236889d95fcb8c523d134516827286e",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "f3d8b3c7f96216467419c6e860c8969f3ba9e237d71ed8e88fc83eb3e30774f5",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C scientific correction and canonical delegation; no visual redesign."
     },
     {
       "path": "tools/frames-and-time/frame-observatory/index.html",
@@ -558,8 +558,8 @@
       "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
       "destination": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
       "originalSha256": "7257bf7a5a193284e34101fed79d1c623b4e764076b13107aa7dd293ebef43f1",
-      "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "9bf83269756fea1563cf710695b713d6494a41e3adf4bfef0584062268d9ba17",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C scientific correction and canonical delegation; no visual redesign."
     },
     {
       "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-scene.js",
@@ -740,8 +740,8 @@
       "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
       "destination": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
       "originalSha256": "88d5f9dcc7828e54635459de2a911a07337bf4da5c8bed3c9e482d4bf4de0ed4",
-      "sha256": "420819c7b808ba79d5858b912b6878ac643865c07203369b267b42b40c97c741",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "9e5a10d5c34572976590d3531c5cbeb1576dd9b59996e28d933ddc0823c7a2b7",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C scientific correction and canonical delegation; no visual redesign."
     },
     {
       "path": "study/test-1-practice/test-1-propulsion-problems.js",
@@ -749,6 +749,20 @@
       "originalSha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43",
       "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558",
       "reason": "M11C.1 authorized scientific consolidation; no visual design change."
+    },
+    {
+      "path": "study/test-1-practice/test-1-coe-box-problems.js",
+      "destination": "study/test-1-practice/test-1-coe-box-problems.js",
+      "originalSha256": "b3bd99edba3cc3817f9b619d8245166b7e33b22716df97d8adcfc86e703daa92",
+      "sha256": "6529bd4b75ffc9c2127ee4b8707b18bbaf30b75b008c867b0f20c1a6fa106e73",
+      "reason": "M11C scientific correction and canonical delegation; no visual redesign."
+    },
+    {
+      "path": "study/test-1-practice/test-1-ground-track-problems.js",
+      "destination": "study/test-1-practice/test-1-ground-track-problems.js",
+      "originalSha256": "95ea8a51139796f191f1182d6e9fb0b69adfe023f300066a640b30447dd17643",
+      "sha256": "73d153862b537e8a69fb2003ef9cac1910fd60d66f3cda17ffffb734606301e7",
+      "reason": "M11C scientific correction and canonical delegation; no visual redesign."
     }
   ],
   "protectedMarkup": [
