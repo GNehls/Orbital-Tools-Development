@@ -32,11 +32,14 @@ _server/data/
 _server/deploy/out/
 node_modules/
 
-# Three.js is the one library not committed: scripts/fetch_vendor.py downloads it into
-# vendor/three/, and pages fall back to the CDN without it. vendor/fonts and vendor/katex are committed.
-/vendor/three/
+# Third-party assets in vendor/three/, vendor/fonts/ and vendor/katex/ are committed.
+# Temporary fetch directories only.
 /vendor/*-*/
 /vendor-*/
 
 # Temporary repository update patches
 /*.patch
+
+# Local browser acceptance screenshots and logs
+/m11e-local-acceptance/
+__pycache__/

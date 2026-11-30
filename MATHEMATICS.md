@@ -466,7 +466,7 @@ An orbital state consists of position $`\mathbf r`$ and velocity $`\mathbf v`$ a
 \epsilon=\frac{V^2}{2}-\frac{\mu}{R} \tag{39}
 ```
 
-**Implementation Reference — COE-002, Equation (39).** `math/orbital-elements/elements.mjs::specificEnergies` (lines 103–107). Shared mathematical operation. `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::elementsFromRv` (lines 18–26).
+**Implementation Reference — COE-002, Equation (39).** `math/orbital-elements/elements.mjs::specificEnergies` (lines 110–114). Shared mathematical operation. `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::elementsFromRv` (lines 18–26).
 
 The eccentricity vector $`\mathbf e`$ describes the shape and orientation of the orbit. Its magnitude $`e`$ has no units; if nonzero, the vector points toward periapsis. In two-body motion, acceleration is $`-\mu\mathbf r/R^3`$ and angular momentum is constant. Differentiate $`\mathbf v\times\mathbf h/\mu`$ and $`\mathbf r/R`$: their derivatives are equal, so their difference is constant. The expanded vector formula is algebraically equivalent.
 
@@ -522,11 +522,11 @@ The three classical orientation angles are RAAN $`\Omega`$, argument of periapsi
 \Omega=\angle_{\hat{\mathbf z}}(\hat{\mathbf x},\mathbf n),\quad \omega=\angle_{\hat{\mathbf h}}(\mathbf n,\mathbf e),\quad \nu=\angle_{\hat{\mathbf h}}(\mathbf e,\mathbf r) \tag{45}
 ```
 
-**Implementation Reference — COE-008, Equation (45).** `math/orbital-elements/elements.mjs::elementsFromState` (lines 33–47). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::elementsFromRv` (lines 18–26).
+**Implementation Reference — COE-008, Equation (45).** `math/orbital-elements/elements.mjs::elementsFromState` (lines 33–54). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::elementsFromRv` (lines 18–26).
 
-The engine returns `null` for undefined classical angles. A separate set of reconstruction angles (`canonical`) allows a valid Cartesian state to be rebuilt. A bound orbit is treated as circular when $`e\le10^{-10}`$ by default. An orbit is treated as equatorial when $`\|\mathbf n\|/H\le10^{-10}`$. Both thresholds are adjustable from zero up to (but not including) $`10^{-2}`$. In these special cases the reconstruction sets eccentricity to zero or inclination to zero or $`\pi`$ as appropriate, but keeps the original invariants. Therefore near-circular and near-equatorial reconstruction is approximate.
+The engine returns `null` for undefined classical angles. Two sets of reconstruction angles separate engineering precision (`canonical`) from approximate display conventions (`displayCanonical`). A bound orbit is treated as circular when $`e\le10^{-10}`$ by default. An orbit is treated as equatorial when $`\|\mathbf n\|/H\le10^{-10}`$. Both thresholds are adjustable from zero up to (but not including) $`10^{-2}`$. The display substitutes below set eccentricity or inclination to its ideal singular value when the selected display threshold is met. Engineering reconstruction instead preserves resolved eccentricity and inclination and their angular directions; it uses the ideal substitutes only when eccentricity or the normalized node magnitude is at most 32 times machine epsilon. Exactly singular angles remain nonunique. Radial states have no angular reconstruction.
 
-| Geometry | Undefined angles | Canonical substitute |
+| Geometry | Undefined angles | Display substitute |
 |---|---|---|
 | Circular inclined | $`\omega,\nu`$ | $`\omega=0`$, $`\nu`$ holds argument of latitude from node |
 | Eccentric equatorial | $`\Omega,\omega`$ | $`\Omega=0`$, $`\omega`$ holds oriented longitude of periapsis from inertial $`x`$ |
@@ -544,7 +544,7 @@ The engine uses $`p`$ directly to rebuild a state, rather than calculating it fr
 R=\frac{p}{1+e\cos\nu},\qquad \mathbf r_{PQW}=R(\cos\nu,\sin\nu,0)^T \tag{46}
 ```
 
-**Implementation Reference — COE-009, Equation (46).** `math/orbital-elements/elements.mjs::conicRadius` (lines 72–77). Shared mathematical operation. `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–61). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
+**Implementation Reference — COE-009, Equation (46).** `math/orbital-elements/elements.mjs::conicRadius` (lines 79–84). Shared mathematical operation. `math/orbital-elements/elements.mjs::stateFromElements` (lines 56–68). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
 
 Differentiate the radius equation with respect to time. Angular momentum gives $`\dot\nu=H/R^2`$ and Equation (41) gives $`H=\sqrt{\mu p}`$. The radial speed is $`(\mu/H)e\sin\nu`$, and the transverse speed is $`H/R`$. Resolve these two components along P and Q to obtain Equation (47).
 
@@ -553,7 +553,7 @@ Differentiate the radius equation with respect to time. Angular momentum gives $
 \mathbf v_{PQW}=\sqrt{\mu/p}(-\sin\nu,e+\cos\nu,0)^T \tag{47}
 ```
 
-**Implementation Reference — COE-010, Equation (47).** `math/orbital-elements/elements.mjs::conicVelocity` (lines 89–93). Shared mathematical operation. `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–61). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
+**Implementation Reference — COE-010, Equation (47).** `math/orbital-elements/elements.mjs::conicVelocity` (lines 96–100). Shared mathematical operation. `math/orbital-elements/elements.mjs::stateFromElements` (lines 56–68). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
 
 Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are the position and velocity of an instantaneous osculating orbit, not coordinate derivatives in a separately rotating frame.
 
@@ -562,7 +562,7 @@ Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are
 \mathbf r=A\mathbf r_{PQW},\qquad \mathbf v=A\mathbf v_{PQW} \tag{48}
 ```
 
-**Implementation Reference — COE-011, Equation (48).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–61). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
+**Implementation Reference — COE-011, Equation (48).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 56–68). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
 
 
 ### 7.4 Rotation quality gate
@@ -2459,7 +2459,7 @@ The synodic period is the interval between repeated alignments of two bodies und
 P_{syn}=\frac{1}{|1/P_1-1/P_2|} \tag{175}
 ```
 
-**Implementation Reference — CEL-002, Equation (175).** `math/celestial/celestial.mjs::synodicPeriod` (lines 17–21). Returns null for equal rates. Actual lunar phase intervals vary with orbital geometry. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — CEL-002, Equation (175).** `math/celestial/celestial.mjs::synodicPeriod` (lines 17–21). Returns null for equal periods. For unequal positive periods the implementation evaluates the algebraically equivalent ratio of the smaller period to the relative difference of the periods (normalized by the larger period), avoiding cancellation of reciprocal rates. Actual lunar phase intervals vary with orbital geometry. **Status:** Confirmed Correct (stated scope).
 
 ### 16.3 Time-dependent Sun–Earth–Moon geometry
 
@@ -2680,7 +2680,7 @@ Under inverse-square central gravity, conservation of specific angular momentum 
 \frac{dA}{dt}=\frac12\|\mathbf r\times\mathbf v\|=h/2,\qquad P^2=4\pi^2a^3/\mu \tag{198}
 ```
 
-**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::semimajorAxisFromPeriod` (lines 136–140); `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 115–119). Positive bound-orbit a and P. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::semimajorAxisFromPeriod` (lines 143–147); `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 122–126). Positive bound-orbit a and P. **Status:** Confirmed Correct (stated scope).
 
 ### 17.2 Apsis speeds and inverse vis-viva
 
@@ -2691,7 +2691,7 @@ At periapsis and apoapsis, vis-viva and the radius relationships give the speeds
 v_p=\sqrt{\mu(1+e)/r_p},\quad v_a=\sqrt{\mu(1-e)/r_a},\quad 1/a=2/r-v^2/\mu \tag{202}
 ```
 
-**Implementation Reference — EDU-005, Equation (202).** `math/orbital-elements/elements.mjs::apsisSpeed` (lines 122–127); `math/orbital-elements/elements.mjs::reciprocalSemimajorAxis` (lines 129–133). General conic handling is described in the elements chapter. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-005, Equation (202).** `math/orbital-elements/elements.mjs::apsisSpeed` (lines 129–134); `math/orbital-elements/elements.mjs::reciprocalSemimajorAxis` (lines 136–140). General conic handling is described in the elements chapter. **Status:** Confirmed Correct (stated scope).
 
 ### 17.3 Recovering eccentricity from elapsed time
 
@@ -2728,7 +2728,7 @@ For a bound ellipse, the semimajor axis $`a`$ and semiminor axis $`b`$ are lengt
 p=a(1-e^2),\qquad b=a\sqrt{1-e^2},\qquad r_p=a(1-e),\qquad r_a=a(1+e) \tag{208}
 ```
 
-**Implementation Reference — ELL-001, Equation (208).** `math/orbital-elements/elements.mjs::ellipseGeometry` (lines 65–70). Signed eccentricity is also accepted for an apsis-referenced planar transfer; the physical apsidal distances then use the magnitude of eccentricity. **Status:** Confirmed Correct (stated test domain).
+**Implementation Reference — ELL-001, Equation (208).** `math/orbital-elements/elements.mjs::ellipseGeometry` (lines 72–77). Signed eccentricity is also accepted for an apsis-referenced planar transfer; the physical apsidal distances then use the magnitude of eccentricity. **Status:** Confirmed Correct (stated test domain).
 
 ### 18.2 Focus-centered ellipse position
 
@@ -2739,7 +2739,7 @@ Eccentric anomaly $`E`$ parametrizes the centered ellipse. Subtract the center-t
 \vec r_{PQW}=\begin{bmatrix}a(\cos E-e)\\ b\sin E\\0\end{bmatrix} \tag{209}
 ```
 
-**Implementation Reference — ELL-002, Equation (209).** `math/orbital-elements/elements.mjs::ellipsePositionFromE` (lines 83–87). Bound elliptical geometry only. **Status:** Confirmed Correct (stated test domain).
+**Implementation Reference — ELL-002, Equation (209).** `math/orbital-elements/elements.mjs::ellipsePositionFromE` (lines 90–94). Bound elliptical geometry only. **Status:** Confirmed Correct (stated test domain).
 
 ### 18.3 Bound-orbit energy and speed
 
@@ -2750,7 +2750,7 @@ Substitute the bound-orbit semimajor axis relation into specific mechanical ener
 \varepsilon=-\frac{\mu}{2a},\qquad V=\sqrt{\mu\left(\frac{2}{r}-\frac{1}{a}\right)},\qquad V_c=\sqrt{\frac{\mu}{r}} \tag{210}
 ```
 
-**Implementation Reference — ELL-003, Equation (210).** `math/orbital-elements/elements.mjs::ellipseEnergy` (lines 109–113); `math/orbital-elements/elements.mjs::ellipticalSpeed` (lines 95–99); `math/orbital-elements/elements.mjs::circularSpeed` (lines 101–101). Two-body energy relation for bound orbits; not an energy conservation claim under drag or other nonconservative forces. **Status:** Confirmed Correct (stated test domain).
+**Implementation Reference — ELL-003, Equation (210).** `math/orbital-elements/elements.mjs::ellipseEnergy` (lines 116–120); `math/orbital-elements/elements.mjs::ellipticalSpeed` (lines 102–106); `math/orbital-elements/elements.mjs::circularSpeed` (lines 108–108). Two-body energy relation for bound orbits; not an energy conservation claim under drag or other nonconservative forces. **Status:** Confirmed Correct (stated test domain).
 
 ### 18.4 Uniform mean Sun direction
 

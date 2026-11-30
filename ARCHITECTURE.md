@@ -17,7 +17,7 @@ This is the native ECMAScript module (ESM) architecture for Orbital Tools. Scien
 | `assets/` | Shared styles, rendering and UI | Required by website |
 | `tests/` | Regression, independent numerical references, browser and documentation checks | Development/verification only |
 | `scripts/` | Dependency and image maintenance utilities | Optional at runtime |
-| `vendor/` | Third-party dependencies and fonts; Three.js can be downloaded or loaded from CDN | Required as used by pages |
+| `vendor/` | Third-party dependencies and fonts; pinned Three.js module and license required for offline release | Required as used by pages |
 | `docs/` | Traceability, generated reading copies, historical audits/evidence | Documentation |
 | `index.html`, `study-guides.html` | Website entry points | Required |
 | `MATHEMATICS.md` | Authoritative mathematical manuscript; equation IDs are stable | Required for verification |
@@ -95,7 +95,7 @@ Model-availability restrictions are enforced by the M11D capability policy below
 
 ## Scientific safeguards
 
-M11C retains the native architecture. Positive spherical exclusion radii trigger conservative Cowell trial refinement and interpolant checks; actual stopped time/state must not be replaced by requested time/state. The application uses this protection for drag-enabled Cowell trajectories. Course practice keeps the prescribed educational models. See `docs/M11C_SCIENTIFIC_AUDIT.md` for test scope and limitations. Tool-specific capability controls are enforced in M11D; local Three.js vendoring remains deferred.
+M11C retains the native architecture. Positive spherical exclusion radii trigger conservative Cowell trial refinement and interpolant checks; actual stopped time/state must not be replaced by requested time/state. The application uses this protection for drag-enabled Cowell trajectories. Course practice keeps the prescribed educational models. See `docs/M11C_SCIENTIFIC_AUDIT.md` for test scope and limitations. Tool-specific capability controls are enforced in M11D; M11E specifies pinned local Three.js vendoring and byte verification. See the acceptance report for completion status.
 
 ## Future configurable educational mathematical models
 

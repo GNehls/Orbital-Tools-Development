@@ -15,7 +15,7 @@ For a bound ellipse, the semimajor axis $`a`$ and semiminor axis $`b`$ are lengt
 p=a(1-e^2),\qquad b=a\sqrt{1-e^2},\qquad r_p=a(1-e),\qquad r_a=a(1+e) \tag{208}
 ```
 
-**Implementation Reference — ELL-001, Equation (208).** `math/orbital-elements/elements.mjs::ellipseGeometry` (lines 65–70). Signed eccentricity is also accepted for an apsis-referenced planar transfer; the physical apsidal distances then use the magnitude of eccentricity. **Status:** Confirmed Correct (stated test domain).
+**Implementation Reference — ELL-001, Equation (208).** `math/orbital-elements/elements.mjs::ellipseGeometry` (lines 72–77). Signed eccentricity is also accepted for an apsis-referenced planar transfer; the physical apsidal distances then use the magnitude of eccentricity. **Status:** Confirmed Correct (stated test domain).
 
 ### 18.2 Focus-centered ellipse position
 
@@ -26,7 +26,7 @@ Eccentric anomaly $`E`$ parametrizes the centered ellipse. Subtract the center-t
 \vec r_{PQW}=\begin{bmatrix}a(\cos E-e)\\ b\sin E\\0\end{bmatrix} \tag{209}
 ```
 
-**Implementation Reference — ELL-002, Equation (209).** `math/orbital-elements/elements.mjs::ellipsePositionFromE` (lines 83–87). Bound elliptical geometry only. **Status:** Confirmed Correct (stated test domain).
+**Implementation Reference — ELL-002, Equation (209).** `math/orbital-elements/elements.mjs::ellipsePositionFromE` (lines 90–94). Bound elliptical geometry only. **Status:** Confirmed Correct (stated test domain).
 
 ### 18.3 Bound-orbit energy and speed
 
@@ -37,7 +37,7 @@ Substitute the bound-orbit semimajor axis relation into specific mechanical ener
 \varepsilon=-\frac{\mu}{2a},\qquad V=\sqrt{\mu\left(\frac{2}{r}-\frac{1}{a}\right)},\qquad V_c=\sqrt{\frac{\mu}{r}} \tag{210}
 ```
 
-**Implementation Reference — ELL-003, Equation (210).** `math/orbital-elements/elements.mjs::ellipseEnergy` (lines 109–113); `math/orbital-elements/elements.mjs::ellipticalSpeed` (lines 95–99); `math/orbital-elements/elements.mjs::circularSpeed` (lines 101–101). Two-body energy relation for bound orbits; not an energy conservation claim under drag or other nonconservative forces. **Status:** Confirmed Correct (stated test domain).
+**Implementation Reference — ELL-003, Equation (210).** `math/orbital-elements/elements.mjs::ellipseEnergy` (lines 116–120); `math/orbital-elements/elements.mjs::ellipticalSpeed` (lines 102–106); `math/orbital-elements/elements.mjs::circularSpeed` (lines 108–108). Two-body energy relation for bound orbits; not an energy conservation claim under drag or other nonconservative forces. **Status:** Confirmed Correct (stated test domain).
 
 ### 18.4 Uniform mean Sun direction
 

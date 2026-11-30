@@ -1,0 +1,42 @@
+OTC
+#       median 47.6 ms (runs: 41.1, 41.8, 47.6, 60.4, 67.2)
+# ok    budget: 5 LEO orbits sampled with every force on in under 50 ms per satellite (median of 5)
+1..758
+# tests 758
+# suites 0
+# pass 758
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15838.564449
+
+WGS84
+#       median 44.9 ms (runs: 42.4, 42.8, 44.9, 47.0, 64.5)
+# ok    budget: 5 LEO orbits sampled with every force on in under 50 ms per satellite (median of 5)
+1..758
+# tests 758
+# suites 0
+# pass 758
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15909.096215
+
+STRICT
+
+1..74
+# tests 74
+# suites 0
+# pass 74
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 176.728852
+
+Final traceability and source integrity: 2/2 pass.
+Seeded practice comparison: 900/900 records byte-identical.
+Constant profile verification: passed.
+Original independent reference reproduction: passed.

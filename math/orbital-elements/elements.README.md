@@ -19,7 +19,7 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Assumptions and limitations
 
-Classical angles can be undefined at circular, equatorial or radial states; use canonical reconstruction values where defined. No valid angular reconstruction for radial motion; reject nonphysical conic branches.
+Classical angles can be undefined at circular, equatorial or radial states; use precision `canonical` reconstruction values where defined. `displayCanonical` preserves caller-selected circular/equatorial display conventions; its snapped geometry is approximate. No valid angular reconstruction for radial motion; reject nonphysical conic branches.
 
 ## Dependencies
 

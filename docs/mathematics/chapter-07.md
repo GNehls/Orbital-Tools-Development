@@ -20,7 +20,7 @@ An orbital state consists of position $`\mathbf r`$ and velocity $`\mathbf v`$ a
 \epsilon=\frac{V^2}{2}-\frac{\mu}{R} \tag{39}
 ```
 
-**Implementation Reference — COE-002, Equation (39).** `math/orbital-elements/elements.mjs::specificEnergies` (lines 103–107). Shared mathematical operation. `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::elementsFromRv` (lines 18–26).
+**Implementation Reference — COE-002, Equation (39).** `math/orbital-elements/elements.mjs::specificEnergies` (lines 110–114). Shared mathematical operation. `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::elementsFromRv` (lines 18–26).
 
 The eccentricity vector $`\mathbf e`$ describes the shape and orientation of the orbit. Its magnitude $`e`$ has no units; if nonzero, the vector points toward periapsis. In two-body motion, acceleration is $`-\mu\mathbf r/R^3`$ and angular momentum is constant. Differentiate $`\mathbf v\times\mathbf h/\mu`$ and $`\mathbf r/R`$: their derivatives are equal, so their difference is constant. The expanded vector formula is algebraically equivalent.
 
@@ -76,11 +76,11 @@ The three classical orientation angles are RAAN $`\Omega`$, argument of periapsi
 \Omega=\angle_{\hat{\mathbf z}}(\hat{\mathbf x},\mathbf n),\quad \omega=\angle_{\hat{\mathbf h}}(\mathbf n,\mathbf e),\quad \nu=\angle_{\hat{\mathbf h}}(\mathbf e,\mathbf r) \tag{45}
 ```
 
-**Implementation Reference — COE-008, Equation (45).** `math/orbital-elements/elements.mjs::elementsFromState` (lines 33–47). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::elementsFromRv` (lines 18–26).
+**Implementation Reference — COE-008, Equation (45).** `math/orbital-elements/elements.mjs::elementsFromState` (lines 33–54). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::elementsFromRv` (lines 18–26).
 
-The engine returns `null` for undefined classical angles. A separate set of reconstruction angles (`canonical`) allows a valid Cartesian state to be rebuilt. A bound orbit is treated as circular when $`e\le10^{-10}`$ by default. An orbit is treated as equatorial when $`\|\mathbf n\|/H\le10^{-10}`$. Both thresholds are adjustable from zero up to (but not including) $`10^{-2}`$. In these special cases the reconstruction sets eccentricity to zero or inclination to zero or $`\pi`$ as appropriate, but keeps the original invariants. Therefore near-circular and near-equatorial reconstruction is approximate.
+The engine returns `null` for undefined classical angles. Two sets of reconstruction angles separate engineering precision (`canonical`) from approximate display conventions (`displayCanonical`). A bound orbit is treated as circular when $`e\le10^{-10}`$ by default. An orbit is treated as equatorial when $`\|\mathbf n\|/H\le10^{-10}`$. Both thresholds are adjustable from zero up to (but not including) $`10^{-2}`$. The display substitutes below set eccentricity or inclination to its ideal singular value when the selected display threshold is met. Engineering reconstruction instead preserves resolved eccentricity and inclination and their angular directions; it uses the ideal substitutes only when eccentricity or the normalized node magnitude is at most 32 times machine epsilon. Exactly singular angles remain nonunique. Radial states have no angular reconstruction.
 
-| Geometry | Undefined angles | Canonical substitute |
+| Geometry | Undefined angles | Display substitute |
 |---|---|---|
 | Circular inclined | $`\omega,\nu`$ | $`\omega=0`$, $`\nu`$ holds argument of latitude from node |
 | Eccentric equatorial | $`\Omega,\omega`$ | $`\Omega=0`$, $`\omega`$ holds oriented longitude of periapsis from inertial $`x`$ |
@@ -98,7 +98,7 @@ The engine uses $`p`$ directly to rebuild a state, rather than calculating it fr
 R=\frac{p}{1+e\cos\nu},\qquad \mathbf r_{PQW}=R(\cos\nu,\sin\nu,0)^T \tag{46}
 ```
 
-**Implementation Reference — COE-009, Equation (46).** `math/orbital-elements/elements.mjs::conicRadius` (lines 72–77). Shared mathematical operation. `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–61). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
+**Implementation Reference — COE-009, Equation (46).** `math/orbital-elements/elements.mjs::conicRadius` (lines 79–84). Shared mathematical operation. `math/orbital-elements/elements.mjs::stateFromElements` (lines 56–68). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
 
 Differentiate the radius equation with respect to time. Angular momentum gives $`\dot\nu=H/R^2`$ and Equation (41) gives $`H=\sqrt{\mu p}`$. The radial speed is $`(\mu/H)e\sin\nu`$, and the transverse speed is $`H/R`$. Resolve these two components along P and Q to obtain Equation (47).
 
@@ -107,7 +107,7 @@ Differentiate the radius equation with respect to time. Angular momentum gives $
 \mathbf v_{PQW}=\sqrt{\mu/p}(-\sin\nu,e+\cos\nu,0)^T \tag{47}
 ```
 
-**Implementation Reference — COE-010, Equation (47).** `math/orbital-elements/elements.mjs::conicVelocity` (lines 89–93). Shared mathematical operation. `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–61). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
+**Implementation Reference — COE-010, Equation (47).** `math/orbital-elements/elements.mjs::conicVelocity` (lines 96–100). Shared mathematical operation. `math/orbital-elements/elements.mjs::stateFromElements` (lines 56–68). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
 
 Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are the position and velocity of an instantaneous osculating orbit, not coordinate derivatives in a separately rotating frame.
 
@@ -116,7 +116,7 @@ Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are
 \mathbf r=A\mathbf r_{PQW},\qquad \mathbf v=A\mathbf v_{PQW} \tag{48}
 ```
 
-**Implementation Reference — COE-011, Equation (48).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–61). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
+**Implementation Reference — COE-011, Equation (48).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 56–68). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/orbit-display.mjs::rvFromElements` (lines 14–17); `app/relative-trajectory.mjs::coesToRv` (lines 43–45).
 
 
 ### 7.4 Rotation quality gate

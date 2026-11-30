@@ -17,13 +17,14 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd"
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2"
         }
       ],
       "verification": {
         "tests": [
           "ORB-CLASS",
-          "TEST-COE-CONIC"
+          "TEST-COE-CONIC",
+          "tests/m11e-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Previously failing regression now passes under both constant profiles; verification limited to tested domains. Full integration and browser gate remain open."
@@ -43,16 +44,17 @@
             14,
             17
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd"
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2"
         }
       ],
       "verification": {
         "tests": [
           "tests/elements-propagate.test.js",
-          "tests/tool-baseline.js"
+          "tests/tool-baseline.js",
+          "tests/m11e-acceptance.test.js"
         ],
         "status": "Unverified",
-        "remaining": "Independent rotation matrix, p-based parabolic reconstruction and all singularity regimes needed."
+        "remaining": "Canonical PQW reconstruction passes independent conics and randomized checks; this application wrapper still requires direct UI acceptance and its narrower bound-orbit input scope."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -75,10 +77,11 @@
       "verification": {
         "tests": [
           "KEP-001/KEP-002",
-          "tests/elements-propagate.test.js"
+          "tests/elements-propagate.test.js",
+          "tests/m11e-acceptance.test.js"
         ],
-        "status": "Potential Concern",
-        "remaining": "Selected independent state tests pass; root acceptance, near-parabolic boundaries and extreme intervals remain open."
+        "status": "Confirmed Correct",
+        "remaining": "M11E independent conic reference and 1–1000-revolution bound-arc comparisons pass for sampled domains; arbitrary extreme intervals and all failure modes are not exhaustively proven."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -118,10 +121,11 @@
       ],
       "verification": {
         "tests": [
-          "KEP-001/KEP-002"
+          "KEP-001/KEP-002",
+          "tests/m11e-acceptance.test.js"
         ],
-        "status": "Potential Concern",
-        "remaining": "Selected open cases pass; direct universal call, small-argument accuracy and nonconvergence remain open."
+        "status": "Confirmed Correct",
+        "remaining": "M11E direct signed universal propagation against independent conic/radial reference cases and randomized near-parabolic cases passes; extreme intervals and nonconvergence outside tested domains remain limitations."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -197,10 +201,12 @@
       "verification": {
         "tests": [
           "INT-002",
-          "tests/cowell.test.js"
+          "tests/cowell.test.js",
+          "tests/m11e-acceptance.test.js",
+          "tests/cowell-integration.test.js"
         ],
-        "status": "Unverified",
-        "remaining": "Selected two-body comparisons pass; full tableau/order/control and perturbed model verification pending."
+        "status": "Confirmed Correct",
+        "remaining": "293 rooted-tree order conditions, M11E primary/embedded convergence, adaptive rejection and matched-force tests pass. This establishes numerical behavior on the stated scenarios, not arbitrary global error control."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -1362,7 +1368,7 @@
             4,
             8
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         },
         {
           "path": "math/frames/frames.mjs",
@@ -1371,7 +1377,7 @@
             9,
             13
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         },
         {
           "path": "math/frames/frames.mjs",
@@ -1380,7 +1386,7 @@
             14,
             18
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1408,7 +1414,7 @@
             20,
             23
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1427,7 +1433,7 @@
             14,
             17
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -1448,7 +1454,7 @@
             33,
             38
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1488,7 +1494,7 @@
             39,
             44
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1528,7 +1534,7 @@
             46,
             50
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         },
         {
           "path": "math/frames/frames.mjs",
@@ -1537,7 +1543,7 @@
             51,
             53
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         },
         {
           "path": "math/frames/frames.mjs",
@@ -1546,7 +1552,7 @@
             54,
             56
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1574,7 +1580,7 @@
             58,
             66
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1614,7 +1620,7 @@
             68,
             73
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1654,7 +1660,7 @@
             74,
             78
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1694,7 +1700,7 @@
             79,
             84
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -1734,7 +1740,7 @@
             6,
             10
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -1753,7 +1759,7 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -1774,16 +1780,16 @@
             6,
             12
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "specificEnergies",
           "lines": [
-            103,
-            107
+            110,
+            114
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -1803,7 +1809,7 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -1824,7 +1830,7 @@
             6,
             14
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -1843,7 +1849,7 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -1864,7 +1870,7 @@
             6,
             16
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -1883,7 +1889,7 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -1904,7 +1910,7 @@
             6,
             24
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -1923,7 +1929,7 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -1944,7 +1950,7 @@
             26,
             30
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -1963,7 +1969,7 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -1984,12 +1990,13 @@
             33,
             39
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
         "tests": [
-          "tests/frames-elements.test.js"
+          "tests/frames-elements.test.js",
+          "tests/m11e-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
@@ -2003,7 +2010,7 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -2022,14 +2029,15 @@
           "function": "elementsFromState",
           "lines": [
             33,
-            47
+            54
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
         "tests": [
-          "tests/frames-elements.test.js"
+          "tests/frames-elements.test.js",
+          "tests/m11e-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
@@ -2043,7 +2051,7 @@
             18,
             26
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ],
@@ -2061,25 +2069,26 @@
           "path": "math/orbital-elements/elements.mjs",
           "function": "stateFromElements",
           "lines": [
-            49,
-            61
+            56,
+            68
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "conicRadius",
           "lines": [
-            72,
-            77
+            79,
+            84
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
         "tests": [
           "tests/frames-elements.test.js",
-          "tests/lesson-models.test.js"
+          "tests/lesson-models.test.js",
+          "tests/m11e-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Near asymptote, denominator cancellation is ill conditioned; only selected finite states tested."
@@ -2093,7 +2102,7 @@
             14,
             17
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         },
         {
@@ -2121,25 +2130,26 @@
           "path": "math/orbital-elements/elements.mjs",
           "function": "stateFromElements",
           "lines": [
-            49,
-            61
+            56,
+            68
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "conicVelocity",
           "lines": [
-            89,
-            93
+            96,
+            100
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
         "tests": [
           "tests/frames-elements.test.js",
-          "tests/lesson-models.test.js"
+          "tests/lesson-models.test.js",
+          "tests/m11e-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
@@ -2153,7 +2163,7 @@
             14,
             17
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         },
         {
@@ -2181,10 +2191,10 @@
           "path": "math/orbital-elements/elements.mjs",
           "function": "stateFromElements",
           "lines": [
-            49,
-            61
+            56,
+            68
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -2203,7 +2213,7 @@
             14,
             17
           ],
-          "sha256": "f4b3c568b7b59e00b5a927d1e93741d6bd17b180cb6524731a42a7c2ba45cefd",
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         },
         {
@@ -2234,7 +2244,7 @@
             27,
             32
           ],
-          "sha256": "a5452e98cea084921b44aee8ecf31d63f8e7592d692539455772aa9927f95292"
+          "sha256": "9f596607cf16743c623b01c6fb17c42fc78baa2c9650fb4627da738974a8d993"
         }
       ],
       "verification": {
@@ -7348,7 +7358,7 @@
             10,
             15
           ],
-          "sha256": "3357a7667a62b0f82e48aabe415e186fd9abf266b25f2606aad1eeac387c3aa3"
+          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
         }
       ],
       "verification": {
@@ -7385,12 +7395,13 @@
             17,
             21
           ],
-          "sha256": "3357a7667a62b0f82e48aabe415e186fd9abf266b25f2606aad1eeac387c3aa3"
+          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
         }
       ],
       "verification": {
         "tests": [
-          "tests/supplementary.test.js"
+          "tests/supplementary.test.js",
+          "tests/m11e-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
@@ -7411,7 +7422,7 @@
             25,
             32
           ],
-          "sha256": "3357a7667a62b0f82e48aabe415e186fd9abf266b25f2606aad1eeac387c3aa3"
+          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
         },
         {
           "path": "math/celestial/celestial.mjs",
@@ -7420,7 +7431,7 @@
             23,
             23
           ],
-          "sha256": "3357a7667a62b0f82e48aabe415e186fd9abf266b25f2606aad1eeac387c3aa3"
+          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
         }
       ],
       "verification": {
@@ -7446,7 +7457,7 @@
             36,
             52
           ],
-          "sha256": "3357a7667a62b0f82e48aabe415e186fd9abf266b25f2606aad1eeac387c3aa3"
+          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
         }
       ],
       "verification": {
@@ -7472,7 +7483,7 @@
             36,
             52
           ],
-          "sha256": "3357a7667a62b0f82e48aabe415e186fd9abf266b25f2606aad1eeac387c3aa3"
+          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
         }
       ],
       "verification": {
@@ -8286,19 +8297,19 @@
           "path": "math/orbital-elements/elements.mjs",
           "function": "ellipsePeriod",
           "lines": [
-            115,
-            119
+            122,
+            126
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "semimajorAxisFromPeriod",
           "lines": [
-            136,
-            140
+            143,
+            147
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -8425,19 +8436,19 @@
           "path": "math/orbital-elements/elements.mjs",
           "function": "apsisSpeed",
           "lines": [
-            122,
-            127
+            129,
+            134
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "reciprocalSemimajorAxis",
           "lines": [
-            129,
-            133
+            136,
+            140
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -8769,10 +8780,10 @@
           "path": "math/orbital-elements/elements.mjs",
           "function": "ellipseGeometry",
           "lines": [
-            65,
-            70
+            72,
+            77
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -8795,10 +8806,10 @@
           "path": "math/orbital-elements/elements.mjs",
           "function": "ellipsePositionFromE",
           "lines": [
-            83,
-            87
+            90,
+            94
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -8821,28 +8832,28 @@
           "path": "math/orbital-elements/elements.mjs",
           "function": "ellipseEnergy",
           "lines": [
-            109,
-            113
+            116,
+            120
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "ellipticalSpeed",
           "lines": [
-            95,
-            99
+            102,
+            106
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
           "function": "circularSpeed",
           "lines": [
-            101,
-            101
+            108,
+            108
           ],
-          "sha256": "325c7adf5817504ab4f742ad989b8fc791924b2dcc8bf9ee2a13c0b5e9d333c8"
+          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
         }
       ],
       "verification": {
@@ -8868,7 +8879,7 @@
             59,
             63
           ],
-          "sha256": "3357a7667a62b0f82e48aabe415e186fd9abf266b25f2606aad1eeac387c3aa3"
+          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
         }
       ],
       "verification": {

@@ -64,7 +64,7 @@ The synodic period is the interval between repeated alignments of two bodies und
 P_{syn}=\frac{1}{|1/P_1-1/P_2|} \tag{175}
 ```
 
-**Implementation Reference — CEL-002, Equation (175).** `math/celestial/celestial.mjs::synodicPeriod` (lines 17–21). Returns null for equal rates. Actual lunar phase intervals vary with orbital geometry. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — CEL-002, Equation (175).** `math/celestial/celestial.mjs::synodicPeriod` (lines 17–21). Returns null for equal periods. For unequal positive periods the implementation evaluates the algebraically equivalent ratio of the smaller period to the relative difference of the periods (normalized by the larger period), avoiding cancellation of reciprocal rates. Actual lunar phase intervals vary with orbital geometry. **Status:** Confirmed Correct (stated scope).
 
 ### 16.3 Time-dependent Sun–Earth–Moon geometry
 

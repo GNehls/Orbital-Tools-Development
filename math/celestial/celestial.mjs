@@ -17,7 +17,7 @@ export function solarSiderealPeriods(solarDay=T.DAY_S,year=T.TROPICAL_YEAR_DAYS*
 export function synodicPeriod(periodA,periodB){
     positive(periodA);positive(periodB);
     // @eq CEL-002 — Equation (175)
-    const f=Math.abs(1/periodA-1/periodB);return f===0?null:finite(1/f);
+    if(periodA===periodB)return null;const lo=Math.min(periodA,periodB),hi=Math.max(periodA,periodB);return finite(lo/((hi-lo)/hi));
 }
 /** Angle between two nonzero vectors; stable near zero and pi. */
 export function separationAngle(a,b){const u=unit(a),v=unit(b);return Math.atan2(norm(cross(u,v)),dot(u,v));}

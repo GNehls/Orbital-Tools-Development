@@ -18,7 +18,7 @@ export function createOrbitDisplay(C, OC, V) {
         function elementsFromRv(r,v,ref) {
             const q=K.elementsFromState(Array.from(r),Array.from(v),MU,{circularTol:CIRCULAR_E,equatorialTol:EQUATORIAL_SIN_I});
             if(!q.canonical)throw new RangeError('Radial state: orbital plane and angles undefined');
-            const c=q.canonical;
+            const c=q.displayCanonical;
             const el={a:q.a===null?Infinity:q.a,e:q.e,i:q.i*R2D,raan:wrap360(c.raan*R2D),argp:wrap360(c.argp*R2D),nu:wrap360(c.nu*R2D),p:q.p,h:q.H,energy:q.energy,
                 kind:q.kind+(q.equatorial?' equatorial':' inclined'),undefinedAngles:{raan:q.equatorial,argp:q.circular||q.equatorial,nu:q.circular}};
             if(ref)keepReferenceAngles(el,ref);

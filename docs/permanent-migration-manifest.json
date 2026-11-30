@@ -5,15 +5,15 @@
       "path": ".gitignore",
       "destination": ".gitignore",
       "originalSha256": "1b0d0e01741c12dcef1e5c85221b771cd015b8741f4f4a5160810eda8f72f9fb",
-      "sha256": "62aba7a994e0be025d1bf9326b08ae27b5c3c5f4bd329a564fce5c3f2217469d",
-      "reason": "Development repository documentation and deployment configuration. Ignore temporary root update patches; avoid committing installation artifacts."
+      "sha256": "461d3d5c7775fc260d78325c67fb1f5b4c984ba6941ff4f9c9b5444bb566d9ec",
+      "reason": "Development repository documentation and deployment configuration. Ignore temporary root update patches; avoid committing installation artifacts. M11E scientific acceptance and dependency verification."
     },
     {
       "path": "README.md",
       "destination": "README.md",
       "originalSha256": "95df77e7879f8fe02476e923eecda2d3622a3a54ead6f4909211ac00d4a33292",
-      "sha256": "2af06e878890a10f079ebd997f147ae2e91ae6888c6263fba3b360e94ea79724",
-      "reason": "Development repository documentation and deployment configuration."
+      "sha256": "609a18c213274c6b9eaffc05e1af282705f04ac3b12c481ae1ae9963daadd83d",
+      "reason": "Development repository documentation and deployment configuration. M11E scientific acceptance and dependency verification."
     },
     {
       "path": "_tests/cache-busting.test.js",
@@ -784,6 +784,20 @@
       "originalSha256": "e719476cba5447093442974d7dc2f179de9a72e58271dbc5a007cf743e79411a",
       "sha256": "78ad743c02e7b66fe94bd2b541bfacdb070a48c622ca513bd85b67c54a188e4f",
       "reason": "OTC profile naming update; values and layout unchanged."
+    },
+    {
+      "path": "assets/vendor.js",
+      "destination": "assets/vendor.js",
+      "originalSha256": "e68da2e19a2fafebf596ebe2c673c9a7aa01d56f6c1e3090cfd56229889d1cac",
+      "sha256": "2508000ee5e77a7aba1730b767c0f5f66daefd19b8f30778e08f81d77e78305d",
+      "reason": "M11E scientific acceptance and dependency verification."
+    },
+    {
+      "path": "scripts/fetch_vendor.py",
+      "destination": "scripts/fetch_vendor.py",
+      "originalSha256": "c07db8643492ea60ba53c6ada7332bc51e63d1497ac11e89fa6a9622bb9c9fdd",
+      "sha256": "93aa07045ceadf900f349c0341d9571c58669b6c66210700c7efceb8269b5a6c",
+      "reason": "M11E scientific acceptance and dependency verification."
     }
   ],
   "protectedMarkup": [

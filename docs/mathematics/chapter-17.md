@@ -15,7 +15,7 @@ Under inverse-square central gravity, conservation of specific angular momentum 
 \frac{dA}{dt}=\frac12\|\mathbf r\times\mathbf v\|=h/2,\qquad P^2=4\pi^2a^3/\mu \tag{198}
 ```
 
-**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::semimajorAxisFromPeriod` (lines 136–140); `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 115–119). Positive bound-orbit a and P. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::semimajorAxisFromPeriod` (lines 143–147); `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 122–126). Positive bound-orbit a and P. **Status:** Confirmed Correct (stated scope).
 
 ### 17.2 Apsis speeds and inverse vis-viva
 
@@ -26,7 +26,7 @@ At periapsis and apoapsis, vis-viva and the radius relationships give the speeds
 v_p=\sqrt{\mu(1+e)/r_p},\quad v_a=\sqrt{\mu(1-e)/r_a},\quad 1/a=2/r-v^2/\mu \tag{202}
 ```
 
-**Implementation Reference — EDU-005, Equation (202).** `math/orbital-elements/elements.mjs::apsisSpeed` (lines 122–127); `math/orbital-elements/elements.mjs::reciprocalSemimajorAxis` (lines 129–133). General conic handling is described in the elements chapter. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-005, Equation (202).** `math/orbital-elements/elements.mjs::apsisSpeed` (lines 129–134); `math/orbital-elements/elements.mjs::reciprocalSemimajorAxis` (lines 136–140). General conic handling is described in the elements chapter. **Status:** Confirmed Correct (stated scope).
 
 ### 17.3 Recovering eccentricity from elapsed time
 

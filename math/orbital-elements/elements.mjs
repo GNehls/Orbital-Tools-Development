@@ -28,12 +28,12 @@ export function angleAbout(a,b,axis) {
     // @eq COE-006 — Equation (43)
     return wrapPositive(Math.atan2(dot(cross(u,v),w),dot(u,v)),TWO_PI);
 }
-/** Canonical stand-ins for undefined angles; undefined classical values are null in angles.
- * Circular/equatorial tolerances are caller-visible numerical conventions. */
+/** Display stand-ins for undefined angles; undefined classical values are null in angles.
+ * Canonical reconstruction preserves resolved small eccentricity/inclination independently of display tolerances. */
 export function elementsFromState(r,v,mu,{circularTol=1e-10,equatorialTol=1e-10}={}) {
     for(const t of [circularTol,equatorialTol]) if(!Number.isFinite(t)||t<0||t>=1e-2) throw new RangeError('Invalid angular singularity tolerance');
     const inv=orbitalInvariants(r,v,mu);
-    if(inv.planeUnresolved) return {...inv,kind:inv.radial?'radial':'near-radial',i:null,raan:null,argp:null,nu:null,angles:{i:null,raan:null,argp:null,nu:null},canonical:null};
+    if(inv.planeUnresolved) return {...inv,kind:inv.radial?'radial':'near-radial',i:null,raan:null,argp:null,nu:null,angles:{i:null,raan:null,argp:null,nu:null},canonical:null,displayCanonical:null};
     // @eq COE-007 — Equation (44)
     const n=[-inv.h[1],inv.h[0],0], N=norm(n),i=Math.atan2(N,inv.h[2]);
     const circular=inv.energyKind==='elliptical'&&inv.e<=circularTol,equatorial=N/inv.H<=equatorialTol;
@@ -43,7 +43,14 @@ export function elementsFromState(r,v,mu,{circularTol=1e-10,equatorialTol=1e-10}
     const argp=circular?0:angleAbout(equatorial?x:n,inv.eVec,inv.h);
     const nu=angleAbout(circular?(equatorial?x:n):inv.eVec,r,inv.h);
     const angles={i,raan:equatorial?null:raan,argp:circular||equatorial?null:argp,nu:circular?null:nu};
-    return {...inv,kind:circular?'circular':inv.energyKind,i,raan:angles.raan,argp:angles.argp,nu:angles.nu,angles,circular,equatorial,canonical:{p:inv.p,e:circular?0:inv.e,i:equatorial?(inv.h[2]<0?Math.PI:0):i,raan,argp,nu},alternateAngle:circular?(equatorial?'oriented true longitude':'argument of latitude'):equatorial?'oriented longitude of periapsis':null};
+    const displayCanonical={p:inv.p,e:circular?0:inv.e,i:equatorial?(inv.h[2]<0?Math.PI:0):i,raan,argp,nu};
+    // Preserve resolved geometry even when the caller elects to hide poorly conditioned angles.
+    // At machine-resolution degeneracy the conventional zero-angle substitutes remain necessary.
+    const c0=inv.energyKind==='elliptical'&&inv.e<=32*Number.EPSILON,q0=N/inv.H<=32*Number.EPSILON;
+    const node=q0?x:n,pericenter=c0?node:inv.eVec;
+    const canonical={p:inv.p,e:c0?0:inv.e,i:q0?(inv.h[2]<0?Math.PI:0):i,
+        raan:q0?0:angleAbout(x,n,z),argp:c0?0:angleAbout(node,inv.eVec,inv.h),nu:angleAbout(pericenter,r,inv.h)};
+    return {...inv,kind:circular?'circular':inv.energyKind,i,raan:angles.raan,argp:angles.argp,nu:angles.nu,angles,circular,equatorial,canonical,displayCanonical,alternateAngle:circular?(equatorial?'oriented true longitude':'argument of latitude'):equatorial?'oriented longitude of periapsis':null};
 }
 /** p>0, e>=0, physical branch 1+e cos(nu)>0. Open conic angles may be signed or wrapped. */
 export function stateFromElements({p,e,i,raan,argp,nu},mu) {
@@ -87,7 +94,7 @@ export function ellipsePositionFromE(a,e,E){
 }
 /** Perifocal velocity on a conic, km/s. */
 export function conicVelocity(p,e,nu,mu){
-    validateMu(mu);finite(p);finite(e);finite(nu);if(!(p>0))throw new RangeError('Positive semilatus rectum required');
+    validateMu(mu);finite(p);finite(e);finite(nu);if(!(p>0))throw new RangeError('Positive semilatus rectum required');if(!(1+e*Math.cos(nu)>0))throw new RangeError('True anomaly outside physical conic branch');
     // @eq COE-010 — Equation (47)
     return scale([-Math.sin(nu),e+Math.cos(nu),0],Math.sqrt(mu/p));
 }

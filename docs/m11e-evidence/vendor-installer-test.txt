@@ -1,0 +1,12 @@
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK
+Three.js 0.170.0
+  three-td26qjvl/module.js  (0 KB)
+Three.js 0.170.0
+  three-7if51sad/module.js  (0 KB)
+  three-7if51sad/LICENSE  (0 KB)
+Verified Three.js 0.170.0 module and MIT license against release blob identities.
+Verified Three.js 0.170.0 module and MIT license against release blob identities.
