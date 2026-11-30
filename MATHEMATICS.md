@@ -2148,7 +2148,9 @@ To visit several waypoints, use the actual calculated arrival state as the initi
 
 <!-- @eq RMV-002 -->
 ```math
-t_j=\sum_{k<j}\tau_k,\qquad \Delta V=\sum_j\|\Delta\mathbf u_j\| \tag{151}
+t_j=\sum_{k\lt j}\tau_k,\qquad
+\Delta V=\sum_j\lVert\Delta\mathbf u_j\rVert
+\tag{151}
 ```
 
 **Implementation Reference — RMV-002, Equation (151).** `math/relative-motion/maneuvers.mjs::planCwWaypoints` (lines 21–31). Each coast interval tau is positive; the plan starts at elapsed time zero. Stops at a singular or inaccurate leg; does not overwrite achieved positions. Final arrival velocity matching is optional. **Status:** Confirmed Correct (stated mathematical and test scope).
