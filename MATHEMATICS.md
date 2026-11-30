@@ -2,6 +2,8 @@
 
 **Mathematical reference — revision 0.9**
 
+[Read by chapter on GitHub](docs/mathematics/README.md)
+
 This report explains how to calculate spacecraft motion, from basic vectors to orbital propagation. It assumes algebra, trigonometry and introductory calculus, but no prior astrodynamics. Equations are numbered so that readers can locate the same calculation in the source code. The examples use one common orbit: first the two Kepler formulations, then RK4 and PD78.
 
 **Implementation reference:** Equation numbers identify the mathematical definitions in the source files. File digests and exact source ranges are recorded in `docs/traceability.json`. The manuscript describes the modular mathematical API; references to the classic `OrbitMath` implementation identify related formulas, not necessarily equivalent behavior.
@@ -23,9 +25,9 @@ Vector operations help calculate distances, speeds and directions. Let $`\mathbf
 The dot product multiplies corresponding components and adds the results. When one vector has unit length, it gives the component of the other vector along that direction. The dot product of velocity with itself gives speed squared.
 
 <!-- @eq VEC-001 -->
-$$
+```math
 \mathbf a\cdot\mathbf b=\sum_{i=1}^{3}a_i b_i \tag{1}
-$$
+```
 
 **Implementation Reference — VEC-001, Equation (1).** `math/vectors.mjs::dot` (lines 21–25). Explicit three-term scalar product; NumPy dot reference. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.dot`, line 78; input validation differs.
 
@@ -43,36 +45,36 @@ a_1b_2-a_2b_1\end{bmatrix} \tag{2}
 The magnitude is the length of a vector. It has the same units as the vector. The zero vector is the only vector with zero length. The JavaScript function `Math.hypot` calculates the length without directly squaring very large or very small numbers.
 
 <!-- @eq VEC-003 -->
-$$
+```math
 \|\mathbf a\|_2=\sqrt{a_1^2+a_2^2+a_3^2} \tag{3}
-$$
+```
 
 **Implementation Reference — VEC-003, Equation (3).** `math/vectors.mjs::norm` (lines 33–37). Library operation compared to NumPy norm; overflow rejection tested. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.norm`, line 84.
 
 A unit vector has length one and describes only direction. Divide by the vector length. In code, first divide by the largest absolute component $`m`$; this avoids problems when all components are extremely large or small. The zero vector has no direction, so the engine rejects it.
 
 <!-- @eq VEC-004 -->
-$$
+```math
 \widehat{\mathbf a}=\frac{\mathbf a}{\|\mathbf a\|_2}=\frac{\mathbf a/m}{\|\mathbf a/m\|_2},\qquad m=\max_i|a_i|>0 \tag{4}
-$$
+```
 
 **Implementation Reference — VEC-004, Equation (4).** `math/vectors.mjs::unit` (lines 39–46). Scaled normalization, checked against NumPy and extreme finite inputs. **Status:** Confirmed Correct (stated scope). Legacy `math/common.js`, `vec.unit`, line 85, divides by the norm directly and returns NaNs at zero; the portable implementation rejects zero. 
 
 Subtract two positions to find the displacement between them. Add vectors to combine quantities such as velocity changes.
 
 <!-- @eq VEC-005 -->
-$$
+```math
 (\mathbf a\pm\mathbf b)_i=a_i\pm b_i,\qquad i=1,2,3 \tag{5}
-$$
+```
 
 **Implementation Reference — VEC-005, Equation (5).** `math/vectors.mjs::add` (lines 48–52); `math/vectors.mjs::subtract` (lines 53–57). Componentwise arithmetic; NumPy comparisons. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.add / vec.sub`, lines 86–87.
 
 Multiplying by a scalar changes a vector length by $`|k|`$. A negative scalar also reverses its direction.
 
 <!-- @eq VEC-006 -->
-$$
+```math
 (k\mathbf a)_i=ka_i,\qquad i=1,2,3 \tag{6}
-$$
+```
 
 **Implementation Reference — VEC-006, Equation (6).** `math/vectors.mjs::scale` (lines 59–63). Componentwise scaling; NumPy comparison. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.scale`, line 88.
 
@@ -83,36 +85,36 @@ A matrix is a rectangular array of numbers. Let $`A`$ and $`B`$ be three-by-thre
 Matrix-vector multiplication produces one output component from each matrix row by taking a dot product with the input vector.
 
 <!-- @eq MAT-001 -->
-$$
+```math
 (A\mathbf x)_i=\sum_{j=1}^{3}A_{ij}x_j \tag{7}
-$$
+```
 
 **Implementation Reference — MAT-001, Equation (7).** `math/vectors.mjs::matVec` (lines 70–74). Dot product applied to each row; NumPy matrix-vector reference. **Status:** Confirmed Correct (stated scope). 
 
 The transpose exchanges the rows and columns. For a rotation matrix, the transpose also reverses the rotation. This is not true for a general matrix.
 
 <!-- @eq MAT-002 -->
-$$
+```math
 (A^T)_{ij}=A_{ji} \tag{8}
-$$
+```
 
 **Implementation Reference — MAT-002, Equation (8).** `math/vectors.mjs::transpose` (lines 76–80). Component exchange checked against NumPy and double-transpose identity. **Status:** Confirmed Correct (stated scope). 
 
 Multiplication combines transformations. In $`AB\mathbf x`$, apply $`B`$ first and $`A`$ second. Reversing the order can change the result.
 
 <!-- @eq MAT-003 -->
-$$
+```math
 (AB)_{ij}=\sum_{k=1}^{3}A_{ik}B_{kj} \tag{9}
-$$
+```
 
 **Implementation Reference — MAT-003, Equation (9).** `math/vectors.mjs::matMul` (lines 82–86). Row-column dot products; NumPy comparison. **Status:** Confirmed Correct (stated scope). 
 
 The determinant is a scalar that describes how a matrix changes volume and orientation. Here $`\mathbf a_i`$ is row $`i`$ of $`A`$. The cross product followed by a dot product gives the determinant. A proper rotation has determinant +1; a reflection reverses handedness. We also need to check that the axes remain perpendicular and have unit length (Equation 49).
 
 <!-- @eq MAT-004 -->
-$$
+```math
 \det A=\mathbf a_1\cdot(\mathbf a_2\times\mathbf a_3) \tag{10}
-$$
+```
 
 **Implementation Reference — MAT-004, Equation (10).** `math/vectors.mjs::determinant` (lines 88–92). Scalar triple product checked against NumPy determinant. **Status:** Confirmed Correct (stated scope). 
 
@@ -123,18 +125,18 @@ Angles may be measured in degrees or radians. An angle and that angle plus a com
 The conversion factors express the same geometric angle in distinct units. A full revolution is 360 deg or $`2\pi`$ rad.
 
 <!-- @eq ANG-001 -->
-$$
+```math
 \theta_{\mathrm{rad}}=\frac{\pi}{180}\theta_{\mathrm{deg}},\qquad \theta_{\mathrm{deg}}=\frac{180}{\pi}\theta_{\mathrm{rad}},\qquad P_{\mathrm{rad}}=2\pi \tag{11}
-$$
+```
 
 **Implementation Reference — ANG-001, Equation (11).** `math/vectors.mjs::D2R / R2D / TWO_PI / radians / degrees` (lines 93–99). Explicit constants and finite conversion. **Status:** Confirmed Correct (stated scope). Legacy constants: `math/common.js`, line 94.
 
 Let $`x`$ be an angle and $`P`$ a full revolution in the same units. Equation (12) wraps the angle into the interval from zero up to, but not including, $`P`$. The floor symbol rounds its argument down to an integer. The implementation uses the JavaScript remainder and adds $`P`$ only when needed, preserving tiny positive angles. If rounding produces the upper endpoint, it returns zero. Very large angles can already have lost precision before wrapping.
 
 <!-- @eq ANG-002 -->
-$$
+```math
 w_+(x;P)=x-P\left\lfloor x/P\right\rfloor\in[0,P) \tag{12}
-$$
+```
 
 **Implementation Reference — ANG-002, Equation (12).** `math/vectors.mjs::wrapPositive` (lines 101–107); `math/vectors.mjs::wrap360` (lines 118–118). Conditional remainder, boundary and tiny-angle tests. **Status:** Confirmed Correct (stated scope). Legacy `math/common.js`, `wrap360`, lines 96–99, maps $`10^{-15}`$ deg to zero; portable version retains it. 
 
@@ -158,18 +160,18 @@ A root is a value of $`x`$ for which $`f(x)=0`$. If a continuous function has op
 Bisection splits the bracket in half and keeps the half whose endpoint values have opposite signs. Repeat until the root is sufficiently well located. The code uses the second form of the midpoint if the difference of the endpoints is too large to represent.
 
 <!-- @eq NUM-001 -->
-$$
+```math
 m=a+\frac{b-a}{2}=\frac{a+b}{2} \tag{14}
-$$
+```
 
 **Implementation Reference — NUM-001, Equation (14).** `math/numerics.mjs::solveBracketed` (lines 8–23); `math/numerics.mjs::solveBracketed` (lines 28–31). Bisection with safeguarded midpoint; comparison to SciPy Brent roots. **Status:** Confirmed Correct (stated scope). 
 
 The solver checks both the bracket width and the residual, which is the absolute value of the function at the estimated root. The tolerances $`\tau_x`$ and $`\tau_f`$ have the units of $`x`$ and $`f`$ respectively. Both default to $`10^{-12}`$, and the limit is 128 iterations. These are numerical defaults, not physical error guarantees. If the midpoint stops changing or the iteration limit is reached, the function returns `converged: false`. The caller must check this flag. A computed zero is accepted but can reflect floating-point rounding.
 
 <!-- @eq NUM-002 -->
-$$
+```math
 f(m)=0\quad\text{or}\quad\bigl(b-a\leq\tau_x\;\land\;|f(m)|\leq\tau_f\bigr) \tag{15}
-$$
+```
 
 **Implementation Reference — NUM-002, Equation (15).** `math/numerics.mjs::solveBracketed` (lines 8–31). Dual acceptance and explicit termination; endpoint, invalid, stagnation and cap tests. **Status:** Confirmed Correct (stated scope). 
 
@@ -180,9 +182,9 @@ A visualization often needs a state between two stored trajectory samples. Quint
 Let $`h`$ be the signed interval duration in seconds. The dimensionless fraction $`s`$ is zero at the first endpoint and one at the second. The endpoints must have different times.
 
 <!-- @eq NUM-003 -->
-$$
+```math
 h=t_1-t_0,\qquad s=(t-t_0)/h,\quad s\in[0,1] \tag{16}
-$$
+```
 
 **Implementation Reference — NUM-003, Equation (16).** `math/numerics.mjs::quinticHermite` (lines 37–45). Normalized time, interval checks and endpoint copies. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/propagation/propagate.js`, `hermite`, lines 82–84.
 
@@ -205,9 +207,9 @@ The coefficient vectors $`\mathbf c_0`$ through $`\mathbf c_5`$ all have units k
 Position is the polynomial in $`s`$. Since $`ds/dt=1/h`$, differentiate once for velocity and twice for acceleration. The code evaluates nested polynomials to reduce repeated arithmetic. It returns exact copies of the endpoint values at the endpoint times. Accuracy depends on how far apart the samples are, their accuracy, and how smoothly the trajectory changes.
 
 <!-- @eq NUM-005 -->
-$$
+```math
 \mathbf r=\sum_{k=0}^{5}\mathbf c_k s^k,\quad \mathbf v=\frac{1}{h}\sum_{k=1}^{5}k\mathbf c_k s^{k-1},\quad \mathbf a=\frac{1}{h^2}\sum_{k=2}^{5}k(k-1)\mathbf c_k s^{k-2} \tag{18}
-$$
+```
 
 **Implementation Reference — NUM-005, Equation (18).** `math/numerics.mjs::quinticHermite` (lines 42–56). Position and analytic derivatives compared to SciPy BPoly, including reversed intervals. **Status:** Confirmed Correct (stated scope). Legacy `math/propagation/propagate.js`, `hermite`, lines 89–95, returns position and velocity only; the polynomial second derivative is an additional output.
 
@@ -218,27 +220,27 @@ Linear systems arise when calculating a velocity change that produces a desired 
 To avoid dividing by a very small coefficient, choose a suitable pivot (the coefficient used to eliminate a column). For row $`i`$, $`s_i`$ is its largest absolute coefficient. Choose the row $`p`$ with the largest ratio of pivot magnitude to row scale, and swap it with row $`k`$. A zero row or pivot ratio no greater than `pivotTol` (default $`10^{-12}`$) is rejected. This is a numerical safeguard, not a complete estimate of sensitivity to input errors. Scale variables with different units before solving.
 
 <!-- @eq NUM-006 -->
-$$
+```math
 s_i=\max_j|A_{ij}|,\qquad p=\arg\max_{i\ge k}\frac{|M_{ik}|}{s_i} \tag{19}
-$$
+```
 
 **Implementation Reference — NUM-006, Equation (19).** `math/numerics.mjs::solveLinear` (lines 62–74). Scaled pivoting, tested with row swap and badly scaled diagonal case. **Status:** Confirmed Correct (stated scope). 
 
 For each lower row $`i>k`$, subtract a multiple of the pivot row from its entries and right-hand side. The multiplier $`m_{ik}`$ makes the entry in column $`k`$ zero. This preserves the solution and leaves a matrix with zeros below the diagonal.
 
 <!-- @eq NUM-007 -->
-$$
+```math
 \ell_{ik}=M_{ik}/M_{kk},\quad M_{ij}\leftarrow M_{ij}-\ell_{ik}M_{kj},\quad y_i\leftarrow y_i-\ell_{ik}y_k \tag{20}
-$$
+```
 
 **Implementation Reference — NUM-007, Equation (20).** `math/numerics.mjs::solveLinear` (lines 75–81). Explicit elimination; independent NumPy solve and scaled residual tests. **Status:** Confirmed Correct (stated scope). 
 
 After elimination, solve the last row first. Substitute its value into the row above and repeat. A system whose solution is extremely sensitive to small input changes may still be inaccurate even when the calculated residual is small. The solver does not estimate that sensitivity or refine the solution afterward.
 
 <!-- @eq NUM-008 -->
-$$
+```math
 x_i=\frac{y_i-\sum_{j=i+1}^{N}M_{ij}x_j}{M_{ii}},\qquad i=N,N-1,\ldots,1 \tag{21}
-$$
+```
 
 **Implementation Reference — NUM-008, Equation (21).** `math/numerics.mjs::solveLinear` (lines 82–86). Back substitution; independent NumPy solve and scaled residual tests. **Status:** Confirmed Correct (stated scope). 
 
@@ -263,27 +265,27 @@ Sunlight transfers momentum to a spacecraft. The reference irradiance $`S_0`$ is
 Divide the energy flow per unit area by the speed of light to obtain momentum flow per unit area, or pressure.
 
 <!-- @eq CON-002 -->
-$$
+```math
 P_\odot=S_0/c \tag{22}
-$$
+```
 
 **Implementation Reference — CON-002, Equation (22).** `math/constants/shared.js::RADIATION` (lines 40–44). Legacy derived quantity independently recomputed; generated portable snapshot preserves the value. **Status:** Confirmed Correct (stated scope). The generated constants contain evaluated numbers.
 
 Earth is not perfectly spherical. Two gravity coefficients, $`C_{22}`$ and $`S_{22}`$, describe a longitude-dependent part of its gravity field. They are dimensionless and use the unnormalized convention. Let $`\lambda`$ be longitude measured east from the zero meridian, $`J_{22}`$ the strength of the pattern, and $`\lambda_{22}`$ its orientation. The cosine difference identity gives $`C_{22}\cos(2\lambda)+S_{22}\sin(2\lambda)=J_{22}\cos(2\lambda-2\lambda_{22})`$. Thus $`C_{22}=J_{22}\cos(2\lambda_{22})`$ and $`S_{22}=J_{22}\sin(2\lambda_{22})`$. The following equations recover the strength and orientation. The full gravity force and its sign will be verified separately.
 
 <!-- @eq CON-003 -->
-$$
+```math
 J_{22}=\sqrt{C_{22}^{2}+S_{22}^{2}} \tag{23}
-$$
+```
 
 **Implementation Reference — CON-003, Equation (23).** `math/constants/wgs84.js::J22` (lines 19–19). Magnitude from `Math.hypot`; inverse reconstruction tested. **Status:** Confirmed Correct (stated scope). The constants snapshot stores the evaluated number.
 
 The function `atan2(y, x)` finds an angle using both input signs, so it identifies the correct quadrant. Divide the angle by two because the longitude pattern repeats every 180°. Orientations separated by 180° describe the same pattern. If both coefficients are zero, the pattern has no strength and its orientation is undefined. The code converts the resulting angle to degrees with Equation (11).
 
 <!-- @eq CON-004 -->
-$$
+```math
 \lambda_{22}=\frac{1}{2}\mathrm{atan2}(S_{22},C_{22}) \tag{24}
-$$
+```
 
 **Implementation Reference — CON-004, Equation (24).** `math/constants/wgs84.js::LON22` (lines 20–20). Quadrant-preserving phase; inverse reconstruction tested. **Status:** Confirmed Correct (stated scope). The constants snapshot stores the evaluated number.
 
@@ -298,18 +300,18 @@ The vector and numerical functions have been checked against independent referen
 An epoch is the time at which a state is defined. The engine accepts a timestamp in milliseconds since 1970-01-01 00:00:00 UTC, a valid JavaScript `Date`, or an ISO timestamp with an explicit time-zone offset. The input $`t_{ms}`$ is the timestamp in milliseconds. UTC (Coordinated Universal Time) is civil time; UT1 is time based on Earth rotation. The optional offset $`\Delta_{UT1}=UT1-UTC`$ is in seconds and defaults to zero. The engine does not retrieve Earth orientation data or model leap seconds. Each POSIX day has 86,400 seconds. Julian date (JD) counts days from a conventional historical origin; the Unix epoch is JD 2440587.5. The result approximates UT1 when a valid offset is supplied; it is not Terrestrial Time (TT). Invalid or missing epochs are rejected.
 
 <!-- @eq TIM-001 -->
-$$
+```math
 JD=2440587.5+\frac{t_{ms}/1000+\Delta_{UT1}}{86400} \tag{25}
-$$
+```
 
 **Implementation Reference — TIM-001, Equation (25).** `math/time.mjs::julianDate` (lines 17–20). Seconds and day conversion; independent Python datetime and Decimal reference. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The Earth rotation calculation uses days $`d`$ since the J2000 reference epoch (JD 2451545.0) and Julian centuries $`T`$ since that epoch. One Julian century is 36,525 days. The code keeps whole and fractional days separate to avoid losing precision when subtracting large dates. J2000 here names the reference time, not a precision astronomical frame.
 
 <!-- @eq TIM-002 -->
-$$
+```math
 d=JD-2451545.0,\qquad T=d/36525 \tag{26}
-$$
+```
 
 **Implementation Reference — TIM-002, Equation (26).** `math/time.mjs::earthRotation` (lines 23–28). Equivalent split-day implementation; the intermediate JD is not formed. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -318,18 +320,18 @@ $$
 Greenwich mean sidereal time (GMST) is an angle that describes Earth rotation relative to the mean equinox (the reference direction in the equatorial plane). This educational model uses the supplied sidereal polynomial. The coefficients are $`k_0=280.46061837`$ degrees, $`k_1=360.98564736629`$ degrees/day, $`k_2=0.000387933`$ degrees/century² and $`k_3=-1/38710000`$ degrees/century³. Earth turns slightly more than one revolution relative to the stars per solar day. Equation (27) converts the result to radians and wraps it to one full turn. The model omits precession, nutation, polar motion and time-varying UT1 corrections; it is not a precision transformation between astronomical and terrestrial reference systems.
 
 <!-- @eq TIM-003 -->
-$$
+```math
 \theta=\mathrm{wrap}_{2\pi}\!\left[\frac{\pi}{180}(k_0+k_1d+k_2T^2+k_3T^3)\right] \tag{27}
-$$
+```
 
 **Implementation Reference — TIM-003, Equation (27).** `math/time.mjs::earthRotation` (lines 23–32). Reduces the integer turns before evaluation; the decimal precision of the supplied linear coefficient is retained. Decimal independent evaluation over 1960–2050. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Velocity in a rotating coordinate system depends on the rotation rate. Differentiate the same sidereal angle polynomial with respect to seconds, keeping the supplied UT1 offset constant. The wrap at a full revolution is only a change in angle representation; it is not a physical jump in the rotation.
 
 <!-- @eq TIM-004 -->
-$$
+```math
 \dot\theta=\frac{\pi}{180\,(86400)}\left[k_1+\frac{2k_2T+3k_3T^2}{36525}\right] \tag{28}
-$$
+```
 
 **Implementation Reference — TIM-004, Equation (28).** `math/time.mjs::earthRotation` (lines 23–36). Analytic derivative; independent Decimal derivative and finite-difference angle check. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -366,9 +368,9 @@ R_z(\alpha)&=\begin{bmatrix}
 The perifocal frame (PQW) is aligned with the orbit. Its origin is the central body. P points toward periapsis (the closest point of the orbit), W points perpendicular to the orbital plane along angular momentum, and Q completes the right-handed frame in the direction of motion at periapsis. Inclination $`i`$ describes the tilt of the orbit. Right ascension of the ascending node (RAAN), $`\Omega`$, is the angle from inertial x to the point where the spacecraft crosses the reference plane going north. Argument of periapsis $`\omega`$ is the angle from that node to periapsis, measured in the orbital plane along the direction of motion. All are in radians. Rotate by $`\omega`$ about z, then by $`i`$ about x, then by $`\Omega`$ about z. The matrix $`A`$ converts PQW components to inertial components; remember that the rightmost matrix acts first.
 
 <!-- @eq FRM-005 -->
-$$
+```math
 A=R_z(\Omega)R_x(i)R_z(\omega) \tag{30}
-$$
+```
 
 **Implementation Reference — FRM-005, Equation (30).** `math/frames.mjs::pqwToEciMatrix` (lines 20–23). SciPy intrinsic ZXZ rotation oracle; direct state reconstruction independently checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -377,18 +379,18 @@ $$
 Let $`Q`$ be a matrix whose rows are the rotating coordinate axes expressed in inertial coordinates. It converts inertial components into rotating components; it is not the perifocal Q axis. Let $`\vec{\varpi}`$ be the angular velocity of the rotating frame (rad/s), expressed in that frame. For a common origin, the rotating position is $`\mathbf p=Q\mathbf r`$. Differentiate this relation: $`\dot{\mathbf p}=Q\mathbf v+\dot Q\mathbf r`$. Because the axes themselves turn, the second term equals the negative cross product of frame angular velocity with rotating position. This term is necessary to calculate the actual rate of change of the rotating coordinates.
 
 <!-- @eq FRM-006 -->
-$$
+```math
 \mathbf p=Q\mathbf r,\qquad \dot{\mathbf p}=Q\mathbf v-\vec{\varpi}\times\mathbf p \tag{31}
-$$
+```
 
 **Implementation Reference — FRM-006, Equation (31).** `math/frames.mjs::rotatingState` (lines 33–38). Transport term is subtracted; Earth and RIC independent checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The inverse uses the transpose of the rotation matrix. Add the frame-motion term back to the rotating velocity before transforming it to inertial components. If the frames have different origins, first subtract the origin state or add it back as appropriate (Equations 36–37).
 
 <!-- @eq FRM-007 -->
-$$
+```math
 \mathbf r=Q^T\mathbf p,\qquad \mathbf v=Q^T(\dot{\mathbf p}+\vec{\varpi}\times\mathbf p) \tag{32}
-$$
+```
 
 **Implementation Reference — FRM-007, Equation (32).** `math/frames.mjs::inertialState` (lines 39–44). Inverse sign verified with independent state references and round trips. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -397,9 +399,9 @@ $$
 Earth-centered Earth-fixed (ECEF) coordinates rotate with Earth: x points along the modeled Greenwich meridian at the equator, z points north, and y completes the right-handed system. Earth-centered inertial (ECI) coordinates share the origin but not the rotating axes. With the simplified sidereal angle $`\theta`$, rotate the components by the negative angle to obtain ECEF coordinates. Use the corresponding angular rate from Equation (28) in the velocity transformation.
 
 <!-- @eq FRM-008 -->
-$$
+```math
 Q_{F\leftarrow I}=R_z(-\theta),\qquad \vec{\varpi}_F=(0,0,\dot\theta)^T \tag{33}
-$$
+```
 
 **Implementation Reference — FRM-008, Equation (33).** `math/frames.mjs::earthFrame` (lines 46–50); `math/frames.mjs::eciToEcef` (lines 51–53); `math/frames.mjs::ecefToEci` (lines 54–56). Wrappers delegate to Equations (31) and (32); independent SciPy rotation and Decimal time-model checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -432,16 +434,16 @@ v_I/R_T\end{bmatrix} \tag{35}
 In two-body motion, the acceleration lies in the orbital plane, so $`a_C=0`$. With an out-of-plane perturbation, the radial-axis rotation is generally nonzero. Let the chase position and velocity be $`\mathbf r_C`$ (km) and $`\mathbf v_C`$ (km/s) at the same time as the target. Subtract the target state, then apply Equation (31). The result is the straight Cartesian relative position $`\vec{\rho}`$ in km and its rate $`\dot{\vec{\rho}}`$ in km/s.
 
 <!-- @eq FRM-011 -->
-$$
+```math
 \vec{\rho}=Q_{RIC}(\mathbf r_C-\mathbf r_T),\qquad \dot{\vec{\rho}}=Q_{RIC}(\mathbf v_C-\mathbf v_T)-\vec{\varpi}_{RIC}\times\vec{\rho} \tag{36}
-$$
+```
 
 **Implementation Reference — FRM-011, Equation (36).** `math/frames.mjs::relativeRic` (lines 74–78). Delegates to Equation (31); independently generated target/chase states and specified relative rates. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 <!-- @eq FRM-012 -->
-$$
+```math
 \mathbf r_C=\mathbf r_T+Q_{RIC}^T\vec{\rho},\qquad \mathbf v_C=\mathbf v_T+Q_{RIC}^T(\dot{\vec{\rho}}+\vec{\varpi}_{RIC}\times\vec{\rho}) \tag{37}
-$$
+```
 
 **Implementation Reference — FRM-012, Equation (37).** `math/frames.mjs::chaseFromRic` (lines 79–84). Delegates to Equation (32); independent state comparisons, not only round trips. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -453,43 +455,43 @@ $$
 An orbital state consists of position $`\mathbf r`$ and velocity $`\mathbf v`$ at an instant. Let $`\mu>0`$ be the gravitational parameter (km³/s²), $`R=\|\mathbf r\|`$ the radius (km) and $`V=\|\mathbf v\|`$ the speed (km/s). In point-mass two-body gravity the state defines an orbit whose energy and angular momentum remain constant. Under other forces, the same calculations describe an osculating orbit: the two-body orbit that matches the instantaneous state, not the entire future trajectory. At zero radius the point-mass model is undefined.
 
 <!-- @eq COE-001 -->
-$$
+```math
 \mathbf h=\mathbf r\times\mathbf v,\qquad H=\|\mathbf h\| \tag{38}
-$$
+```
 
 **Implementation Reference — COE-001, Equation (38).** `math/elements.mjs::orbitalInvariants` (lines 6–10). Specific angular momentum in km²/s; independently generated conic normal and magnitude. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 <!-- @eq COE-002 -->
-$$
+```math
 \epsilon=\frac{V^2}{2}-\frac{\mu}{R} \tag{39}
-$$
+```
 
 **Implementation Reference — COE-002, Equation (39).** `math/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The eccentricity vector $`\mathbf e`$ describes the shape and orientation of the orbit. Its magnitude $`e`$ has no units; if nonzero, the vector points toward periapsis. In two-body motion, acceleration is $`-\mu\mathbf r/R^3`$ and angular momentum is constant. Differentiate $`\mathbf v\times\mathbf h/\mu`$ and $`\mathbf r/R`$: their derivatives are equal, so their difference is constant. The legacy code uses the equivalent expanded vector formula.
 
 <!-- @eq COE-003 -->
-$$
+```math
 \mathbf e=\frac{\mathbf v\times\mathbf h}{\mu}-\frac{\mathbf r}{R},\qquad e=\|\mathbf e\| \tag{40}
-$$
+```
 
 **Implementation Reference — COE-003, Equation (40).** `math/elements.mjs::orbitalInvariants` (lines 6–14). Cross-product representation, independently generated eccentricity vector. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The semilatus rectum $`p`$ is a distance in km that sets the size of a nonradial conic (the orbit curve). It equals the orbital radius when the true anomaly is 90°. Since $`H=Rv_I`$, taking the dot product of Equation (40) with the radial unit vector gives $`e\cos\nu=H^2/(\mu R)-1`$. Rearranging produces the radius equation (46).
 
 <!-- @eq COE-004 -->
-$$
+```math
 p=H^2/\mu \tag{41}
-$$
+```
 
 **Implementation Reference — COE-004, Equation (41).** `math/elements.mjs::orbitalInvariants` (lines 6–16). Equivalent H*(H/mu) evaluation; reference p known independently. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 For a nonradial orbit, energy tells us whether the orbit is bound. A negative value gives an ellipse (including a circle), a positive value gives a hyperbola, and zero gives a parabola. The semimajor axis $`a`$ (km) is positive for an ellipse and negative by convention for a hyperbola; it has no finite value for a parabola. Near zero, roundoff makes exact classification difficult. The code divides the energy by the scale $`s_\epsilon=\max(V^2/2,\mu/R)`$ to form the dimensionless ratio $`\eta`$. If its magnitude is at most 32 times machine epsilon $`u=2^{-52}`$, it labels the state parabolic and returns `a: null`. Otherwise it uses the sign of the energy. Raw energy and eccentricity are retained. A radial trajectory can have any energy sign, but it has no orbital plane. The code labels zero computed angular momentum radial, and a normalized cross product no greater than $`32u`$ near-radial if nonzero. In both cases it returns no classical angular reconstruction. These thresholds are numerical choices, not definitions of exact conics.
 
 <!-- @eq COE-005 -->
-$$
+```math
 \eta=\frac{\epsilon}{s_\epsilon},\qquad a=-\frac{\mu}{2\epsilon}\quad(|\eta|>32u) \tag{42}
-$$
+```
 
 **Implementation Reference — COE-005, Equation (42).** `math/elements.mjs::orbitalInvariants` (lines 6–24). Energy classification and numerical degeneracy policy; both profiles, near-parabolic and radial cases tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -498,27 +500,27 @@ $$
 To measure an angle from vector $`\mathbf u`$ to vector $`\mathbf w`$ in a plane, choose the unit normal $`\hat{\mathbf k}`$ to set the positive direction of rotation. Normalize both vectors. Their dot product gives the cosine; their cross product projected along the normal gives the signed sine. The function `atan2` uses both to choose the correct quadrant. Equation (43) wraps the result to one full turn.
 
 <!-- @eq COE-006 -->
-$$
+```math
 \angle_{\hat{\mathbf k}}(\mathbf u,\mathbf w)=\mathrm{wrap}_{2\pi}\mathrm{atan2}\!\left((\hat{\mathbf u}\times\hat{\mathbf w})\cdot\hat{\mathbf k},\hat{\mathbf u}\cdot\hat{\mathbf w}\right) \tag{43}
-$$
+```
 
 **Implementation Reference — COE-006, Equation (43).** `math/elements.mjs::angleAbout` (lines 26–30). Normalized operands; conic state reconstruction verifies quadrant choices. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The node vector $`\mathbf n=\hat{\mathbf z}\times\mathbf h`$ points toward the ascending node. If it is zero, the orbital plane is equatorial and there is no unique node. Inclination is the angle between angular momentum and positive inertial z. `atan2` computes it using the node magnitude and the z component of angular momentum, covering both prograde and retrograde motion.
 
 <!-- @eq COE-007 -->
-$$
+```math
 \mathbf n=(-h_y,h_x,0)^T,\qquad i=\mathrm{atan2}(\|\mathbf n\|,h_z) \tag{44}
-$$
+```
 
 **Implementation Reference — COE-007, Equation (44).** `math/elements.mjs::elementsFromState` (lines 33–39). Inclination in [0,pi]; zero and retrograde equatorial cases checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The three classical orientation angles are RAAN $`\Omega`$, argument of periapsis $`\omega`$, and true anomaly $`\nu`$. True anomaly is the angle from periapsis to the spacecraft measured along the orbit. In a circular orbit there is no unique periapsis. In an equatorial orbit there is no unique ascending node. The following equations apply only when the relevant directions exist.
 
 <!-- @eq COE-008 -->
-$$
+```math
 \Omega=\angle_{\hat{\mathbf z}}(\hat{\mathbf x},\mathbf n),\quad \omega=\angle_{\hat{\mathbf h}}(\mathbf n,\mathbf e),\quad \nu=\angle_{\hat{\mathbf h}}(\mathbf e,\mathbf r) \tag{45}
-$$
+```
 
 **Implementation Reference — COE-008, Equation (45).** `math/elements.mjs::elementsFromState` (lines 33–47). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -538,27 +540,27 @@ For a retrograde equatorial orbit, measure angles about negative inertial z, in 
 The engine uses $`p`$ directly to rebuild a state, rather than calculating it from $`a(1-e^2)`$, which is undefined for a parabola. Require $`p>0`$, $`e\ge0`$ and $`1+e\cos\nu>0`$ so the radius is finite and positive. Equation (46) comes from projecting the eccentricity vector along the radial direction, as explained above. In the PQW frame the position lies in the orbital plane.
 
 <!-- @eq COE-009 -->
-$$
+```math
 R=\frac{p}{1+e\cos\nu},\qquad \mathbf r_{PQW}=R(\cos\nu,\sin\nu,0)^T \tag{46}
-$$
+```
 
 **Implementation Reference — COE-009, Equation (46).** `math/elements.mjs::stateFromElements` (lines 49–55). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Differentiate the radius equation with respect to time. Angular momentum gives $`\dot\nu=H/R^2`$ and Equation (41) gives $`H=\sqrt{\mu p}`$. The radial speed is $`(\mu/H)e\sin\nu`$, and the transverse speed is $`H/R`$. Resolve these two components along P and Q to obtain Equation (47).
 
 <!-- @eq COE-010 -->
-$$
+```math
 \mathbf v_{PQW}=\sqrt{\mu/p}(-\sin\nu,e+\cos\nu,0)^T \tag{47}
-$$
+```
 
 **Implementation Reference — COE-010, Equation (47).** `math/elements.mjs::stateFromElements` (lines 49–57). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are the position and velocity of an instantaneous osculating orbit, not coordinate derivatives in a separately rotating frame.
 
 <!-- @eq COE-011 -->
-$$
+```math
 \mathbf r=A\mathbf r_{PQW},\qquad \mathbf v=A\mathbf v_{PQW} \tag{48}
-$$
+```
 
 **Implementation Reference — COE-011, Equation (48).** `math/elements.mjs::stateFromElements` (lines 49–61). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -568,9 +570,9 @@ $$
 A physical rotation preserves lengths, perpendicular axes and right-handedness. Its transpose must be its inverse and its determinant must be +1. A reflection also preserves lengths and angles, but reverses handedness. Before using the transpose as the inverse, the engine checks every component of $`QQ^T`$ against the identity matrix and the determinant against +1, each with a dimensionless tolerance of $`10^{-12}`$.
 
 <!-- @eq FRM-013 -->
-$$
+```math
 QQ^T=I_3,\qquad \det Q=+1 \tag{49}
-$$
+```
 
 **Implementation Reference — FRM-013, Equation (49).** `math/frames.mjs::validateRotation` (lines 27–32). Entrywise orthogonality and determinant checks; rejects improper and nonorthogonal examples. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
@@ -599,9 +601,9 @@ A&=2-\mathbf u\cdot\mathbf u,\quad \eta=(\mathbf r_0/R_0)\cdot\mathbf u,\quad \t
 For a bound nonradial orbit, after a complete period the position and velocity are unchanged. Let $`n_{*}=A\sqrt A`$ be the dimensionless mean motion, $`n=n_{*}/T_{*}`$ be mean motion in rad/s, and $`P_{*}=2\pi/n_{*}`$ the orbital period divided by $`T_{*}`$. The solver discards whole revolutions using the signed remainder. Call the resulting scaled interval $`t_{*}`$. For unbound or radial motion, do not discard turns. A zero reduced interval returns a copy of the initial state. Very large time values can lose precision before the remainder is taken.
 
 <!-- @eq KEP-004 -->
-$$
+```math
 P_{*}=\frac{2\pi}{A\sqrt A},\qquad t_{*}=\tau\bmod_{\mathrm{trunc}}P_{*}\quad(A>0)\tag{51}
-$$
+```
 
 **Implementation Reference — KEP-004, Equation (51).** `math/propagation/kepler.mjs::reducedTime` (lines 14–19). Signed time remainder; tests for 1,000 forward and backward revolutions. Legacy uses positive remainder. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 111–115).
 
@@ -610,18 +612,18 @@ $$
 For small angles, direct subtraction of $`\sin x`$ from $`x`$ loses precision because the two numbers are nearly equal. Expand sine in its Taylor series and subtract its first term. The function evaluates the following 12-term series for $`|x|\le0.5`$; outside this interval it uses direct subtraction. In the series, $`k`$ is a nonnegative integer and the exclamation mark means factorial.
 
 <!-- @eq KEP-005 -->
-$$
+```math
 x-\sin x=\sum_{k=0}^{\infty}\frac{(-1)^k x^{2k+3}}{(2k+3)!}\tag{52}
-$$
+```
 
 **Implementation Reference — KEP-005, Equation (52).** `math/propagation/kepler.mjs::xMinusSin` (lines 21–27). Taylor series through 12 terms; used for small-angle time equations. State reference comparisons and tiny-time case. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Universal variables use two dimensionless functions, $`C(z)`$ and $`S(z)`$, called Stumpff functions. They allow the same equation to describe all three conic types. Their power series follow from the sine and cosine series. They remain finite when $`z=0`$, giving $`C(0)=1/2`$ and $`S(0)=1/6`$. The code includes the terms from $`k=0`$ through $`16`$ for $`|z|\le0.5`$. It calculates each term from the previous one instead of repeatedly calculating factorials. Unlike the original code, it does not simply replace near-zero values with constants.
 
 <!-- @eq KEP-006 -->
-$$
+```math
 C(z)=\sum_{k=0}^{\infty}\frac{(-z)^k}{(2k+2)!},\qquad S(z)=\sum_{k=0}^{\infty}\frac{(-z)^k}{(2k+3)!}\tag{53}
-$$
+```
 
 **Implementation Reference — KEP-006, Equation (53).** `math/propagation/kepler.mjs::stumpff` (lines 29–35). Seventeen series terms; compared with 60-digit mpmath series. Legacy constant-only approximation differs. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::c2` (lines 18–27); `math/propagation/kepler.js::c3` (lines 29–39).
 
@@ -694,9 +696,9 @@ P_{*}-L&\eta\tau\ge0,\ A>0\\
 For an ellipse, eccentric anomaly $`E`$ (rad) is an angle defined on an auxiliary circle of radius $`a`$ centered on the ellipse. Mean anomaly $`M`$ (rad) increases uniformly with time at rate $`n=\sqrt{\mu/a^3}`$. Conservation of angular momentum (equal areas in equal times) yields Kepler's equation, $`M=E-e\sin E`$. Subtract the equation at the initial time from that at the final time. Write $`x=E-E_0`$, the change in eccentric anomaly. Use the cosine and sine angle-addition identities. From the geometry of the ellipse, $`R_0=a(1-e\cos E_0)`$ and $`\mathbf r_0\cdot\mathbf v_0=\sqrt{\mu a}\,e\sin E_0`$. The code therefore obtains $`c_0=e\cos E_0`$ and $`s_0=e\sin E_0`$ directly from the initial state; no classical orbital angles are needed, even for a circular orbit. The change in mean anomaly is $`\Delta M=n_{*}t_{*}`$.
 
 <!-- @eq KEP-011 -->
-$$
+```math
 c_0=1-A,\qquad s_0=\eta\sqrt A,\qquad \Delta M=A\sqrt A\,t_{*}\tag{58}
-$$
+```
 
 **Implementation Reference — KEP-011, Equation (58).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–86). Difference-form anomaly components from scaled inputs; independent elliptical trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 103–119).
 
@@ -729,9 +731,9 @@ f&=1-\frac{1-\cos x}{A},\qquad g=T_{*}\left(t_{*}-\frac{x-\sin x}{A\sqrt A}\righ
 Evaluate $`f`$ and $`g`$ first, calculate position and its radius, then evaluate their derivatives and calculate velocity. Conservation of angular momentum implies $`f\dot g-\dot f g=1`$ for nonradial motion, since taking the cross product of the two expressions below multiplies the initial angular momentum by that scalar. This provides an independent consistency check, not a sufficient proof of correct propagation.
 
 <!-- @eq KEP-014 -->
-$$
+```math
 \mathbf r_f=f\mathbf r_0+g\mathbf v_0,\qquad \mathbf v_f=\dot f\mathbf r_0+\dot g\mathbf v_0\tag{61}
-$$
+```
 
 **Implementation Reference — KEP-014, Equation (61).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–100); `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Linear combination of the initial state; independent DOP853 states and nonradial invariant checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Legacy related code: `math/propagation/kepler.js::kepler` (lines 132–139); `math/propagation/kepler.js::universal` (lines 90–99).
 
@@ -817,9 +819,9 @@ Equation (51) gives a dimensional period of $`927.6372337811\times2\pi/(0.876067
 
 **Step 2 — Solve the elliptical equation.** Equation (58) gives $`c_0=1-0.8760674776=0.1239325224`$, $`s_0=0\sqrt{0.8760674776}=0`$, and $`\Delta M=0.8760674776\sqrt{0.8760674776}\times1.9404137032=1.5911117037`$ rad. Substitute in Equation (59):
 
-$$
+```math
 F(x)=x-0.1239325224\sin x-1.5911117037
-$$
+```
 
 Use the derivative $`1-0.1239325224\cos x`$ in Equation (55). The first Newton estimate starts at 1.5911117037 rad. The table shows successive evaluations from the actual solver using unrounded inputs; all quantities are in radians (the correction has angle units).
 
@@ -855,9 +857,9 @@ Equation (61) gives velocity $`(-0.0009813712084)(7000,0,0)^T+(-0.1226702059)(0,
 
 **Step 4 — Solve the same problem using universal variables.** Retain the scaled values from Step 1. Substitute $`A=0.8760674776`$, $`\eta=0`$, and $`t_{*}=1.9404137032`$ into Equation (62):
 
-$$
+```math
 F(x)=x+0.1239325224\,x^3 S(0.8760674776 x^2)-1.9404137032
-$$
+```
 
 Start with the bracket [0, 1]. Its upper end does not reach the target time, so double it to 2. Start Newton's method at 1.9404137032. Evaluate $`C`$ and $`S`$ at each trial using Equations (53)–(54), and use the derivative from Equation (62) for the correction in Equation (55). These quantities are dimensionless because the universal anomaly is scaled.
 
@@ -1311,9 +1313,9 @@ A visualization often requests thousands of spacecraft positions. Recalculating 
 The sampling interval is chosen using the local time scale from Equation (83). Smaller radii and higher speeds generally require more closely spaced samples. In the following equation, $`h_s`$ is the sample interval in seconds, $`h_{\max}`$ is an optional upper limit in seconds (infinity by default), and $`N_s`$ is the nominal number of samples per circular orbit (192 by default, at least 16). The radius $`r`$ is in km, the speed $`v`$ is in km/s, and $`\mu`$ is in km³/s². At zero speed the second time scale is treated as effectively infinite. On a circular orbit, the uncapped interval is one period divided by the sampling density. The actual number of samples in an elliptical orbit differs.
 
 <!-- @eq SVC-001 -->
-$$
+```math
 h_s=\min\left(h_{\max},\frac{2\pi}{N_s}\min\left(\sqrt{\frac{r^3}{\mu}},\frac{r}{v}\right)\right) \tag{87}
-$$
+```
 
 **Implementation Reference — SVC-001, Equation (87).** `math/propagation/propagate.mjs::trajectorySampleStep` (lines 17–23). Resolution heuristic verified for circular and high-speed cases; no global error bound. **Status:** Confirmed Correct (stated scope; portable implementation). Legacy related implementation: `math/propagation/propagate.js::sampleStep` (lines 47–50).
 
@@ -1322,9 +1324,9 @@ $$
 Store forward and backward nodes separately. In either list, the distance in time from the initial state grows as new nodes are added. The sign $`d`$ is +1 for forward propagation and -1 for backward propagation. Each node has a time $`t_i`$ in seconds from the base epoch. For a requested time $`t`$ between two nodes, find the indices that satisfy the following condition. Binary search repeatedly halves the range of possible indices. A request exactly at a stored node returns that node; the service never extrapolates beyond the stored interval.
 
 <!-- @eq SVC-002 -->
-$$
+```math
 d t_i\le d t\le d t_{i+1},\qquad d\in\{-1,+1\} \tag{88}
-$$
+```
 
 **Implementation Reference — SVC-002, Equation (88).** `math/propagation/propagate.mjs::sampleBracket` (lines 26–34). Verified exact nodes, positive/negative bracketing and rejection of extrapolation. **Status:** Confirmed Correct (stated scope; portable implementation). Legacy related implementation: `math/propagation/propagate.js::cowell` (lines 97–120).
 
@@ -1333,9 +1335,9 @@ $$
 The base epoch is supplied explicitly as a POSIX UTC timestamp in milliseconds (or converted from a supported date format by the time module). The state time $`t`$ is in seconds from that epoch and may be negative. Convert it to the absolute epoch in milliseconds before evaluating time-dependent accelerations. The base epoch is $`T_{\mathrm{base}}`$, and $`T_{\mathrm{ms}}(t)`$ is the actual epoch of the state. The factor 1000 converts seconds to milliseconds. Equation (89) follows the time convention in Section 5; it does not introduce leap-second or precision Earth-orientation corrections.
 
 <!-- @eq SVC-003 -->
-$$
+```math
 T_{\mathrm{ms}}(t)=T_{\mathrm{base}}+1000t \tag{89}
-$$
+```
 
 **Implementation Reference — SVC-003, Equation (89).** `math/propagation/propagate.mjs::createPropagationService` (lines 44–64). Explicit base epoch verified with time-dependent sectoral gravity. **Status:** Confirmed Correct (stated scope; portable implementation). Legacy related implementation: `math/propagation/propagate.js::gridFor` (lines 51–65).
 
@@ -1346,18 +1348,18 @@ A point-mass gravitational model does not know the physical size of a planet. Th
 For a nonradial two-body trajectory, the smallest possible radius is the periapsis radius $`r_p`$ in km. Substitute true anomaly zero into Equation (46) to obtain the following expression, where $`p`$ is the semilatus rectum in km and $`e`$ is eccentricity. If the orbit remains above the specified sphere, direct analytical propagation is sufficient. The implementation uses a relative margin of $`10^{-10}`$ in this screening decision and does not use the screening shortcut for unresolved orbital planes. Otherwise it limits the length of each analytical propagation interval to approach the surface conservatively.
 
 <!-- @eq SVC-004 -->
-$$
+```math
 r_p=\frac{p}{1+e} \tag{90}
-$$
+```
 
 **Implementation Reference — SVC-004, Equation (90).** `math/propagation/propagate.mjs::createPropagationService` (lines 65–75). Verified safe and intersecting conic cases; floating-point margin is heuristic, not a formal certificate. **Status:** Confirmed Correct (stated scope; portable implementation).
 
 Outside a sphere, a two-body spacecraft has a finite upper speed bound. From energy conservation (Equation (39)), speed squared equals the initial speed squared plus twice the gravitational parameter times the difference between the inverse current and initial radii. If the current radius is at least $`R_{\min}`$, discard the negative contribution from the initial radius and replace the inverse current radius with the inverse minimum radius. This gives a conservative upper speed $`V_b`$ in km/s; $`v_0`$ is the initial speed in km/s. This bound applies in either direction of time for the point-mass two-body model. It is not a bound on general perturbed motion.
 
 <!-- @eq SVC-005 -->
-$$
+```math
 V_b=\sqrt{v_0^2+\frac{2\mu}{R_{\min}}} \tag{91}
-$$
+```
 
 **Implementation Reference — SVC-005, Equation (91).** `math/propagation/propagate.mjs::createPropagationService` (lines 65–75). Derived from two-body energy; valid outside a positive sphere in point-mass motion. **Status:** Confirmed Correct (stated scope; portable implementation).
 
@@ -1366,9 +1368,9 @@ $$
 Each propagation call begins with a known position and velocity at time $`t_{\mathrm{node}}`$ in seconds. Subtract that time from the requested time $`t_{\mathrm{request}}`$ to obtain the signed propagation interval. A negative interval moves the solution backward. A zero interval returns the same state. The service calls the selected propagator using the absolute epoch of the starting node from Equation (89), not the epoch of the final request.
 
 <!-- @eq SVC-006 -->
-$$
+```math
 \Delta t=t_{\mathrm{request}}-t_{\mathrm{node}} \tag{92}
-$$
+```
 
 **Implementation Reference — SVC-006, Equation (92).** `math/propagation/propagate.mjs::advance` (lines 82–93). Verified with forward/backward cases, nonzero anchor time and failure metadata. **Status:** Confirmed Correct (stated scope; portable implementation). Legacy related implementation: `math/propagation/propagate.js::stateAt` (lines 131–138).
 
@@ -1377,9 +1379,9 @@ $$
 Outside the sphere, the difference between the current radius and minimum radius is the radial clearance. To reach the sphere the spacecraft must travel at least that far. Its path length cannot exceed the speed bound times the elapsed time while it remains outside the sphere. Choosing at most half the clearance divided by the speed bound therefore gives a conservative step in exact arithmetic. The actual guarded interval $`h_g`$ in seconds is also limited by the sampling interval from Equation (87).
 
 <!-- @eq SVC-007 -->
-$$
+```math
 h_g=\min\left(h_s,\frac{r-R_{\min}}{2V_b}\right) \tag{93}
-$$
+```
 
 **Implementation Reference — SVC-007, Equation (93).** `math/propagation/propagate.mjs::cached` (lines 98–124). Independent DOP853 radius events for six controlled cases; approximate last exterior state, not exact event time. **Status:** Confirmed Correct (stated scope; portable implementation).
 
@@ -1390,9 +1392,9 @@ Stop when the clearance falls to the configured tolerance (default $`10^{-6}`$ k
 For sampled Cowell motion, use the quintic polynomial in Equations (16)–(18) between the surrounding nodes. Call the interpolated position $`\mathbf r_H`$ in km and velocity $`\mathbf v_H`$ in km/s. Its second derivative $`\mathbf a_H`$ in km/s² is the acceleration of the interpolation curve, not necessarily the acceleration given by the physical force model. The service evaluates the total enabled acceleration from Equation (82) at the returned state and its actual epoch. The returned `a` field contains this physical acceleration; `polynomialAcceleration` separately contains the interpolated second derivative when interpolation was used. This distinction matters when building a rotating relative-motion frame using Equation (35).
 
 <!-- @eq SVC-008 -->
-$$
+```math
 \mathbf a_{\mathrm{force}}=\mathbf a_{\mathrm{total}}(\mathbf r_H,\mathbf v_H,T_{\mathrm{ms}}(t)),\qquad \mathbf a_H=\frac{d^2\mathbf r_H}{dt^2} \tag{94}
-$$
+```
 
 **Implementation Reference — SVC-008, Equation (94).** `math/propagation/propagate.mjs::node` (lines 59–60); `math/propagation/propagate.mjs::cached` (lines 98–135). Verified against independent acceleration fixtures and derivative consistency; polynomial and physical accelerations are separately exposed. **Status:** Confirmed Correct (stated scope; portable implementation). Legacy related implementation: `math/propagation/propagate.js::hermite` (lines 82–96).
 
