@@ -21,14 +21,14 @@ Do not treat a last-valid state as the requested state. Spherical termination an
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/elements.mjs`
-- `math/numerics.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/orbital-elements/elements.mjs`
+- `math/foundations/numerics.mjs`
 - `math/propagation/cowell.mjs`
 - `math/propagation/forces.mjs`
 - `math/propagation/kepler.mjs`
-- `math/time.mjs`
-- `math/vectors.mjs`
+- `math/time/time.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

@@ -1,8 +1,8 @@
 // Averaged educational perturbation models; NOT osculating-state propagation.
-import {finite,wrapPi,TWO_PI} from './vectors.mjs';
-import {constants,validateMu} from './constants/profiles.mjs';
-import {atmosphericDensity} from './propagation/forces.mjs';
-import {rkStep} from './propagation/integrators.mjs';
+import {finite,wrapPi,TWO_PI} from '../foundations/vectors.mjs';
+import {constants,validateMu} from '../foundations/constants/profiles.mjs';
+import {atmosphericDensity} from '../propagation/forces.mjs';
+import {rkStep} from '../propagation/integrators.mjs';
 const {TIME:T}=constants;
 function positive(x){if(!(finite(x)>0))throw new RangeError('Positive parameter required');return x;}
 function ellipse(a,e){positive(a);if(finite(e)<0||e>=1)throw new RangeError('Bound ellipse required');}

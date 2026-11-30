@@ -1,7 +1,7 @@
 // Explicit mu, radians, p-based conic reconstruction (including parabola).
-import {finite,norm,dot,cross,scale,subtract,unit,matVec,wrapPositive,TWO_PI} from './vectors.mjs';
-import {validateMu} from './constants/profiles.mjs';
-import {pqwToEciMatrix} from './frames.mjs';
+import {finite,norm,dot,cross,scale,subtract,unit,matVec,wrapPositive,TWO_PI} from '../foundations/vectors.mjs';
+import {validateMu} from '../foundations/constants/profiles.mjs';
+import {pqwToEciMatrix} from '../frames/frames.mjs';
 /** Osculating invariants. Radial states are physically valid, but have no orbit plane. */
 export function orbitalInvariants(r,v,mu) {
     validateMu(mu); const R=norm(r),V=norm(v);

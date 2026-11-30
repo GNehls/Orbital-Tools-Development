@@ -1,9 +1,9 @@
 // Earth-centered ground tracks; radial projection (geocentric, not geodetic).
-import {finite,norm,unit,matVec,wrapPositive,wrapPi,TWO_PI} from './vectors.mjs';
-import {earthFrame,rotationZ} from './frames.mjs';
+import {finite,norm,unit,matVec,wrapPositive,wrapPi,TWO_PI} from '../foundations/vectors.mjs';
+import {earthFrame,rotationZ} from '../frames/frames.mjs';
 
-import {validateMu} from './constants/profiles.mjs';
-import {createPropagationService} from './propagation/propagate.mjs';
+import {validateMu} from '../foundations/constants/profiles.mjs';
+import {createPropagationService} from '../propagation/propagate.mjs';
 
 /** Earth-fixed direction and spherical sub-satellite coordinates, radians. */
 export function groundTrackPoint(r,epoch,{dut1=0,rotationAngle}={}) {

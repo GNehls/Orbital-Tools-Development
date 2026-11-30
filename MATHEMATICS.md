@@ -29,7 +29,7 @@ The dot product multiplies corresponding components and adds the results. When o
 \mathbf a\cdot\mathbf b=\sum_{i=1}^{3}a_i b_i \tag{1}
 ```
 
-**Implementation Reference — VEC-001, Equation (1).** `math/vectors.mjs::dot` (lines 21–25). Explicit three-term scalar product; NumPy dot reference. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.dot`, line 78; input validation differs.
+**Implementation Reference — VEC-001, Equation (1).** `math/foundations/vectors.mjs::dot` (lines 21–25). Explicit three-term scalar product; NumPy dot reference. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.dot`, line 78; input validation differs.
 
 The cross product gives a vector perpendicular to both input vectors. Point the fingers of your right hand along the first vector and curl toward the second; your thumb points along the cross product. Its magnitude equals the area of the parallelogram formed by the inputs. We use it to find the direction of an orbital plane.
 
@@ -40,7 +40,7 @@ a_3b_1-a_1b_3\\
 a_1b_2-a_2b_1\end{bmatrix} \tag{2}
 ```
 
-**Implementation Reference — VEC-002, Equation (2).** `math/vectors.mjs::cross` (lines 27–31). Explicit components; NumPy cross-product comparison and orthogonality check. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.cross`, lines 79–83.
+**Implementation Reference — VEC-002, Equation (2).** `math/foundations/vectors.mjs::cross` (lines 27–31). Explicit components; NumPy cross-product comparison and orthogonality check. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.cross`, lines 79–83.
 
 The magnitude is the length of a vector. It has the same units as the vector. The zero vector is the only vector with zero length. The JavaScript function `Math.hypot` calculates the length without directly squaring very large or very small numbers.
 
@@ -49,7 +49,7 @@ The magnitude is the length of a vector. It has the same units as the vector. Th
 \|\mathbf a\|_2=\sqrt{a_1^2+a_2^2+a_3^2} \tag{3}
 ```
 
-**Implementation Reference — VEC-003, Equation (3).** `math/vectors.mjs::norm` (lines 33–37). Library operation compared to NumPy norm; overflow rejection tested. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.norm`, line 84.
+**Implementation Reference — VEC-003, Equation (3).** `math/foundations/vectors.mjs::norm` (lines 33–37). Library operation compared to NumPy norm; overflow rejection tested. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.norm`, line 84.
 
 A unit vector has length one and describes only direction. Divide by the vector length. In code, first divide by the largest absolute component $`m`$; this avoids problems when all components are extremely large or small. The zero vector has no direction, so the engine rejects it.
 
@@ -58,7 +58,7 @@ A unit vector has length one and describes only direction. Divide by the vector 
 \widehat{\mathbf a}=\frac{\mathbf a}{\|\mathbf a\|_2}=\frac{\mathbf a/m}{\|\mathbf a/m\|_2},\qquad m=\max_i|a_i|>0 \tag{4}
 ```
 
-**Implementation Reference — VEC-004, Equation (4).** `math/vectors.mjs::unit` (lines 39–46). Scaled normalization, checked against NumPy and extreme finite inputs. **Status:** Confirmed Correct (stated scope). Legacy `math/common.js`, `vec.unit`, line 85, divides by the norm directly and returns NaNs at zero; the portable implementation rejects zero. 
+**Implementation Reference — VEC-004, Equation (4).** `math/foundations/vectors.mjs::unit` (lines 39–46). Scaled normalization, checked against NumPy and extreme finite inputs. **Status:** Confirmed Correct (stated scope). Legacy `math/common.js`, `vec.unit`, line 85, divides by the norm directly and returns NaNs at zero; the portable implementation rejects zero. 
 
 Subtract two positions to find the displacement between them. Add vectors to combine quantities such as velocity changes.
 
@@ -67,7 +67,7 @@ Subtract two positions to find the displacement between them. Add vectors to com
 (\mathbf a\pm\mathbf b)_i=a_i\pm b_i,\qquad i=1,2,3 \tag{5}
 ```
 
-**Implementation Reference — VEC-005, Equation (5).** `math/vectors.mjs::add` (lines 48–52); `math/vectors.mjs::subtract` (lines 53–57). Componentwise arithmetic; NumPy comparisons. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.add / vec.sub`, lines 86–87.
+**Implementation Reference — VEC-005, Equation (5).** `math/foundations/vectors.mjs::add` (lines 48–52); `math/foundations/vectors.mjs::subtract` (lines 53–57). Componentwise arithmetic; NumPy comparisons. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.add / vec.sub`, lines 86–87.
 
 Multiplying by a scalar changes a vector length by $`|k|`$. A negative scalar also reverses its direction.
 
@@ -76,7 +76,7 @@ Multiplying by a scalar changes a vector length by $`|k|`$. A negative scalar al
 (k\mathbf a)_i=ka_i,\qquad i=1,2,3 \tag{6}
 ```
 
-**Implementation Reference — VEC-006, Equation (6).** `math/vectors.mjs::scale` (lines 59–63). Componentwise scaling; NumPy comparison. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.scale`, line 88.
+**Implementation Reference — VEC-006, Equation (6).** `math/foundations/vectors.mjs::scale` (lines 59–63). Componentwise scaling; NumPy comparison. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/common.js`, `vec.scale`, line 88.
 
 ### 1.3 Matrix algebra
 
@@ -89,7 +89,7 @@ Matrix-vector multiplication produces one output component from each matrix row 
 (A\mathbf x)_i=\sum_{j=1}^{3}A_{ij}x_j \tag{7}
 ```
 
-**Implementation Reference — MAT-001, Equation (7).** `math/vectors.mjs::matVec` (lines 70–74). Dot product applied to each row; NumPy matrix-vector reference. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — MAT-001, Equation (7).** `math/foundations/vectors.mjs::matVec` (lines 70–74). Dot product applied to each row; NumPy matrix-vector reference. **Status:** Confirmed Correct (stated scope). 
 
 The transpose exchanges the rows and columns. For a rotation matrix, the transpose also reverses the rotation. This is not true for a general matrix.
 
@@ -98,7 +98,7 @@ The transpose exchanges the rows and columns. For a rotation matrix, the transpo
 (A^T)_{ij}=A_{ji} \tag{8}
 ```
 
-**Implementation Reference — MAT-002, Equation (8).** `math/vectors.mjs::transpose` (lines 76–80). Component exchange checked against NumPy and double-transpose identity. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — MAT-002, Equation (8).** `math/foundations/vectors.mjs::transpose` (lines 76–80). Component exchange checked against NumPy and double-transpose identity. **Status:** Confirmed Correct (stated scope). 
 
 Multiplication combines transformations. In $`AB\mathbf x`$, apply $`B`$ first and $`A`$ second. Reversing the order can change the result.
 
@@ -107,7 +107,7 @@ Multiplication combines transformations. In $`AB\mathbf x`$, apply $`B`$ first a
 (AB)_{ij}=\sum_{k=1}^{3}A_{ik}B_{kj} \tag{9}
 ```
 
-**Implementation Reference — MAT-003, Equation (9).** `math/vectors.mjs::matMul` (lines 82–86). Row-column dot products; NumPy comparison. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — MAT-003, Equation (9).** `math/foundations/vectors.mjs::matMul` (lines 82–86). Row-column dot products; NumPy comparison. **Status:** Confirmed Correct (stated scope). 
 
 The determinant is a scalar that describes how a matrix changes volume and orientation. Here $`\mathbf a_i`$ is row $`i`$ of $`A`$. The cross product followed by a dot product gives the determinant. A proper rotation has determinant +1; a reflection reverses handedness. We also need to check that the axes remain perpendicular and have unit length (Equation 49).
 
@@ -116,7 +116,7 @@ The determinant is a scalar that describes how a matrix changes volume and orien
 \det A=\mathbf a_1\cdot(\mathbf a_2\times\mathbf a_3) \tag{10}
 ```
 
-**Implementation Reference — MAT-004, Equation (10).** `math/vectors.mjs::determinant` (lines 88–92). Scalar triple product checked against NumPy determinant. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — MAT-004, Equation (10).** `math/foundations/vectors.mjs::determinant` (lines 88–92). Scalar triple product checked against NumPy determinant. **Status:** Confirmed Correct (stated scope). 
 
 ### 1.4 Angle conventions
 
@@ -129,7 +129,7 @@ The conversion factors express the same geometric angle in distinct units. A ful
 \theta_{\mathrm{rad}}=\frac{\pi}{180}\theta_{\mathrm{deg}},\qquad \theta_{\mathrm{deg}}=\frac{180}{\pi}\theta_{\mathrm{rad}},\qquad P_{\mathrm{rad}}=2\pi \tag{11}
 ```
 
-**Implementation Reference — ANG-001, Equation (11).** `math/vectors.mjs::D2R / R2D / TWO_PI / radians / degrees` (lines 93–99). Explicit constants and finite conversion. **Status:** Confirmed Correct (stated scope). Legacy constants: `math/common.js`, line 94.
+**Implementation Reference — ANG-001, Equation (11).** `math/foundations/vectors.mjs::D2R / R2D / TWO_PI / radians / degrees` (lines 93–99). Explicit constants and finite conversion. **Status:** Confirmed Correct (stated scope). Legacy constants: `math/common.js`, line 94.
 
 Let $`x`$ be an angle and $`P`$ a full revolution in the same units. Equation (12) wraps the angle into the interval from zero up to, but not including, $`P`$. The floor symbol rounds its argument down to an integer. The implementation uses the JavaScript remainder and adds $`P`$ only when needed, preserving tiny positive angles. If rounding produces the upper endpoint, it returns zero. Very large angles can already have lost precision before wrapping.
 
@@ -138,7 +138,7 @@ Let $`x`$ be an angle and $`P`$ a full revolution in the same units. Equation (1
 w_+(x;P)=x-P\left\lfloor x/P\right\rfloor\in[0,P) \tag{12}
 ```
 
-**Implementation Reference — ANG-002, Equation (12).** `math/vectors.mjs::wrapPositive` (lines 101–107); `math/vectors.mjs::wrap360` (lines 118–118). Conditional remainder, boundary and tiny-angle tests. **Status:** Confirmed Correct (stated scope). Legacy `math/common.js`, `wrap360`, lines 96–99, maps $`10^{-15}`$ deg to zero; portable version retains it. 
+**Implementation Reference — ANG-002, Equation (12).** `math/foundations/vectors.mjs::wrapPositive` (lines 101–107); `math/foundations/vectors.mjs::wrap360` (lines 118–118). Conditional remainder, boundary and tiny-angle tests. **Status:** Confirmed Correct (stated scope). Legacy `math/common.js`, `wrap360`, lines 96–99, maps $`10^{-15}`$ deg to zero; portable version retains it. 
 
 Signed wrapping instead chooses an angle greater than $`-P/2`$ and no greater than $`P/2`$. Here $`r`$ is the remainder of $`x`$ divided by $`P`$, with the quotient truncated toward zero. The negative half-turn is represented by the positive half-turn. The code preserves small negative angles and returns ordinary zero rather than negative zero. The tested periods are a full turn in degrees or radians.
 
@@ -149,7 +149,7 @@ r+P&r\leq-P/2\\
 r&\text{otherwise}\end{cases},\quad r=x\bmod_{\mathrm{trunc}}P \tag{13}
 ```
 
-**Implementation Reference — ANG-003, Equation (13).** `math/vectors.mjs::wrapSigned` (lines 109–117); `math/vectors.mjs::wrap180 / wrapPi` (lines 119–120). Signed remainder with half-period boundaries; exact boundary checks. **Status:** Confirmed Correct (stated scope). Legacy `math/common.js`, `wrap180 / wrapPi`, lines 101–111; the legacy degree wrapper can lose tiny angles.
+**Implementation Reference — ANG-003, Equation (13).** `math/foundations/vectors.mjs::wrapSigned` (lines 109–117); `math/foundations/vectors.mjs::wrap180 / wrapPi` (lines 119–120). Signed remainder with half-period boundaries; exact boundary checks. **Status:** Confirmed Correct (stated scope). Legacy `math/common.js`, `wrap180 / wrapPi`, lines 101–111; the legacy degree wrapper can lose tiny angles.
 
 ## 2. Supporting numerical methods
 
@@ -164,7 +164,7 @@ Bisection splits the bracket in half and keeps the half whose endpoint values ha
 m=a+\frac{b-a}{2}=\frac{a+b}{2} \tag{14}
 ```
 
-**Implementation Reference — NUM-001, Equation (14).** `math/numerics.mjs::solveBracketed` (lines 8–23); `math/numerics.mjs::solveBracketed` (lines 28–31). Bisection with safeguarded midpoint; comparison to SciPy Brent roots. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — NUM-001, Equation (14).** `math/foundations/numerics.mjs::solveBracketed` (lines 8–23); `math/foundations/numerics.mjs::solveBracketed` (lines 28–31). Bisection with safeguarded midpoint; comparison to SciPy Brent roots. **Status:** Confirmed Correct (stated scope). 
 
 The solver checks both the bracket width and the residual, which is the absolute value of the function at the estimated root. The tolerances $`\tau_x`$ and $`\tau_f`$ have the units of $`x`$ and $`f`$ respectively. Both default to $`10^{-12}`$, and the limit is 128 iterations. These are numerical defaults, not physical error guarantees. If the midpoint stops changing or the iteration limit is reached, the function returns `converged: false`. The caller must check this flag. A computed zero is accepted but can reflect floating-point rounding.
 
@@ -173,7 +173,7 @@ The solver checks both the bracket width and the residual, which is the absolute
 f(m)=0\quad\text{or}\quad\bigl(b-a\leq\tau_x\;\land\;|f(m)|\leq\tau_f\bigr) \tag{15}
 ```
 
-**Implementation Reference — NUM-002, Equation (15).** `math/numerics.mjs::solveBracketed` (lines 8–31). Dual acceptance and explicit termination; endpoint, invalid, stagnation and cap tests. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — NUM-002, Equation (15).** `math/foundations/numerics.mjs::solveBracketed` (lines 8–31). Dual acceptance and explicit termination; endpoint, invalid, stagnation and cap tests. **Status:** Confirmed Correct (stated scope). 
 
 ### 2.2 Quintic Hermite interpolation
 
@@ -186,7 +186,7 @@ Let $`h`$ be the signed interval duration in seconds. The dimensionless fraction
 h=t_1-t_0,\qquad s=(t-t_0)/h,\quad s\in[0,1] \tag{16}
 ```
 
-**Implementation Reference — NUM-003, Equation (16).** `math/numerics.mjs::quinticHermite` (lines 37–45). Normalized time, interval checks and endpoint copies. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/propagation/propagate.js`, `hermite`, lines 82–84.
+**Implementation Reference — NUM-003, Equation (16).** `math/foundations/numerics.mjs::quinticHermite` (lines 37–45). Normalized time, interval checks and endpoint copies. **Status:** Confirmed Correct (stated scope). Legacy equivalent: `math/propagation/propagate.js`, `hermite`, lines 82–84.
 
 The coefficient vectors $`\mathbf c_0`$ through $`\mathbf c_5`$ all have units km. The first three match position, velocity and acceleration at the first endpoint. At the second endpoint the remaining differences are $`\mathbf d_0,\mathbf d_1,\mathbf d_2`$. Matching the value and first two derivatives gives three linear equations: $`\mathbf c_3+\mathbf c_4+\mathbf c_5=\mathbf d_0`$, $`3\mathbf c_3+4\mathbf c_4+5\mathbf c_5=\mathbf d_1`$ and $`6\mathbf c_3+12\mathbf c_4+20\mathbf c_5=\mathbf d_2`$. Solving gives the coefficients below.
 
@@ -202,7 +202,7 @@ The coefficient vectors $`\mathbf c_0`$ through $`\mathbf c_5`$ all have units k
 \end{aligned} \tag{17}
 ```
 
-**Implementation Reference — NUM-004, Equation (17).** `math/numerics.mjs::quinticHermite` (lines 46–50). Monomial coefficients, independently compared to SciPy Bernstein polynomial. **Status:** Confirmed Correct (stated scope). Legacy equivalent basis form: `math/propagation/propagate.js`, `hermite`, lines 85–95; equivalence is algebraic.
+**Implementation Reference — NUM-004, Equation (17).** `math/foundations/numerics.mjs::quinticHermite` (lines 46–50). Monomial coefficients, independently compared to SciPy Bernstein polynomial. **Status:** Confirmed Correct (stated scope). Legacy equivalent basis form: `math/propagation/propagate.js`, `hermite`, lines 85–95; equivalence is algebraic.
 
 Position is the polynomial in $`s`$. Since $`ds/dt=1/h`$, differentiate once for velocity and twice for acceleration. The code evaluates nested polynomials to reduce repeated arithmetic. It returns exact copies of the endpoint values at the endpoint times. Accuracy depends on how far apart the samples are, their accuracy, and how smoothly the trajectory changes.
 
@@ -211,7 +211,7 @@ Position is the polynomial in $`s`$. Since $`ds/dt=1/h`$, differentiate once for
 \mathbf r=\sum_{k=0}^{5}\mathbf c_k s^k,\quad \mathbf v=\frac{1}{h}\sum_{k=1}^{5}k\mathbf c_k s^{k-1},\quad \mathbf a=\frac{1}{h^2}\sum_{k=2}^{5}k(k-1)\mathbf c_k s^{k-2} \tag{18}
 ```
 
-**Implementation Reference — NUM-005, Equation (18).** `math/numerics.mjs::quinticHermite` (lines 42–56). Position and analytic derivatives compared to SciPy BPoly, including reversed intervals. **Status:** Confirmed Correct (stated scope). Legacy `math/propagation/propagate.js`, `hermite`, lines 89–95, returns position and velocity only; the polynomial second derivative is an additional output.
+**Implementation Reference — NUM-005, Equation (18).** `math/foundations/numerics.mjs::quinticHermite` (lines 42–56). Position and analytic derivatives compared to SciPy BPoly, including reversed intervals. **Status:** Confirmed Correct (stated scope). Legacy `math/propagation/propagate.js`, `hermite`, lines 89–95, returns position and velocity only; the polynomial second derivative is an additional output.
 
 ### 2.3 Linear systems and scaled partial pivoting
 
@@ -224,7 +224,7 @@ To avoid dividing by a very small coefficient, choose a suitable pivot (the coef
 s_i=\max_j|A_{ij}|,\qquad p=\arg\max_{i\ge k}\frac{|M_{ik}|}{s_i} \tag{19}
 ```
 
-**Implementation Reference — NUM-006, Equation (19).** `math/numerics.mjs::solveLinear` (lines 62–74). Scaled pivoting, tested with row swap and badly scaled diagonal case. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — NUM-006, Equation (19).** `math/foundations/numerics.mjs::solveLinear` (lines 62–74). Scaled pivoting, tested with row swap and badly scaled diagonal case. **Status:** Confirmed Correct (stated scope). 
 
 For each lower row $`i>k`$, subtract a multiple of the pivot row from its entries and right-hand side. The multiplier $`m_{ik}`$ makes the entry in column $`k`$ zero. This preserves the solution and leaves a matrix with zeros below the diagonal.
 
@@ -233,7 +233,7 @@ For each lower row $`i>k`$, subtract a multiple of the pivot row from its entrie
 \ell_{ik}=M_{ik}/M_{kk},\quad M_{ij}\leftarrow M_{ij}-\ell_{ik}M_{kj},\quad y_i\leftarrow y_i-\ell_{ik}y_k \tag{20}
 ```
 
-**Implementation Reference — NUM-007, Equation (20).** `math/numerics.mjs::solveLinear` (lines 75–81). Explicit elimination; independent NumPy solve and scaled residual tests. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — NUM-007, Equation (20).** `math/foundations/numerics.mjs::solveLinear` (lines 75–81). Explicit elimination; independent NumPy solve and scaled residual tests. **Status:** Confirmed Correct (stated scope). 
 
 After elimination, solve the last row first. Substitute its value into the row above and repeat. A system whose solution is extremely sensitive to small input changes may still be inaccurate even when the calculated residual is small. The solver does not estimate that sensitivity or refine the solution afterward.
 
@@ -242,7 +242,7 @@ After elimination, solve the last row first. Substitute its value into the row a
 x_i=\frac{y_i-\sum_{j=i+1}^{N}M_{ij}x_j}{M_{ii}},\qquad i=N,N-1,\ldots,1 \tag{21}
 ```
 
-**Implementation Reference — NUM-008, Equation (21).** `math/numerics.mjs::solveLinear` (lines 82–86). Back substitution; independent NumPy solve and scaled residual tests. **Status:** Confirmed Correct (stated scope). 
+**Implementation Reference — NUM-008, Equation (21).** `math/foundations/numerics.mjs::solveLinear` (lines 82–86). Back substitution; independent NumPy solve and scaled residual tests. **Status:** Confirmed Correct (stated scope). 
 
 ## 3. Physical constants and model selection (initial inventory)
 
@@ -258,7 +258,7 @@ The engine provides two named sets of Earth constants: the course values and the
 | $`J_{22}`$ tesseral amplitude | 1 | 1.8e-6 | derived below |
 | $`\lambda_{22}`$ tesseral phase longitude | deg east | -15 | derived below |
 
-**Implementation Reference — CON-001 (configuration, not a numbered equation).** `math/constants/course.js` lines 11–20; `math/constants/wgs84.js` lines 12–21; `math/constants/profiles.mjs::getProfile / validateMu` lines 399–402; `_tests/generate-constant-profiles.js` generates the snapshot. **Status:** confirmed correct reproduction of legacy values; primary-source provenance and model appropriateness remain unverified. The WGS84-labeled set includes EGM96 coefficients and is not a full WGS84 geodetic/gravity realization.
+**Implementation Reference — CON-001 (configuration, not a numbered equation).** `math/constants/course.js` lines 11–20; `math/constants/wgs84.js` lines 12–21; `math/foundations/constants/profiles.mjs::getProfile / validateMu` lines 399–402; `_tests/generate-constant-profiles.js` generates the snapshot. **Status:** confirmed correct reproduction of legacy values; primary-source provenance and model appropriateness remain unverified. The WGS84-labeled set includes EGM96 coefficients and is not a full WGS84 geodetic/gravity realization.
 
 Sunlight transfers momentum to a spacecraft. The reference irradiance $`S_0`$ is the solar energy received per unit area per second at one astronomical unit (AU, the conventional Earth–Sun distance). The light speed $`c`$ is in m/s. The radiation pressure $`P_\odot`$ is in N/m² for light striking and being absorbed by a surface directly facing the Sun. Reflection and distance are included later in the solar radiation pressure model.
 
@@ -304,7 +304,7 @@ An epoch is the time at which a state is defined. The engine accepts a timestamp
 JD=2440587.5+\frac{t_{ms}/1000+\Delta_{UT1}}{86400} \tag{25}
 ```
 
-**Implementation Reference — TIM-001, Equation (25).** `math/time.mjs::julianDate` (lines 17–20). Seconds and day conversion; independent Python datetime and Decimal reference. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — TIM-001, Equation (25).** `math/time/time.mjs::julianDate` (lines 17–20). Seconds and day conversion; independent Python datetime and Decimal reference. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The Earth rotation calculation uses days $`d`$ since the J2000 reference epoch (JD 2451545.0) and Julian centuries $`T`$ since that epoch. One Julian century is 36,525 days. The code keeps whole and fractional days separate to avoid losing precision when subtracting large dates. J2000 here names the reference time, not a precision astronomical frame.
 
@@ -313,7 +313,7 @@ The Earth rotation calculation uses days $`d`$ since the J2000 reference epoch (
 d=JD-2451545.0,\qquad T=d/36525 \tag{26}
 ```
 
-**Implementation Reference — TIM-002, Equation (26).** `math/time.mjs::earthRotation` (lines 23–28). Equivalent split-day implementation; the intermediate JD is not formed. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — TIM-002, Equation (26).** `math/time/time.mjs::earthRotation` (lines 23–28). Equivalent split-day implementation; the intermediate JD is not formed. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 ### 5.2 Greenwich mean sidereal time (GMST)
 
@@ -324,7 +324,7 @@ Greenwich mean sidereal time (GMST) is an angle that describes Earth rotation re
 \theta=\mathrm{wrap}_{2\pi}\!\left[\frac{\pi}{180}(k_0+k_1d+k_2T^2+k_3T^3)\right] \tag{27}
 ```
 
-**Implementation Reference — TIM-003, Equation (27).** `math/time.mjs::earthRotation` (lines 23–32). Reduces the integer turns before evaluation; the decimal precision of the supplied linear coefficient is retained. Decimal independent evaluation over 1960–2050. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — TIM-003, Equation (27).** `math/time/time.mjs::earthRotation` (lines 23–32). Reduces the integer turns before evaluation; the decimal precision of the supplied linear coefficient is retained. Decimal independent evaluation over 1960–2050. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Velocity in a rotating coordinate system depends on the rotation rate. Differentiate the same sidereal angle polynomial with respect to seconds, keeping the supplied UT1 offset constant. The wrap at a full revolution is only a change in angle representation; it is not a physical jump in the rotation.
 
@@ -333,7 +333,7 @@ Velocity in a rotating coordinate system depends on the rotation rate. Different
 \dot\theta=\frac{\pi}{180\,(86400)}\left[k_1+\frac{2k_2T+3k_3T^2}{36525}\right] \tag{28}
 ```
 
-**Implementation Reference — TIM-004, Equation (28).** `math/time.mjs::earthRotation` (lines 23–36). Analytic derivative; independent Decimal derivative and finite-difference angle check. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — TIM-004, Equation (28).** `math/time/time.mjs::earthRotation` (lines 23–36). Analytic derivative; independent Decimal derivative and finite-difference angle check. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 
 ## 6. Reference frames and state transformations
@@ -363,7 +363,7 @@ R_z(\alpha)&=\begin{bmatrix}
 \end{aligned}\tag{29}
 ```
 
-**Implementation Reference — FRM-004, Equation (29).** `math/frames.mjs::rotationX` (lines 4–8); `math/frames.mjs::rotationY` (lines 9–13); `math/frames.mjs::rotationZ` (lines 14–18). Right-handed axis tests; SciPy rotation comparisons in composed cases. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-004, Equation (29).** `math/frames/frames.mjs::rotationX` (lines 4–8); `math/frames/frames.mjs::rotationY` (lines 9–13); `math/frames/frames.mjs::rotationZ` (lines 14–18). Right-handed axis tests; SciPy rotation comparisons in composed cases. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The perifocal frame (PQW) is aligned with the orbit. Its origin is the central body. P points toward periapsis (the closest point of the orbit), W points perpendicular to the orbital plane along angular momentum, and Q completes the right-handed frame in the direction of motion at periapsis. Inclination $`i`$ describes the tilt of the orbit. Right ascension of the ascending node (RAAN), $`\Omega`$, is the angle from inertial x to the point where the spacecraft crosses the reference plane going north. Argument of periapsis $`\omega`$ is the angle from that node to periapsis, measured in the orbital plane along the direction of motion. All are in radians. Rotate by $`\omega`$ about z, then by $`i`$ about x, then by $`\Omega`$ about z. The matrix $`A`$ converts PQW components to inertial components; remember that the rightmost matrix acts first.
 
@@ -372,7 +372,7 @@ The perifocal frame (PQW) is aligned with the orbit. Its origin is the central b
 A=R_z(\Omega)R_x(i)R_z(\omega) \tag{30}
 ```
 
-**Implementation Reference — FRM-005, Equation (30).** `math/frames.mjs::pqwToEciMatrix` (lines 20–23). SciPy intrinsic ZXZ rotation oracle; direct state reconstruction independently checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-005, Equation (30).** `math/frames/frames.mjs::pqwToEciMatrix` (lines 20–23). SciPy intrinsic ZXZ rotation oracle; direct state reconstruction independently checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 ### 6.2 Rotation of a state, not just a vector
 
@@ -383,7 +383,7 @@ Let $`Q`$ be a matrix whose rows are the rotating coordinate axes expressed in i
 \mathbf p=Q\mathbf r,\qquad \dot{\mathbf p}=Q\mathbf v-\vec{\varpi}\times\mathbf p \tag{31}
 ```
 
-**Implementation Reference — FRM-006, Equation (31).** `math/frames.mjs::rotatingState` (lines 33–38). Transport term is subtracted; Earth and RIC independent checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-006, Equation (31).** `math/frames/frames.mjs::rotatingState` (lines 33–38). Transport term is subtracted; Earth and RIC independent checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The inverse uses the transpose of the rotation matrix. Add the frame-motion term back to the rotating velocity before transforming it to inertial components. If the frames have different origins, first subtract the origin state or add it back as appropriate (Equations 36–37).
 
@@ -392,7 +392,7 @@ The inverse uses the transpose of the rotation matrix. Add the frame-motion term
 \mathbf r=Q^T\mathbf p,\qquad \mathbf v=Q^T(\dot{\mathbf p}+\vec{\varpi}\times\mathbf p) \tag{32}
 ```
 
-**Implementation Reference — FRM-007, Equation (32).** `math/frames.mjs::inertialState` (lines 39–44). Inverse sign verified with independent state references and round trips. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-007, Equation (32).** `math/frames/frames.mjs::inertialState` (lines 39–44). Inverse sign verified with independent state references and round trips. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 ### 6.3 Educational Earth-centered Earth-fixed frame
 
@@ -403,7 +403,7 @@ Earth-centered Earth-fixed (ECEF) coordinates rotate with Earth: x points along 
 Q_{F\leftarrow I}=R_z(-\theta),\qquad \vec{\varpi}_F=(0,0,\dot\theta)^T \tag{33}
 ```
 
-**Implementation Reference — FRM-008, Equation (33).** `math/frames.mjs::earthFrame` (lines 46–50); `math/frames.mjs::eciToEcef` (lines 51–53); `math/frames.mjs::ecefToEci` (lines 54–56). Wrappers delegate to Equations (31) and (32); independent SciPy rotation and Decimal time-model checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-008, Equation (33).** `math/frames/frames.mjs::earthFrame` (lines 46–50); `math/frames/frames.mjs::eciToEcef` (lines 51–53); `math/frames/frames.mjs::ecefToEci` (lines 54–56). Wrappers delegate to Equations (31) and (32); independent SciPy rotation and Decimal time-model checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 ### 6.4 Radial, in-track and cross-track (RIC)
 
@@ -416,7 +416,7 @@ The radial/in-track/cross-track (RIC) frame follows a target spacecraft. Its ori
 \hat{\mathbf C}^T\end{bmatrix} \tag{34}
 ```
 
-**Implementation Reference — FRM-009, Equation (34).** `math/frames.mjs::ricBasis` (lines 58–66). Normalized cross product and reorthogonalization are equivalent in exact arithmetic; rejects unresolved plane. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-009, Equation (34).** `math/frames/frames.mjs::ricBasis` (lines 58–66). Normalized cross product and reorthogonalization are equivalent in exact arithmetic; rejects unresolved plane. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 As the target moves, the RIC frame rotates. It can also tilt when an acceleration acts out of the orbital plane. Differentiate the radial unit vector to obtain $`\dot{\hat{\mathbf R}}=(H_T/R_T^2)\hat{\mathbf I}`$. Angular momentum changes at the rate $`\dot{\mathbf h}_T=\mathbf r_T\times\mathbf a_T`$. The cross-track acceleration is $`a_C=\hat{\mathbf C}\cdot\mathbf a_T`$. Differentiating the direction of angular momentum gives $`\dot{\hat{\mathbf C}}=-(R_Ta_C/H_T)\hat{\mathbf I}`$. A rotating unit vector changes at the rate given by the cross product of angular velocity and that vector. Comparing these derivatives gives the two components in Equation (35). The in-track speed is $`v_I=H_T/R_T`$, in km/s.
 
@@ -429,7 +429,7 @@ H_T/R_T^2\end{bmatrix}=\begin{bmatrix}a_C/v_I\\
 v_I/R_T\end{bmatrix} \tag{35}
 ```
 
-**Implementation Reference — FRM-010, Equation (35).** `math/frames.mjs::ricFrame` (lines 68–73). Actual target acceleration required; independently differentiated DOP853 two-body and J2 trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-010, Equation (35).** `math/frames/frames.mjs::ricFrame` (lines 68–73). Actual target acceleration required; independently differentiated DOP853 two-body and J2 trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 In two-body motion, the acceleration lies in the orbital plane, so $`a_C=0`$. With an out-of-plane perturbation, the radial-axis rotation is generally nonzero. Let the chase position and velocity be $`\mathbf r_C`$ (km) and $`\mathbf v_C`$ (km/s) at the same time as the target. Subtract the target state, then apply Equation (31). The result is the straight Cartesian relative position $`\vec{\rho}`$ in km and its rate $`\dot{\vec{\rho}}`$ in km/s.
 
@@ -438,14 +438,14 @@ In two-body motion, the acceleration lies in the orbital plane, so $`a_C=0`$. Wi
 \vec{\rho}=Q_{RIC}(\mathbf r_C-\mathbf r_T),\qquad \dot{\vec{\rho}}=Q_{RIC}(\mathbf v_C-\mathbf v_T)-\vec{\varpi}_{RIC}\times\vec{\rho} \tag{36}
 ```
 
-**Implementation Reference — FRM-011, Equation (36).** `math/frames.mjs::relativeRic` (lines 74–78). Delegates to Equation (31); independently generated target/chase states and specified relative rates. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-011, Equation (36).** `math/frames/frames.mjs::relativeRic` (lines 74–78). Delegates to Equation (31); independently generated target/chase states and specified relative rates. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 <!-- @eq FRM-012 -->
 ```math
 \mathbf r_C=\mathbf r_T+Q_{RIC}^T\vec{\rho},\qquad \mathbf v_C=\mathbf v_T+Q_{RIC}^T(\dot{\vec{\rho}}+\vec{\varpi}_{RIC}\times\vec{\rho}) \tag{37}
 ```
 
-**Implementation Reference — FRM-012, Equation (37).** `math/frames.mjs::chaseFromRic` (lines 79–84). Delegates to Equation (32); independent state comparisons, not only round trips. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-012, Equation (37).** `math/frames/frames.mjs::chaseFromRic` (lines 79–84). Delegates to Equation (32); independent state comparisons, not only round trips. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 
 ## 7. Osculating orbital geometry
@@ -459,14 +459,14 @@ An orbital state consists of position $`\mathbf r`$ and velocity $`\mathbf v`$ a
 \mathbf h=\mathbf r\times\mathbf v,\qquad H=\|\mathbf h\| \tag{38}
 ```
 
-**Implementation Reference — COE-001, Equation (38).** `math/elements.mjs::orbitalInvariants` (lines 6–10). Specific angular momentum in km²/s; independently generated conic normal and magnitude. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-001, Equation (38).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–10). Specific angular momentum in km²/s; independently generated conic normal and magnitude. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 <!-- @eq COE-002 -->
 ```math
 \epsilon=\frac{V^2}{2}-\frac{\mu}{R} \tag{39}
 ```
 
-**Implementation Reference — COE-002, Equation (39).** `math/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-002, Equation (39).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The eccentricity vector $`\mathbf e`$ describes the shape and orientation of the orbit. Its magnitude $`e`$ has no units; if nonzero, the vector points toward periapsis. In two-body motion, acceleration is $`-\mu\mathbf r/R^3`$ and angular momentum is constant. Differentiate $`\mathbf v\times\mathbf h/\mu`$ and $`\mathbf r/R`$: their derivatives are equal, so their difference is constant. The legacy code uses the equivalent expanded vector formula.
 
@@ -475,7 +475,7 @@ The eccentricity vector $`\mathbf e`$ describes the shape and orientation of the
 \mathbf e=\frac{\mathbf v\times\mathbf h}{\mu}-\frac{\mathbf r}{R},\qquad e=\|\mathbf e\| \tag{40}
 ```
 
-**Implementation Reference — COE-003, Equation (40).** `math/elements.mjs::orbitalInvariants` (lines 6–14). Cross-product representation, independently generated eccentricity vector. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-003, Equation (40).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–14). Cross-product representation, independently generated eccentricity vector. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The semilatus rectum $`p`$ is a distance in km that sets the size of a nonradial conic (the orbit curve). It equals the orbital radius when the true anomaly is 90°. Since $`H=Rv_I`$, taking the dot product of Equation (40) with the radial unit vector gives $`e\cos\nu=H^2/(\mu R)-1`$. Rearranging produces the radius equation (46).
 
@@ -484,7 +484,7 @@ The semilatus rectum $`p`$ is a distance in km that sets the size of a nonradial
 p=H^2/\mu \tag{41}
 ```
 
-**Implementation Reference — COE-004, Equation (41).** `math/elements.mjs::orbitalInvariants` (lines 6–16). Equivalent H*(H/mu) evaluation; reference p known independently. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-004, Equation (41).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–16). Equivalent H*(H/mu) evaluation; reference p known independently. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 For a nonradial orbit, energy tells us whether the orbit is bound. A negative value gives an ellipse (including a circle), a positive value gives a hyperbola, and zero gives a parabola. The semimajor axis $`a`$ (km) is positive for an ellipse and negative by convention for a hyperbola; it has no finite value for a parabola. Near zero, roundoff makes exact classification difficult. The code divides the energy by the scale $`s_\epsilon=\max(V^2/2,\mu/R)`$ to form the dimensionless ratio $`\eta`$. If its magnitude is at most 32 times machine epsilon $`u=2^{-52}`$, it labels the state parabolic and returns `a: null`. Otherwise it uses the sign of the energy. Raw energy and eccentricity are retained. A radial trajectory can have any energy sign, but it has no orbital plane. The code labels zero computed angular momentum radial, and a normalized cross product no greater than $`32u`$ near-radial if nonzero. In both cases it returns no classical angular reconstruction. These thresholds are numerical choices, not definitions of exact conics.
 
@@ -493,7 +493,7 @@ For a nonradial orbit, energy tells us whether the orbit is bound. A negative va
 \eta=\frac{\epsilon}{s_\epsilon},\qquad a=-\frac{\mu}{2\epsilon}\quad(|\eta|>32u) \tag{42}
 ```
 
-**Implementation Reference — COE-005, Equation (42).** `math/elements.mjs::orbitalInvariants` (lines 6–24). Energy classification and numerical degeneracy policy; both profiles, near-parabolic and radial cases tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-005, Equation (42).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–24). Energy classification and numerical degeneracy policy; both profiles, near-parabolic and radial cases tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 ### 7.2 Classical angles and singular geometry
 
@@ -504,7 +504,7 @@ To measure an angle from vector $`\mathbf u`$ to vector $`\mathbf w`$ in a plane
 \angle_{\hat{\mathbf k}}(\mathbf u,\mathbf w)=\mathrm{wrap}_{2\pi}\mathrm{atan2}\!\left((\hat{\mathbf u}\times\hat{\mathbf w})\cdot\hat{\mathbf k},\hat{\mathbf u}\cdot\hat{\mathbf w}\right) \tag{43}
 ```
 
-**Implementation Reference — COE-006, Equation (43).** `math/elements.mjs::angleAbout` (lines 26–30). Normalized operands; conic state reconstruction verifies quadrant choices. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-006, Equation (43).** `math/orbital-elements/elements.mjs::angleAbout` (lines 26–30). Normalized operands; conic state reconstruction verifies quadrant choices. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The node vector $`\mathbf n=\hat{\mathbf z}\times\mathbf h`$ points toward the ascending node. If it is zero, the orbital plane is equatorial and there is no unique node. Inclination is the angle between angular momentum and positive inertial z. `atan2` computes it using the node magnitude and the z component of angular momentum, covering both prograde and retrograde motion.
 
@@ -513,7 +513,7 @@ The node vector $`\mathbf n=\hat{\mathbf z}\times\mathbf h`$ points toward the a
 \mathbf n=(-h_y,h_x,0)^T,\qquad i=\mathrm{atan2}(\|\mathbf n\|,h_z) \tag{44}
 ```
 
-**Implementation Reference — COE-007, Equation (44).** `math/elements.mjs::elementsFromState` (lines 33–39). Inclination in [0,pi]; zero and retrograde equatorial cases checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-007, Equation (44).** `math/orbital-elements/elements.mjs::elementsFromState` (lines 33–39). Inclination in [0,pi]; zero and retrograde equatorial cases checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The three classical orientation angles are RAAN $`\Omega`$, argument of periapsis $`\omega`$, and true anomaly $`\nu`$. True anomaly is the angle from periapsis to the spacecraft measured along the orbit. In a circular orbit there is no unique periapsis. In an equatorial orbit there is no unique ascending node. The following equations apply only when the relevant directions exist.
 
@@ -522,7 +522,7 @@ The three classical orientation angles are RAAN $`\Omega`$, argument of periapsi
 \Omega=\angle_{\hat{\mathbf z}}(\hat{\mathbf x},\mathbf n),\quad \omega=\angle_{\hat{\mathbf h}}(\mathbf n,\mathbf e),\quad \nu=\angle_{\hat{\mathbf h}}(\mathbf e,\mathbf r) \tag{45}
 ```
 
-**Implementation Reference — COE-008, Equation (45).** `math/elements.mjs::elementsFromState` (lines 33–47). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-008, Equation (45).** `math/orbital-elements/elements.mjs::elementsFromState` (lines 33–47). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The engine returns `null` for undefined classical angles. A separate set of reconstruction angles (`canonical`) allows a valid Cartesian state to be rebuilt. A bound orbit is treated as circular when $`e\le10^{-10}`$ by default. An orbit is treated as equatorial when $`\|\mathbf n\|/H\le10^{-10}`$. Both thresholds are adjustable from zero up to (but not including) $`10^{-2}`$. In these special cases the reconstruction sets eccentricity to zero or inclination to zero or $`\pi`$ as appropriate, but keeps the original invariants. Therefore near-circular and near-equatorial reconstruction is approximate.
 
@@ -544,7 +544,7 @@ The engine uses $`p`$ directly to rebuild a state, rather than calculating it fr
 R=\frac{p}{1+e\cos\nu},\qquad \mathbf r_{PQW}=R(\cos\nu,\sin\nu,0)^T \tag{46}
 ```
 
-**Implementation Reference — COE-009, Equation (46).** `math/elements.mjs::stateFromElements` (lines 49–55). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-009, Equation (46).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–55). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Differentiate the radius equation with respect to time. Angular momentum gives $`\dot\nu=H/R^2`$ and Equation (41) gives $`H=\sqrt{\mu p}`$. The radial speed is $`(\mu/H)e\sin\nu`$, and the transverse speed is $`H/R`$. Resolve these two components along P and Q to obtain Equation (47).
 
@@ -553,7 +553,7 @@ Differentiate the radius equation with respect to time. Angular momentum gives $
 \mathbf v_{PQW}=\sqrt{\mu/p}(-\sin\nu,e+\cos\nu,0)^T \tag{47}
 ```
 
-**Implementation Reference — COE-010, Equation (47).** `math/elements.mjs::stateFromElements` (lines 49–57). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-010, Equation (47).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–57). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are the position and velocity of an instantaneous osculating orbit, not coordinate derivatives in a separately rotating frame.
 
@@ -562,7 +562,7 @@ Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are
 \mathbf r=A\mathbf r_{PQW},\qquad \mathbf v=A\mathbf v_{PQW} \tag{48}
 ```
 
-**Implementation Reference — COE-011, Equation (48).** `math/elements.mjs::stateFromElements` (lines 49–61). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-011, Equation (48).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–61). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 
 ### 7.4 Rotation quality gate
@@ -574,7 +574,7 @@ A physical rotation preserves lengths, perpendicular axes and right-handedness. 
 QQ^T=I_3,\qquad \det Q=+1 \tag{49}
 ```
 
-**Implementation Reference — FRM-013, Equation (49).** `math/frames.mjs::validateRotation` (lines 27–32). Entrywise orthogonality and determinant checks; rejects improper and nonorthogonal examples. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-013, Equation (49).** `math/frames/frames.mjs::validateRotation` (lines 27–32). Entrywise orthogonality and determinant checks; rejects improper and nonorthogonal examples. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 ## 8. Analytical Kepler propagation
 
@@ -1134,7 +1134,7 @@ The Moon's series also estimates ecliptic longitude and latitude. Let $`T=d/3652
 \begin{aligned}\lambda&=218.32+481267.881T+\sum_{j\in L}A_j\sin(\phi_j+w_jT)\\\beta&=\sum_{j\in B}A_j\sin(\phi_j+w_jT)\\\pi_p&=0.9508+\sum_{j\in P}A_j\cos(\phi_j+w_jT)\\R_m&=6378.14/\sin\pi_p\\\mathbf u&=[\cos\beta\cos\lambda,\ \cos\beta\sin\lambda,\ \sin\beta]^T\\\mathbf s_m&=R_m\begin{bmatrix}1&0&0\\0&0.9175&-0.3978\\0&0.3978&0.9175\end{bmatrix}\mathbf u\end{aligned}\tag{81}
 ```
 
-**Implementation Reference — FOR-011, Equation (81).** `math/propagation/forces.mjs::days` (lines 61–61); `math/propagation/forces.mjs::approximateMoon` (lines 68–75). Uses `MOON_SERIES` in `math/constants/profiles.mjs`; the rounded obliquity coefficients are inherited and do not form an exactly orthogonal matrix. **Status:** Potential Concern (stated scope).
+**Implementation Reference — FOR-011, Equation (81).** `math/propagation/forces.mjs::days` (lines 61–61); `math/propagation/forces.mjs::approximateMoon` (lines 68–75). Uses `MOON_SERIES` in `math/foundations/constants/profiles.mjs`; the rounded obliquity coefficients are inherited and do not form an exactly orthogonal matrix. **Status:** Potential Concern (stated scope).
 
 
 The exact coefficient rows used by the current model are listed here. They are inherited from `math/constants/shared.js` and stored in the portable constants snapshot.
@@ -1937,7 +1937,7 @@ Let $`\mathbf r^-`$ and $`\mathbf v^-`$ be the position (km) and velocity (km/s)
 \mathbf r^+=\mathbf r^-,\qquad \mathbf v^+=\mathbf v^-+\Delta\mathbf v_{ECI},\qquad \Delta\mathbf v_{ECI}=Q^T\Delta\mathbf v_{RIC} \tag{131}
 ```
 
-**Implementation Reference — MAN-001, Equation (131).** `math/maneuvers.mjs::applyImpulse` (lines 12–22). Uses the pre-burn basis, adds the velocity increment and recomputes the complete orbital elements using Equations (38)–(48). ECI impulses also work when the initial orbit has no defined RIC plane. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-001, Equation (131).** `math/maneuvers/maneuvers.mjs::applyImpulse` (lines 12–22). Uses the pre-burn basis, adds the velocity increment and recomputes the complete orbital elements using Equations (38)–(48). ECI impulses also work when the initial orbit has no defined RIC plane. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 A positive radial component pushes away from the central body. A positive in-track component pushes perpendicular to the radius in the direction of orbital motion. A positive cross-track component pushes along the angular momentum direction. In an eccentric orbit, the in-track axis is not generally parallel to velocity; a strictly prograde burn uses the unit velocity vector instead. The user may combine all three components without being limited to these named directions.
 
@@ -1948,7 +1948,7 @@ To understand why a burn changes the orbit, subtract the original specific energ
 \Delta\epsilon=\mathbf v^-\cdot\Delta\mathbf v+\tfrac12\Delta\mathbf v\cdot\Delta\mathbf v,\qquad \Delta\mathbf h=\mathbf r^-\times\Delta\mathbf v \tag{132}
 ```
 
-**Implementation Reference — MAN-002, Equation (132).** `math/maneuvers.mjs::applyImpulse` (lines 12–22). Reports energy change in km²/s² and angular momentum change in km²/s. The post-burn elements are recomputed, not obtained by adding approximate element increments. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-002, Equation (132).** `math/maneuvers/maneuvers.mjs::applyImpulse` (lines 12–22). Reports energy change in km²/s² and angular momentum change in km²/s. The post-burn elements are recomputed, not obtained by adding approximate element increments. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 The new energy determines whether the osculating orbit is bound, parabolic or hyperbolic. If the burn removes all transverse velocity, the result is a radial orbit with no defined orbital plane. Even a large burn can be handled by the Cartesian update; the appropriate conic propagation method must then be selected. A mathematically valid orbit can still intersect a planetary surface, so propagation must separately enforce physical constraints.
 
@@ -1965,7 +1965,7 @@ To derive the first three relationships, differentiate $`p=h^2/\mu`$, $`a=-\mu/(
 \begin{aligned}\dot p&=\frac{2pr}{h}T,\\\dot a&=\frac{2a^2}{h}\left(e\sin\nu\,R+\frac{p}{r}T\right),\\\dot e&=\frac{p\sin\nu\,R+[(p+r)\cos\nu+re]T}{h}.\end{aligned} \tag{133}
 ```
 
-**Implementation Reference — MAN-003, Equation (133).** `math/maneuvers.mjs::gaussVariation` (lines 25–36). Returns the contribution from the applied acceleration to the rates. When inputs are small velocity increments instead, the same map returns first-order element changes. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-003, Equation (133).** `math/maneuvers/maneuvers.mjs::gaussVariation` (lines 25–36). Returns the contribution from the applied acceleration to the rates. When inputs are small velocity increments instead, the same map returns first-order element changes. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 A normal acceleration tilts the angular momentum vector. Its derivative has a component $`-rN\hat{\mathbf I}`$ perpendicular to the plane normal. Project this direction onto the two directions associated with changing inclination and node longitude. Their scale factors are 1 and $`\sin i`$, respectively. This gives the first two angular rates below.
 
@@ -1976,7 +1976,7 @@ For the in-plane periapsis rotation, differentiate the eccentricity vector of Eq
 \begin{aligned}\dot i&=\frac{r\cos u}{h}N,\qquad \dot\Omega=\frac{r\sin u}{h\sin i}N,\\g&=\frac{-p\cos\nu\,R+(p+r)\sin\nu\,T}{he},\\\dot\omega&=g-\cos i\,\dot\Omega,\qquad \dot\nu_{p}=-g.\end{aligned} \tag{134}
 ```
 
-**Implementation Reference — MAN-004, Equation (134).** `math/maneuvers.mjs::gaussVariation` (lines 25–36). Classical elements require a resolved nonradial, noncircular, nonequatorial, nonparabolic state. The implementation rejects eccentricity or absolute sine of inclination below 1e-8, and unresolved semimajor axis. Near these limits the map may still be poorly conditioned. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-004, Equation (134).** `math/maneuvers/maneuvers.mjs::gaussVariation` (lines 25–36). Classical elements require a resolved nonradial, noncircular, nonequatorial, nonparabolic state. The implementation rejects eccentricity or absolute sine of inclination below 1e-8, and unresolved semimajor axis. Near these limits the map may still be poorly conditioned. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 When applying these formulas to an ideal small impulse, replace the acceleration components R, T, N with the corresponding velocity increments in km/s. The rates become estimates of changes in the elements. The estimate neglects the variation of the coefficients during the change. It is not an exact finite-burn update. Use Equation (131) to obtain the actual resulting orbit, especially near circular, equatorial or parabolic states.
 
@@ -1989,7 +1989,7 @@ A single impulse cannot move the spacecraft to another position. If the desired 
 \Delta\mathbf v=\mathbf v_{desired}-\mathbf v^-,\qquad \|\mathbf r_{desired}-\mathbf r^-\|\leq\varepsilon_r \tag{135}
 ```
 
-**Implementation Reference — MAN-005, Equation (135).** `math/maneuvers.mjs::targetOrbitImpulse` (lines 38–43). Checks position compatibility (default 1 mm) before applying the velocity difference. A nonzero position tolerance allows an approximate geometric match; the actual post-burn position remains unchanged. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-005, Equation (135).** `math/maneuvers/maneuvers.mjs::targetOrbitImpulse` (lines 38–43). Checks position compatibility (default 1 mm) before applying the velocity difference. A nonzero position tolerance allows an approximate geometric match; the actual post-burn position remains unchanged. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 For a pure plane change, choose the desired unit angular momentum direction $`\hat{\mathbf h}_d`$. The radius direction $`\hat{\mathbf R}`$ must lie in both planes; the burn therefore occurs on the intersection line of the planes. The original radial speed $`v_R`$ remains unchanged, and the new transverse direction is perpendicular to both the desired normal and the radius. Let $`v_I`$ be the original positive transverse speed.
 
@@ -1998,7 +1998,7 @@ For a pure plane change, choose the desired unit angular momentum direction $`\h
 \mathbf v^+=v_R\hat{\mathbf R}+v_I\frac{\hat{\mathbf h}_d\times\hat{\mathbf R}}{\|\hat{\mathbf h}_d\times\hat{\mathbf R}\|},\qquad \Delta\mathbf v=\mathbf v^+-\mathbf v^- \tag{136}
 ```
 
-**Implementation Reference — MAN-006, Equation (136).** `math/maneuvers.mjs::planeChangeImpulse` (lines 45–52). Rejects a desired plane that does not contain the current position within a dimensionless dot-product tolerance of 1e-12. Preserves radial and transverse speed; the normalized cross product defines the actual plane to numerical tolerance. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-006, Equation (136).** `math/maneuvers/maneuvers.mjs::planeChangeImpulse` (lines 45–52). Rejects a desired plane that does not contain the current position within a dimensionless dot-product tolerance of 1e-12. Preserves radial and transverse speed; the normalized cross product defines the actual plane to numerical tolerance. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 Inclination changes and changes in node longitude are special cases of plane changes. The angle between two unit plane normals can be calculated with their dot product and cross product. A change in node longitude alone is not generally the same as the angle between the two planes. If the two velocity vectors have magnitudes $`v_1,v_2`$ and angle $`\beta`$ between them, the law of cosines gives the impulse magnitude. Rearranging the squared magnitude with $`1-\cos\beta=2\sin^2(\beta/2)`$ avoids cancellation for small angles. For equal speeds it reduces to the familiar $`2v_1\sin(\beta/2)`$.
 
@@ -2007,7 +2007,7 @@ Inclination changes and changes in node longitude are special cases of plane cha
 \|\Delta\mathbf v\|=\sqrt{(v_2-v_1)^2+4v_1v_2\sin^2(\beta/2)} \tag{137}
 ```
 
-**Implementation Reference — MAN-007, Equation (137).** `math/maneuvers.mjs::combinedBurnMagnitude` (lines 53–57). Speeds in km/s; angle in [0, pi] rad. This is the angle between velocities, not necessarily the plane angle for eccentric motion with nonzero radial velocity. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombined` (lines 168–205).
+**Implementation Reference — MAN-007, Equation (137).** `math/maneuvers/maneuvers.mjs::combinedBurnMagnitude` (lines 53–57). Speeds in km/s; angle in [0, pi] rad. This is the angle between velocities, not necessarily the plane angle for eccentric motion with nonzero radial velocity. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombined` (lines 168–205).
 
 ### 12.4 Hohmann transfers
 
@@ -2018,14 +2018,14 @@ A Hohmann transfer joins two circular orbits with an ellipse tangent to both. It
 \begin{aligned}a_t&=(r_1+r_2)/2,\qquad t_f=\pi\sqrt{a_t^3/\mu},\\v_j&=\sqrt{\mu/r_j},\qquad v_{tj}=\sqrt{\mu(2/r_j-1/a_t)},\quad j=1,2.\end{aligned} \tag{138}
 ```
 
-**Implementation Reference — MAN-008, Equation (138).** `math/maneuvers.mjs::hohmannTransfer` (lines 58–65). Evaluates equivalent scaled transfer-speed formulas; all radii are km, speeds km/s and time s. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 19–58).
+**Implementation Reference — MAN-008, Equation (138).** `math/maneuvers/maneuvers.mjs::hohmannTransfer` (lines 58–65). Evaluates equivalent scaled transfer-speed formulas; all radii are km, speeds km/s and time s. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 19–58).
 
 <!-- @eq MAN-009 -->
 ```math
 \Delta v_1=v_{t1}-v_1,\quad \Delta v_2=v_2-v_{t2},\quad \Delta V=|\Delta v_1|+|\Delta v_2| \tag{139}
 ```
 
-**Implementation Reference — MAN-009, Equation (139).** `math/maneuvers.mjs::hohmannTransfer` (lines 58–65). Positive is transverse/prograde for circular or tangential apsis motion; negative is retrograde. The total cost is the sum of magnitudes. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 19–58).
+**Implementation Reference — MAN-009, Equation (139).** `math/maneuvers/maneuvers.mjs::hohmannTransfer` (lines 58–65). Positive is transverse/prograde for circular or tangential apsis motion; negative is retrograde. The total cost is the sum of magnitudes. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 19–58).
 
 Raising an orbit takes two positive tangential impulses; lowering an orbit takes two negative ones. Hohmann transfers assume an unperturbed point-mass gravity field, instantaneous burns and circular endpoints. The formula is not a general solution for arbitrary transfer positions or flight times. At an apsis, a tangential burn can also circularize a noncircular orbit: set the velocity to the local circular speed in the intended orbital plane, using Equation (135) for the general velocity-difference operation.
 
@@ -2038,7 +2038,7 @@ A transfer changes orbits. A rendezvous also requires the two spacecraft to arri
 \begin{aligned}\phi_d&=\mathrm{wrap}(n_t t_f-\pi,2\pi),\quad q=n_c-n_t,\\t_w&=\frac{\mathrm{wrap}(\mathrm{sign}(q)(\phi_d-\phi),2\pi)}{|q|},\quad t_a=t_w+t_f.\end{aligned} \tag{140}
 ```
 
-**Implementation Reference — MAN-010, Equation (140).** `math/maneuvers.mjs::coplanarRendezvous` (lines 67–74). Equal or numerically indistinguishable angular rates return a same-rate diagnostic; no finite wait is inferred. Applies to same-direction coplanar circular orbits. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 179–244).
+**Implementation Reference — MAN-010, Equation (140).** `math/maneuvers/maneuvers.mjs::coplanarRendezvous` (lines 67–74). Equal or numerically indistinguishable angular rates return a same-rate diagnostic; no finite wait is inferred. Applies to same-direction coplanar circular orbits. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 179–244).
 
 When both spacecraft are on the same circular orbit, their phase does not change naturally. A phasing maneuver temporarily changes the chase orbital period. The chase completes k revolutions on a tangent ellipse and returns to the departure point. The target must move through $`2\pi k+\phi`$ during this time, so the phasing period follows by dividing by k and the target's angular rate. Choose the signed phase in the interval (-pi, pi]. Other choices of complete target revolutions can produce other phasing solutions.
 
@@ -2047,14 +2047,14 @@ When both spacecraft are on the same circular orbit, their phase does not change
 P_p=\frac{2\pi+\phi/k}{n_t},\qquad t_f=kP_p,\qquad a_p=\sqrt[3]{\mu(P_p/2\pi)^2},\qquad r_p=\min(r,2a_p-r) \tag{141}
 ```
 
-**Implementation Reference — MAN-011, Equation (141).** `math/maneuvers.mjs::coorbitalPhasing` (lines 76–85). k is a positive integer. Rejects a phasing orbit whose periapsis is at or below the specified minimum radius. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 313–374).
+**Implementation Reference — MAN-011, Equation (141).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 76–85). k is a positive integer. Rejects a phasing orbit whose periapsis is at or below the specified minimum radius. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 313–374).
 
 <!-- @eq MAN-012 -->
 ```math
 v_p=\sqrt{\mu(2/r-1/a_p)},\quad \Delta v_1=v_p-\sqrt{\mu/r},\quad \Delta v_2=-\Delta v_1,\quad \Delta V=2|\Delta v_1| \tag{142}
 ```
 
-**Implementation Reference — MAN-012, Equation (142).** `math/maneuvers.mjs::coorbitalPhasing` (lines 76–85). A positive phase increases the period so the target can catch up; a negative phase decreases it. The second burn restores the initial circular speed. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 313–374).
+**Implementation Reference — MAN-012, Equation (142).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 76–85). A positive phase increases the period so the target can catch up; a negative phase decreases it. The second burn restores the initial circular speed. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 313–374).
 
 ### 12.6 Executing a sequence of impulses
 
@@ -2065,7 +2065,7 @@ A maneuver plan is a list of burn times and velocity increments. To execute the 
 \mathbf s_j^-=\mathcal P(\mathbf s_{j-1}^+,t_j-t_{j-1}),\qquad \mathbf s_j^+=\begin{bmatrix}\mathbf r_j^-\\\mathbf v_j^-+\Delta\mathbf v_j\end{bmatrix},\qquad \Delta V=\sum_j\|\Delta\mathbf v_j\| \tag{143}
 ```
 
-**Implementation Reference — MAN-013, Equation (143).** `math/maneuvers.mjs::executeManeuvers` (lines 87–112). Runs each coast with the common propagation service. Refuses out-of-order burn times, stops on unavailable states or insufficient propellant, and retains achieved states and burn records. Coincident burn times execute in list order. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-013, Equation (143).** `math/maneuvers/maneuvers.mjs::executeManeuvers` (lines 87–112). Runs each coast with the common propagation service. Refuses out-of-order burn times, stops on unavailable states or insufficient propellant, and retains achieved states and burn records. Coincident burn times execute in list order. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 A rendezvous is verified by comparing independently propagated states at the same actual time. Let $`\varepsilon_r`$ and $`\varepsilon_v`$ be the allowed position and velocity errors in km and km/s. A successful result must meet both tolerances. A plan designed for a point-mass field may miss the target when propagated with perturbations. In that case the residuals indicate the need for a revised plan, rather than changing the calculated state to the desired state.
 
@@ -2074,7 +2074,7 @@ A rendezvous is verified by comparing independently propagated states at the sam
 \delta r=\|\mathbf r_C-\mathbf r_T\|,\quad \delta v=\|\mathbf v_C-\mathbf v_T\|,\qquad \delta r\leq\varepsilon_r\ \text{and}\ \delta v\leq\varepsilon_v \tag{144}
 ```
 
-**Implementation Reference — MAN-014, Equation (144).** `math/maneuvers.mjs::rendezvousResidual` (lines 113–119). Requires two successful states with matching elapsed time and absolute epoch. Default position and velocity tolerances are 1 mm and 1 micrometer/s, respectively. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-014, Equation (144).** `math/maneuvers/maneuvers.mjs::rendezvousResidual` (lines 113–119). Requires two successful states with matching elapsed time and absolute epoch. Default position and velocity tolerances are 1 mm and 1 micrometer/s, respectively. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 When a propulsion model is used, the spacecraft mass changes at an impulse. If the physical cross-sectional area A is fixed, the area-to-mass ratio used in the drag and radiation-pressure equations changes too. Let $`m_0`$ and $`m`$ be the initial and current mass (kg). The propulsion equations appear in Section 14.
 
@@ -2083,7 +2083,7 @@ When a propulsion model is used, the spacecraft mass changes at an impulse. If t
 \left(\frac A m\right)_{current}=\left(\frac A m\right)_0\frac{m_0}{m} \tag{145}
 ```
 
-**Implementation Reference — MAN-015, Equation (145).** `math/maneuvers.mjs::executeManeuvers` (lines 87–112). Requires an explicit initial area-to-mass ratio in m²/kg when propulsion and drag or solar radiation pressure are enabled. Recomputes it for each coast; area is assumed constant. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-015, Equation (145).** `math/maneuvers/maneuvers.mjs::executeManeuvers` (lines 87–112). Requires an explicit initial area-to-mass ratio in m²/kg when propulsion and drag or solar radiation pressure are enabled. Recomputes it for each coast; area is assumed constant. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 ### 12.7 Three-dimensional transfer plans
 
@@ -2094,7 +2094,7 @@ For a combined Hohmann and plane change, let $`\hat{\mathbf R}_1`$ point toward 
 \Delta\mathbf v_1=v_{t1}\hat{\mathbf I}_t-\mathbf v^-,\qquad \Delta\mathbf v_2=v_{t2}\hat{\mathbf I}_t-v_2\hat{\mathbf I}_2 \tag{146}
 ```
 
-**Implementation Reference — MAN-016, Equation (146).** `math/maneuvers.mjs::planHohmann` (lines 122–133). Uses actual circular initial state and desired plane; checks the line of apsides and minimum radius. Returns timed inertial burn vectors and desired endpoint. Supports plane changes at departure or arrival, not an optimized split-plane transfer. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombinedOptions` (lines 207–241).
+**Implementation Reference — MAN-016, Equation (146).** `math/maneuvers/maneuvers.mjs::planHohmann` (lines 122–133). Uses actual circular initial state and desired plane; checks the line of apsides and minimum radius. Returns timed inertial burn vectors and desired endpoint. Supports plane changes at departure or arrival, not an optimized split-plane transfer. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombinedOptions` (lines 207–241).
 
 For a rendezvous between two different circular radii in the same plane, express the target's unit position along the chase's initial radial and transverse axes. The inverse tangent gives the target angle relative to chase; reverse its sign to follow the phase convention above. Calculate the wait using Equation (140), then rotate the chase's circular state through the waiting angle to obtain the departure state.
 
@@ -2103,7 +2103,7 @@ For a rendezvous between two different circular radii in the same plane, express
 \phi=\mathrm{atan2}(-\hat{\mathbf r}_T\cdot\hat{\mathbf I}_C,\hat{\mathbf r}_T\cdot\hat{\mathbf R}_C),\qquad \theta_w=n_c t_w \tag{147}
 ```
 
-**Implementation Reference — MAN-017, Equation (147).** `math/maneuvers.mjs::planCircularRendezvous` (lines 135–147). Checks matching initial times, circularity, and same-direction coplanarity. Creates the departure state from the waiting angle and invokes the Hohmann plan. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-017, Equation (147).** `math/maneuvers/maneuvers.mjs::planCircularRendezvous` (lines 135–147). Checks matching initial times, circularity, and same-direction coplanarity. Creates the departure state from the waiting angle and invokes the Hohmann plan. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 A co-orbital phasing plan uses the same phase definition, but the first burn occurs at the initial location. After k complete phasing revolutions, the chase returns to that point with its phasing speed. The opposite impulse restores its original velocity.
 
@@ -2112,7 +2112,7 @@ A co-orbital phasing plan uses the same phase definition, but the first burn occ
 \Delta\mathbf v_1=\Delta v_1\hat{\mathbf I}_C,\qquad \Delta\mathbf v_2=-\Delta\mathbf v_1 \tag{148}
 ```
 
-**Implementation Reference — MAN-018, Equation (148).** `math/maneuvers.mjs::planCoorbitalPhasing` (lines 149–160). Checks matching initial time, plane, circularity and radius within tolerance. Outputs both inertial burn vectors and end time. Exact phasing assumes identical circular radii. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-018, Equation (148).** `math/maneuvers/maneuvers.mjs::planCoorbitalPhasing` (lines 149–160). Checks matching initial time, plane, circularity and radius within tolerance. Outputs both inertial burn vectors and end time. Exact phasing assumes identical circular radii. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 ### 12.8 Designing an impulse with Gauss equations
 
@@ -2123,7 +2123,7 @@ The Gauss equations are linear in the three maneuver components. Select three in
 G\Delta\mathbf v_{RIC}=\mathbf b \tag{149}
 ```
 
-**Implementation Reference — MAN-019, Equation (149).** `math/maneuvers.mjs::planGaussImpulse` (lines 163–173). Uses scaled partial pivoting (Equations (19)–(21)), rejects singular or small pivots and an impulse above the caller-supplied maximum magnitude. Returns first-order predicted changes and the actual post-burn elements from Equation (131); a planned result is not a guarantee of achieving the desired changes exactly. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-019, Equation (149).** `math/maneuvers/maneuvers.mjs::planGaussImpulse` (lines 163–173). Uses scaled partial pivoting (Equations (19)–(21)), rejects singular or small pivots and an impulse above the caller-supplied maximum magnitude. Returns first-order predicted changes and the actual post-burn elements from Equation (131); a planned result is not a guarantee of achieving the desired changes exactly. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 ### 12.9 Applicability and verification
 
@@ -2219,7 +2219,7 @@ The previous sections calculate the required change in velocity. Propulsion dete
 \Delta V=\frac{I_{sp}g_0}{1000}\ln\left(\frac{m_0}{m_f}\right) \tag{157}
 ```
 
-**Implementation Reference — PRP-001, Equation (157).** `math/propulsion.mjs::rocketDeltaV` (lines 4–9). Requires positive mass, specific impulse and reference gravity, with final mass no greater than initial mass. Uses a stable logarithm near equal masses. **Status:** Confirmed Correct (stated mathematical and test scope). Related course formula: `study/test-1-practice/test-1-propulsion-problems.js::availableDv` (lines 335–353), with delta-v in m/s.
+**Implementation Reference — PRP-001, Equation (157).** `math/propulsion/propulsion.mjs::rocketDeltaV` (lines 4–9). Requires positive mass, specific impulse and reference gravity, with final mass no greater than initial mass. Uses a stable logarithm near equal masses. **Status:** Confirmed Correct (stated mathematical and test scope). Related course formula: `study/test-1-practice/test-1-propulsion-problems.js::availableDv` (lines 335–353), with delta-v in m/s.
 
 To estimate the propellant required for a commanded impulse, rearrange the rocket equation for final mass. The propellant used is the difference between initial and final mass. A spacecraft cannot consume its dry mass $`m_d`$ (kg). The available ideal delta-v is the rocket equation evaluated at dry mass.
 
@@ -2228,7 +2228,7 @@ To estimate the propellant required for a commanded impulse, rearrange the rocke
 m_f=m_0e^{-1000\Delta V/(I_{sp}g_0)},\quad m_{used}=m_0-m_f,\quad \Delta V\leq\frac{I_{sp}g_0}{1000}\ln(m_0/m_d) \tag{158}
 ```
 
-**Implementation Reference — PRP-002, Equation (158).** `math/propulsion.mjs::impulsePropellant` (lines 10–17). Returns estimated final mass, propellant used and feasibility. An infeasible result is not executed by the sequence service. Evaluates small mass changes with expm1 to reduce cancellation. **Status:** Confirmed Correct (stated mathematical and test scope). Related course formula: `study/test-1-practice/test-1-propulsion-problems.js::propellantBudget` (lines 381–402), with delta-v in m/s.
+**Implementation Reference — PRP-002, Equation (158).** `math/propulsion/propulsion.mjs::impulsePropellant` (lines 10–17). Returns estimated final mass, propellant used and feasibility. An infeasible result is not executed by the sequence service. Evaluates small mass changes with expm1 to reduce cancellation. **Status:** Confirmed Correct (stated mathematical and test scope). Related course formula: `study/test-1-practice/test-1-propulsion-problems.js::propellantBudget` (lines 381–402), with delta-v in m/s.
 
 If thrust F (newtons) and specific impulse are constant, the magnitude of the mass-flow rate is thrust divided by effective exhaust speed. The estimated burn time equals propellant consumed divided by this rate. Acceleration increases as the spacecraft becomes lighter. The initial and final thrust accelerations below are in km/s².
 
@@ -2237,7 +2237,7 @@ If thrust F (newtons) and specific impulse are constant, the magnitude of the ma
 \dot m_{used}=\frac{F}{I_{sp}g_0},\quad t_b=\frac{m_0-m_f}{\dot m_{used}},\quad a_0=\frac{F}{1000m_0},\quad a_f=\frac{F}{1000m_f} \tag{159}
 ```
 
-**Implementation Reference — PRP-003, Equation (159).** `math/propulsion.mjs::constantThrustEstimate` (lines 18–23). Estimates mass flow (kg/s), duration (s) and endpoint acceleration magnitudes. This is not integration of a finite thrust trajectory. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — PRP-003, Equation (159).** `math/propulsion/propulsion.mjs::constantThrustEstimate` (lines 18–23). Estimates mass flow (kg/s), duration (s) and endpoint acceleration magnitudes. This is not integration of a finite thrust trajectory. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 Propellant accounting treats each impulse as instantaneous with constant specific impulse. The area-to-mass update in Equation (145) accounts for the changed mass during subsequent coasts if required by the force model. The rocket equation and estimated duration do not account for minimum impulse bit, attitude slew, engine throttling, thrust limits during a specified time window, or losses in a real trajectory.
 
@@ -2410,7 +2410,7 @@ A ground track is the path of the point directly below the spacecraft on a spher
 \mathbf u=Q\frac{\mathbf r}{\|\mathbf r\|},\quad \phi=\mathrm{atan2}(u_z,\sqrt{u_x^2+u_y^2}),\quad \lambda=\mathrm{atan2}(u_y,u_x) \tag{170}
 ```
 
-**Implementation Reference — GND-001, Equation (170).** `math/ground-track.mjs::groundTrackPoint` (lines 9–16). Uses the Earth frame at the specified epoch, or an explicitly supplied rotation angle. Returns null longitude at a pole. Related course/lesson implementation: `tools/inertial-frame/ground-track/ground-track-math.js::subSatellitePoint` (lines 93–105). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — GND-001, Equation (170).** `math/ground-track/ground-track.mjs::groundTrackPoint` (lines 9–16). Uses the Earth frame at the specified epoch, or an explicitly supplied rotation angle. Returns null longitude at a pole. Related course/lesson implementation: `tools/inertial-frame/ground-track/ground-track-math.js::subSatellitePoint` (lines 93–105). **Status:** Confirmed Correct (stated scope).
 
 A constant-rate Earth model is useful when teaching the effect of rotation separately from astronomical time. Let θ be the eastward Earth rotation angle, ω the constant rate (rad/s), and t elapsed seconds. The angle is wrapped into a full turn. This model may be selected instead of the epoch-dependent sidereal rotation.
 
@@ -2419,7 +2419,7 @@ A constant-rate Earth model is useful when teaching the effect of rotation separ
 \theta(t)=\theta_0+\omega t\pmod{2\pi} \tag{171}
 ```
 
-**Implementation Reference — GND-002, Equation (171).** `math/ground-track.mjs::uniformEarthAngle` (lines 18–21). The input θ₀ is the angle at t = 0. Related course/lesson implementation: `tools/inertial-frame/ground-track/ground-track-math.js::earthTurn` (lines 78–78). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — GND-002, Equation (171).** `math/ground-track/ground-track.mjs::uniformEarthAngle` (lines 18–21). The input θ₀ is the angle at t = 0. Related course/lesson implementation: `tools/inertial-frame/ground-track/ground-track-math.js::earthTurn` (lines 78–78). **Status:** Confirmed Correct (stated scope).
 
 An ascending node is the crossing from south to north; a descending node is the opposite crossing. In an inclined ellipse the argument of latitude u equals argument of periapsis ω plus true anomaly ν. Thus u is zero at the ascending node and π at the descending node. Convert each node anomaly to eccentric anomaly E and then mean anomaly M. Mean anomaly advances uniformly at rate n. The modulo operation gives the elapsed angle since the most recent ascending node. The quantities a, e, p and P are semimajor axis, eccentricity, semilatus rectum and period. An equatorial orbit has no distinct ascending node.
 
@@ -2428,7 +2428,7 @@ An ascending node is the crossing from south to north; a descending node is the 
 \begin{aligned}\nu_A&=-\omega,\quad \nu_D=\pi-\omega,\quad E(\nu)=\mathrm{atan2}(\sqrt{1-e^2}\sin\nu,e+\cos\nu)\\M&=E-e\sin E,\quad P=2\pi/n,\quad t_{since,A}=\frac{(M-M_A)\bmod 2\pi}{n}\\r_A&=p/(1+e\cos\omega),\quad r_D=p/(1-e\cos\omega)\end{aligned} \tag{172}
 ```
 
-**Implementation Reference — GND-003, Equation (172).** `math/ground-track.mjs::groundTrackNodes` (lines 23–33). Returns strictly future node times and the previous ascending-node elapsed time; no node for equatorial geometry. Related course/lesson implementation: `tools/inertial-frame/ground-track/ground-track-math.js::lastAscendingNode` (lines 82–89); `tools/inertial-frame/ground-track/ground-track-math.js::nodeRadii` (lines 57–57). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — GND-003, Equation (172).** `math/ground-track/ground-track.mjs::groundTrackNodes` (lines 23–33). Returns strictly future node times and the previous ascending-node elapsed time; no node for equatorial geometry. Related course/lesson implementation: `tools/inertial-frame/ground-track/ground-track-math.js::lastAscendingNode` (lines 82–89); `tools/inertial-frame/ground-track/ground-track-math.js::nodeRadii` (lines 57–57). **Status:** Confirmed Correct (stated scope).
 
 After a complete unperturbed revolution, the inertial position is the same. Earth has rotated by ω times the period, so the unwrapped change in longitude is negative. The same ground track repeats after an integer number of orbital periods if the total Earth rotation is an integer number of turns. Precession, drag and nonuniform rotation can change this result.
 
@@ -2437,9 +2437,9 @@ After a complete unperturbed revolution, the inertial position is the same. Eart
 \Delta\lambda=-\omega P,\quad N\omega P=2\pi k\quad\text{(repeat condition)} \tag{173}
 ```
 
-**Implementation Reference — GND-004, Equation (173).** `math/ground-track.mjs::groundTrackLongitudeShift` (lines 35–39). The function returns the signed shift; the repeat condition is its mathematical consequence, not a repeat-orbit search algorithm. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — GND-004, Equation (173).** `math/ground-track/ground-track.mjs::groundTrackLongitudeShift` (lines 35–39). The function returns the signed shift; the repeat condition is its mathematical consequence, not a repeat-orbit search algorithm. **Status:** Confirmed Correct (stated scope).
 
-`math/ground-track.mjs::sampleGroundTrack` obtains position and velocity at the specified elapsed times from the propagation service, then applies Equation (170). A stopped trajectory retains its actual final state time. It does not generate valid points after a propagation failure. Longitude is wrapped, so a plotted polyline should split at the map seam rather than draw across the map. A uniform-rotation ground-track test can also be evaluated independently of the sidereal time model.
+`math/ground-track/ground-track.mjs::sampleGroundTrack` obtains position and velocity at the specified elapsed times from the propagation service, then applies Equation (170). A stopped trajectory retains its actual final state time. It does not generate valid points after a propagation failure. Longitude is wrapped, so a plotted polyline should split at the map seam rather than draw across the map. A uniform-rotation ground-track test can also be evaluated independently of the sidereal time model.
 
 ### 16.2 Solar, sidereal and synodic periods
 
@@ -2450,7 +2450,7 @@ A mean solar day is the time between two successive passages of the mean Sun acr
 \omega_{orbit}=2\pi/Y,\quad \omega_{spin}=2\pi/D+\omega_{orbit},\quad D_{sid}=2\pi/\omega_{spin},\quad \Delta\theta=D\omega_{orbit} \tag{174}
 ```
 
-**Implementation Reference — CEL-001, Equation (174).** `math/celestial.mjs::solarSiderealPeriods` (lines 10–15). Ideal mean-Sun relationship; not a precision Earth rotation time standard. Related source: `tools/frames-and-time/solar-sidereal-day/solar-sidereal-day-math.js::SIDEREAL_DAY / SPIN_RATE / EXTRA_ROTATION_PER_DAY` (lines 16–26). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — CEL-001, Equation (174).** `math/celestial/celestial.mjs::solarSiderealPeriods` (lines 10–15). Ideal mean-Sun relationship; not a precision Earth rotation time standard. Related source: `tools/frames-and-time/solar-sidereal-day/solar-sidereal-day-math.js::SIDEREAL_DAY / SPIN_RATE / EXTRA_ROTATION_PER_DAY` (lines 16–26). **Status:** Confirmed Correct (stated scope).
 
 The synodic period is the interval between repeated alignments of two bodies undergoing uniform angular motion in the same direction. Their relative angular rate is the difference between their rates. The Moon therefore takes longer to return to the same phase relative to the Sun than to complete a revolution relative to inertial axes. Use the same units for both periods; equal rates yield no finite repeat time.
 
@@ -2459,7 +2459,7 @@ The synodic period is the interval between repeated alignments of two bodies und
 P_{syn}=\frac{1}{|1/P_1-1/P_2|} \tag{175}
 ```
 
-**Implementation Reference — CEL-002, Equation (175).** `math/celestial.mjs::synodicPeriod` (lines 17–21). Returns null for equal rates. Actual lunar phase intervals vary with orbital geometry. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — CEL-002, Equation (175).** `math/celestial/celestial.mjs::synodicPeriod` (lines 17–21). Returns null for equal rates. Actual lunar phase intervals vary with orbital geometry. **Status:** Confirmed Correct (stated scope).
 
 ### 16.3 Time-dependent Sun–Earth–Moon geometry
 
@@ -2470,7 +2470,7 @@ The solar and lunar position series in the force-model chapter give Earth-center
 \begin{aligned}\psi&=\angle(\mathbf s,\mathbf m),\quad\alpha=\angle(\mathbf s-\mathbf m,-\mathbf m),\quad f=\cos^2(\alpha/2)\\\mathbf s_e&=R_x(-\epsilon)\mathbf s,\quad\mathbf m_e=R_x(-\epsilon)\mathbf m,\quad\Delta\lambda_e=(\lambda_{m,e}-\lambda_{s,e})\bmod 2\pi\end{aligned} \tag{176}
 ```
 
-**Implementation Reference — CEL-003, Equation (176).** `math/celestial.mjs::lunarPhaseGeometry` (lines 25–32); `math/celestial.mjs::separationAngle` (lines 23–23). Ideal illumination, no eclipse, light-time, apparent observer or limb corrections. Lunar phase and eclipse geometry are different concepts. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — CEL-003, Equation (176).** `math/celestial/celestial.mjs::lunarPhaseGeometry` (lines 25–32); `math/celestial/celestial.mjs::separationAngle` (lines 23–23). Ideal illumination, no eclipse, light-time, apparent observer or limb corrections. Lunar phase and eclipse geometry are different concepts. **Status:** Confirmed Correct (stated scope).
 
 To describe the motion relative to another origin, subtract that origin from every position vector. In a Sun-centered view Earth is at −s and the Moon is at m−s. In an Earth–Moon barycentric view, the origin is the common center of mass of Earth and Moon. Because gravitational parameter μ is proportional to mass, the barycenter b relative to Earth uses the same mass weighting. This is a translation, not a change in orientation. The vectors s, m and b are in km.
 
@@ -2479,7 +2479,7 @@ To describe the motion relative to another origin, subtract that origin from eve
 \mathbf r_{E/S}=-\mathbf s,\quad\mathbf r_{M/S}=\mathbf m-\mathbf s,\quad\mathbf b=\frac{\mu_M}{\mu_E+\mu_M}\mathbf m,\quad\mathbf r_{j/B}=\mathbf r_{j/E}-\mathbf b \tag{177}
 ```
 
-**Implementation Reference — CEL-004, Equation (177).** `math/celestial.mjs::sunEarthMoonGeometry` (lines 36–52). All three origins share the same axes. Uses explicit Earth and Moon gravitational parameters. The barycenter is computed from prescribed ephemerides, not by solving their mutual dynamics. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — CEL-004, Equation (177).** `math/celestial/celestial.mjs::sunEarthMoonGeometry` (lines 36–52). All three origins share the same axes. Uses explicit Earth and Moon gravitational parameters. The barycenter is computed from prescribed ephemerides, not by solving their mutual dynamics. **Status:** Confirmed Correct (stated scope).
 
 An observer fixed to Earth sees a different motion because Earth rotates. Use Q at the same epoch as the position series. A time history of these vectors can show the Moon circling Earth, the Earth–Moon system moving around the Sun, and the apparent daily motion of the Sun and Moon in Earth-fixed coordinates.
 
@@ -2488,7 +2488,7 @@ An observer fixed to Earth sees a different motion because Earth rotates. Use Q 
 \mathbf s_F=Q(t)\mathbf s,\qquad\mathbf m_F=Q(t)\mathbf m \tag{178}
 ```
 
-**Implementation Reference — CEL-005, Equation (178).** `math/celestial.mjs::sunEarthMoonGeometry` (lines 36–52). `sampleSunEarthMoon` evaluates the same geometry at a sequence of epochs. Custom position providers require declared model and common axes. No velocity or precision ephemeris claim is made. The reference checks verify the position series evaluation and coordinate geometry, not observational fidelity. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — CEL-005, Equation (178).** `math/celestial/celestial.mjs::sunEarthMoonGeometry` (lines 36–52). `sampleSunEarthMoon` evaluates the same geometry at a sequence of epochs. Custom position providers require declared model and common axes. No velocity or precision ephemeris claim is made. The reference checks verify the position series evaluation and coordinate geometry, not observational fidelity. **Status:** Confirmed Correct (stated scope).
 
 ### 16.4 Orbit-averaged J2 and Sun-synchronous orbits
 
@@ -2499,7 +2499,7 @@ The J2 acceleration in the force-model chapter arises from Earth's oblateness. I
 p=a(1-e^2),\quad n=\sqrt{\mu/a^3},\quad \dot\Omega=-\frac32J_2n(R/p)^2\cos i,\quad \dot\omega=\frac34J_2n(R/p)^2(5\cos^2 i-1) \tag{179}
 ```
 
-**Implementation Reference — SEC-001, Equation (179).** `math/secular.mjs::secularJ2Rates` (lines 11–18). Rates in rad/s. The individual angles are not defined in circular/equatorial singular cases; the function flags these. Independent Gauss-rate quadrature verifies the average. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::j2Rates` (lines 129–140). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-001, Equation (179).** `math/secular/secular.mjs::secularJ2Rates` (lines 11–18). Rates in rad/s. The individual angles are not defined in circular/equatorial singular cases; the function flags these. Independent Gauss-rate quadrature verifies the average. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::j2Rates` (lines 129–140). **Status:** Confirmed Correct (stated scope).
 
 A Sun-synchronous orbit precesses at the mean annual angular rate of the Sun, so the orbital plane maintains approximately the same orientation relative to the mean Sun. Solving the nodal-rate equation for inclination gives the required value. For positive J2 and positive annual solar rate, the cosine is negative and the orbit is retrograde. If its magnitude exceeds one the desired orbit is infeasible within this model.
 
@@ -2508,7 +2508,7 @@ A Sun-synchronous orbit precesses at the mean annual angular rate of the Sun, so
 \cos i=-\frac{2\dot\Omega_{Sun}}{3J_2n(R/p)^2},\qquad\dot\Omega_{Sun}=2\pi/Y \tag{180}
 ```
 
-**Implementation Reference — SEC-002, Equation (180).** `math/secular.mjs::sunSynchronousInclination` (lines 20–27). Explicit infeasibility, nonuniqueness and degenerate plane checks. Mean rate matching does not remove short-period variations. Related course/lesson implementation: `tools/inertial-frame/sun-synchronous/sun-synchronous-math.js::sunSyncCos` (lines 33–33); `tools/inertial-frame/sun-synchronous/sun-synchronous-math.js::sunSyncInclination` (lines 34–34). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-002, Equation (180).** `math/secular/secular.mjs::sunSynchronousInclination` (lines 20–27). Explicit infeasibility, nonuniqueness and degenerate plane checks. Mean rate matching does not remove short-period variations. Related course/lesson implementation: `tools/inertial-frame/sun-synchronous/sun-synchronous-math.js::sunSyncCos` (lines 33–33); `tools/inertial-frame/sun-synchronous/sun-synchronous-math.js::sunSyncInclination` (lines 34–34). **Status:** Confirmed Correct (stated scope).
 
 Local mean solar time at an ascending node follows from its longitude relative to the mean Sun. Let α be the right ascension of the mean Sun in the same axes as Ω. Their wrapped difference is converted to hours. The descending node is half a turn away, hence twelve hours apart. This is not apparent solar time and does not include the equation of time.
 
@@ -2517,7 +2517,7 @@ Local mean solar time at an ascending node follows from its longitude relative t
 L_A=(12+(12/\pi)\,\mathrm{wrap}_{\pi}(\Omega-\alpha))\bmod24,\quad L_D=(L_A+12)\bmod24 \tag{181}
 ```
 
-**Implementation Reference — SEC-003, Equation (181).** `math/secular.mjs::nodeMeanLocalTime` (lines 29–33). Returns hours in the range [0,24). Related course/lesson implementation: `tools/inertial-frame/sun-synchronous/sun-synchronous-math.js::nodeLocalTime` (lines 41–41). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-003, Equation (181).** `math/secular/secular.mjs::nodeMeanLocalTime` (lines 29–33). Returns hours in the range [0,24). Related course/lesson implementation: `tools/inertial-frame/sun-synchronous/sun-synchronous-math.js::nodeLocalTime` (lines 41–41). **Status:** Confirmed Correct (stated scope).
 
 ### 16.5 Orbit-averaged atmospheric decay
 
@@ -2528,7 +2528,7 @@ Drag removes orbital energy. A low periapsis can produce most of the drag during
 r_p=R+h_p,\quad r_a=R+h_a,\quad a=(r_p+r_a)/2,\quad e=(r_a-r_p)/(r_a+r_p) \tag{182}
 ```
 
-**Implementation Reference — SEC-004, Equation (182).** `math/secular.mjs::ellipseFromApsisAltitudes` (lines 35–39). Nonnegative, ordered altitudes are required. Related source: `tools/inertial-frame/perturbations/perturbations-math.js::elementsFromAltitudes` (lines 36–38). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-004, Equation (182).** `math/secular/secular.mjs::ellipseFromApsisAltitudes` (lines 35–39). Nonnegative, ordered altitudes are required. Related source: `tools/inertial-frame/perturbations/perturbations-math.js::elementsFromAltitudes` (lines 36–38). **Status:** Confirmed Correct (stated scope).
 
 For the averaged drag lesson assume a nonrotating atmosphere and a Kepler ellipse during one revolution. Let B be drag coefficient times area-to-mass ratio (m²/kg), ρ atmospheric density (kg/m³), E eccentric anomaly, q=1−e cos E, and P the Kepler period in seconds. The drag acceleration is opposite velocity with magnitude $`500B\rho v^2`$ in km/s² when v is in km/s. The energy derivative is velocity dotted with drag acceleration; differentiating energy $`-\mu/(2a)`$ gives the instantaneous rate of a. The angular momentum derivative is $`-500B\rho v\mathbf h`$. Differentiating $`e^2=1+2\mathcal E h^2/\mu^2`$ gives the rate of eccentricity for nonzero e, where energy is per unit mass. Substitute $`v^2=(\mu/a)(1+e\cos E)/q`$ and $`dt=q\,dE/n`$, then average over P. The code uses equally spaced midpoint samples in E. Let w=2π/N with N the number of samples, $`c_k=\cos((k+1/2)w)`$, $`q_k=1-ec_k`$ and $`\rho_k=\rho(aq_k-R)`$.
 
@@ -2537,7 +2537,7 @@ For the averaged drag lesson assume a nonrotating atmosphere and a Kepler ellips
 \begin{aligned}\langle\dot a\rangle&=-\frac{1000Ba^2 w}{P}\sum_{k=0}^{N-1}\rho_k\frac{(1+ec_k)^{3/2}}{\sqrt{q_k}}\\\langle\dot e\rangle&=-\frac{1000Ba(1-e^2)w}{P}\sum_{k=0}^{N-1}\rho_k c_k\sqrt{\frac{1+ec_k}{q_k}}\end{aligned} \tag{183}
 ```
 
-**Implementation Reference — SEC-005, Equation (183).** `math/secular.mjs::averagedDragRates` (lines 42–49). a rate in km/s, e rate in 1/s. The symmetric circular case sets average e rate to zero; the legacy lesson also sets it to zero for e ≤ 0.00001. The factor 1000 converts the SI drag coefficient to the km-based rate. Density remains the simplified tabulated atmosphere. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::dragRates` (lines 64–78). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-005, Equation (183).** `math/secular/secular.mjs::averagedDragRates` (lines 42–49). a rate in km/s, e rate in 1/s. The symmetric circular case sets average e rate to zero; the legacy lesson also sets it to zero for e ≤ 0.00001. The factor 1000 converts the SI drag coefficient to the km-based rate. Density remains the simplified tabulated atmosphere. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::dragRates` (lines 64–78). **Status:** Confirmed Correct (stated scope).
 
 To estimate decay over time, integrate the two averaged rates using RK4. Choose a step from the remaining duration, an upper time-step limit and a limit on the estimated change in a. The last condition controls the nominal semimajor-axis change, not a guaranteed local error. Recompute rates at the RK4 stages. A minimum altitude check stops the calculation before continuing through the reference surface.
 
@@ -2546,7 +2546,7 @@ To estimate decay over time, integrate the two averaged rates using RK4. Choose 
 \Delta t=\min(t_f-t,\Delta t_{max},\Delta a_{max}/|\langle\dot a\rangle|) \tag{184}
 ```
 
-**Implementation Reference — SEC-006, Equation (184).** `math/secular.mjs::averagedDecayHistory` (lines 52–68). Zero a rate removes that constraint. The related legacy history uses a different nominal limit of 5 km and returns times in days. Stage checks are conservative, not exact continuous reentry event detection. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::decayHistory` (lines 82–106). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-006, Equation (184).** `math/secular/secular.mjs::averagedDecayHistory` (lines 52–68). Zero a rate removes that constraint. The related legacy history uses a different nominal limit of 5 km and returns times in days. Stage checks are conservative, not exact continuous reentry event detection. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::decayHistory` (lines 82–106). **Status:** Confirmed Correct (stated scope).
 
 ### 16.6 Geosynchronous and other perturbation lessons
 
@@ -2557,7 +2557,7 @@ A geostationary spacecraft would remain above one longitude in an ideal equatori
 \begin{aligned}K&=18\mu R^2J_{22}/r_g^5,\quad\ddot\lambda=K\sin 2(\lambda-\lambda_0),\quad a_t=-Kr_g\sin 2(\lambda-\lambda_0)/3\\E_\lambda&=\dot\lambda^2/2+(K/2)\cos 2(\lambda-\lambda_0),\quad \Delta a=-2r_g\dot\lambda/(3n)\end{aligned} \tag{185}
 ```
 
-**Implementation Reference — SEC-007, Equation (185).** `math/secular.mjs::geoLongitudeModel` (lines 70–77). Stable longitudes λ₀ ± π/2; unstable λ₀ and λ₀+π. Derived from active phase, not hard-coded longitudes. The related legacy driftPotential returns only the cosine factor, rather than E_λ. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::K22` (lines 152–152); `tools/inertial-frame/perturbations/perturbations-math.js::longitudeAccel` (lines 155–155); `tools/inertial-frame/perturbations/perturbations-math.js::tangentialAccel` (lines 154–154); `tools/inertial-frame/perturbations/perturbations-math.js::driftPotential` (lines 156–156); `tools/inertial-frame/perturbations/perturbations-math.js::semiMajorOffsetKm` (lines 196–196). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-007, Equation (185).** `math/secular/secular.mjs::geoLongitudeModel` (lines 70–77). Stable longitudes λ₀ ± π/2; unstable λ₀ and λ₀+π. Derived from active phase, not hard-coded longitudes. The related legacy driftPotential returns only the cosine factor, rather than E_λ. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::K22` (lines 152–152); `tools/inertial-frame/perturbations/perturbations-math.js::longitudeAccel` (lines 155–155); `tools/inertial-frame/perturbations/perturbations-math.js::tangentialAccel` (lines 154–154); `tools/inertial-frame/perturbations/perturbations-math.js::driftPotential` (lines 156–156); `tools/inertial-frame/perturbations/perturbations-math.js::semiMajorOffsetKm` (lines 196–196). **Status:** Confirmed Correct (stated scope).
 
 For this scalar teaching equation, a velocity Verlet step advances longitude using the initial acceleration, then averages the endpoint accelerations to update its rate. This second-order method is specific to this conservative scalar model; the spacecraft Cowell integrators remain RK4 and PD78.
 
@@ -2566,7 +2566,7 @@ For this scalar teaching equation, a velocity Verlet step advances longitude usi
 \lambda_1=\lambda_0+\dot\lambda_0\Delta t+\ddot\lambda_0\Delta t^2/2,\qquad\dot\lambda_1=\dot\lambda_0+(\ddot\lambda_0+\ddot\lambda_1)\Delta t/2 \tag{186}
 ```
 
-**Implementation Reference — SEC-008, Equation (186).** `math/secular.mjs::advanceGeoLongitude` (lines 79–86). Here subscripts 0 and 1 denote start and end of the step; the symbol λ₀ here is the starting longitude, not the gravity phase. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::stepLongitude` (lines 159–171). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-008, Equation (186).** `math/secular/secular.mjs::advanceGeoLongitude` (lines 79–86). Here subscripts 0 and 1 denote start and end of the step; the symbol λ₀ here is the starting longitude, not the gravity phase. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::stepLongitude` (lines 159–171). **Status:** Confirmed Correct (stated scope).
 
 The nonlinear longitude oscillation has a longer period at larger amplitudes. Its period can be written using the complete elliptic integral of the first kind K_e(m), where m is a dimensionless parameter between zero and one. The arithmetic–geometric mean algorithm starts with a₀=1 and b₀ equal to the square root of 1−m. Repeatedly average the two numbers arithmetically and geometrically until they agree; the integral equals π divided by twice their common limit.
 
@@ -2575,7 +2575,7 @@ The nonlinear longitude oscillation has a longer period at larger amplitudes. It
 K_e(m)=\int_0^{\pi/2}\frac{du}{\sqrt{1-m\sin^2u}}=\frac{\pi}{2\,\mathrm{AGM}(1,\sqrt{1-m})},\quad a_{j+1}=(a_j+b_j)/2,\quad b_{j+1}=\sqrt{a_jb_j} \tag{187}
 ```
 
-**Implementation Reference — SEC-009, Equation (187).** `math/secular.mjs::completeEllipticK` (lines 88–91). At m=1 the integral diverges. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::ellipticK` (lines 180–188). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-009, Equation (187).** `math/secular/secular.mjs::completeEllipticK` (lines 88–91). At m=1 the integral diverges. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::ellipticK` (lines 180–188). **Status:** Confirmed Correct (stated scope).
 
 Let A be the longitude amplitude measured from a stable point. Write λ−λ_stable as displacement δ; the restoring equation is $`\ddot\delta=-K\sin2\delta`$. Conservation of E_λ gives $`\dot\delta^2=2K(\sin^2 A-\sin^2\delta)`$. Substituting sin δ = sin A sin u in the quarter-period integral gives the period below. At 90 degrees the boundary between oscillation and circulation is reached and the period diverges.
 
@@ -2584,7 +2584,7 @@ Let A be the longitude amplitude measured from a stable point. Write λ−λ_sta
 P_{lib}=4K_e(\sin^2 A)/\sqrt{2K} \tag{188}
 ```
 
-**Implementation Reference — SEC-010, Equation (188).** `math/secular.mjs::geoLibrationPeriod` (lines 92–95). Seconds. Valid within the libration region. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::librationPeriodDays` (lines 190–194). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-010, Equation (188).** `math/secular/secular.mjs::geoLibrationPeriod` (lines 92–95). Seconds. Valid within the libration region. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::librationPeriodDays` (lines 190–194). **Status:** Confirmed Correct (stated scope).
 
 An inclined circular geosynchronous orbit produces a north–south oscillation and an east–west oscillation in the ground track. Let u be argument of latitude and i inclination. Project the orbital direction onto the equatorial plane, and subtract the uniform Earth rotation angle u, assuming the orbital and Earth rates match. This gives the familiar figure-eight track for moderate inclination.
 
@@ -2593,7 +2593,7 @@ An inclined circular geosynchronous orbit produces a north–south oscillation a
 \phi=\mathrm{atan2}(\sin i\sin u,\sqrt{\cos^2u+\cos^2i\sin^2u}),\quad\Delta\lambda=\mathrm{wrap}_\pi(\mathrm{atan2}(\cos i\sin u,\cos u)-u) \tag{189}
 ```
 
-**Implementation Reference — SEC-011, Equation (189).** `math/secular.mjs::inclinedGeoPoint` (lines 97–100). Longitude undefined at the poles. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::figureEight` (lines 217–228). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-011, Equation (189).** `math/secular/secular.mjs::inclinedGeoPoint` (lines 97–100). Longitude undefined at the poles. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::figureEight` (lines 217–228). **Status:** Confirmed Correct (stated scope).
 
 Solar radiation pressure (SRP) can slowly change the eccentricity vector. The simplified circular GEO lesson assumes constant pressure acceleration magnitude a_s, constant orbital speed v, full sunlight, and a uniformly moving Sun at angular rate n_s. Orbit averaging the in-plane eccentricity-vector response to a constant inertial acceleration gives a perpendicular rate of magnitude 3a_s/(2v). With the lesson axes chosen so that the initial rate points along +y, integrate $`\dot e_x=-3a_s\sin(n_s t)/(2v)`$ and $`\dot e_y=3a_s\cos(n_s t)/(2v)`$ from zero initial eccentricity. The eccentricity magnitude is the norm of the two components.
 
@@ -2602,7 +2602,7 @@ Solar radiation pressure (SRP) can slowly change the eccentricity vector. The si
 A_e=3a_s/(2vn_s),\quad e_x=A_e(\cos(n_st)-1),\quad e_y=A_e\sin(n_st) \tag{190}
 ```
 
-**Implementation Reference — SEC-012, Equation (190).** `math/secular.mjs::solarPressureEccentricity` (lines 102–107). Dimensionless eccentricity components. Not a general SRP trajectory; eclipses and the changing osculating orbit are neglected. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::srpEccVector` (lines 236–241). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-012, Equation (190).** `math/secular/secular.mjs::solarPressureEccentricity` (lines 102–107). Dimensionless eccentricity components. Not a general SRP trajectory; eclipses and the changing osculating orbit are neglected. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::srpEccVector` (lines 236–241). **Status:** Confirmed Correct (stated scope).
 
 For a distant body of gravitational parameter μ₃ and distance d, the radial differential gravity between two points separated by r along the body direction is the derivative of μ₃/d² times r. This gives the leading tidal scale when r is much smaller than d. The actual vector acceleration depends on orientation and is computed by the third-body force equations.
 
@@ -2611,7 +2611,7 @@ For a distant body of gravitational parameter μ₃ and distance d, the radial d
 a_{tidal}=2\mu_3r/d^3 \tag{191}
 ```
 
-**Implementation Reference — SEC-013, Equation (191).** `math/secular.mjs::tidalAccelerationScale` (lines 109–112). Characteristic radial magnitude in km/s², not a full force vector. The full legacy vector formula is not this scalar approximation. Related source: `tools/inertial-frame/perturbations/perturbations-math.js::accelerationsAt` (lines 245–259). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-013, Equation (191).** `math/secular/secular.mjs::tidalAccelerationScale` (lines 109–112). Characteristic radial magnitude in km/s², not a full force vector. The full legacy vector formula is not this scalar approximation. Related source: `tools/inertial-frame/perturbations/perturbations-math.js::accelerationsAt` (lines 245–259). **Status:** Confirmed Correct (stated scope).
 
 The GEO inclination lesson also uses a prescribed sinusoidal tilt. Its maximum inclination I and time scale T determine the signed tilt, its derivative, and a prescribed node angle. These are parameters of an illustrative curve, not results of integrating solar and lunar gravity. The signed value is not always a physical classical inclination.
 
@@ -2620,7 +2620,7 @@ The GEO inclination lesson also uses a prescribed sinusoidal tilt. Its maximum i
 q=\pi t/T,\quad i_{signed}=I\sin q,\quad \dot i_{signed}=I\pi\cos q/T,\quad \Omega=\mathrm{wrap}_\pi(\pi/2-q) \tag{192}
 ```
 
-**Implementation Reference — SEC-014, Equation (192).** `math/secular.mjs::geoTiltLesson` (lines 114–117). Empirical teaching curve only. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::geoTilt` (lines 213–215); `tools/inertial-frame/perturbations/perturbations-math.js::geoTiltRate` (lines 216–216). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-014, Equation (192).** `math/secular/secular.mjs::geoTiltLesson` (lines 114–117). Empirical teaching curve only. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::geoTilt` (lines 213–215); `tools/inertial-frame/perturbations/perturbations-math.js::geoTiltRate` (lines 216–216). **Status:** Confirmed Correct (stated scope).
 
 Matching the angular rate of a circular orbit with a specified Earth rotation rate ω gives the geosynchronous radius r_g in km. To remain geostationary, the orbit must additionally be equatorial and prograde.
 
@@ -2629,7 +2629,7 @@ Matching the angular rate of a circular orbit with a specified Earth rotation ra
 r_g=(\mu/\omega^2)^{1/3} \tag{193}
 ```
 
-**Implementation Reference — SEC-015, Equation (193).** `math/secular.mjs::geosynchronousRadius` (lines 119–122). Derives directly from circular force balance and n=ω. Related source: `tools/frames-and-time/frame-observatory/frame-observatory-math.js::GEO_RADIUS` (lines 23–23). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-015, Equation (193).** `math/secular/secular.mjs::geosynchronousRadius` (lines 119–122). Derives directly from circular force balance and n=ω. Related source: `tools/frames-and-time/frame-observatory/frame-observatory-math.js::GEO_RADIUS` (lines 23–23). **Status:** Confirmed Correct (stated scope).
 
 For an inclined ellipse, apoapsis is at true anomaly π. The geocentric latitude there follows from u=ω+π and the vertical component of the orbital unit direction. In a circular orbit there is no unique apoapsis.
 
@@ -2638,7 +2638,7 @@ For an inclined ellipse, apoapsis is at true anomaly π. The geocentric latitude
 \phi_a=\arcsin(-\sin i\sin\omega) \tag{194}
 ```
 
-**Implementation Reference — SEC-016, Equation (194).** `math/secular.mjs::apoapsisLatitude` (lines 124–127). Requires a defined periapsis direction. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::apogeeLatitude` (lines 149–149). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-016, Equation (194).** `math/secular/secular.mjs::apoapsisLatitude` (lines 124–127). Requires a defined periapsis direction. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::apogeeLatitude` (lines 149–149). **Status:** Confirmed Correct (stated scope).
 
 The perturbation-magnitude lesson compares characteristic accelerations at altitude h. Let r=R+h, g=μ/r², B=C_D A/m, solar pressure P_s in N/m², and C_R the reflection coefficient. These are approximate scales for a circular orbit, not simultaneous components of a particular state. The tesseral and zonal expressions represent selected characteristic magnitudes; the drag scale assumes a nonrotating atmosphere. A third-body sum is a sum of magnitudes, not a vector sum.
 
@@ -2647,7 +2647,7 @@ The perturbation-magnitude lesson compares characteristic accelerations at altit
 \begin{aligned}a_{J2}&=1.5|J_2|g(R/r)^2,\quad a_{J22}=6|J_{22}|g(R/r)^2\\a_{drag}&=500\rho B\mu/r,\quad a_{SRP}=P_sC_RA/(1000m),\quad a_{3}=a_{tidal,Sun}+a_{tidal,Moon}\end{aligned} \tag{195}
 ```
 
-**Implementation Reference — SEC-017, Equation (195).** `math/secular.mjs::perturbationMagnitudeEstimates` (lines 129–136). All outputs km/s². Legacy lesson displays m/s². Drag beyond the tabulated altitude range is reported unavailable. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::accelerationsAt` (lines 245–259). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-017, Equation (195).** `math/secular/secular.mjs::perturbationMagnitudeEstimates` (lines 129–136). All outputs km/s². Legacy lesson displays m/s². Drag beyond the tabulated altitude range is reported unavailable. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::accelerationsAt` (lines 245–259). **Status:** Confirmed Correct (stated scope).
 
 The drag heating visualization uses a logarithmic index of density and speed squared, not a physical heat-flux equation. The index is the logarithm of numerical density measured in kg/m³ and speed measured in km/s, or equivalently of their ratios to those unit reference values. No heat transfer coefficient or thermal response is included.
 
@@ -2656,7 +2656,7 @@ The drag heating visualization uses a logarithmic index of density and speed squ
 H_{index}=\log_{10}(\rho/(1\,\mathrm{kg/m^3}))+2\log_{10}(v/(1\,\mathrm{km/s})) \tag{196}
 ```
 
-**Implementation Reference — SEC-018, Equation (196).** `math/secular.mjs::dragHeatProxy` (lines 138–141). Dimensionless teaching index; null for zero density. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::dragHeat` (lines 122–126). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-018, Equation (196).** `math/secular/secular.mjs::dragHeatProxy` (lines 138–141). Dimensionless teaching index; null for zero density. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::dragHeat` (lines 122–126). **Status:** Confirmed Correct (stated scope).
 
 The stationkeeping lesson assigns an empirical maximum annual east–west budget V_EW and fixed annual north–south budgets V_M and V_S for lunar and solar effects. A longitude-dependent sinusoid scales the east–west budget. The north–south budget is their simple sum. These are in m/s per year; they are not maneuver requirements obtained from a controlled dynamical simulation.
 
@@ -2665,7 +2665,7 @@ The stationkeeping lesson assigns an empirical maximum annual east–west budget
 \Delta V_{EW}=V_{EW}|\sin 2(\lambda-\lambda_0)|,\qquad\Delta V_{NS}=V_M+V_S \tag{197}
 ```
 
-**Implementation Reference — SEC-019, Equation (197).** `math/secular.mjs::geoStationkeepingLesson` (lines 143–147). Empirical lesson only. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::eastWestDvPerYear` (lines 197–197). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-019, Equation (197).** `math/secular/secular.mjs::geoStationkeepingLesson` (lines 143–147). Empirical lesson only. Related course/lesson implementation: `tools/inertial-frame/perturbations/perturbations-math.js::eastWestDvPerYear` (lines 197–197). **Status:** Confirmed Correct (stated scope).
 
 ## 17. Educational and practice mathematics
 

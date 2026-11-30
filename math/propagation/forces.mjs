@@ -1,8 +1,8 @@
 // Educational Earth models; accelerations km/s². Explicit epoch and profile.
-import {vector3,finite,norm,unit,dot,scale,add,subtract,cross,matVec,transpose,radians} from '../vectors.mjs';
-import {constants,validateMu} from '../constants/profiles.mjs';
-import {earthFrame} from '../frames.mjs';
-import {epochMilliseconds} from '../time.mjs';
+import {vector3,finite,norm,unit,dot,scale,add,subtract,cross,matVec,transpose,radians} from '../foundations/vectors.mjs';
+import {constants,validateMu} from '../foundations/constants/profiles.mjs';
+import {earthFrame} from '../frames/frames.mjs';
+import {epochMilliseconds} from '../time/time.mjs';
 const {GRAVITY_FIELD:G,THIRD_BODY:B,ATMOSPHERE:D,RADIATION:R,TIME:T}=constants;
 function positive(x){if(!(finite(x)>0))throw new RangeError('Expected positive parameter');return x;}
 export function centralAcceleration(r,mu){

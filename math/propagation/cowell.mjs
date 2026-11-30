@@ -1,7 +1,7 @@
 // Explicit, portable Cowell propagation; fixed nominal RK4 or adaptive PD78.
-import {vector3,finite,norm,cross,scale} from '../vectors.mjs';
-import {validateMu} from '../constants/profiles.mjs';
-import {epochMilliseconds} from '../time.mjs';
+import {vector3,finite,norm,cross,scale} from '../foundations/vectors.mjs';
+import {validateMu} from '../foundations/constants/profiles.mjs';
+import {epochMilliseconds} from '../time/time.mjs';
 import {createAcceleration} from './forces.mjs';
 import {rkStep,errorRatio,stepFactor} from './integrators.mjs';
 export function cowellDerivative(acceleration,epoch){

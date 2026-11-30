@@ -1,6 +1,6 @@
 # maneuvers — Mathematical module guide
 
-Source: `math/maneuvers.mjs`. Inertial maneuvers, transfer and phasing plans.
+Source: `math/maneuvers/maneuvers.mjs`. Inertial maneuvers, transfer and phasing plans.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -31,13 +31,13 @@ Position is continuous across impulses. Gauss equations are local approximations
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/elements.mjs`
-- `math/frames.mjs`
-- `math/numerics.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/orbital-elements/elements.mjs`
+- `math/frames/frames.mjs`
+- `math/foundations/numerics.mjs`
 - `math/propagation/propagate.mjs`
-- `math/propulsion.mjs`
-- `math/vectors.mjs`
+- `math/propulsion/propulsion.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

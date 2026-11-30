@@ -21,8 +21,8 @@ Elliptical solver requires bound nonradial motion. Universal variables handle op
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/vectors.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

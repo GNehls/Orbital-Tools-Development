@@ -1,6 +1,6 @@
 # vectors — Mathematical module guide
 
-Source: `math/vectors.mjs`. Vector, matrix and angle operations.
+Source: `math/foundations/vectors.mjs`. Vector, matrix and angle operations.
 
 ## Mathematical responsibilities and inputs/outputs
 

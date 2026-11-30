@@ -25,8 +25,8 @@ Small relative separation, unperturbed circular target and coast; singular endpo
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/vectors.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

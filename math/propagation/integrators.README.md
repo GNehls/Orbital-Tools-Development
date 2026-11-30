@@ -21,7 +21,7 @@ RK4 is fixed-step; PD78 uses an embedded local error estimate. An error estimate
 
 ## Dependencies
 
-- `math/vectors.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

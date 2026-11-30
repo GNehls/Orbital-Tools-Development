@@ -274,7 +274,7 @@
       "equationLabel": "VEC-001",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "dot",
           "lines": [
             21,
@@ -315,7 +315,7 @@
       "equationLabel": "VEC-002",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "cross",
           "lines": [
             27,
@@ -356,7 +356,7 @@
       "equationLabel": "VEC-003",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "norm",
           "lines": [
             33,
@@ -397,7 +397,7 @@
       "equationLabel": "VEC-004",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "unit",
           "lines": [
             39,
@@ -438,7 +438,7 @@
       "equationLabel": "VEC-005",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "add",
           "lines": [
             48,
@@ -447,7 +447,7 @@
           "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
         },
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "subtract",
           "lines": [
             53,
@@ -488,7 +488,7 @@
       "equationLabel": "VEC-006",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "scale",
           "lines": [
             59,
@@ -529,7 +529,7 @@
       "equationLabel": "MAT-001",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "matVec",
           "lines": [
             70,
@@ -557,7 +557,7 @@
       "equationLabel": "MAT-002",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "transpose",
           "lines": [
             76,
@@ -585,7 +585,7 @@
       "equationLabel": "MAT-003",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "matMul",
           "lines": [
             82,
@@ -613,7 +613,7 @@
       "equationLabel": "MAT-004",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "determinant",
           "lines": [
             88,
@@ -641,7 +641,7 @@
       "equationLabel": "ANG-001",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "D2R / R2D / TWO_PI / radians / degrees",
           "lines": [
             93,
@@ -682,7 +682,7 @@
       "equationLabel": "ANG-002",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "wrapPositive",
           "lines": [
             101,
@@ -691,7 +691,7 @@
           "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
         },
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "wrap360",
           "lines": [
             118,
@@ -732,7 +732,7 @@
       "equationLabel": "ANG-003",
       "implementation": [
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "wrapSigned",
           "lines": [
             109,
@@ -741,7 +741,7 @@
           "sha256": "df42664c2d1e84f98d0d5938639b7cc5e1134c7634db85405a5f741a127b184e"
         },
         {
-          "path": "math/vectors.mjs",
+          "path": "math/foundations/vectors.mjs",
           "function": "wrap180 / wrapPi",
           "lines": [
             119,
@@ -782,7 +782,7 @@
       "equationLabel": "NUM-001",
       "implementation": [
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "solveBracketed",
           "lines": [
             8,
@@ -792,7 +792,7 @@
           "declarationLine": 8
         },
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "solveBracketed",
           "lines": [
             28,
@@ -821,7 +821,7 @@
       "equationLabel": "NUM-002",
       "implementation": [
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "solveBracketed",
           "lines": [
             8,
@@ -850,7 +850,7 @@
       "equationLabel": "NUM-003",
       "implementation": [
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "quinticHermite",
           "lines": [
             37,
@@ -892,7 +892,7 @@
       "equationLabel": "NUM-004",
       "implementation": [
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "quinticHermite",
           "lines": [
             46,
@@ -934,7 +934,7 @@
       "equationLabel": "NUM-005",
       "implementation": [
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "quinticHermite",
           "lines": [
             42,
@@ -976,7 +976,7 @@
       "equationLabel": "NUM-006",
       "implementation": [
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "solveLinear",
           "lines": [
             62,
@@ -1005,7 +1005,7 @@
       "equationLabel": "NUM-007",
       "implementation": [
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "solveLinear",
           "lines": [
             75,
@@ -1034,7 +1034,7 @@
       "equationLabel": "NUM-008",
       "implementation": [
         {
-          "path": "math/numerics.mjs",
+          "path": "math/foundations/numerics.mjs",
           "function": "solveLinear",
           "lines": [
             82,
@@ -1149,7 +1149,7 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/constants/profiles.mjs",
+          "path": "math/foundations/constants/profiles.mjs",
           "function": "getProfile / validateMu",
           "lines": [
             399,
@@ -1177,13 +1177,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/time.mjs",
+          "path": "math/time/time.mjs",
           "function": "julianDate",
           "lines": [
             17,
             20
           ],
-          "sha256": "89a80bc3dc72e1fedc2d8f1ea627961ff1bc1226a3ab07e32f324866d0b2050c"
+          "sha256": "31525c295b65070b8dfbaa851092b0673be8fb2fee232b04f17a3bc26b99d6c5"
         }
       ],
       "verification": {
@@ -1204,13 +1204,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/time.mjs",
+          "path": "math/time/time.mjs",
           "function": "earthRotation",
           "lines": [
             23,
             28
           ],
-          "sha256": "89a80bc3dc72e1fedc2d8f1ea627961ff1bc1226a3ab07e32f324866d0b2050c"
+          "sha256": "31525c295b65070b8dfbaa851092b0673be8fb2fee232b04f17a3bc26b99d6c5"
         }
       ],
       "verification": {
@@ -1231,13 +1231,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/time.mjs",
+          "path": "math/time/time.mjs",
           "function": "earthRotation",
           "lines": [
             23,
             32
           ],
-          "sha256": "89a80bc3dc72e1fedc2d8f1ea627961ff1bc1226a3ab07e32f324866d0b2050c"
+          "sha256": "31525c295b65070b8dfbaa851092b0673be8fb2fee232b04f17a3bc26b99d6c5"
         }
       ],
       "verification": {
@@ -1258,13 +1258,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/time.mjs",
+          "path": "math/time/time.mjs",
           "function": "earthRotation",
           "lines": [
             23,
             36
           ],
-          "sha256": "89a80bc3dc72e1fedc2d8f1ea627961ff1bc1226a3ab07e32f324866d0b2050c"
+          "sha256": "31525c295b65070b8dfbaa851092b0673be8fb2fee232b04f17a3bc26b99d6c5"
         }
       ],
       "verification": {
@@ -1285,31 +1285,31 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "rotationX",
           "lines": [
             4,
             8
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         },
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "rotationY",
           "lines": [
             9,
             13
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         },
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "rotationZ",
           "lines": [
             14,
             18
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1330,13 +1330,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "pqwToEciMatrix",
           "lines": [
             20,
             23
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1357,13 +1357,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "rotatingState",
           "lines": [
             33,
             38
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1384,13 +1384,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "inertialState",
           "lines": [
             39,
             44
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1411,31 +1411,31 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "earthFrame",
           "lines": [
             46,
             50
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         },
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "eciToEcef",
           "lines": [
             51,
             53
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         },
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "ecefToEci",
           "lines": [
             54,
             56
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1456,13 +1456,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "ricBasis",
           "lines": [
             58,
             66
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1483,13 +1483,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "ricFrame",
           "lines": [
             68,
             73
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1510,13 +1510,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "relativeRic",
           "lines": [
             74,
             78
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1537,13 +1537,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "chaseFromRic",
           "lines": [
             79,
             84
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1564,13 +1564,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "orbitalInvariants",
           "lines": [
             6,
             10
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1591,13 +1591,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "orbitalInvariants",
           "lines": [
             6,
             12
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1618,13 +1618,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "orbitalInvariants",
           "lines": [
             6,
             14
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1645,13 +1645,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "orbitalInvariants",
           "lines": [
             6,
             16
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1672,13 +1672,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "orbitalInvariants",
           "lines": [
             6,
             24
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1699,13 +1699,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "angleAbout",
           "lines": [
             26,
             30
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1726,13 +1726,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "elementsFromState",
           "lines": [
             33,
             39
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1753,13 +1753,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "elementsFromState",
           "lines": [
             33,
             47
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1780,13 +1780,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "stateFromElements",
           "lines": [
             49,
             55
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1807,13 +1807,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "stateFromElements",
           "lines": [
             49,
             57
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1834,13 +1834,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/elements.mjs",
+          "path": "math/orbital-elements/elements.mjs",
           "function": "stateFromElements",
           "lines": [
             49,
             61
           ],
-          "sha256": "169e4e88a4d00dc1c1e3dc878ff402ce2bbd61a043f3c126bb1e06f0d415f467"
+          "sha256": "20a5efe6fda89f17475e61f1407c5b018d7c4f7056bbea6576005ed0bac9d0cb"
         }
       ],
       "verification": {
@@ -1861,13 +1861,13 @@
       "activation": "inactive portable pilot",
       "implementation": [
         {
-          "path": "math/frames.mjs",
+          "path": "math/frames/frames.mjs",
           "function": "validateRotation",
           "lines": [
             27,
             32
           ],
-          "sha256": "63b1264a9e36463bf6d746285ffc4a290455b49390c060d449874bb2c33847e9"
+          "sha256": "72c231134c2656ec930619ff17f706d5db71930c2d478874159a24ca198d957e"
         }
       ],
       "verification": {
@@ -1894,7 +1894,7 @@
             5,
             13
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -1941,7 +1941,7 @@
             14,
             19
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -1980,7 +1980,7 @@
             21,
             27
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [],
@@ -2008,7 +2008,7 @@
             29,
             35
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2055,7 +2055,7 @@
             29,
             40
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2102,7 +2102,7 @@
             42,
             60
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2151,7 +2151,7 @@
             62,
             70
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [],
@@ -2179,7 +2179,7 @@
             71,
             76
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [],
@@ -2207,7 +2207,7 @@
             78,
             86
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2245,7 +2245,7 @@
             78,
             89
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2284,7 +2284,7 @@
             78,
             96
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2323,7 +2323,7 @@
             78,
             100
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         },
         {
           "path": "math/propagation/kepler.mjs",
@@ -2332,7 +2332,7 @@
             102,
             132
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2381,7 +2381,7 @@
             102,
             111
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2420,7 +2420,7 @@
             102,
             132
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2459,7 +2459,7 @@
             102,
             121
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [],
@@ -2487,7 +2487,7 @@
             134,
             138
           ],
-          "sha256": "3f3cb3723541a5571e9ce9b2aac1a47249e40e06d415a7e5dde2fd6e2a6041d4"
+          "sha256": "7cc240e35b1317b4c4ee07001370f313852357eaab93fd29fe73d57b2ed49539"
         }
       ],
       "legacyImplementation": [
@@ -2525,7 +2525,7 @@
             7,
             11
           ],
-          "sha256": "dccc92607df217efca5e435b40e190188afa63168311a311a55fdb3f0bb10593"
+          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
         }
       ],
       "legacyImplementation": [],
@@ -2553,7 +2553,7 @@
             5,
             55
           ],
-          "sha256": "2c6d6f9650887d876fdca2fa004d2090da193c6817bbe9f7f0498fef64f29d9c"
+          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
         },
         {
           "path": "math/propagation/integrators.mjs",
@@ -2562,7 +2562,7 @@
             56,
             71
           ],
-          "sha256": "2c6d6f9650887d876fdca2fa004d2090da193c6817bbe9f7f0498fef64f29d9c"
+          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
         }
       ],
       "legacyImplementation": [],
@@ -2590,7 +2590,7 @@
             5,
             55
           ],
-          "sha256": "2c6d6f9650887d876fdca2fa004d2090da193c6817bbe9f7f0498fef64f29d9c"
+          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
         },
         {
           "path": "math/propagation/integrators.mjs",
@@ -2599,7 +2599,7 @@
             56,
             71
           ],
-          "sha256": "2c6d6f9650887d876fdca2fa004d2090da193c6817bbe9f7f0498fef64f29d9c"
+          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
         }
       ],
       "legacyImplementation": [],
@@ -2627,7 +2627,7 @@
             72,
             76
           ],
-          "sha256": "2c6d6f9650887d876fdca2fa004d2090da193c6817bbe9f7f0498fef64f29d9c"
+          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
         },
         {
           "path": "math/propagation/cowell.mjs",
@@ -2636,7 +2636,7 @@
             23,
             55
           ],
-          "sha256": "dccc92607df217efca5e435b40e190188afa63168311a311a55fdb3f0bb10593"
+          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
         }
       ],
       "legacyImplementation": [],
@@ -2664,7 +2664,7 @@
             77,
             81
           ],
-          "sha256": "2c6d6f9650887d876fdca2fa004d2090da193c6817bbe9f7f0498fef64f29d9c"
+          "sha256": "1aeab8434ca5131ec5fb814430d119d6c24e0ae4a481fb732e3d3772d09a5f8a"
         },
         {
           "path": "math/propagation/cowell.mjs",
@@ -2673,7 +2673,7 @@
             23,
             55
           ],
-          "sha256": "dccc92607df217efca5e435b40e190188afa63168311a311a55fdb3f0bb10593"
+          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
         }
       ],
       "legacyImplementation": [],
@@ -2701,7 +2701,7 @@
             8,
             12
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2729,7 +2729,7 @@
             14,
             21
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2757,7 +2757,7 @@
             14,
             21
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2785,7 +2785,7 @@
             22,
             28
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         },
         {
           "path": "math/propagation/forces.mjs",
@@ -2794,7 +2794,7 @@
             77,
             107
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2822,7 +2822,7 @@
             29,
             34
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2850,7 +2850,7 @@
             35,
             40
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2878,7 +2878,7 @@
             41,
             49
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2906,7 +2906,7 @@
             50,
             54
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2934,7 +2934,7 @@
             55,
             60
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2962,7 +2962,7 @@
             61,
             61
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         },
         {
           "path": "math/propagation/forces.mjs",
@@ -2971,7 +2971,7 @@
             62,
             67
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -2999,7 +2999,7 @@
             61,
             61
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         },
         {
           "path": "math/propagation/forces.mjs",
@@ -3008,7 +3008,7 @@
             68,
             75
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -3036,7 +3036,7 @@
             77,
             107
           ],
-          "sha256": "c75a9c8127af284c29287a32810c0398b5a9880889ec45f0cdf278ce233faa63"
+          "sha256": "0b2a918462d56a292f03be6674f72a1bd85ed540de8d2eabc7b97343b48061e1"
         }
       ],
       "legacyImplementation": [],
@@ -3064,7 +3064,7 @@
             12,
             16
           ],
-          "sha256": "dccc92607df217efca5e435b40e190188afa63168311a311a55fdb3f0bb10593"
+          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
         }
       ],
       "legacyImplementation": [],
@@ -3092,7 +3092,7 @@
             17,
             22
           ],
-          "sha256": "dccc92607df217efca5e435b40e190188afa63168311a311a55fdb3f0bb10593"
+          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
         }
       ],
       "legacyImplementation": [],
@@ -3120,7 +3120,7 @@
             23,
             55
           ],
-          "sha256": "dccc92607df217efca5e435b40e190188afa63168311a311a55fdb3f0bb10593"
+          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
         }
       ],
       "legacyImplementation": [],
@@ -3148,7 +3148,7 @@
             23,
             55
           ],
-          "sha256": "dccc92607df217efca5e435b40e190188afa63168311a311a55fdb3f0bb10593"
+          "sha256": "c6258c61e238fda66c552b2412af246a984eedac339b86c9ee148983c25afdb3"
         }
       ],
       "legacyImplementation": [],
@@ -3176,7 +3176,7 @@
             17,
             23
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658"
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
         }
       ],
       "legacyImplementation": [
@@ -3214,7 +3214,7 @@
             26,
             34
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658"
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
         }
       ],
       "legacyImplementation": [
@@ -3252,7 +3252,7 @@
             44,
             64
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658"
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
         }
       ],
       "legacyImplementation": [
@@ -3290,7 +3290,7 @@
             65,
             75
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658",
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01",
           "declarationLine": 44
         }
       ],
@@ -3319,7 +3319,7 @@
             65,
             75
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658",
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01",
           "declarationLine": 44
         }
       ],
@@ -3348,7 +3348,7 @@
             82,
             93
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658"
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
         }
       ],
       "legacyImplementation": [
@@ -3386,7 +3386,7 @@
             98,
             124
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658"
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
         }
       ],
       "legacyImplementation": [],
@@ -3414,7 +3414,7 @@
             59,
             60
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658"
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
         },
         {
           "path": "math/propagation/propagate.mjs",
@@ -3423,7 +3423,7 @@
             98,
             135
           ],
-          "sha256": "92ce0d787762cdd4d9148c3d2d31756c27d879dc574f9c23a0fdc6e8fa461658"
+          "sha256": "38f3a67ca7abc4e8ec9eca5a3310df93891efef3a5e1e5f00aa45c8a200ebe01"
         }
       ],
       "legacyImplementation": [
@@ -3502,7 +3502,7 @@
             9,
             13
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3538,7 +3538,7 @@
             15,
             19
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3583,7 +3583,7 @@
             21,
             32
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3619,7 +3619,7 @@
             21,
             32
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3664,7 +3664,7 @@
             21,
             32
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3709,7 +3709,7 @@
             33,
             37
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3754,7 +3754,7 @@
             41,
             55
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3799,7 +3799,7 @@
             41,
             55
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3844,7 +3844,7 @@
             56,
             60
           ],
-          "sha256": "c080497c7618c06e1b90cf646c0dee4f348cbaaf300cc2f816d0c81038150971"
+          "sha256": "1ce7721b35de95ad836840b43a084ef2efb906965e9f5661736ac2ee45268963"
         }
       ],
       "verification": {
@@ -3889,7 +3889,7 @@
             9,
             21
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -3925,7 +3925,7 @@
             9,
             21
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -3961,7 +3961,7 @@
             9,
             21
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -3997,7 +3997,7 @@
             9,
             21
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -4033,7 +4033,7 @@
             22,
             33
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -4069,7 +4069,7 @@
             22,
             33
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -4105,7 +4105,7 @@
             39,
             47
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -4159,7 +4159,7 @@
             49,
             56
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -4213,7 +4213,7 @@
             8,
             13
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4258,7 +4258,7 @@
             14,
             19
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4303,7 +4303,7 @@
             20,
             24
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4348,7 +4348,7 @@
             25,
             29
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4393,7 +4393,7 @@
             31,
             35
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4429,7 +4429,7 @@
             36,
             40
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4474,7 +4474,7 @@
             41,
             45
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4519,7 +4519,7 @@
             46,
             50
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4555,7 +4555,7 @@
             61,
             64
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4609,7 +4609,7 @@
             65,
             71
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4654,7 +4654,7 @@
             74,
             83
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4699,7 +4699,7 @@
             74,
             83
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4753,7 +4753,7 @@
             84,
             94
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4798,7 +4798,7 @@
             84,
             94
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4843,7 +4843,7 @@
             95,
             100
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4888,7 +4888,7 @@
             51,
             57
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4933,7 +4933,7 @@
             102,
             106
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -4978,7 +4978,7 @@
             107,
             111
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -5023,7 +5023,7 @@
             66,
             80
           ],
-          "sha256": "99a4e2f8b25042991e632db357172729f2b1d3afe11a54fd5f32d84621e651c1"
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
         }
       ],
       "verification": {
@@ -5053,13 +5053,13 @@
       "equationLabel": "MAN-001",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "applyImpulse",
           "lines": [
             12,
             22
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5078,13 +5078,13 @@
       "equationLabel": "MAN-002",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "applyImpulse",
           "lines": [
             12,
             22
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5103,13 +5103,13 @@
       "equationLabel": "MAN-003",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "gaussVariation",
           "lines": [
             25,
             36
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5128,13 +5128,13 @@
       "equationLabel": "MAN-004",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "gaussVariation",
           "lines": [
             25,
             36
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5153,13 +5153,13 @@
       "equationLabel": "MAN-005",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "targetOrbitImpulse",
           "lines": [
             38,
             43
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5178,13 +5178,13 @@
       "equationLabel": "MAN-006",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "planeChangeImpulse",
           "lines": [
             45,
             52
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5223,13 +5223,13 @@
       "equationLabel": "MAN-007",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "combinedBurnMagnitude",
           "lines": [
             53,
             57
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5286,13 +5286,13 @@
       "equationLabel": "MAN-008",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "hohmannTransfer",
           "lines": [
             58,
             65
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5340,13 +5340,13 @@
       "equationLabel": "MAN-009",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "hohmannTransfer",
           "lines": [
             58,
             65
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5394,13 +5394,13 @@
       "equationLabel": "MAN-010",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "coplanarRendezvous",
           "lines": [
             67,
             74
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5439,13 +5439,13 @@
       "equationLabel": "MAN-011",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "coorbitalPhasing",
           "lines": [
             76,
             85
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5484,13 +5484,13 @@
       "equationLabel": "MAN-012",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "coorbitalPhasing",
           "lines": [
             76,
             85
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5529,13 +5529,13 @@
       "equationLabel": "MAN-013",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "executeManeuvers",
           "lines": [
             87,
             112
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5554,13 +5554,13 @@
       "equationLabel": "MAN-014",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "rendezvousResidual",
           "lines": [
             113,
             119
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5579,13 +5579,13 @@
       "equationLabel": "MAN-015",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "executeManeuvers",
           "lines": [
             87,
             112
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5604,13 +5604,13 @@
       "equationLabel": "MAN-016",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "planHohmann",
           "lines": [
             122,
             133
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5640,13 +5640,13 @@
       "equationLabel": "MAN-017",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "planCircularRendezvous",
           "lines": [
             135,
             147
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5665,13 +5665,13 @@
       "equationLabel": "MAN-018",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "planCoorbitalPhasing",
           "lines": [
             149,
             160
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5690,13 +5690,13 @@
       "equationLabel": "MAN-019",
       "implementation": [
         {
-          "path": "math/maneuvers.mjs",
+          "path": "math/maneuvers/maneuvers.mjs",
           "function": "planGaussImpulse",
           "lines": [
             163,
             173
           ],
-          "sha256": "37530b9b4d6fc28b63d70143f64a7c4ba227a2b50f715b87718597aaba2213b9"
+          "sha256": "8ac7cc1bc7aeee23f5bdf119bfb5cedc74e7bf7f2282c4b0396a327da8842681"
         }
       ],
       "verification": {
@@ -5721,7 +5721,7 @@
             10,
             19
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -5746,7 +5746,7 @@
             21,
             31
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -5771,7 +5771,7 @@
             33,
             39
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -5796,7 +5796,7 @@
             41,
             50
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -5821,7 +5821,7 @@
             51,
             56
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -5857,7 +5857,7 @@
             57,
             60
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -5893,7 +5893,7 @@
             63,
             74
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -5912,13 +5912,13 @@
       "equationLabel": "PRP-001",
       "implementation": [
         {
-          "path": "math/propulsion.mjs",
+          "path": "math/propulsion/propulsion.mjs",
           "function": "rocketDeltaV",
           "lines": [
             4,
             9
           ],
-          "sha256": "b0088fae7dc7f36275dba499f735f393a00634aff722ac980c34795bd81fcbd5"
+          "sha256": "d5206c1dad351b80876a3f7fcf0573eda0436e91fdaea8b8986d6f27c5a3ea42"
         }
       ],
       "verification": {
@@ -5948,13 +5948,13 @@
       "equationLabel": "PRP-002",
       "implementation": [
         {
-          "path": "math/propulsion.mjs",
+          "path": "math/propulsion/propulsion.mjs",
           "function": "impulsePropellant",
           "lines": [
             10,
             17
           ],
-          "sha256": "b0088fae7dc7f36275dba499f735f393a00634aff722ac980c34795bd81fcbd5"
+          "sha256": "d5206c1dad351b80876a3f7fcf0573eda0436e91fdaea8b8986d6f27c5a3ea42"
         }
       ],
       "verification": {
@@ -5984,13 +5984,13 @@
       "equationLabel": "PRP-003",
       "implementation": [
         {
-          "path": "math/propulsion.mjs",
+          "path": "math/propulsion/propulsion.mjs",
           "function": "constantThrustEstimate",
           "lines": [
             18,
             23
           ],
-          "sha256": "b0088fae7dc7f36275dba499f735f393a00634aff722ac980c34795bd81fcbd5"
+          "sha256": "d5206c1dad351b80876a3f7fcf0573eda0436e91fdaea8b8986d6f27c5a3ea42"
         }
       ],
       "verification": {
@@ -6050,7 +6050,7 @@
             116,
             122
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -6075,7 +6075,7 @@
             124,
             133
           ],
-          "sha256": "092f7a5626077b3167e6a36d0b2cf9b4c4de6691ebe8f8427d26229c40578b13"
+          "sha256": "140e37bcf431cb0039d3a53a44a777213927b233e4d19db40676f4603458b810"
         }
       ],
       "verification": {
@@ -6100,7 +6100,7 @@
             80,
             84
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -6125,7 +6125,7 @@
             90,
             100
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -6150,7 +6150,7 @@
             111,
             132
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -6175,7 +6175,7 @@
             133,
             139
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150",
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b",
           "declarationLine": 111
         }
       ],
@@ -6201,7 +6201,7 @@
             140,
             150
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150",
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b",
           "declarationLine": 111
         }
       ],
@@ -6227,7 +6227,7 @@
             155,
             168
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -6252,7 +6252,7 @@
             174,
             192
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -6277,7 +6277,7 @@
             206,
             215
           ],
-          "sha256": "0227ae4d851b805090a689d6f89919ad8da4c3636dec76c257dec0556d51f150"
+          "sha256": "2f0ae8e997a71142466ae2cfcaaf0f6cdf2dfa9a8f6d1fd09a9878930f61609b"
         }
       ],
       "verification": {
@@ -6296,13 +6296,13 @@
       "equationLabel": "GND-001",
       "implementation": [
         {
-          "path": "math/ground-track.mjs",
+          "path": "math/ground-track/ground-track.mjs",
           "function": "groundTrackPoint",
           "lines": [
             9,
             16
           ],
-          "sha256": "07fa7e5cbf6a337204c0f8be3c25eefd535ce68089c7b87ea96d170d321ae0c8"
+          "sha256": "942a81e5dea2db3fbcabe395fdbacc8d98a26af0e349f6694e495057906eb005"
         }
       ],
       "verification": {
@@ -6332,13 +6332,13 @@
       "equationLabel": "GND-002",
       "implementation": [
         {
-          "path": "math/ground-track.mjs",
+          "path": "math/ground-track/ground-track.mjs",
           "function": "uniformEarthAngle",
           "lines": [
             18,
             21
           ],
-          "sha256": "07fa7e5cbf6a337204c0f8be3c25eefd535ce68089c7b87ea96d170d321ae0c8"
+          "sha256": "942a81e5dea2db3fbcabe395fdbacc8d98a26af0e349f6694e495057906eb005"
         }
       ],
       "verification": {
@@ -6368,13 +6368,13 @@
       "equationLabel": "GND-003",
       "implementation": [
         {
-          "path": "math/ground-track.mjs",
+          "path": "math/ground-track/ground-track.mjs",
           "function": "groundTrackNodes",
           "lines": [
             23,
             33
           ],
-          "sha256": "07fa7e5cbf6a337204c0f8be3c25eefd535ce68089c7b87ea96d170d321ae0c8"
+          "sha256": "942a81e5dea2db3fbcabe395fdbacc8d98a26af0e349f6694e495057906eb005"
         }
       ],
       "verification": {
@@ -6413,13 +6413,13 @@
       "equationLabel": "GND-004",
       "implementation": [
         {
-          "path": "math/ground-track.mjs",
+          "path": "math/ground-track/ground-track.mjs",
           "function": "groundTrackLongitudeShift",
           "lines": [
             35,
             39
           ],
-          "sha256": "07fa7e5cbf6a337204c0f8be3c25eefd535ce68089c7b87ea96d170d321ae0c8"
+          "sha256": "942a81e5dea2db3fbcabe395fdbacc8d98a26af0e349f6694e495057906eb005"
         }
       ],
       "verification": {
@@ -6438,13 +6438,13 @@
       "equationLabel": "CEL-001",
       "implementation": [
         {
-          "path": "math/celestial.mjs",
+          "path": "math/celestial/celestial.mjs",
           "function": "solarSiderealPeriods",
           "lines": [
             10,
             15
           ],
-          "sha256": "bcf138bf6bd20639f37278209a0bcc3c2e2fd1968ea2c8868a581e8db9d4d01f"
+          "sha256": "3671b6409446ec175b12c454c59a1c9e1952ad33d0f6b225c99c369b2e2d9620"
         }
       ],
       "verification": {
@@ -6474,13 +6474,13 @@
       "equationLabel": "CEL-002",
       "implementation": [
         {
-          "path": "math/celestial.mjs",
+          "path": "math/celestial/celestial.mjs",
           "function": "synodicPeriod",
           "lines": [
             17,
             21
           ],
-          "sha256": "bcf138bf6bd20639f37278209a0bcc3c2e2fd1968ea2c8868a581e8db9d4d01f"
+          "sha256": "3671b6409446ec175b12c454c59a1c9e1952ad33d0f6b225c99c369b2e2d9620"
         }
       ],
       "verification": {
@@ -6499,22 +6499,22 @@
       "equationLabel": "CEL-003",
       "implementation": [
         {
-          "path": "math/celestial.mjs",
+          "path": "math/celestial/celestial.mjs",
           "function": "lunarPhaseGeometry",
           "lines": [
             25,
             32
           ],
-          "sha256": "bcf138bf6bd20639f37278209a0bcc3c2e2fd1968ea2c8868a581e8db9d4d01f"
+          "sha256": "3671b6409446ec175b12c454c59a1c9e1952ad33d0f6b225c99c369b2e2d9620"
         },
         {
-          "path": "math/celestial.mjs",
+          "path": "math/celestial/celestial.mjs",
           "function": "separationAngle",
           "lines": [
             23,
             23
           ],
-          "sha256": "bcf138bf6bd20639f37278209a0bcc3c2e2fd1968ea2c8868a581e8db9d4d01f"
+          "sha256": "3671b6409446ec175b12c454c59a1c9e1952ad33d0f6b225c99c369b2e2d9620"
         }
       ],
       "verification": {
@@ -6533,13 +6533,13 @@
       "equationLabel": "CEL-004",
       "implementation": [
         {
-          "path": "math/celestial.mjs",
+          "path": "math/celestial/celestial.mjs",
           "function": "sunEarthMoonGeometry",
           "lines": [
             36,
             52
           ],
-          "sha256": "bcf138bf6bd20639f37278209a0bcc3c2e2fd1968ea2c8868a581e8db9d4d01f"
+          "sha256": "3671b6409446ec175b12c454c59a1c9e1952ad33d0f6b225c99c369b2e2d9620"
         }
       ],
       "verification": {
@@ -6558,13 +6558,13 @@
       "equationLabel": "CEL-005",
       "implementation": [
         {
-          "path": "math/celestial.mjs",
+          "path": "math/celestial/celestial.mjs",
           "function": "sunEarthMoonGeometry",
           "lines": [
             36,
             52
           ],
-          "sha256": "bcf138bf6bd20639f37278209a0bcc3c2e2fd1968ea2c8868a581e8db9d4d01f"
+          "sha256": "3671b6409446ec175b12c454c59a1c9e1952ad33d0f6b225c99c369b2e2d9620"
         }
       ],
       "verification": {
@@ -6583,13 +6583,13 @@
       "equationLabel": "SEC-001",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "secularJ2Rates",
           "lines": [
             11,
             18
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6619,13 +6619,13 @@
       "equationLabel": "SEC-002",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "sunSynchronousInclination",
           "lines": [
             20,
             27
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6664,13 +6664,13 @@
       "equationLabel": "SEC-003",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "nodeMeanLocalTime",
           "lines": [
             29,
             33
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6700,13 +6700,13 @@
       "equationLabel": "SEC-004",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "ellipseFromApsisAltitudes",
           "lines": [
             35,
             39
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6736,13 +6736,13 @@
       "equationLabel": "SEC-005",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "averagedDragRates",
           "lines": [
             42,
             49
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6772,13 +6772,13 @@
       "equationLabel": "SEC-006",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "averagedDecayHistory",
           "lines": [
             52,
             68
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6808,13 +6808,13 @@
       "equationLabel": "SEC-007",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "geoLongitudeModel",
           "lines": [
             70,
             77
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6880,13 +6880,13 @@
       "equationLabel": "SEC-008",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "advanceGeoLongitude",
           "lines": [
             79,
             86
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6916,13 +6916,13 @@
       "equationLabel": "SEC-009",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "completeEllipticK",
           "lines": [
             88,
             91
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6952,13 +6952,13 @@
       "equationLabel": "SEC-010",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "geoLibrationPeriod",
           "lines": [
             92,
             95
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -6988,13 +6988,13 @@
       "equationLabel": "SEC-011",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "inclinedGeoPoint",
           "lines": [
             97,
             100
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -7024,13 +7024,13 @@
       "equationLabel": "SEC-012",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "solarPressureEccentricity",
           "lines": [
             102,
             107
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -7060,13 +7060,13 @@
       "equationLabel": "SEC-013",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "tidalAccelerationScale",
           "lines": [
             109,
             112
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -7096,13 +7096,13 @@
       "equationLabel": "SEC-014",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "geoTiltLesson",
           "lines": [
             114,
             117
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -7141,13 +7141,13 @@
       "equationLabel": "SEC-015",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "geosynchronousRadius",
           "lines": [
             119,
             122
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -7177,13 +7177,13 @@
       "equationLabel": "SEC-016",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "apoapsisLatitude",
           "lines": [
             124,
             127
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -7213,13 +7213,13 @@
       "equationLabel": "SEC-017",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "perturbationMagnitudeEstimates",
           "lines": [
             129,
             136
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -7249,13 +7249,13 @@
       "equationLabel": "SEC-018",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "dragHeatProxy",
           "lines": [
             138,
             141
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {
@@ -7285,13 +7285,13 @@
       "equationLabel": "SEC-019",
       "implementation": [
         {
-          "path": "math/secular.mjs",
+          "path": "math/secular/secular.mjs",
           "function": "geoStationkeepingLesson",
           "lines": [
             143,
             147
           ],
-          "sha256": "2c0227bacd1da050293b715d28358846b0c1d510ae364161385d1d599cb65859"
+          "sha256": "4c352f01d53b894fc67a759f0c0eb6809d566b65654a6c526fedeaae63558a61"
         }
       ],
       "verification": {

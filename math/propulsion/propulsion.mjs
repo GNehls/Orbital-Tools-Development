@@ -1,5 +1,5 @@
 // Mass in kg, specific impulse in seconds, g0 in m/s², delta-v in km/s.
-import {finite} from './vectors.mjs';
+import {finite} from '../foundations/vectors.mjs';
 function positive(x,name){finite(x,name);if(!(x>0))throw new RangeError(`${name} must be positive`);return x;}
 export function rocketDeltaV(m0,mf,isp,g0){
     positive(m0,'initial mass');positive(mf,'final mass');positive(isp,'specific impulse');positive(g0,'reference gravity');

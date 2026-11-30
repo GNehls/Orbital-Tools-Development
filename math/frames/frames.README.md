@@ -1,6 +1,6 @@
 # frames — Mathematical module guide
 
-Source: `math/frames.mjs`. Reference frames and position/velocity transformations.
+Source: `math/frames/frames.mjs`. Reference frames and position/velocity transformations.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -31,8 +31,8 @@ RIC requires nonzero radius and nonradial motion; perturbed RIC needs actual tar
 
 ## Dependencies
 
-- `math/time.mjs`
-- `math/vectors.mjs`
+- `math/time/time.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

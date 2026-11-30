@@ -1,6 +1,6 @@
 // Right-handed active rotations, row-major matrices acting on columns.
-import {finite, norm, unit, cross, dot, scale, subtract, add, matVec, matMul, transpose, determinant} from './vectors.mjs';
-import {earthRotation} from './time.mjs';
+import {finite, norm, unit, cross, dot, scale, subtract, add, matVec, matMul, transpose, determinant} from '../foundations/vectors.mjs';
+import {earthRotation} from '../time/time.mjs';
 export function rotationX(a) {
     const c=Math.cos(finite(a)),s=Math.sin(a);
     // @eq FRM-004 — Equation (29)

@@ -1,0 +1,1 @@
+{'expressions': 910, 'topLevelSvg': 910, 'numberedAnchors': 207, 'scripts': 0, 'errors': 0}

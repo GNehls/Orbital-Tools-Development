@@ -1,6 +1,6 @@
 # numerics — Mathematical module guide
 
-Source: `math/numerics.mjs`. Root solving, interpolation and linear systems.
+Source: `math/foundations/numerics.mjs`. Root solving, interpolation and linear systems.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -20,7 +20,7 @@ Root solver requires a continuous function and bracket. Interpolation requires d
 
 ## Dependencies
 
-- `math/vectors.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

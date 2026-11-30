@@ -21,11 +21,11 @@ RK4 must resolve periapsis/local dynamics and may reject inadequate fixed steps.
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
+- `math/foundations/constants/profiles.mjs`
 - `math/propagation/forces.mjs`
 - `math/propagation/integrators.mjs`
-- `math/time.mjs`
-- `math/vectors.mjs`
+- `math/time/time.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

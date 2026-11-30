@@ -1,10 +1,10 @@
 // Portable propagation services. Time is seconds after an explicit base epoch.
 // No global settings, wall clock, mutable satellite identity, or visualization dependencies.
-import {finite,vector3,norm} from '../vectors.mjs';
-import {validateMu} from '../constants/profiles.mjs';
-import {epochMilliseconds} from '../time.mjs';
-import {orbitalInvariants} from '../elements.mjs';
-import {quinticHermite} from '../numerics.mjs';
+import {finite,vector3,norm} from '../foundations/vectors.mjs';
+import {validateMu} from '../foundations/constants/profiles.mjs';
+import {epochMilliseconds} from '../time/time.mjs';
+import {orbitalInvariants} from '../orbital-elements/elements.mjs';
+import {quinticHermite} from '../foundations/numerics.mjs';
 import {propagateKepler,propagateElliptical,propagateUniversal} from './kepler.mjs';
 import {propagateCowell,dynamicalTime} from './cowell.mjs';
 import {createAcceleration} from './forces.mjs';

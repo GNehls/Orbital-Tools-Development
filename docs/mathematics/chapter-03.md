@@ -16,7 +16,7 @@ The engine provides two named sets of Earth constants: the course values and the
 | $`J_{22}`$ tesseral amplitude | 1 | 1.8e-6 | derived below |
 | $`\lambda_{22}`$ tesseral phase longitude | deg east | -15 | derived below |
 
-**Implementation Reference — CON-001 (configuration, not a numbered equation).** `math/constants/course.js` lines 11–20; `math/constants/wgs84.js` lines 12–21; `math/constants/profiles.mjs::getProfile / validateMu` lines 399–402; `_tests/generate-constant-profiles.js` generates the snapshot. **Status:** confirmed correct reproduction of legacy values; primary-source provenance and model appropriateness remain unverified. The WGS84-labeled set includes EGM96 coefficients and is not a full WGS84 geodetic/gravity realization.
+**Implementation Reference — CON-001 (configuration, not a numbered equation).** `math/constants/course.js` lines 11–20; `math/constants/wgs84.js` lines 12–21; `math/foundations/constants/profiles.mjs::getProfile / validateMu` lines 399–402; `_tests/generate-constant-profiles.js` generates the snapshot. **Status:** confirmed correct reproduction of legacy values; primary-source provenance and model appropriateness remain unverified. The WGS84-labeled set includes EGM96 coefficients and is not a full WGS84 geodetic/gravity realization.
 
 Sunlight transfers momentum to a spacecraft. The reference irradiance $`S_0`$ is the solar energy received per unit area per second at one astronomical unit (AU, the conventional Earth–Sun distance). The light speed $`c`$ is in m/s. The radiation pressure $`P_\odot`$ is in N/m² for light striking and being absorbed by a surface directly facing the Sun. Reflection and distance are included later in the solar radiation pressure model.
 

@@ -243,7 +243,7 @@ The Moon's series also estimates ecliptic longitude and latitude. Let $`T=d/3652
 \begin{aligned}\lambda&=218.32+481267.881T+\sum_{j\in L}A_j\sin(\phi_j+w_jT)\\\beta&=\sum_{j\in B}A_j\sin(\phi_j+w_jT)\\\pi_p&=0.9508+\sum_{j\in P}A_j\cos(\phi_j+w_jT)\\R_m&=6378.14/\sin\pi_p\\\mathbf u&=[\cos\beta\cos\lambda,\ \cos\beta\sin\lambda,\ \sin\beta]^T\\\mathbf s_m&=R_m\begin{bmatrix}1&0&0\\0&0.9175&-0.3978\\0&0.3978&0.9175\end{bmatrix}\mathbf u\end{aligned}\tag{81}
 ```
 
-**Implementation Reference — FOR-011, Equation (81).** `math/propagation/forces.mjs::days` (lines 61–61); `math/propagation/forces.mjs::approximateMoon` (lines 68–75). Uses `MOON_SERIES` in `math/constants/profiles.mjs`; the rounded obliquity coefficients are inherited and do not form an exactly orthogonal matrix. **Status:** Potential Concern (stated scope).
+**Implementation Reference — FOR-011, Equation (81).** `math/propagation/forces.mjs::days` (lines 61–61); `math/propagation/forces.mjs::approximateMoon` (lines 68–75). Uses `MOON_SERIES` in `math/foundations/constants/profiles.mjs`; the rounded obliquity coefficients are inherited and do not form an exactly orthogonal matrix. **Status:** Potential Concern (stated scope).
 
 
 The exact coefficient rows used by the current model are listed here. They are inherited from `math/constants/shared.js` and stored in the portable constants snapshot.

@@ -4,7 +4,7 @@
   "scope": "Portable modules only; protected classic scripts and practice files are separate. Suggested future domains are documented in CONTRIBUTING.md; no future stubs.",
   "modules": [
     {
-      "path": "math/vectors.mjs",
+      "path": "math/foundations/vectors.mjs",
       "purpose": "Vector, matrix and angle operations",
       "dependencies": [],
       "tests": [
@@ -25,13 +25,14 @@
         "VEC-005",
         "VEC-006"
       ],
-      "guide": "math/vectors.README.md"
+      "guide": "math/foundations/vectors.README.md",
+      "subsystem": "foundations"
     },
     {
-      "path": "math/numerics.mjs",
+      "path": "math/foundations/numerics.mjs",
       "purpose": "Root solving, interpolation and linear systems",
       "dependencies": [
-        "math/vectors.mjs"
+        "math/foundations/vectors.mjs"
       ],
       "tests": [
         "_tests/foundations.test.js"
@@ -46,24 +47,26 @@
         "NUM-007",
         "NUM-008"
       ],
-      "guide": "math/numerics.README.md"
+      "guide": "math/foundations/numerics.README.md",
+      "subsystem": "foundations"
     },
     {
-      "path": "math/constants/profiles.mjs",
+      "path": "math/foundations/constants/profiles.mjs",
       "purpose": "Frozen constant profiles and gravitational parameter validation",
       "dependencies": [],
       "tests": [
         "_tests/foundations.test.js"
       ],
       "equationIds": [],
-      "guide": "math/constants/profiles.README.md"
+      "guide": "math/foundations/constants/profiles.README.md",
+      "subsystem": "foundations"
     },
     {
-      "path": "math/time.mjs",
+      "path": "math/time/time.mjs",
       "purpose": "Explicit epoch, Julian date and simplified Earth rotation",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/vectors.mjs"
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs"
       ],
       "tests": [
         "_tests/frames-elements.test.js"
@@ -74,14 +77,15 @@
         "TIM-003",
         "TIM-004"
       ],
-      "guide": "math/time.README.md"
+      "guide": "math/time/time.README.md",
+      "subsystem": "time"
     },
     {
-      "path": "math/frames.mjs",
+      "path": "math/frames/frames.mjs",
       "purpose": "Reference frames and position/velocity transformations",
       "dependencies": [
-        "math/time.mjs",
-        "math/vectors.mjs"
+        "math/foundations/vectors.mjs",
+        "math/time/time.mjs"
       ],
       "tests": [
         "_tests/frames-elements.test.js"
@@ -98,15 +102,16 @@
         "FRM-012",
         "FRM-013"
       ],
-      "guide": "math/frames.README.md"
+      "guide": "math/frames/frames.README.md",
+      "subsystem": "frames"
     },
     {
-      "path": "math/elements.mjs",
+      "path": "math/orbital-elements/elements.mjs",
       "purpose": "Osculating conic invariants and classical elements",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/frames.mjs",
-        "math/vectors.mjs"
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs",
+        "math/frames/frames.mjs"
       ],
       "tests": [
         "_tests/frames-elements.test.js"
@@ -124,14 +129,15 @@
         "COE-010",
         "COE-011"
       ],
-      "guide": "math/elements.README.md"
+      "guide": "math/orbital-elements/elements.README.md",
+      "subsystem": "orbital-elements"
     },
     {
       "path": "math/propagation/kepler.mjs",
       "purpose": "Analytical Kepler propagation",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/vectors.mjs"
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs"
       ],
       "tests": [
         "_tests/kepler.test.js",
@@ -155,13 +161,14 @@
         "KEP-017",
         "KEP-018"
       ],
-      "guide": "math/propagation/kepler.README.md"
+      "guide": "math/propagation/kepler.README.md",
+      "subsystem": "propagation"
     },
     {
       "path": "math/propagation/integrators.mjs",
       "purpose": "RK4 and PD78 stages and error control",
       "dependencies": [
-        "math/vectors.mjs"
+        "math/foundations/vectors.mjs"
       ],
       "tests": [
         "_tests/cowell-integration.test.js"
@@ -172,16 +179,17 @@
         "INT-005",
         "INT-006"
       ],
-      "guide": "math/propagation/integrators.README.md"
+      "guide": "math/propagation/integrators.README.md",
+      "subsystem": "propagation"
     },
     {
       "path": "math/propagation/forces.mjs",
       "purpose": "Earth force models and approximate ephemerides",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/frames.mjs",
-        "math/time.mjs",
-        "math/vectors.mjs"
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs",
+        "math/frames/frames.mjs",
+        "math/time/time.mjs"
       ],
       "tests": [
         "_tests/cowell-integration.test.js"
@@ -200,17 +208,18 @@
         "FOR-011",
         "FOR-012"
       ],
-      "guide": "math/propagation/forces.README.md"
+      "guide": "math/propagation/forces.README.md",
+      "subsystem": "propagation"
     },
     {
       "path": "math/propagation/cowell.mjs",
       "purpose": "Numerical Cowell propagation",
       "dependencies": [
-        "math/constants/profiles.mjs",
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs",
         "math/propagation/forces.mjs",
         "math/propagation/integrators.mjs",
-        "math/time.mjs",
-        "math/vectors.mjs"
+        "math/time/time.mjs"
       ],
       "tests": [
         "_tests/cowell-integration.test.js",
@@ -223,20 +232,21 @@
         "INT-010",
         "INT-011"
       ],
-      "guide": "math/propagation/cowell.README.md"
+      "guide": "math/propagation/cowell.README.md",
+      "subsystem": "propagation"
     },
     {
       "path": "math/propagation/propagate.mjs",
       "purpose": "State requests, interpolation, cache and termination",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/elements.mjs",
-        "math/numerics.mjs",
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/numerics.mjs",
+        "math/foundations/vectors.mjs",
+        "math/orbital-elements/elements.mjs",
         "math/propagation/cowell.mjs",
         "math/propagation/forces.mjs",
         "math/propagation/kepler.mjs",
-        "math/time.mjs",
-        "math/vectors.mjs"
+        "math/time/time.mjs"
       ],
       "tests": [
         "_tests/propagation-services.test.js"
@@ -251,14 +261,15 @@
         "SVC-007",
         "SVC-008"
       ],
-      "guide": "math/propagation/propagate.README.md"
+      "guide": "math/propagation/propagate.README.md",
+      "subsystem": "propagation"
     },
     {
       "path": "math/relative-motion/cw.mjs",
       "purpose": "CW state transition and targeting",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/vectors.mjs"
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs"
       ],
       "tests": [
         "_tests/relative-dynamics.test.js"
@@ -274,17 +285,18 @@
         "CW-008",
         "CW-009"
       ],
-      "guide": "math/relative-motion/cw.README.md"
+      "guide": "math/relative-motion/cw.README.md",
+      "subsystem": "relative-motion"
     },
     {
       "path": "math/relative-motion/exact.mjs",
       "purpose": "Simultaneous nonlinear relative states",
       "dependencies": [
-        "math/elements.mjs",
-        "math/frames.mjs",
+        "math/foundations/vectors.mjs",
+        "math/frames/frames.mjs",
+        "math/orbital-elements/elements.mjs",
         "math/propagation/propagate.mjs",
-        "math/relative-motion/cw.mjs",
-        "math/vectors.mjs"
+        "math/relative-motion/cw.mjs"
       ],
       "tests": [
         "_tests/relative-dynamics.test.js"
@@ -300,16 +312,17 @@
         "REL-007",
         "REL-008"
       ],
-      "guide": "math/relative-motion/exact.README.md"
+      "guide": "math/relative-motion/exact.README.md",
+      "subsystem": "relative-motion"
     },
     {
       "path": "math/relative-motion/rmoe.mjs",
       "purpose": "Relative motion elements and course mapping",
       "dependencies": [
-        "math/frames.mjs",
-        "math/numerics.mjs",
-        "math/relative-motion/cw.mjs",
-        "math/vectors.mjs"
+        "math/foundations/numerics.mjs",
+        "math/foundations/vectors.mjs",
+        "math/frames/frames.mjs",
+        "math/relative-motion/cw.mjs"
       ],
       "tests": [
         "_tests/nmc-targeting.test.js"
@@ -336,13 +349,14 @@
         "RMO-017",
         "RMO-018"
       ],
-      "guide": "math/relative-motion/rmoe.README.md"
+      "guide": "math/relative-motion/rmoe.README.md",
+      "subsystem": "relative-motion"
     },
     {
-      "path": "math/propulsion.mjs",
+      "path": "math/propulsion/propulsion.mjs",
       "purpose": "Ideal rocket equation and thrust estimates",
       "dependencies": [
-        "math/vectors.mjs"
+        "math/foundations/vectors.mjs"
       ],
       "tests": [
         "_tests/maneuvers.test.js"
@@ -352,19 +366,20 @@
         "PRP-002",
         "PRP-003"
       ],
-      "guide": "math/propulsion.README.md"
+      "guide": "math/propulsion/propulsion.README.md",
+      "subsystem": "propulsion"
     },
     {
-      "path": "math/maneuvers.mjs",
+      "path": "math/maneuvers/maneuvers.mjs",
       "purpose": "Inertial maneuvers, transfer and phasing plans",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/elements.mjs",
-        "math/frames.mjs",
-        "math/numerics.mjs",
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/numerics.mjs",
+        "math/foundations/vectors.mjs",
+        "math/frames/frames.mjs",
+        "math/orbital-elements/elements.mjs",
         "math/propagation/propagate.mjs",
-        "math/propulsion.mjs",
-        "math/vectors.mjs"
+        "math/propulsion/propulsion.mjs"
       ],
       "tests": [
         "_tests/maneuvers.test.js"
@@ -390,19 +405,20 @@
         "MAN-018",
         "MAN-019"
       ],
-      "guide": "math/maneuvers.README.md"
+      "guide": "math/maneuvers/maneuvers.README.md",
+      "subsystem": "maneuvers"
     },
     {
       "path": "math/relative-motion/maneuvers.mjs",
       "purpose": "Relative maneuver design and execution",
       "dependencies": [
-        "math/frames.mjs",
-        "math/maneuvers.mjs",
+        "math/foundations/vectors.mjs",
+        "math/frames/frames.mjs",
+        "math/maneuvers/maneuvers.mjs",
         "math/propagation/propagate.mjs",
         "math/relative-motion/cw.mjs",
         "math/relative-motion/exact.mjs",
-        "math/relative-motion/rmoe.mjs",
-        "math/vectors.mjs"
+        "math/relative-motion/rmoe.mjs"
       ],
       "tests": [
         "_tests/nmc-targeting.test.js"
@@ -424,16 +440,17 @@
         "RMV-006",
         "RMV-007"
       ],
-      "guide": "math/relative-motion/maneuvers.README.md"
+      "guide": "math/relative-motion/maneuvers.README.md",
+      "subsystem": "relative-motion"
     },
     {
-      "path": "math/ground-track.mjs",
+      "path": "math/ground-track/ground-track.mjs",
       "purpose": "Geocentric Earth-fixed ground tracks and node timing",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/frames.mjs",
-        "math/propagation/propagate.mjs",
-        "math/vectors.mjs"
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs",
+        "math/frames/frames.mjs",
+        "math/propagation/propagate.mjs"
       ],
       "tests": [
         "_tests/supplementary.test.js"
@@ -444,17 +461,18 @@
         "GND-003",
         "GND-004"
       ],
-      "guide": "math/ground-track.README.md"
+      "guide": "math/ground-track/ground-track.README.md",
+      "subsystem": "ground-track"
     },
     {
-      "path": "math/celestial.mjs",
+      "path": "math/celestial/celestial.mjs",
       "purpose": "Solar/lunar geometry, mean periods and position-provider interface",
       "dependencies": [
-        "math/constants/profiles.mjs",
-        "math/frames.mjs",
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs",
+        "math/frames/frames.mjs",
         "math/propagation/forces.mjs",
-        "math/time.mjs",
-        "math/vectors.mjs"
+        "math/time/time.mjs"
       ],
       "tests": [
         "_tests/supplementary.test.js"
@@ -466,16 +484,17 @@
         "CEL-004",
         "CEL-005"
       ],
-      "guide": "math/celestial.README.md"
+      "guide": "math/celestial/celestial.README.md",
+      "subsystem": "celestial"
     },
     {
-      "path": "math/secular.mjs",
+      "path": "math/secular/secular.mjs",
       "purpose": "Orbit-averaged perturbations and educational GEO models",
       "dependencies": [
-        "math/constants/profiles.mjs",
+        "math/foundations/constants/profiles.mjs",
+        "math/foundations/vectors.mjs",
         "math/propagation/forces.mjs",
-        "math/propagation/integrators.mjs",
-        "math/vectors.mjs"
+        "math/propagation/integrators.mjs"
       ],
       "tests": [
         "_tests/supplementary.test.js"
@@ -501,7 +520,54 @@
         "SEC-018",
         "SEC-019"
       ],
-      "guide": "math/secular.README.md"
+      "guide": "math/secular/secular.README.md",
+      "subsystem": "secular"
+    }
+  ],
+  "subsystems": [
+    {
+      "path": "math/celestial",
+      "guide": "math/celestial/README.md"
+    },
+    {
+      "path": "math/foundations",
+      "guide": "math/foundations/README.md"
+    },
+    {
+      "path": "math/frames",
+      "guide": "math/frames/README.md"
+    },
+    {
+      "path": "math/ground-track",
+      "guide": "math/ground-track/README.md"
+    },
+    {
+      "path": "math/maneuvers",
+      "guide": "math/maneuvers/README.md"
+    },
+    {
+      "path": "math/orbital-elements",
+      "guide": "math/orbital-elements/README.md"
+    },
+    {
+      "path": "math/propagation",
+      "guide": "math/propagation/README.md"
+    },
+    {
+      "path": "math/propulsion",
+      "guide": "math/propulsion/README.md"
+    },
+    {
+      "path": "math/relative-motion",
+      "guide": "math/relative-motion/README.md"
+    },
+    {
+      "path": "math/secular",
+      "guide": "math/secular/README.md"
+    },
+    {
+      "path": "math/time",
+      "guide": "math/time/README.md"
     }
   ]
 }

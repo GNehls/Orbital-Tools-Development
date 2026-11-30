@@ -1,8 +1,8 @@
 // Course CW modal coordinates (RMOEs); phases are radians, not legacy degrees.
-import {finite,wrapPositive,TWO_PI,wrapSigned,dot,add,scale} from '../vectors.mjs';
+import {finite,wrapPositive,TWO_PI,wrapSigned,dot,add,scale} from '../foundations/vectors.mjs';
 import {relativeState6,validateMeanMotion,circularMeanMotion} from './cw.mjs';
-import {pqwToEciMatrix} from '../frames.mjs';
-import {solveBracketed} from '../numerics.mjs';
+import {pqwToEciMatrix} from '../frames/frames.mjs';
+import {solveBracketed} from '../foundations/numerics.mjs';
 function mode(m){for(const k of ['xc','yc0','C','zmax'])finite(m[k]);if(m.C<0||m.zmax<0)throw new RangeError('Negative amplitude');for(const [k,a] of [['M0',m.C],['dM0',m.zmax]]){if(m[k]===null){if(a!==0)throw new RangeError('Nonzero amplitude requires phase');}else finite(m[k]);}return m;}
 const phase=(y,x,a)=>a===0?null:wrapPositive(Math.atan2(y,x),TWO_PI);
 export function rmoeFromState(state,n){
@@ -131,4 +131,4 @@ export function nextNmcPhase(m,n,target,{axis='in-plane',strictFuture=false}={})
     const time=finite((same?(strictFuture?TWO_PI:0):d)/n);
     return {status:'ok',time,mode:rmoeAt(m,n,time),state:stateFromRmoe(m,n,time)};
 }
-import {norm,cross} from '../vectors.mjs';
+import {norm,cross} from '../foundations/vectors.mjs';

@@ -1,6 +1,6 @@
 # secular — Mathematical module guide
 
-Source: `math/secular.mjs`. Orbit-averaged perturbations and educational GEO models.
+Source: `math/secular/secular.mjs`. Orbit-averaged perturbations and educational GEO models.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -36,10 +36,10 @@ Models use the stated small-perturbation/averaging assumptions; Earth-specific i
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
+- `math/foundations/constants/profiles.mjs`
 - `math/propagation/forces.mjs`
 - `math/propagation/integrators.mjs`
-- `math/vectors.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

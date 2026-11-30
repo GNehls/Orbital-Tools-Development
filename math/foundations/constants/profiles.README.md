@@ -1,6 +1,6 @@
 # profiles — Mathematical module guide
 
-Source: `math/constants/profiles.mjs`. Frozen constant profiles and gravitational parameter validation.
+Source: `math/foundations/constants/profiles.mjs`. Frozen constant profiles and gravitational parameter validation.
 
 ## Mathematical responsibilities and inputs/outputs
 

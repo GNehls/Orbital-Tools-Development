@@ -1,6 +1,6 @@
 // Circular-reference, first-order relative dynamics. State [R,I,C,Rdot,Idot,Cdot], km and km/s.
-import {finite,vector3,matVec,add,subtract} from '../vectors.mjs';
-import {validateMu} from '../constants/profiles.mjs';
+import {finite,vector3,matVec,add,subtract} from '../foundations/vectors.mjs';
+import {validateMu} from '../foundations/constants/profiles.mjs';
 export function relativeState6(state){
     if(!Array.isArray(state)||state.length!==6)throw new TypeError('Expected six relative state components');
     Array.from(state).forEach(x=>finite(x));return state;

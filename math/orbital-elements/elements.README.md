@@ -1,6 +1,6 @@
 # elements — Mathematical module guide
 
-Source: `math/elements.mjs`. Osculating conic invariants and classical elements.
+Source: `math/orbital-elements/elements.mjs`. Osculating conic invariants and classical elements.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -21,9 +21,9 @@ Classical angles can be undefined at circular, equatorial or radial states; use 
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/frames.mjs`
-- `math/vectors.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/frames/frames.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

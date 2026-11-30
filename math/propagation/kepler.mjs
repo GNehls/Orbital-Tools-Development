@@ -1,6 +1,6 @@
 // Portable, explicit-mu two-body propagation. km, km/s, seconds; point-mass gravity.
-import {finite,norm,dot,cross,scale,add,unit,TWO_PI} from '../vectors.mjs';
-import {validateMu} from '../constants/profiles.mjs';
+import {finite,norm,dot,cross,scale,add,unit,TWO_PI} from '../foundations/vectors.mjs';
+import {validateMu} from '../foundations/constants/profiles.mjs';
 const EPS=Number.EPSILON;
 function setup(r,v,dt,mu) {
     validateMu(mu); finite(dt); const R=norm(r); norm(v);

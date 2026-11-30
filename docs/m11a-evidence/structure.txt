@@ -1,0 +1,23 @@
+PASS math/vectors.mjs -> math/foundations/vectors.mjs: only import path changes; line numbers preserved
+PASS math/numerics.mjs -> math/foundations/numerics.mjs: only import path changes; line numbers preserved
+PASS math/constants/profiles.mjs -> math/foundations/constants/profiles.mjs: only import path changes; line numbers preserved
+PASS math/time.mjs -> math/time/time.mjs: only import path changes; line numbers preserved
+PASS math/frames.mjs -> math/frames/frames.mjs: only import path changes; line numbers preserved
+PASS math/elements.mjs -> math/orbital-elements/elements.mjs: only import path changes; line numbers preserved
+PASS math/propagation/kepler.mjs -> math/propagation/kepler.mjs: only import path changes; line numbers preserved
+PASS math/propagation/integrators.mjs -> math/propagation/integrators.mjs: only import path changes; line numbers preserved
+PASS math/propagation/forces.mjs -> math/propagation/forces.mjs: only import path changes; line numbers preserved
+PASS math/propagation/cowell.mjs -> math/propagation/cowell.mjs: only import path changes; line numbers preserved
+PASS math/propagation/propagate.mjs -> math/propagation/propagate.mjs: only import path changes; line numbers preserved
+PASS math/relative-motion/cw.mjs -> math/relative-motion/cw.mjs: only import path changes; line numbers preserved
+PASS math/relative-motion/exact.mjs -> math/relative-motion/exact.mjs: only import path changes; line numbers preserved
+PASS math/relative-motion/rmoe.mjs -> math/relative-motion/rmoe.mjs: only import path changes; line numbers preserved
+PASS math/propulsion.mjs -> math/propulsion/propulsion.mjs: only import path changes; line numbers preserved
+PASS math/maneuvers.mjs -> math/maneuvers/maneuvers.mjs: only import path changes; line numbers preserved
+PASS math/relative-motion/maneuvers.mjs -> math/relative-motion/maneuvers.mjs: only import path changes; line numbers preserved
+PASS math/ground-track.mjs -> math/ground-track/ground-track.mjs: only import path changes; line numbers preserved
+PASS math/celestial.mjs -> math/celestial/celestial.mjs: only import path changes; line numbers preserved
+PASS math/secular.mjs -> math/secular/secular.mjs: only import path changes; line numbers preserved
+PASS math/index.mjs -> math/index.mjs: only import path changes; line numbers preserved
+PASS master manuscript unchanged except relocated source paths
+PASS all 218 traceability records unchanged except source paths and hashes

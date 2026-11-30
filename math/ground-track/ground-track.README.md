@@ -1,6 +1,6 @@
 # ground-track — Mathematical module guide
 
-Source: `math/ground-track.mjs`. Geocentric Earth-fixed ground tracks and node timing.
+Source: `math/ground-track/ground-track.mjs`. Geocentric Earth-fixed ground tracks and node timing.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -22,10 +22,10 @@ Spherical geocentric latitude is not geodetic latitude. Node times use bound con
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/frames.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/frames/frames.mjs`
 - `math/propagation/propagate.mjs`
-- `math/vectors.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

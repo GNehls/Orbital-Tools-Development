@@ -1,6 +1,6 @@
 // Explicit Runge–Kutta tableaus, retained from the original repository.
 // PD78: Prince & Dormand (1981), RK8(7)13M. Only two portable solvers.
-import {finite} from '../vectors.mjs';
+import {finite} from '../foundations/vectors.mjs';
 function freeze(x){if(x&&typeof x==='object'){Object.values(x).forEach(freeze);Object.freeze(x);}return x;}
 // @eq INT-003 — Equation (67)
 // @eq INT-004 — Equation (68)

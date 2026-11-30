@@ -13,14 +13,14 @@ An orbital state consists of position $`\mathbf r`$ and velocity $`\mathbf v`$ a
 \mathbf h=\mathbf r\times\mathbf v,\qquad H=\|\mathbf h\| \tag{38}
 ```
 
-**Implementation Reference — COE-001, Equation (38).** `math/elements.mjs::orbitalInvariants` (lines 6–10). Specific angular momentum in km²/s; independently generated conic normal and magnitude. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-001, Equation (38).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–10). Specific angular momentum in km²/s; independently generated conic normal and magnitude. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 <!-- @eq COE-002 -->
 ```math
 \epsilon=\frac{V^2}{2}-\frac{\mu}{R} \tag{39}
 ```
 
-**Implementation Reference — COE-002, Equation (39).** `math/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-002, Equation (39).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–12). Energy in km²/s²; independent reference energy from conic parameters. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The eccentricity vector $`\mathbf e`$ describes the shape and orientation of the orbit. Its magnitude $`e`$ has no units; if nonzero, the vector points toward periapsis. In two-body motion, acceleration is $`-\mu\mathbf r/R^3`$ and angular momentum is constant. Differentiate $`\mathbf v\times\mathbf h/\mu`$ and $`\mathbf r/R`$: their derivatives are equal, so their difference is constant. The legacy code uses the equivalent expanded vector formula.
 
@@ -29,7 +29,7 @@ The eccentricity vector $`\mathbf e`$ describes the shape and orientation of the
 \mathbf e=\frac{\mathbf v\times\mathbf h}{\mu}-\frac{\mathbf r}{R},\qquad e=\|\mathbf e\| \tag{40}
 ```
 
-**Implementation Reference — COE-003, Equation (40).** `math/elements.mjs::orbitalInvariants` (lines 6–14). Cross-product representation, independently generated eccentricity vector. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-003, Equation (40).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–14). Cross-product representation, independently generated eccentricity vector. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The semilatus rectum $`p`$ is a distance in km that sets the size of a nonradial conic (the orbit curve). It equals the orbital radius when the true anomaly is 90°. Since $`H=Rv_I`$, taking the dot product of Equation (40) with the radial unit vector gives $`e\cos\nu=H^2/(\mu R)-1`$. Rearranging produces the radius equation (46).
 
@@ -38,7 +38,7 @@ The semilatus rectum $`p`$ is a distance in km that sets the size of a nonradial
 p=H^2/\mu \tag{41}
 ```
 
-**Implementation Reference — COE-004, Equation (41).** `math/elements.mjs::orbitalInvariants` (lines 6–16). Equivalent H*(H/mu) evaluation; reference p known independently. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-004, Equation (41).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–16). Equivalent H*(H/mu) evaluation; reference p known independently. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 For a nonradial orbit, energy tells us whether the orbit is bound. A negative value gives an ellipse (including a circle), a positive value gives a hyperbola, and zero gives a parabola. The semimajor axis $`a`$ (km) is positive for an ellipse and negative by convention for a hyperbola; it has no finite value for a parabola. Near zero, roundoff makes exact classification difficult. The code divides the energy by the scale $`s_\epsilon=\max(V^2/2,\mu/R)`$ to form the dimensionless ratio $`\eta`$. If its magnitude is at most 32 times machine epsilon $`u=2^{-52}`$, it labels the state parabolic and returns `a: null`. Otherwise it uses the sign of the energy. Raw energy and eccentricity are retained. A radial trajectory can have any energy sign, but it has no orbital plane. The code labels zero computed angular momentum radial, and a normalized cross product no greater than $`32u`$ near-radial if nonzero. In both cases it returns no classical angular reconstruction. These thresholds are numerical choices, not definitions of exact conics.
 
@@ -47,7 +47,7 @@ For a nonradial orbit, energy tells us whether the orbit is bound. A negative va
 \eta=\frac{\epsilon}{s_\epsilon},\qquad a=-\frac{\mu}{2\epsilon}\quad(|\eta|>32u) \tag{42}
 ```
 
-**Implementation Reference — COE-005, Equation (42).** `math/elements.mjs::orbitalInvariants` (lines 6–24). Energy classification and numerical degeneracy policy; both profiles, near-parabolic and radial cases tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-005, Equation (42).** `math/orbital-elements/elements.mjs::orbitalInvariants` (lines 6–24). Energy classification and numerical degeneracy policy; both profiles, near-parabolic and radial cases tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 ### 7.2 Classical angles and singular geometry
 
@@ -58,7 +58,7 @@ To measure an angle from vector $`\mathbf u`$ to vector $`\mathbf w`$ in a plane
 \angle_{\hat{\mathbf k}}(\mathbf u,\mathbf w)=\mathrm{wrap}_{2\pi}\mathrm{atan2}\!\left((\hat{\mathbf u}\times\hat{\mathbf w})\cdot\hat{\mathbf k},\hat{\mathbf u}\cdot\hat{\mathbf w}\right) \tag{43}
 ```
 
-**Implementation Reference — COE-006, Equation (43).** `math/elements.mjs::angleAbout` (lines 26–30). Normalized operands; conic state reconstruction verifies quadrant choices. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-006, Equation (43).** `math/orbital-elements/elements.mjs::angleAbout` (lines 26–30). Normalized operands; conic state reconstruction verifies quadrant choices. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The node vector $`\mathbf n=\hat{\mathbf z}\times\mathbf h`$ points toward the ascending node. If it is zero, the orbital plane is equatorial and there is no unique node. Inclination is the angle between angular momentum and positive inertial z. `atan2` computes it using the node magnitude and the z component of angular momentum, covering both prograde and retrograde motion.
 
@@ -67,7 +67,7 @@ The node vector $`\mathbf n=\hat{\mathbf z}\times\mathbf h`$ points toward the a
 \mathbf n=(-h_y,h_x,0)^T,\qquad i=\mathrm{atan2}(\|\mathbf n\|,h_z) \tag{44}
 ```
 
-**Implementation Reference — COE-007, Equation (44).** `math/elements.mjs::elementsFromState` (lines 33–39). Inclination in [0,pi]; zero and retrograde equatorial cases checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-007, Equation (44).** `math/orbital-elements/elements.mjs::elementsFromState` (lines 33–39). Inclination in [0,pi]; zero and retrograde equatorial cases checked. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The three classical orientation angles are RAAN $`\Omega`$, argument of periapsis $`\omega`$, and true anomaly $`\nu`$. True anomaly is the angle from periapsis to the spacecraft measured along the orbit. In a circular orbit there is no unique periapsis. In an equatorial orbit there is no unique ascending node. The following equations apply only when the relevant directions exist.
 
@@ -76,7 +76,7 @@ The three classical orientation angles are RAAN $`\Omega`$, argument of periapsi
 \Omega=\angle_{\hat{\mathbf z}}(\hat{\mathbf x},\mathbf n),\quad \omega=\angle_{\hat{\mathbf h}}(\mathbf n,\mathbf e),\quad \nu=\angle_{\hat{\mathbf h}}(\mathbf e,\mathbf r) \tag{45}
 ```
 
-**Implementation Reference — COE-008, Equation (45).** `math/elements.mjs::elementsFromState` (lines 33–47). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-008, Equation (45).** `math/orbital-elements/elements.mjs::elementsFromState` (lines 33–47). General branch and singular substitute branches verified through independent conic states and reconstruction. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 The engine returns `null` for undefined classical angles. A separate set of reconstruction angles (`canonical`) allows a valid Cartesian state to be rebuilt. A bound orbit is treated as circular when $`e\le10^{-10}`$ by default. An orbit is treated as equatorial when $`\|\mathbf n\|/H\le10^{-10}`$. Both thresholds are adjustable from zero up to (but not including) $`10^{-2}`$. In these special cases the reconstruction sets eccentricity to zero or inclination to zero or $`\pi`$ as appropriate, but keeps the original invariants. Therefore near-circular and near-equatorial reconstruction is approximate.
 
@@ -98,7 +98,7 @@ The engine uses $`p`$ directly to rebuild a state, rather than calculating it fr
 R=\frac{p}{1+e\cos\nu},\qquad \mathbf r_{PQW}=R(\cos\nu,\sin\nu,0)^T \tag{46}
 ```
 
-**Implementation Reference — COE-009, Equation (46).** `math/elements.mjs::stateFromElements` (lines 49–55). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-009, Equation (46).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–55). Positive denominator required; independent polar radius and SciPy orientation. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Differentiate the radius equation with respect to time. Angular momentum gives $`\dot\nu=H/R^2`$ and Equation (41) gives $`H=\sqrt{\mu p}`$. The radial speed is $`(\mu/H)e\sin\nu`$, and the transverse speed is $`H/R`$. Resolve these two components along P and Q to obtain Equation (47).
 
@@ -107,7 +107,7 @@ Differentiate the radius equation with respect to time. Angular momentum gives $
 \mathbf v_{PQW}=\sqrt{\mu/p}(-\sin\nu,e+\cos\nu,0)^T \tag{47}
 ```
 
-**Implementation Reference — COE-010, Equation (47).** `math/elements.mjs::stateFromElements` (lines 49–57). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-010, Equation (47).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–57). Independently assembled radial/transverse velocities; circular to hyperbolic tested. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are the position and velocity of an instantaneous osculating orbit, not coordinate derivatives in a separately rotating frame.
 
@@ -116,7 +116,7 @@ Apply the PQW-to-inertial rotation from Equation (30) to both vectors. These are
 \mathbf r=A\mathbf r_{PQW},\qquad \mathbf v=A\mathbf v_{PQW} \tag{48}
 ```
 
-**Implementation Reference — COE-011, Equation (48).** `math/elements.mjs::stateFromElements` (lines 49–61). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — COE-011, Equation (48).** `math/orbital-elements/elements.mjs::stateFromElements` (lines 49–61). SciPy rotations and independent state fixtures; inverse checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 
 ### 7.4 Rotation quality gate
@@ -128,6 +128,6 @@ A physical rotation preserves lengths, perpendicular axes and right-handedness. 
 QQ^T=I_3,\qquad \det Q=+1 \tag{49}
 ```
 
-**Implementation Reference — FRM-013, Equation (49).** `math/frames.mjs::validateRotation` (lines 27–32). Entrywise orthogonality and determinant checks; rejects improper and nonorthogonal examples. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-013, Equation (49).** `math/frames/frames.mjs::validateRotation` (lines 27–32). Entrywise orthogonality and determinant checks; rejects improper and nonorthogonal examples. **Status:** Confirmed Correct (stated test domain; mathematical API).
 
 [Previous chapter](chapter-06.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-08.md)

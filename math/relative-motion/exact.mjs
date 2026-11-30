@@ -1,9 +1,9 @@
 // Nonlinear relative geometry; no linearization of the independent propagations.
-import {finite,norm,dot,subtract,vector3} from '../vectors.mjs';
-import {relativeRic,chaseFromRic,ricFrame} from '../frames.mjs';
+import {finite,norm,dot,subtract,vector3} from '../foundations/vectors.mjs';
+import {relativeRic,chaseFromRic,ricFrame} from '../frames/frames.mjs';
 import {createPropagationService} from '../propagation/propagate.mjs';
 import {relativeState6,circularMeanMotion,cwPropagate} from './cw.mjs';
-import {orbitalInvariants} from '../elements.mjs';
+import {orbitalInvariants} from '../orbital-elements/elements.mjs';
 function radius(rt,rtDot){finite(rt);finite(rtDot);if(!(rt>0))throw new RangeError('Positive target radius required');}
 /** Target-centered straight offsets -> radius difference and angular arcs at target radius. */
 export function curvilinearFromRect(state,rt,rtDot){

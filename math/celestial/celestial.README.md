@@ -1,6 +1,6 @@
 # celestial — Mathematical module guide
 
-Source: `math/celestial.mjs`. Solar/lunar geometry, mean periods and position-provider interface.
+Source: `math/celestial/celestial.mjs`. Solar/lunar geometry, mean periods and position-provider interface.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -23,11 +23,11 @@ Not a coupled three-body solver or precision ephemeris. Mean period relations ar
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/frames.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/frames/frames.mjs`
 - `math/propagation/forces.mjs`
-- `math/time.mjs`
-- `math/vectors.mjs`
+- `math/time/time.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

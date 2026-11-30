@@ -1,11 +1,11 @@
 // Impulsive planning and execution. ECI and pre-burn rectilinear RIC; km, s, rad.
-import {finite,vector3,norm,unit,dot,cross,add,subtract,scale,matVec,transpose,wrapPositive,wrapPi,TWO_PI} from './vectors.mjs';
-import {validateMu} from './constants/profiles.mjs';
-import {ricBasis} from './frames.mjs';
-import {elementsFromState,stateFromElements} from './elements.mjs';
-import {createPropagationService} from './propagation/propagate.mjs';
-import {impulsePropellant} from './propulsion.mjs';
-import {solveLinear} from './numerics.mjs';
+import {finite,vector3,norm,unit,dot,cross,add,subtract,scale,matVec,transpose,wrapPositive,wrapPi,TWO_PI} from '../foundations/vectors.mjs';
+import {validateMu} from '../foundations/constants/profiles.mjs';
+import {ricBasis} from '../frames/frames.mjs';
+import {elementsFromState,stateFromElements} from '../orbital-elements/elements.mjs';
+import {createPropagationService} from '../propagation/propagate.mjs';
+import {impulsePropellant} from '../propulsion/propulsion.mjs';
+import {solveLinear} from '../foundations/numerics.mjs';
 function pos(x){finite(x);if(!(x>0))throw new RangeError('Expected positive scalar');return x;}
 function nonneg(x){finite(x);if(x<0)throw new RangeError('Expected nonnegative scalar');return x;}
 /** Exact velocity jump. RIC means the specified reference's pre-burn basis (default self). */

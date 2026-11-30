@@ -1,6 +1,6 @@
 # time — Mathematical module guide
 
-Source: `math/time.mjs`. Explicit epoch, Julian date and simplified Earth rotation.
+Source: `math/time/time.mjs`. Explicit epoch, Julian date and simplified Earth rotation.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -20,8 +20,8 @@ Simplified astronomical model: no leap-second, precession, nutation or polar-mot
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/vectors.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

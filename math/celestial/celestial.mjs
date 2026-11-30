@@ -1,9 +1,9 @@
 // Educational Sun–Earth–Moon geometry. Reuse the force-model ephemerides, not a second series.
-import {finite,norm,unit,dot,cross,subtract,scale,matVec,wrapPositive,TWO_PI,radians} from './vectors.mjs';
-import {constants,validateMu} from './constants/profiles.mjs';
-import {epochMilliseconds} from './time.mjs';
-import {rotationX,earthFrame} from './frames.mjs';
-import {approximateSun,approximateMoon} from './propagation/forces.mjs';
+import {finite,norm,unit,dot,cross,subtract,scale,matVec,wrapPositive,TWO_PI,radians} from '../foundations/vectors.mjs';
+import {constants,validateMu} from '../foundations/constants/profiles.mjs';
+import {epochMilliseconds} from '../time/time.mjs';
+import {rotationX,earthFrame} from '../frames/frames.mjs';
+import {approximateSun,approximateMoon} from '../propagation/forces.mjs';
 const {TIME:T,THIRD_BODY:B,LESSON:L}=constants;
 function positive(x){if(!(finite(x)>0))throw new RangeError('Positive parameter required');return x;}
 /** Ideal mean solar/sidereal periods and rotation rates (s, rad/s). */

@@ -35,13 +35,13 @@ A single impulse cannot change position. Singular targeting, incompatible constr
 
 ## Dependencies
 
-- `math/frames.mjs`
-- `math/maneuvers.mjs`
+- `math/frames/frames.mjs`
+- `math/maneuvers/maneuvers.mjs`
 - `math/propagation/propagate.mjs`
 - `math/relative-motion/cw.mjs`
 - `math/relative-motion/exact.mjs`
 - `math/relative-motion/rmoe.mjs`
-- `math/vectors.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

@@ -15,7 +15,7 @@ Let $`\mathbf r^-`$ and $`\mathbf v^-`$ be the position (km) and velocity (km/s)
 \mathbf r^+=\mathbf r^-,\qquad \mathbf v^+=\mathbf v^-+\Delta\mathbf v_{ECI},\qquad \Delta\mathbf v_{ECI}=Q^T\Delta\mathbf v_{RIC} \tag{131}
 ```
 
-**Implementation Reference — MAN-001, Equation (131).** `math/maneuvers.mjs::applyImpulse` (lines 12–22). Uses the pre-burn basis, adds the velocity increment and recomputes the complete orbital elements using Equations (38)–(48). ECI impulses also work when the initial orbit has no defined RIC plane. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-001, Equation (131).** `math/maneuvers/maneuvers.mjs::applyImpulse` (lines 12–22). Uses the pre-burn basis, adds the velocity increment and recomputes the complete orbital elements using Equations (38)–(48). ECI impulses also work when the initial orbit has no defined RIC plane. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 A positive radial component pushes away from the central body. A positive in-track component pushes perpendicular to the radius in the direction of orbital motion. A positive cross-track component pushes along the angular momentum direction. In an eccentric orbit, the in-track axis is not generally parallel to velocity; a strictly prograde burn uses the unit velocity vector instead. The user may combine all three components without being limited to these named directions.
 
@@ -26,7 +26,7 @@ To understand why a burn changes the orbit, subtract the original specific energ
 \Delta\epsilon=\mathbf v^-\cdot\Delta\mathbf v+\tfrac12\Delta\mathbf v\cdot\Delta\mathbf v,\qquad \Delta\mathbf h=\mathbf r^-\times\Delta\mathbf v \tag{132}
 ```
 
-**Implementation Reference — MAN-002, Equation (132).** `math/maneuvers.mjs::applyImpulse` (lines 12–22). Reports energy change in km²/s² and angular momentum change in km²/s. The post-burn elements are recomputed, not obtained by adding approximate element increments. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-002, Equation (132).** `math/maneuvers/maneuvers.mjs::applyImpulse` (lines 12–22). Reports energy change in km²/s² and angular momentum change in km²/s. The post-burn elements are recomputed, not obtained by adding approximate element increments. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 The new energy determines whether the osculating orbit is bound, parabolic or hyperbolic. If the burn removes all transverse velocity, the result is a radial orbit with no defined orbital plane. Even a large burn can be handled by the Cartesian update; the appropriate conic propagation method must then be selected. A mathematically valid orbit can still intersect a planetary surface, so propagation must separately enforce physical constraints.
 
@@ -43,7 +43,7 @@ To derive the first three relationships, differentiate $`p=h^2/\mu`$, $`a=-\mu/(
 \begin{aligned}\dot p&=\frac{2pr}{h}T,\\\dot a&=\frac{2a^2}{h}\left(e\sin\nu\,R+\frac{p}{r}T\right),\\\dot e&=\frac{p\sin\nu\,R+[(p+r)\cos\nu+re]T}{h}.\end{aligned} \tag{133}
 ```
 
-**Implementation Reference — MAN-003, Equation (133).** `math/maneuvers.mjs::gaussVariation` (lines 25–36). Returns the contribution from the applied acceleration to the rates. When inputs are small velocity increments instead, the same map returns first-order element changes. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-003, Equation (133).** `math/maneuvers/maneuvers.mjs::gaussVariation` (lines 25–36). Returns the contribution from the applied acceleration to the rates. When inputs are small velocity increments instead, the same map returns first-order element changes. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 A normal acceleration tilts the angular momentum vector. Its derivative has a component $`-rN\hat{\mathbf I}`$ perpendicular to the plane normal. Project this direction onto the two directions associated with changing inclination and node longitude. Their scale factors are 1 and $`\sin i`$, respectively. This gives the first two angular rates below.
 
@@ -54,7 +54,7 @@ For the in-plane periapsis rotation, differentiate the eccentricity vector of Eq
 \begin{aligned}\dot i&=\frac{r\cos u}{h}N,\qquad \dot\Omega=\frac{r\sin u}{h\sin i}N,\\g&=\frac{-p\cos\nu\,R+(p+r)\sin\nu\,T}{he},\\\dot\omega&=g-\cos i\,\dot\Omega,\qquad \dot\nu_{p}=-g.\end{aligned} \tag{134}
 ```
 
-**Implementation Reference — MAN-004, Equation (134).** `math/maneuvers.mjs::gaussVariation` (lines 25–36). Classical elements require a resolved nonradial, noncircular, nonequatorial, nonparabolic state. The implementation rejects eccentricity or absolute sine of inclination below 1e-8, and unresolved semimajor axis. Near these limits the map may still be poorly conditioned. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-004, Equation (134).** `math/maneuvers/maneuvers.mjs::gaussVariation` (lines 25–36). Classical elements require a resolved nonradial, noncircular, nonequatorial, nonparabolic state. The implementation rejects eccentricity or absolute sine of inclination below 1e-8, and unresolved semimajor axis. Near these limits the map may still be poorly conditioned. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 When applying these formulas to an ideal small impulse, replace the acceleration components R, T, N with the corresponding velocity increments in km/s. The rates become estimates of changes in the elements. The estimate neglects the variation of the coefficients during the change. It is not an exact finite-burn update. Use Equation (131) to obtain the actual resulting orbit, especially near circular, equatorial or parabolic states.
 
@@ -67,7 +67,7 @@ A single impulse cannot move the spacecraft to another position. If the desired 
 \Delta\mathbf v=\mathbf v_{desired}-\mathbf v^-,\qquad \|\mathbf r_{desired}-\mathbf r^-\|\leq\varepsilon_r \tag{135}
 ```
 
-**Implementation Reference — MAN-005, Equation (135).** `math/maneuvers.mjs::targetOrbitImpulse` (lines 38–43). Checks position compatibility (default 1 mm) before applying the velocity difference. A nonzero position tolerance allows an approximate geometric match; the actual post-burn position remains unchanged. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-005, Equation (135).** `math/maneuvers/maneuvers.mjs::targetOrbitImpulse` (lines 38–43). Checks position compatibility (default 1 mm) before applying the velocity difference. A nonzero position tolerance allows an approximate geometric match; the actual post-burn position remains unchanged. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 For a pure plane change, choose the desired unit angular momentum direction $`\hat{\mathbf h}_d`$. The radius direction $`\hat{\mathbf R}`$ must lie in both planes; the burn therefore occurs on the intersection line of the planes. The original radial speed $`v_R`$ remains unchanged, and the new transverse direction is perpendicular to both the desired normal and the radius. Let $`v_I`$ be the original positive transverse speed.
 
@@ -76,7 +76,7 @@ For a pure plane change, choose the desired unit angular momentum direction $`\h
 \mathbf v^+=v_R\hat{\mathbf R}+v_I\frac{\hat{\mathbf h}_d\times\hat{\mathbf R}}{\|\hat{\mathbf h}_d\times\hat{\mathbf R}\|},\qquad \Delta\mathbf v=\mathbf v^+-\mathbf v^- \tag{136}
 ```
 
-**Implementation Reference — MAN-006, Equation (136).** `math/maneuvers.mjs::planeChangeImpulse` (lines 45–52). Rejects a desired plane that does not contain the current position within a dimensionless dot-product tolerance of 1e-12. Preserves radial and transverse speed; the normalized cross product defines the actual plane to numerical tolerance. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-006, Equation (136).** `math/maneuvers/maneuvers.mjs::planeChangeImpulse` (lines 45–52). Rejects a desired plane that does not contain the current position within a dimensionless dot-product tolerance of 1e-12. Preserves radial and transverse speed; the normalized cross product defines the actual plane to numerical tolerance. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 Inclination changes and changes in node longitude are special cases of plane changes. The angle between two unit plane normals can be calculated with their dot product and cross product. A change in node longitude alone is not generally the same as the angle between the two planes. If the two velocity vectors have magnitudes $`v_1,v_2`$ and angle $`\beta`$ between them, the law of cosines gives the impulse magnitude. Rearranging the squared magnitude with $`1-\cos\beta=2\sin^2(\beta/2)`$ avoids cancellation for small angles. For equal speeds it reduces to the familiar $`2v_1\sin(\beta/2)`$.
 
@@ -85,7 +85,7 @@ Inclination changes and changes in node longitude are special cases of plane cha
 \|\Delta\mathbf v\|=\sqrt{(v_2-v_1)^2+4v_1v_2\sin^2(\beta/2)} \tag{137}
 ```
 
-**Implementation Reference — MAN-007, Equation (137).** `math/maneuvers.mjs::combinedBurnMagnitude` (lines 53–57). Speeds in km/s; angle in [0, pi] rad. This is the angle between velocities, not necessarily the plane angle for eccentric motion with nonzero radial velocity. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombined` (lines 168–205).
+**Implementation Reference — MAN-007, Equation (137).** `math/maneuvers/maneuvers.mjs::combinedBurnMagnitude` (lines 53–57). Speeds in km/s; angle in [0, pi] rad. This is the angle between velocities, not necessarily the plane angle for eccentric motion with nonzero radial velocity. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombined` (lines 168–205).
 
 ### 12.4 Hohmann transfers
 
@@ -96,14 +96,14 @@ A Hohmann transfer joins two circular orbits with an ellipse tangent to both. It
 \begin{aligned}a_t&=(r_1+r_2)/2,\qquad t_f=\pi\sqrt{a_t^3/\mu},\\v_j&=\sqrt{\mu/r_j},\qquad v_{tj}=\sqrt{\mu(2/r_j-1/a_t)},\quad j=1,2.\end{aligned} \tag{138}
 ```
 
-**Implementation Reference — MAN-008, Equation (138).** `math/maneuvers.mjs::hohmannTransfer` (lines 58–65). Evaluates equivalent scaled transfer-speed formulas; all radii are km, speeds km/s and time s. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 19–58).
+**Implementation Reference — MAN-008, Equation (138).** `math/maneuvers/maneuvers.mjs::hohmannTransfer` (lines 58–65). Evaluates equivalent scaled transfer-speed formulas; all radii are km, speeds km/s and time s. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 19–58).
 
 <!-- @eq MAN-009 -->
 ```math
 \Delta v_1=v_{t1}-v_1,\quad \Delta v_2=v_2-v_{t2},\quad \Delta V=|\Delta v_1|+|\Delta v_2| \tag{139}
 ```
 
-**Implementation Reference — MAN-009, Equation (139).** `math/maneuvers.mjs::hohmannTransfer` (lines 58–65). Positive is transverse/prograde for circular or tangential apsis motion; negative is retrograde. The total cost is the sum of magnitudes. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 19–58).
+**Implementation Reference — MAN-009, Equation (139).** `math/maneuvers/maneuvers.mjs::hohmannTransfer` (lines 58–65). Positive is transverse/prograde for circular or tangential apsis motion; negative is retrograde. The total cost is the sum of magnitudes. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 19–58).
 
 Raising an orbit takes two positive tangential impulses; lowering an orbit takes two negative ones. Hohmann transfers assume an unperturbed point-mass gravity field, instantaneous burns and circular endpoints. The formula is not a general solution for arbitrary transfer positions or flight times. At an apsis, a tangential burn can also circularize a noncircular orbit: set the velocity to the local circular speed in the intended orbital plane, using Equation (135) for the general velocity-difference operation.
 
@@ -116,7 +116,7 @@ A transfer changes orbits. A rendezvous also requires the two spacecraft to arri
 \begin{aligned}\phi_d&=\mathrm{wrap}(n_t t_f-\pi,2\pi),\quad q=n_c-n_t,\\t_w&=\frac{\mathrm{wrap}(\mathrm{sign}(q)(\phi_d-\phi),2\pi)}{|q|},\quad t_a=t_w+t_f.\end{aligned} \tag{140}
 ```
 
-**Implementation Reference — MAN-010, Equation (140).** `math/maneuvers.mjs::coplanarRendezvous` (lines 67–74). Equal or numerically indistinguishable angular rates return a same-rate diagnostic; no finite wait is inferred. Applies to same-direction coplanar circular orbits. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 179–244).
+**Implementation Reference — MAN-010, Equation (140).** `math/maneuvers/maneuvers.mjs::coplanarRendezvous` (lines 67–74). Equal or numerically indistinguishable angular rates return a same-rate diagnostic; no finite wait is inferred. Applies to same-direction coplanar circular orbits. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 179–244).
 
 When both spacecraft are on the same circular orbit, their phase does not change naturally. A phasing maneuver temporarily changes the chase orbital period. The chase completes k revolutions on a tangent ellipse and returns to the departure point. The target must move through $`2\pi k+\phi`$ during this time, so the phasing period follows by dividing by k and the target's angular rate. Choose the signed phase in the interval (-pi, pi]. Other choices of complete target revolutions can produce other phasing solutions.
 
@@ -125,14 +125,14 @@ When both spacecraft are on the same circular orbit, their phase does not change
 P_p=\frac{2\pi+\phi/k}{n_t},\qquad t_f=kP_p,\qquad a_p=\sqrt[3]{\mu(P_p/2\pi)^2},\qquad r_p=\min(r,2a_p-r) \tag{141}
 ```
 
-**Implementation Reference — MAN-011, Equation (141).** `math/maneuvers.mjs::coorbitalPhasing` (lines 76–85). k is a positive integer. Rejects a phasing orbit whose periapsis is at or below the specified minimum radius. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 313–374).
+**Implementation Reference — MAN-011, Equation (141).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 76–85). k is a positive integer. Rejects a phasing orbit whose periapsis is at or below the specified minimum radius. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 313–374).
 
 <!-- @eq MAN-012 -->
 ```math
 v_p=\sqrt{\mu(2/r-1/a_p)},\quad \Delta v_1=v_p-\sqrt{\mu/r},\quad \Delta v_2=-\Delta v_1,\quad \Delta V=2|\Delta v_1| \tag{142}
 ```
 
-**Implementation Reference — MAN-012, Equation (142).** `math/maneuvers.mjs::coorbitalPhasing` (lines 76–85). A positive phase increases the period so the target can catch up; a negative phase decreases it. The second burn restores the initial circular speed. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 313–374).
+**Implementation Reference — MAN-012, Equation (142).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 76–85). A positive phase increases the period so the target can catch up; a negative phase decreases it. The second burn restores the initial circular speed. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 313–374).
 
 ### 12.6 Executing a sequence of impulses
 
@@ -143,7 +143,7 @@ A maneuver plan is a list of burn times and velocity increments. To execute the 
 \mathbf s_j^-=\mathcal P(\mathbf s_{j-1}^+,t_j-t_{j-1}),\qquad \mathbf s_j^+=\begin{bmatrix}\mathbf r_j^-\\\mathbf v_j^-+\Delta\mathbf v_j\end{bmatrix},\qquad \Delta V=\sum_j\|\Delta\mathbf v_j\| \tag{143}
 ```
 
-**Implementation Reference — MAN-013, Equation (143).** `math/maneuvers.mjs::executeManeuvers` (lines 87–112). Runs each coast with the common propagation service. Refuses out-of-order burn times, stops on unavailable states or insufficient propellant, and retains achieved states and burn records. Coincident burn times execute in list order. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-013, Equation (143).** `math/maneuvers/maneuvers.mjs::executeManeuvers` (lines 87–112). Runs each coast with the common propagation service. Refuses out-of-order burn times, stops on unavailable states or insufficient propellant, and retains achieved states and burn records. Coincident burn times execute in list order. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 A rendezvous is verified by comparing independently propagated states at the same actual time. Let $`\varepsilon_r`$ and $`\varepsilon_v`$ be the allowed position and velocity errors in km and km/s. A successful result must meet both tolerances. A plan designed for a point-mass field may miss the target when propagated with perturbations. In that case the residuals indicate the need for a revised plan, rather than changing the calculated state to the desired state.
 
@@ -152,7 +152,7 @@ A rendezvous is verified by comparing independently propagated states at the sam
 \delta r=\|\mathbf r_C-\mathbf r_T\|,\quad \delta v=\|\mathbf v_C-\mathbf v_T\|,\qquad \delta r\leq\varepsilon_r\ \text{and}\ \delta v\leq\varepsilon_v \tag{144}
 ```
 
-**Implementation Reference — MAN-014, Equation (144).** `math/maneuvers.mjs::rendezvousResidual` (lines 113–119). Requires two successful states with matching elapsed time and absolute epoch. Default position and velocity tolerances are 1 mm and 1 micrometer/s, respectively. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-014, Equation (144).** `math/maneuvers/maneuvers.mjs::rendezvousResidual` (lines 113–119). Requires two successful states with matching elapsed time and absolute epoch. Default position and velocity tolerances are 1 mm and 1 micrometer/s, respectively. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 When a propulsion model is used, the spacecraft mass changes at an impulse. If the physical cross-sectional area A is fixed, the area-to-mass ratio used in the drag and radiation-pressure equations changes too. Let $`m_0`$ and $`m`$ be the initial and current mass (kg). The propulsion equations appear in Section 14.
 
@@ -161,7 +161,7 @@ When a propulsion model is used, the spacecraft mass changes at an impulse. If t
 \left(\frac A m\right)_{current}=\left(\frac A m\right)_0\frac{m_0}{m} \tag{145}
 ```
 
-**Implementation Reference — MAN-015, Equation (145).** `math/maneuvers.mjs::executeManeuvers` (lines 87–112). Requires an explicit initial area-to-mass ratio in m²/kg when propulsion and drag or solar radiation pressure are enabled. Recomputes it for each coast; area is assumed constant. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-015, Equation (145).** `math/maneuvers/maneuvers.mjs::executeManeuvers` (lines 87–112). Requires an explicit initial area-to-mass ratio in m²/kg when propulsion and drag or solar radiation pressure are enabled. Recomputes it for each coast; area is assumed constant. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 ### 12.7 Three-dimensional transfer plans
 
@@ -172,7 +172,7 @@ For a combined Hohmann and plane change, let $`\hat{\mathbf R}_1`$ point toward 
 \Delta\mathbf v_1=v_{t1}\hat{\mathbf I}_t-\mathbf v^-,\qquad \Delta\mathbf v_2=v_{t2}\hat{\mathbf I}_t-v_2\hat{\mathbf I}_2 \tag{146}
 ```
 
-**Implementation Reference — MAN-016, Equation (146).** `math/maneuvers.mjs::planHohmann` (lines 122–133). Uses actual circular initial state and desired plane; checks the line of apsides and minimum radius. Returns timed inertial burn vectors and desired endpoint. Supports plane changes at departure or arrival, not an optimized split-plane transfer. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombinedOptions` (lines 207–241).
+**Implementation Reference — MAN-016, Equation (146).** `math/maneuvers/maneuvers.mjs::planHohmann` (lines 122–133). Uses actual circular initial state and desired plane; checks the line of apsides and minimum radius. Returns timed inertial burn vectors and desired endpoint. Supports plane changes at departure or arrival, not an optimized split-plane transfer. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombinedOptions` (lines 207–241).
 
 For a rendezvous between two different circular radii in the same plane, express the target's unit position along the chase's initial radial and transverse axes. The inverse tangent gives the target angle relative to chase; reverse its sign to follow the phase convention above. Calculate the wait using Equation (140), then rotate the chase's circular state through the waiting angle to obtain the departure state.
 
@@ -181,7 +181,7 @@ For a rendezvous between two different circular radii in the same plane, express
 \phi=\mathrm{atan2}(-\hat{\mathbf r}_T\cdot\hat{\mathbf I}_C,\hat{\mathbf r}_T\cdot\hat{\mathbf R}_C),\qquad \theta_w=n_c t_w \tag{147}
 ```
 
-**Implementation Reference — MAN-017, Equation (147).** `math/maneuvers.mjs::planCircularRendezvous` (lines 135–147). Checks matching initial times, circularity, and same-direction coplanarity. Creates the departure state from the waiting angle and invokes the Hohmann plan. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-017, Equation (147).** `math/maneuvers/maneuvers.mjs::planCircularRendezvous` (lines 135–147). Checks matching initial times, circularity, and same-direction coplanarity. Creates the departure state from the waiting angle and invokes the Hohmann plan. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 A co-orbital phasing plan uses the same phase definition, but the first burn occurs at the initial location. After k complete phasing revolutions, the chase returns to that point with its phasing speed. The opposite impulse restores its original velocity.
 
@@ -190,7 +190,7 @@ A co-orbital phasing plan uses the same phase definition, but the first burn occ
 \Delta\mathbf v_1=\Delta v_1\hat{\mathbf I}_C,\qquad \Delta\mathbf v_2=-\Delta\mathbf v_1 \tag{148}
 ```
 
-**Implementation Reference — MAN-018, Equation (148).** `math/maneuvers.mjs::planCoorbitalPhasing` (lines 149–160). Checks matching initial time, plane, circularity and radius within tolerance. Outputs both inertial burn vectors and end time. Exact phasing assumes identical circular radii. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-018, Equation (148).** `math/maneuvers/maneuvers.mjs::planCoorbitalPhasing` (lines 149–160). Checks matching initial time, plane, circularity and radius within tolerance. Outputs both inertial burn vectors and end time. Exact phasing assumes identical circular radii. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 ### 12.8 Designing an impulse with Gauss equations
 
@@ -201,7 +201,7 @@ The Gauss equations are linear in the three maneuver components. Select three in
 G\Delta\mathbf v_{RIC}=\mathbf b \tag{149}
 ```
 
-**Implementation Reference — MAN-019, Equation (149).** `math/maneuvers.mjs::planGaussImpulse` (lines 163–173). Uses scaled partial pivoting (Equations (19)–(21)), rejects singular or small pivots and an impulse above the caller-supplied maximum magnitude. Returns first-order predicted changes and the actual post-burn elements from Equation (131); a planned result is not a guarantee of achieving the desired changes exactly. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — MAN-019, Equation (149).** `math/maneuvers/maneuvers.mjs::planGaussImpulse` (lines 163–173). Uses scaled partial pivoting (Equations (19)–(21)), rejects singular or small pivots and an impulse above the caller-supplied maximum magnitude. Returns first-order predicted changes and the actual post-burn elements from Equation (131); a planned result is not a guarantee of achieving the desired changes exactly. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 ### 12.9 Applicability and verification
 

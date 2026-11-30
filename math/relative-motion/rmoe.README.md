@@ -33,10 +33,10 @@ Bounded NMC requires zero radial-center offset; zero oscillation amplitude makes
 
 ## Dependencies
 
-- `math/frames.mjs`
-- `math/numerics.mjs`
+- `math/frames/frames.mjs`
+- `math/foundations/numerics.mjs`
 - `math/relative-motion/cw.mjs`
-- `math/vectors.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

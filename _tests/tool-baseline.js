@@ -13,7 +13,7 @@ const pages=['index.html',...walk('tools').filter(p=>!p.includes('/_template/'))
 function bridgeCommon(src){
  const start=src.indexOf("    define('vec', []"),end=src.indexOf('    /* Kepler\'s equation');
  assert.ok(start>=0&&end>start,'legacy factory boundaries');
- const vectorSource=fs.readFileSync(path.join(root,'math/vectors.mjs'),'utf8');
+ const vectorSource=fs.readFileSync(path.join(root,'math/foundations/vectors.mjs'),'utf8');
  assert.ok(!/^import /m.test(vectorSource));
  const classic=vectorSource.replace(/^export (?=(?:function|const) )/gm,'');
  assert.ok(!/^export /m.test(classic));

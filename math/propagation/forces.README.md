@@ -29,10 +29,10 @@ Earth-specific approximations require compatible Earth constants. Atmosphere, ep
 
 ## Dependencies
 
-- `math/constants/profiles.mjs`
-- `math/frames.mjs`
-- `math/time.mjs`
-- `math/vectors.mjs`
+- `math/foundations/constants/profiles.mjs`
+- `math/frames/frames.mjs`
+- `math/time/time.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

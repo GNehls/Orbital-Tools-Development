@@ -1,10 +1,10 @@
 // CW maneuver plans: rectilinear RIC, ideal circular reference; no physical safety guarantee.
-import {finite,vector3,norm,subtract,add,TWO_PI} from '../vectors.mjs';
+import {finite,vector3,norm,subtract,add,TWO_PI} from '../foundations/vectors.mjs';
 import {relativeState6,validateMeanMotion,cwPropagate,cwTransferVelocity,applyRelativeBurn} from './cw.mjs';
 import {rmoeFromState,stateFromRmoe} from './rmoe.mjs';
 import {createPropagationService} from '../propagation/propagate.mjs';
-import {executeManeuvers} from '../maneuvers.mjs';
-import {relativeRic} from '../frames.mjs';
+import {executeManeuvers} from '../maneuvers/maneuvers.mjs';
+import {relativeRic} from '../frames/frames.mjs';
 function duration(t){finite(t);if(!(t>0))throw new RangeError('Positive coast duration required');return t;}
 /** Plan coast to one position, optionally matching arrival velocity with a second impulse. */
 export function planCwLeg(state,destination,n,t,{arrivalVelocity=null,positionTolerance=1e-8,singularTol=1e-10}={}){
@@ -74,7 +74,7 @@ export function executeRelativeManeuvers(target,chase,burns,endTime,targetOption
 }
 
 import {nextNmcPhase,sampleCwTrajectory} from './rmoe.mjs';
-import {applyImpulse} from '../maneuvers.mjs';
+import {applyImpulse} from '../maneuvers/maneuvers.mjs';
 import {relativeAt} from './exact.mjs';
 /** Signed impulse along one target RIC axis, km/s. */
 export function axisDeltaV(axis,dv){

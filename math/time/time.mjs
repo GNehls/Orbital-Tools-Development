@@ -1,6 +1,6 @@
 // Portable educational time model. All epochs explicit; no ambient clock.
-import {finite, radians, wrapPositive, TWO_PI} from './vectors.mjs';
-import {constants} from './constants/profiles.mjs';
+import {finite, radians, wrapPositive, TWO_PI} from '../foundations/vectors.mjs';
+import {constants} from '../foundations/constants/profiles.mjs';
 const T=constants.TIME;
 /** POSIX UTC milliseconds, or an explicitly offset ISO timestamp / Date. No leap seconds. */
 export function epochMilliseconds(epoch) {

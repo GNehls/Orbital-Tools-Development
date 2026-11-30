@@ -1,6 +1,6 @@
 # propulsion — Mathematical module guide
 
-Source: `math/propulsion.mjs`. Ideal rocket equation and thrust estimates.
+Source: `math/propulsion/propulsion.mjs`. Ideal rocket equation and thrust estimates.
 
 ## Mathematical responsibilities and inputs/outputs
 
@@ -20,7 +20,7 @@ Positive mass and specific impulse; no consumption below dry mass. Estimates do 
 
 ## Dependencies
 
-- `math/vectors.mjs`
+- `math/foundations/vectors.mjs`
 
 ## Mathematical references
 

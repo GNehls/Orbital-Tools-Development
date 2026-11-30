@@ -1,6 +1,6 @@
 # Orbital Tools mathematical architecture
 
-**Current development snapshot:** M11 initial active-engine defect correction, following M10. This document describes what is present, how to adopt it, and what is not yet integrated. The earlier design baseline is retained in `docs/ARCHITECTURE.md` as historical engineering requirements, not the current implementation description.
+**Current development snapshot:** M11A portable subsystem reorganization, following the active-engine defect correction. This document describes what is present, how to adopt it, and what is not yet integrated. The earlier design baseline is retained in `docs/ARCHITECTURE.md` as historical engineering requirements, not the current implementation description.
 
 ## 1. Two interfaces, one intended mathematical library
 
@@ -28,12 +28,19 @@ All math → verification suite + independent reference fixtures
 
 See [math/index.README.md](math/index.README.md) for the complete index and adjacent per-module guides. Each guide states the mathematical domain, units, public functions, assumptions, dependencies and associated equation and verification references.
 
-- Foundations: `vectors.mjs`, `numerics.mjs`, `constants/profiles.mjs`, `time.mjs`.
-- Geometry: `frames.mjs`, `elements.mjs`.
-- Propagation: `propagation/kepler.mjs`, `integrators.mjs`, `forces.mjs`, `cowell.mjs`, `propagate.mjs`.
-- Relative motion: `relative-motion/cw.mjs`, `exact.mjs`, `rmoe.mjs`, `maneuvers.mjs`.
-- Maneuvers and propulsion: `maneuvers.mjs`, `propulsion.mjs`.
-- Supplementary mathematics: `ground-track.mjs`, `celestial.mjs`, `secular.mjs`.
+- [`math/celestial/`](math/celestial/README.md): celestial.mjs.
+- [`math/foundations/`](math/foundations/README.md): vectors.mjs, numerics.mjs, profiles.mjs.
+- [`math/frames/`](math/frames/README.md): frames.mjs.
+- [`math/ground-track/`](math/ground-track/README.md): ground-track.mjs.
+- [`math/maneuvers/`](math/maneuvers/README.md): maneuvers.mjs.
+- [`math/orbital-elements/`](math/orbital-elements/README.md): elements.mjs.
+- [`math/propagation/`](math/propagation/README.md): kepler.mjs, integrators.mjs, forces.mjs, cowell.mjs, propagate.mjs.
+- [`math/propulsion/`](math/propulsion/README.md): propulsion.mjs.
+- [`math/relative-motion/`](math/relative-motion/README.md): cw.mjs, exact.mjs, rmoe.mjs, maneuvers.mjs.
+- [`math/secular/`](math/secular/README.md): secular.mjs.
+- [`math/time/`](math/time/README.md): time.mjs.
+
+The original `math/README.md` describes the classic website implementation; `math/index.README.md` and the subsystem guides describe the portable engine. Classic script paths and file order have intentionally not moved in M11A.
 
 Dependency direction runs from services and mission planning to propagation and geometry, then to foundational math. Internal modules import other named modules, never the public barrel. The module registry (`docs/module-registry.json`) and `module-contract.test.js` check dependency cycles, registration and export collisions.
 
