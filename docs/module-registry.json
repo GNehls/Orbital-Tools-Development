@@ -122,7 +122,8 @@
       ],
       "tests": [
         "tests/frames-elements.test.js",
-        "tests/lesson-models.test.js"
+        "tests/lesson-models.test.js",
+        "tests/consolidation.test.js"
       ],
       "equationIds": [
         "COE-001",
@@ -137,6 +138,7 @@
         "COE-010",
         "COE-011",
         "EDU-001",
+        "EDU-005",
         "ELL-001",
         "ELL-002",
         "ELL-003"
@@ -379,9 +381,12 @@
         "math/foundations/vectors.mjs"
       ],
       "tests": [
-        "tests/maneuvers.test.js"
+        "tests/maneuvers.test.js",
+        "tests/consolidation.test.js"
       ],
       "equationIds": [
+        "EDU-008",
+        "EDU-009",
         "PRP-001",
         "PRP-002",
         "PRP-003"

@@ -46,3 +46,5 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 - `tests/frames-elements.test.js`
 
 Run `node --test --test-concurrency=1 tests/frames-elements.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.
+
+`apsisSpeed(kind,r,e,mu)` and `reciprocalSemimajorAxis(r,v,mu)` implement Equation (202). The former is restricted to bound ellipses and accepts `perigee` or `apogee`; the latter is signed (km⁻¹) and does not require a bound orbit.

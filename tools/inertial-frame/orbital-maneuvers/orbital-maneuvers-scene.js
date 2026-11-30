@@ -1,3 +1,4 @@
+import {ellipsePeriod} from "../../../math/index.mjs";
 import {getActiveProfile} from "../../../app/settings.mjs";
 import {getTrajectory} from "../../../app/trajectory.mjs";
 import {getManeuverGeometryModel} from "./orbital-maneuvers-math.js";
@@ -864,7 +865,7 @@ import {getManeuverGeometryModel} from "./orbital-maneuvers-math.js";
                 const r0 = [p.x, p.y, p.z], v0 = [dir.x * m.v_tx1, dir.y * m.v_tx1, dir.z * m.v_tx1];
                 const a = (m.R1 + m.R2) / 2;
                 d.transferSat = getTrajectory().satellite(r0, v0, 0);
-                d.transferTime = Math.PI * Math.sqrt(a * a * a / getActiveProfile().mu);
+                d.transferTime = ellipsePeriod(a,getActiveProfile().mu)/2;
             }
             // The propagator the settings choose (Kepler, or Cowell with its forces).
             const { r } = getTrajectory().stateAt(d.transferSat, k * d.transferTime);

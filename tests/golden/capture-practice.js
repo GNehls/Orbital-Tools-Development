@@ -17,7 +17,8 @@ const COUNT = 60;
 // Load the scripts a practice page lists, in order, skipping drawing-only files.
 function pageScripts(html) {
     const text = fs.readFileSync(path.join(root, html), 'utf8');
-    const list = [...text.matchAll(/'([A-Za-z0-9_./-]+\.js)'/g)].map((m) => m[1]);
+    // Native loader lists use double quotes and may include .mjs; legacy lists used single quotes.
+    const list = [...text.matchAll(/["']([A-Za-z0-9_./-]+\.(?:mjs|js))["']/g)].map((m) => m[1]);
     return list.filter((f) => !/vendor|tool-kit|earth-land|earth-scene|scene\.js$|views\.js$|practice\.js$|release\.js$|matching\.js$/.test(f) || /law-matching/.test(f))
         .map((f) => path.join(root, path.dirname(html), f));
 }

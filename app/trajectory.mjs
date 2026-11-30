@@ -38,7 +38,7 @@ export function createTrajectory(C, OC, V, KP, EL, CW, FO) {
         // The time to the next sample: a share of the local time scale 2 pi sqrt(r^3 / mu), so samples
         // crowd together near perigee, where the motion bends fastest (one period / SAMPLES_PER_ORBIT
         // on a circle).
-        const sampleStep = (r) => TWO_PI * Math.sqrt(Math.pow(norm(r), 3) / MU) / SAMPLES_PER_ORBIT;
+        const sampleStep = (r) => canonical.ellipsePeriod(norm(r),MU) / SAMPLES_PER_ORBIT;
         function gridFor(sat) {
             const opts = cowellOptions(sat);
             const key = JSON.stringify([model.forces, model.solver, startMs(), opts.spacecraft]);

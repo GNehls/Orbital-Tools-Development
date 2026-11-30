@@ -54,8 +54,8 @@
       "path": "_tests/golden/capture-practice.js",
       "destination": "tests/golden/capture-practice.js",
       "originalSha256": "de82fccd3d82e332b1f7fe76dea0e9babc1fc692d92e0e56a8347b8b87f521c7",
-      "sha256": "bbbddbc1ae4e72a54c9295c4d0eee911c7ed1e6fd5fd5752ac48680ae31ac69a",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "91e8b3f6f6b90c1a870152e933627d2a7aa3a2d97e15e7aa6cb724e387d75c00",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. M11C.1: recognize native module loader list syntax for fixed-seed practice comparison."
     },
     {
       "path": "_tests/golden/compare.js",
@@ -103,8 +103,8 @@
       "path": "_tests/review-math-cross-check.test.js",
       "destination": "tests/review-math-cross-check.test.js",
       "originalSha256": "9eb07e6a7916ec8793c11a05c363b24953f0de55366ca9d3fea3c560553d6639",
-      "sha256": "c41f02445c9efdfe9f7578bb58c874b7e7235cd43d110d88e41c8f553ebcca47",
-      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+      "sha256": "b224dd501576b512fc78d3730d2b1946fd1278fed0f76d0f61bcb6d28c45edb2",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks. M11C.1 canonical delegation or verification-comment correction."
     },
     {
       "path": "_tests/ric-model.test.js",
@@ -411,8 +411,8 @@
       "path": "study/test-1-practice/index.html",
       "destination": "study/test-1-practice/index.html",
       "originalSha256": "6dff0b95d679fd3b058c9ebbf3380d8cdd66f6708c0b92f0f2a03495d3e23b17",
-      "sha256": "0b2519ffb6e7613532764f858daab2e06c7b21f872e4bb1d9e9d6cf78066ef89",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "d8cf6eb9055e9f9dd62e511cff3f4e7bf1162beb8532e57c2bd8181fbd78223a",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged."
     },
     {
       "path": "study/test-1-practice/maneuvers-problems.js",
@@ -425,8 +425,8 @@
       "path": "study/test-1-practice/test-1-practice-math.js",
       "destination": "study/test-1-practice/test-1-practice-math.js",
       "originalSha256": "8c000fec0d17d211ffde996a6a3714384be9ba615587b39fb7f1f112564fe78f",
-      "reason": "Native module migration documentation and integration instructions.",
-      "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. M11C.1 canonical delegation or verification-comment correction.",
+      "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
     },
     {
       "path": "study/test-2-practice/index.html",
@@ -439,8 +439,8 @@
       "path": "study/test-2-practice/test-2-practice-math.js",
       "destination": "study/test-2-practice/test-2-practice-math.js",
       "originalSha256": "7bae783bf6643335338e048f4896cb13dc76040c928acb70070922cadf82f83e",
-      "reason": "Native module migration documentation and integration instructions.",
-      "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged.",
+      "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
     },
     {
       "path": "time/solar-sidereal-day.html",
@@ -530,8 +530,8 @@
       "path": "tools/inertial-frame/ground-track/ground-track-math.js",
       "destination": "tools/inertial-frame/ground-track/ground-track-math.js",
       "originalSha256": "8c86fe426e2d41c9be7269cce4937fe14b5748d2cebbb7986a18cd7839d252b9",
-      "sha256": "63e02d557b5f3f732beac945c50c366976aa11bb20655fdd1e7e0bed213ea3b0",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1 canonical delegation or verification-comment correction."
     },
     {
       "path": "tools/inertial-frame/ground-track/ground-track.js",
@@ -656,8 +656,8 @@
       "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
       "destination": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
       "originalSha256": "78ed38ffce59692f7a094aa530e53848db1944af6d329bced09dbd76122693a5",
-      "sha256": "9472bc2d04ecf5a4f48ad857e2e26203181f9cd05738c2c8ae2d956df8960f9f",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "d92bfbf871d12d70ae43711ff1db6d494daa3bb99ad9276dc056f449accf616e",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1 canonical delegation or verification-comment correction."
     },
     {
       "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers.js",
@@ -742,6 +742,13 @@
       "originalSha256": "88d5f9dcc7828e54635459de2a911a07337bf4da5c8bed3c9e482d4bf4de0ed4",
       "sha256": "420819c7b808ba79d5858b912b6878ac643865c07203369b267b42b40c97c741",
       "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "study/test-1-practice/test-1-propulsion-problems.js",
+      "destination": "study/test-1-practice/test-1-propulsion-problems.js",
+      "originalSha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43",
+      "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558",
+      "reason": "M11C.1 authorized scientific consolidation; no visual design change."
     }
   ],
   "protectedMarkup": [

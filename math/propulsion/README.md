@@ -11,5 +11,6 @@ Each module guide defines public functions, inputs and outputs, units, assumptio
 ## Verification
 
 - `tests/maneuvers.test.js`
+- `tests/consolidation.test.js`
 
-Classic `.js` files, where present, are existing compatibility implementations and remain active until the production migration is verified.
+The native API is authoritative. The fixed-ignition-mass course approximation is explicitly distinct from the changing-mass constant-thrust estimate.

@@ -13,6 +13,12 @@ Use the explicit function signatures in the source for the required input fields
 - `rocketDeltaV`
 - `impulsePropellant`
 - `constantThrustEstimate`
+- `rocketMassRatio(dv,isp,g0)` — dimensionless initial/final mass ratio.
+- `rocketFinalMass(m0,dv,isp,g0)` and `rocketInitialMass(mf,dv,isp,g0)` — kg; no dry-mass feasibility check without a dry mass.
+- `rocketSpecificImpulse(m0,mf,dv,g0)` — s; requires positive delta-v and strictly decreasing mass.
+- `thrustAcceleration(thrust,mass)` — km/s²; thrust N and mass kg.
+- `ignitionBurnDuration(dv,thrust,mass)` — s, fixed ignition mass approximation.
+- `ignitionThrust(dv,duration,mass)` — N, inverse of the same approximation.
 
 ## Assumptions and limitations
 
@@ -29,9 +35,12 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 - Equation (157) — `PRP-001`: Ideal rocket equation
 - Equation (158) — `PRP-002`: Propellant consumption and feasibility
 - Equation (159) — `PRP-003`: Constant thrust estimates
+- Equation (205) — `EDU-008`: Rocket-equation inverses
+- Equation (206) — `EDU-009`: Constant-ignition-acceleration approximation
 
 ## Verification
 
 - `tests/maneuvers.test.js`
+- `tests/consolidation.test.js`
 
 Run `node --test --test-concurrency=1 tests/maneuvers.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.

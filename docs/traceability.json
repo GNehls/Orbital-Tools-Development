@@ -211,7 +211,7 @@
             82,
             87
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
       ],
       "verification": {
@@ -235,7 +235,7 @@
             96,
             99
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         },
         {
           "path": "app/relative-trajectory.mjs",
@@ -244,7 +244,7 @@
             101,
             106
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         },
         {
           "path": "app/relative-trajectory.mjs",
@@ -253,7 +253,7 @@
             157,
             160
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
       ],
       "verification": {
@@ -876,7 +876,7 @@
             73,
             76
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f",
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -918,7 +918,7 @@
             73,
             76
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f",
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -960,7 +960,7 @@
             73,
             76
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f",
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a",
           "status": "Unverified",
           "note": "Active legacy location; not replaced by portable implementation. Legacy regression and final audit remain separate."
         }
@@ -1428,7 +1428,7 @@
             101,
             106
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -1467,7 +1467,7 @@
             157,
             160
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -1551,7 +1551,7 @@
             82,
             87
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -1590,7 +1590,7 @@
             82,
             87
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -1629,7 +1629,7 @@
             101,
             106
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -1668,7 +1668,7 @@
             157,
             160
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -1688,7 +1688,7 @@
             6,
             10
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -1727,7 +1727,7 @@
             6,
             12
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -1736,7 +1736,7 @@
             103,
             107
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -1776,7 +1776,7 @@
             6,
             14
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -1815,7 +1815,7 @@
             6,
             16
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -1854,7 +1854,7 @@
             6,
             24
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -1893,7 +1893,7 @@
             26,
             30
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -1932,7 +1932,7 @@
             33,
             39
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -1971,7 +1971,7 @@
             33,
             47
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -2010,7 +2010,7 @@
             49,
             61
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -2019,7 +2019,7 @@
             72,
             77
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -2049,7 +2049,7 @@
             43,
             45
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -2069,7 +2069,7 @@
             49,
             61
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -2078,7 +2078,7 @@
             89,
             93
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -2108,7 +2108,7 @@
             43,
             45
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -2128,7 +2128,7 @@
             49,
             61
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -2157,7 +2157,7 @@
             43,
             45
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14",
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
         }
       ]
@@ -2852,7 +2852,7 @@
     },
     {
       "id": "INT-003",
-      "title": "Runge\u2013Kutta stages",
+      "title": "Runge–Kutta stages",
       "equationNumber": 67,
       "equationLabel": "int-003",
       "stage": "M6 draft",
@@ -2910,7 +2910,7 @@
     },
     {
       "id": "INT-004",
-      "title": "Runge\u2013Kutta output and embedded difference",
+      "title": "Runge–Kutta output and embedded difference",
       "equationNumber": 68,
       "equationLabel": "int-004",
       "stage": "M6 draft",
@@ -3769,7 +3769,7 @@
             41,
             41
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f"
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
         }
       ],
       "verification": {
@@ -3807,7 +3807,7 @@
             77,
             96
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f"
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
         }
       ],
       "verification": {
@@ -3846,7 +3846,7 @@
             42,
             57
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f"
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
         }
       ],
       "verification": {
@@ -3942,7 +3942,7 @@
             108,
             114
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f"
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
         }
       ],
       "verification": {
@@ -4017,7 +4017,7 @@
             73,
             76
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f"
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
         }
       ],
       "verification": {
@@ -4042,7 +4042,7 @@
             59,
             70
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f"
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
         },
         {
           "path": "app/trajectory.mjs",
@@ -4051,7 +4051,7 @@
             77,
             96
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f"
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
         },
         {
           "path": "app/trajectory.mjs",
@@ -4060,7 +4060,7 @@
             108,
             114
           ],
-          "sha256": "143abdecd31b61ea0148d092642d2e7327891181e2c1f725ef085c14dbc03c1f"
+          "sha256": "95a7a9181f647532f575950f44bce2776444e90140c54bc1024508a7d777cb5a"
         }
       ],
       "verification": {
@@ -4146,10 +4146,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "cwPropagate",
           "lines": [
-            135,
-            147
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4227,10 +4227,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "stm",
           "lines": [
-            149,
-            158
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4272,10 +4272,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "stm",
           "lines": [
-            149,
-            158
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4317,10 +4317,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "cwPropagate",
           "lines": [
-            135,
-            147
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4362,10 +4362,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "transferVelocity",
           "lines": [
-            161,
-            177
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4407,10 +4407,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "transferVelocity",
           "lines": [
-            161,
-            177
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4452,10 +4452,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "applyBurn",
           "lines": [
-            179,
-            181
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4491,7 +4491,7 @@
             96,
             98
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
       ]
     },
@@ -4527,7 +4527,7 @@
             96,
             98
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
       ]
     },
@@ -4563,7 +4563,7 @@
             96,
             98
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
       ]
     },
@@ -4599,7 +4599,7 @@
             96,
             98
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
       ]
     },
@@ -4635,7 +4635,7 @@
             99,
             99
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
       ]
     },
@@ -4671,7 +4671,7 @@
             99,
             99
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         }
       ]
     },
@@ -4707,7 +4707,7 @@
             101,
             106
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         },
         {
           "path": "app/relative-trajectory.mjs",
@@ -4716,16 +4716,16 @@
             110,
             124
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "relativeState",
           "lines": [
-            357,
-            367
+            145,
+            151
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4761,7 +4761,7 @@
             137,
             147
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         },
         {
           "path": "app/relative-trajectory.mjs",
@@ -4770,16 +4770,16 @@
             157,
             160
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         },
         {
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "chaseRvFromRic",
           "lines": [
-            271,
-            276
+            117,
+            122
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4821,10 +4821,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "rmoeFromState",
           "lines": [
-            47,
-            58
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4866,10 +4866,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "stateFromRmoe",
           "lines": [
-            60,
-            73
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4911,10 +4911,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "rmoeAt",
           "lines": [
-            91,
-            101
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -4956,10 +4956,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "driftRate",
           "lines": [
-            103,
-            109
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5037,10 +5037,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "nmcLoop",
           "lines": [
-            78,
-            89
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5082,10 +5082,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "timeToAngle",
           "lines": [
-            130,
-            132
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5177,25 +5177,25 @@
             21,
             25
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "trueFromMean",
           "lines": [
-            37,
-            48
+            38,
+            42
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "meanFromTrue",
           "lines": [
-            50,
-            55
+            44,
+            48
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "tools/inertial-frame/ground-track/ground-track-math.js",
@@ -5204,7 +5204,7 @@
             49,
             50
           ],
-          "sha256": "63e02d557b5f3f732beac945c50c366976aa11bb20655fdd1e7e0bed213ea3b0"
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
         },
         {
           "path": "tools/inertial-frame/mechanical-energy/mechanical-energy-math.js",
@@ -5259,16 +5259,16 @@
             26,
             28
           ],
-          "sha256": "8c31218c6d16100b78f53d7e42f4ba56c6b0f1bbd97c0207030c49ff41c5ba14"
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "trueFromMean",
           "lines": [
-            37,
-            48
+            38,
+            42
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "app/orbit-units.mjs",
@@ -5329,10 +5329,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "rmoeFromCoes",
           "lines": [
-            279,
-            315
+            125,
+            129
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5375,10 +5375,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "rmoeFromCoes",
           "lines": [
-            279,
-            315
+            125,
+            129
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5421,10 +5421,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "coesFromRmoe",
           "lines": [
-            326,
-            354
+            137,
+            142
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5467,10 +5467,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "coesFromRmoe",
           "lines": [
-            326,
-            354
+            137,
+            142
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5512,10 +5512,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "boundaryTable",
           "lines": [
-            111,
-            128
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5557,10 +5557,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "classifyMotion",
           "lines": [
-            413,
-            419
+            52,
+            54
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5603,10 +5603,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "coeDifference",
           "lines": [
-            379,
-            388
+            163,
+            170
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5649,10 +5649,10 @@
           "path": "study/test-2-practice/test-2-practice-math.js",
           "function": "coeFromDifference",
           "lines": [
-            390,
-            399
+            172,
+            181
           ],
-          "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+          "sha256": "63176a99b84a480403109a0ee8c277081602cf1fb2d6e84cb226229f38ffced9"
         }
       ]
     },
@@ -5846,19 +5846,19 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveInclinationChange",
           "lines": [
-            182,
-            233
+            139,
+            190
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solvePolarRaanChange",
           "lines": [
-            236,
-            288
+            193,
+            245
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         }
       ]
     },
@@ -5901,28 +5901,28 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveInclinationChange",
           "lines": [
-            182,
-            233
+            139,
+            190
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solvePolarRaanChange",
           "lines": [
-            236,
-            288
+            193,
+            245
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCombined",
           "lines": [
-            291,
-            319
+            248,
+            276
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
@@ -5974,19 +5974,19 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveHohmann",
           "lines": [
-            142,
-            179
+            130,
+            136
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCombined",
           "lines": [
-            291,
-            319
+            248,
+            276
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6038,19 +6038,19 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveHohmann",
           "lines": [
-            142,
-            179
+            130,
+            136
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCombined",
           "lines": [
-            291,
-            319
+            248,
+            276
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6111,10 +6111,10 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCoplanar",
           "lines": [
-            663,
-            792
+            507,
+            614
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         }
       ]
     },
@@ -6157,10 +6157,10 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCoOrbital",
           "lines": [
-            797,
-            927
+            619,
+            735
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         }
       ]
     },
@@ -6203,10 +6203,10 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solveCoOrbital",
           "lines": [
-            797,
-            927
+            619,
+            735
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         }
       ]
     },
@@ -6608,7 +6608,7 @@
             4,
             9
           ],
-          "sha256": "d5206c1dad351b80876a3f7fcf0573eda0436e91fdaea8b8986d6f27c5a3ea42"
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
         }
       ],
       "verification": {
@@ -6624,10 +6624,10 @@
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "availableDv",
           "lines": [
-            335,
-            353
+            342,
+            358
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
         }
       ]
     },
@@ -6644,7 +6644,7 @@
             10,
             17
           ],
-          "sha256": "d5206c1dad351b80876a3f7fcf0573eda0436e91fdaea8b8986d6f27c5a3ea42"
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
         }
       ],
       "verification": {
@@ -6660,10 +6660,10 @@
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "propellantBudget",
           "lines": [
-            381,
-            402
+            388,
+            407
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
         }
       ]
     },
@@ -6680,7 +6680,7 @@
             18,
             23
           ],
-          "sha256": "d5206c1dad351b80876a3f7fcf0573eda0436e91fdaea8b8986d6f27c5a3ea42"
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
         }
       ],
       "verification": {
@@ -7011,7 +7011,7 @@
             76,
             83
           ],
-          "sha256": "63e02d557b5f3f732beac945c50c366976aa11bb20655fdd1e7e0bed213ea3b0"
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
         }
       ]
     },
@@ -7057,7 +7057,7 @@
             61,
             61
           ],
-          "sha256": "63e02d557b5f3f732beac945c50c366976aa11bb20655fdd1e7e0bed213ea3b0"
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
         }
       ]
     },
@@ -7093,7 +7093,7 @@
             65,
             72
           ],
-          "sha256": "63e02d557b5f3f732beac945c50c366976aa11bb20655fdd1e7e0bed213ea3b0"
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
         },
         {
           "path": "tools/inertial-frame/ground-track/ground-track-math.js",
@@ -7102,7 +7102,7 @@
             47,
             47
           ],
-          "sha256": "63e02d557b5f3f732beac945c50c366976aa11bb20655fdd1e7e0bed213ea3b0"
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
         }
       ]
     },
@@ -8070,7 +8070,7 @@
             115,
             119
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -8155,10 +8155,10 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "solve",
           "lines": [
-            77,
-            126
+            70,
+            114
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         }
       ],
       "verification": {
@@ -8181,30 +8181,49 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "apsisSpeed",
           "lines": [
-            130,
-            130
+            118,
+            118
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "inverseA",
           "lines": [
-            131,
-            131
+            119,
+            119
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
+        },
+        {
+          "path": "math/orbital-elements/elements.mjs",
+          "function": "apsisSpeed",
+          "lines": [
+            122,
+            127
+          ],
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
+        },
+        {
+          "path": "math/orbital-elements/elements.mjs",
+          "function": "reciprocalSemimajorAxis",
+          "lines": [
+            129,
+            133
+          ],
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
         "tests": [
           "tests/educational-math.test.js",
-          "tests/test-1-problems.test.js"
+          "tests/test-1-problems.test.js",
+          "tests/consolidation.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Draft equation annotation in canonical code."
     },
     {
       "id": "EDU-006",
@@ -8216,10 +8235,10 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "eccentricityFor",
           "lines": [
-            396,
-            405
+            344,
+            353
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         }
       ],
       "verification": {
@@ -8242,10 +8261,10 @@
           "path": "study/test-1-practice/test-1-practice-math.js",
           "function": "trackPoint",
           "lines": [
-            426,
-            436
+            368,
+            382
           ],
-          "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+          "sha256": "67efd4f75f2bc95bb007f8b05710a44d0a89939ec771c7912fb897dabe65c343"
         },
         {
           "path": "study/test-1-practice/test-1-ground-track-problems.js",
@@ -8277,48 +8296,85 @@
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "minimumIsp",
           "lines": [
-            426,
-            445
+            433,
+            452
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
         },
         {
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "disposalReserve",
           "lines": [
-            527,
-            552
+            534,
+            559
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
         },
         {
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "maximumDryMass",
           "lines": [
-            555,
-            580
+            562,
+            587
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
         },
         {
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "stationkeepingBudget",
           "lines": [
-            587,
-            619
+            594,
+            626
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
+        },
+        {
+          "path": "math/propulsion/propulsion.mjs",
+          "function": "rocketMassRatio",
+          "lines": [
+            26,
+            31
+          ],
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+        },
+        {
+          "path": "math/propulsion/propulsion.mjs",
+          "function": "rocketFinalMass",
+          "lines": [
+            33,
+            40
+          ],
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+        },
+        {
+          "path": "math/propulsion/propulsion.mjs",
+          "function": "rocketInitialMass",
+          "lines": [
+            42,
+            46
+          ],
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+        },
+        {
+          "path": "math/propulsion/propulsion.mjs",
+          "function": "rocketSpecificImpulse",
+          "lines": [
+            48,
+            53
+          ],
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
         }
       ],
       "verification": {
         "tests": [
           "tests/educational-math.test.js",
-          "tests/test-1-problems.test.js"
+          "tests/test-1-problems.test.js",
+          "tests/consolidation.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Draft equation annotation in canonical code."
     },
     {
       "id": "EDU-009",
@@ -8330,39 +8386,67 @@
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "stationkeepingBurn",
           "lines": [
-            313,
-            332
+            320,
+            339
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
         },
         {
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "timedBurnThrust",
           "lines": [
-            354,
-            378
+            361,
+            385
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
         },
         {
           "path": "study/test-1-practice/test-1-propulsion-problems.js",
           "function": "maneuverFeasibility",
           "lines": [
-            622,
-            667
+            629,
+            674
           ],
-          "sha256": "4a090481b2d58f0e3e6f626fd33acecde73be2b42122701446ebf7f780f31e43"
+          "sha256": "2a24300728a887496a9ea3809c39de3f0ae91976b5e70f33d72f8da69bdb3558"
+        },
+        {
+          "path": "math/propulsion/propulsion.mjs",
+          "function": "thrustAcceleration",
+          "lines": [
+            55,
+            59
+          ],
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+        },
+        {
+          "path": "math/propulsion/propulsion.mjs",
+          "function": "ignitionBurnDuration",
+          "lines": [
+            61,
+            65
+          ],
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+        },
+        {
+          "path": "math/propulsion/propulsion.mjs",
+          "function": "ignitionThrust",
+          "lines": [
+            67,
+            72
+          ],
+          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
         }
       ],
       "verification": {
         "tests": [
           "tests/educational-math.test.js",
-          "tests/test-1-problems.test.js"
+          "tests/test-1-problems.test.js",
+          "tests/consolidation.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
       },
-      "commentStatus": "Deferred: protected educational source; source annotation requires approval."
+      "commentStatus": "Draft equation annotation in canonical code."
     },
     {
       "id": "EDU-010",
@@ -8422,7 +8506,7 @@
             65,
             70
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -8447,7 +8531,7 @@
             83,
             87
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {
@@ -8472,7 +8556,7 @@
             109,
             113
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8481,7 +8565,7 @@
             95,
             99
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8490,7 +8574,7 @@
             101,
             101
           ],
-          "sha256": "9a6b42052ef4fd513eb7a2219b401185ddab99761ac35ccfb7353d95a94b6cb5"
+          "sha256": "cea077e6a5d19062e8888153c876d2ffa534414bc30c1a6fc5815887e391ae3e"
         }
       ],
       "verification": {

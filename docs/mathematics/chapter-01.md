@@ -23,7 +23,7 @@ The dot product multiplies corresponding components and adds the results. When o
 \mathbf a\cdot\mathbf b=\sum_{i=1}^{3}a_i b_i \tag{1}
 ```
 
-**Implementation Reference — VEC-001, Equation (1).** `math/foundations/vectors.mjs::dot` (lines 21–25). Explicit three-term scalar product; NumPy dot reference. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::dot` (lines 5–5).
+**Implementation Reference — VEC-001, Equation (1).** `math/foundations/vectors.mjs::dot` (lines 21–25). Explicit three-term scalar product; NumPy dot reference. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::dot` (lines 5–5).
 
 The cross product gives a vector perpendicular to both input vectors. Point the fingers of your right hand along the first vector and curl toward the second; your thumb points along the cross product. Its magnitude equals the area of the parallelogram formed by the inputs. We use it to find the direction of an orbital plane.
 
@@ -34,7 +34,7 @@ a_3b_1-a_1b_3\\
 a_1b_2-a_2b_1\end{bmatrix} \tag{2}
 ```
 
-**Implementation Reference — VEC-002, Equation (2).** `math/foundations/vectors.mjs::cross` (lines 27–31). Explicit components; NumPy cross-product comparison and orthogonality check. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::cross` (lines 5–5).
+**Implementation Reference — VEC-002, Equation (2).** `math/foundations/vectors.mjs::cross` (lines 27–31). Explicit components; NumPy cross-product comparison and orthogonality check. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::cross` (lines 5–5).
 
 The magnitude is the length of a vector. It has the same units as the vector. The zero vector is the only vector with zero length. The JavaScript function `Math.hypot` calculates the length without directly squaring very large or very small numbers.
 
@@ -43,7 +43,7 @@ The magnitude is the length of a vector. It has the same units as the vector. Th
 \|\mathbf a\|_2=\sqrt{a_1^2+a_2^2+a_3^2} \tag{3}
 ```
 
-**Implementation Reference — VEC-003, Equation (3).** `math/foundations/vectors.mjs::norm` (lines 33–37). Library operation compared to NumPy norm; overflow rejection tested. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::norm` (lines 5–5).
+**Implementation Reference — VEC-003, Equation (3).** `math/foundations/vectors.mjs::norm` (lines 33–37). Library operation compared to NumPy norm; overflow rejection tested. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::norm` (lines 5–5).
 
 A unit vector has length one and describes only direction. Divide by the vector length. In code, first divide by the largest absolute component $`m`$; this avoids problems when all components are extremely large or small. The zero vector has no direction, so the engine rejects it.
 
@@ -52,7 +52,7 @@ A unit vector has length one and describes only direction. Divide by the vector 
 \widehat{\mathbf a}=\frac{\mathbf a}{\|\mathbf a\|_2}=\frac{\mathbf a/m}{\|\mathbf a/m\|_2},\qquad m=\max_i|a_i|>0 \tag{4}
 ```
 
-**Implementation Reference — VEC-004, Equation (4).** `math/foundations/vectors.mjs::unit` (lines 39–46). Scaled normalization, checked against NumPy and extreme finite inputs. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::unit` (lines 5–5).
+**Implementation Reference — VEC-004, Equation (4).** `math/foundations/vectors.mjs::unit` (lines 39–46). Scaled normalization, checked against NumPy and extreme finite inputs. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::unit` (lines 5–5).
 
 Subtract two positions to find the displacement between them. Add vectors to combine quantities such as velocity changes.
 
@@ -61,7 +61,7 @@ Subtract two positions to find the displacement between them. Add vectors to com
 (\mathbf a\pm\mathbf b)_i=a_i\pm b_i,\qquad i=1,2,3 \tag{5}
 ```
 
-**Implementation Reference — VEC-005, Equation (5).** `math/foundations/vectors.mjs::add` (lines 48–52); `math/foundations/vectors.mjs::subtract` (lines 53–57). Componentwise arithmetic; NumPy comparisons. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::add / sub` (lines 5–5).
+**Implementation Reference — VEC-005, Equation (5).** `math/foundations/vectors.mjs::add` (lines 48–52); `math/foundations/vectors.mjs::subtract` (lines 53–57). Componentwise arithmetic; NumPy comparisons. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::add / sub` (lines 5–5).
 
 Multiplying by a scalar changes a vector length by $`|k|`$. A negative scalar also reverses its direction.
 
@@ -70,7 +70,7 @@ Multiplying by a scalar changes a vector length by $`|k|`$. A negative scalar al
 (k\mathbf a)_i=ka_i,\qquad i=1,2,3 \tag{6}
 ```
 
-**Implementation Reference — VEC-006, Equation (6).** `math/foundations/vectors.mjs::scale` (lines 59–63). Componentwise scaling; NumPy comparison. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::scale` (lines 5–5).
+**Implementation Reference — VEC-006, Equation (6).** `math/foundations/vectors.mjs::scale` (lines 59–63). Componentwise scaling; NumPy comparison. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::scale` (lines 5–5).
 
 ### 1.3 Matrix algebra
 
@@ -123,7 +123,7 @@ The conversion factors express the same geometric angle in distinct units. A ful
 \theta_{\mathrm{rad}}=\frac{\pi}{180}\theta_{\mathrm{deg}},\qquad \theta_{\mathrm{deg}}=\frac{180}{\pi}\theta_{\mathrm{rad}},\qquad P_{\mathrm{rad}}=2\pi \tag{11}
 ```
 
-**Implementation Reference — ANG-001, Equation (11).** `math/foundations/vectors.mjs::D2R / R2D / TWO_PI / radians / degrees` (lines 93–99). Explicit constants and finite conversion. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::D2R / R2D / TWO_PI` (lines 3–3).
+**Implementation Reference — ANG-001, Equation (11).** `math/foundations/vectors.mjs::D2R / R2D / TWO_PI / radians / degrees` (lines 93–99). Explicit constants and finite conversion. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::D2R / R2D / TWO_PI` (lines 3–3).
 
 Let $`x`$ be an angle and $`P`$ a full revolution in the same units. Equation (12) wraps the angle into the interval from zero up to, but not including, $`P`$. The floor symbol rounds its argument down to an integer. The implementation uses the JavaScript remainder and adds $`P`$ only when needed, preserving tiny positive angles. If rounding produces the upper endpoint, it returns zero. Very large angles can already have lost precision before wrapping.
 
@@ -132,7 +132,7 @@ Let $`x`$ be an angle and $`P`$ a full revolution in the same units. Equation (1
 w_+(x;P)=x-P\left\lfloor x/P\right\rfloor\in[0,P) \tag{12}
 ```
 
-**Implementation Reference — ANG-002, Equation (12).** `math/foundations/vectors.mjs::wrapPositive` (lines 101–107); `math/foundations/vectors.mjs::wrap360` (lines 118–118). Conditional remainder, boundary and tiny-angle tests. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::wrap360` (lines 3–3).
+**Implementation Reference — ANG-002, Equation (12).** `math/foundations/vectors.mjs::wrapPositive` (lines 101–107); `math/foundations/vectors.mjs::wrap360` (lines 118–118). Conditional remainder, boundary and tiny-angle tests. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::wrap360` (lines 3–3).
 
 Signed wrapping instead chooses an angle greater than $`-P/2`$ and no greater than $`P/2`$. Here $`r`$ is the remainder of $`x`$ divided by $`P`$, with the quotient truncated toward zero. The negative half-turn is represented by the positive half-turn. The code preserves small negative angles and returns ordinary zero rather than negative zero. The tested periods are a full turn in degrees or radians.
 
@@ -143,6 +143,6 @@ r+P&r\leq-P/2\\
 r&\text{otherwise}\end{cases},\quad r=x\bmod_{\mathrm{trunc}}P \tag{13}
 ```
 
-**Implementation Reference — ANG-003, Equation (13).** `math/foundations/vectors.mjs::wrapSigned` (lines 109–117); `math/foundations/vectors.mjs::wrap180 / wrapPi` (lines 119–120). Signed remainder with half-period boundaries; exact boundary checks. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::wrap180 / wrapPi` (lines 3–3).
+**Implementation Reference — ANG-003, Equation (13).** `math/foundations/vectors.mjs::wrapSigned` (lines 109–117); `math/foundations/vectors.mjs::wrap180 / wrapPi` (lines 119–120). Signed remainder with half-period boundaries; exact boundary checks. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::wrap180 / wrapPi` (lines 3–3).
 
 [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-02.md)

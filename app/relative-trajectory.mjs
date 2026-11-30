@@ -13,7 +13,7 @@ export function createRelativeTrajectory(C, OC, V, A, K, PR) {
         const RE = C.re;
         const { D2R, R2D, wrap360, wrapPi } = A;
         const { dot, cross, norm, unit, sub } = V;
-        const meanMotion = (a) => Math.sqrt(MU / (a * a * a));
+        const meanMotion = (a) => canonical.circularMeanMotion(a,MU);
 
         // ---------- orbits (exact model) ----------
         function keplerE(M, e) { return K.solve(wrapPi(M), e); }

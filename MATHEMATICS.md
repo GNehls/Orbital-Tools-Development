@@ -29,7 +29,7 @@ The dot product multiplies corresponding components and adds the results. When o
 \mathbf a\cdot\mathbf b=\sum_{i=1}^{3}a_i b_i \tag{1}
 ```
 
-**Implementation Reference — VEC-001, Equation (1).** `math/foundations/vectors.mjs::dot` (lines 21–25). Explicit three-term scalar product; NumPy dot reference. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::dot` (lines 5–5).
+**Implementation Reference — VEC-001, Equation (1).** `math/foundations/vectors.mjs::dot` (lines 21–25). Explicit three-term scalar product; NumPy dot reference. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::dot` (lines 5–5).
 
 The cross product gives a vector perpendicular to both input vectors. Point the fingers of your right hand along the first vector and curl toward the second; your thumb points along the cross product. Its magnitude equals the area of the parallelogram formed by the inputs. We use it to find the direction of an orbital plane.
 
@@ -40,7 +40,7 @@ a_3b_1-a_1b_3\\
 a_1b_2-a_2b_1\end{bmatrix} \tag{2}
 ```
 
-**Implementation Reference — VEC-002, Equation (2).** `math/foundations/vectors.mjs::cross` (lines 27–31). Explicit components; NumPy cross-product comparison and orthogonality check. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::cross` (lines 5–5).
+**Implementation Reference — VEC-002, Equation (2).** `math/foundations/vectors.mjs::cross` (lines 27–31). Explicit components; NumPy cross-product comparison and orthogonality check. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::cross` (lines 5–5).
 
 The magnitude is the length of a vector. It has the same units as the vector. The zero vector is the only vector with zero length. The JavaScript function `Math.hypot` calculates the length without directly squaring very large or very small numbers.
 
@@ -49,7 +49,7 @@ The magnitude is the length of a vector. It has the same units as the vector. Th
 \|\mathbf a\|_2=\sqrt{a_1^2+a_2^2+a_3^2} \tag{3}
 ```
 
-**Implementation Reference — VEC-003, Equation (3).** `math/foundations/vectors.mjs::norm` (lines 33–37). Library operation compared to NumPy norm; overflow rejection tested. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::norm` (lines 5–5).
+**Implementation Reference — VEC-003, Equation (3).** `math/foundations/vectors.mjs::norm` (lines 33–37). Library operation compared to NumPy norm; overflow rejection tested. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::norm` (lines 5–5).
 
 A unit vector has length one and describes only direction. Divide by the vector length. In code, first divide by the largest absolute component $`m`$; this avoids problems when all components are extremely large or small. The zero vector has no direction, so the engine rejects it.
 
@@ -58,7 +58,7 @@ A unit vector has length one and describes only direction. Divide by the vector 
 \widehat{\mathbf a}=\frac{\mathbf a}{\|\mathbf a\|_2}=\frac{\mathbf a/m}{\|\mathbf a/m\|_2},\qquad m=\max_i|a_i|>0 \tag{4}
 ```
 
-**Implementation Reference — VEC-004, Equation (4).** `math/foundations/vectors.mjs::unit` (lines 39–46). Scaled normalization, checked against NumPy and extreme finite inputs. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::unit` (lines 5–5).
+**Implementation Reference — VEC-004, Equation (4).** `math/foundations/vectors.mjs::unit` (lines 39–46). Scaled normalization, checked against NumPy and extreme finite inputs. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::unit` (lines 5–5).
 
 Subtract two positions to find the displacement between them. Add vectors to combine quantities such as velocity changes.
 
@@ -67,7 +67,7 @@ Subtract two positions to find the displacement between them. Add vectors to com
 (\mathbf a\pm\mathbf b)_i=a_i\pm b_i,\qquad i=1,2,3 \tag{5}
 ```
 
-**Implementation Reference — VEC-005, Equation (5).** `math/foundations/vectors.mjs::add` (lines 48–52); `math/foundations/vectors.mjs::subtract` (lines 53–57). Componentwise arithmetic; NumPy comparisons. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::add / sub` (lines 5–5).
+**Implementation Reference — VEC-005, Equation (5).** `math/foundations/vectors.mjs::add` (lines 48–52); `math/foundations/vectors.mjs::subtract` (lines 53–57). Componentwise arithmetic; NumPy comparisons. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::add / sub` (lines 5–5).
 
 Multiplying by a scalar changes a vector length by $`|k|`$. A negative scalar also reverses its direction.
 
@@ -76,7 +76,7 @@ Multiplying by a scalar changes a vector length by $`|k|`$. A negative scalar al
 (k\mathbf a)_i=ka_i,\qquad i=1,2,3 \tag{6}
 ```
 
-**Implementation Reference — VEC-006, Equation (6).** `math/foundations/vectors.mjs::scale` (lines 59–63). Componentwise scaling; NumPy comparison. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::scale` (lines 5–5).
+**Implementation Reference — VEC-006, Equation (6).** `math/foundations/vectors.mjs::scale` (lines 59–63). Componentwise scaling; NumPy comparison. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::scale` (lines 5–5).
 
 ### 1.3 Matrix algebra
 
@@ -129,7 +129,7 @@ The conversion factors express the same geometric angle in distinct units. A ful
 \theta_{\mathrm{rad}}=\frac{\pi}{180}\theta_{\mathrm{deg}},\qquad \theta_{\mathrm{deg}}=\frac{180}{\pi}\theta_{\mathrm{rad}},\qquad P_{\mathrm{rad}}=2\pi \tag{11}
 ```
 
-**Implementation Reference — ANG-001, Equation (11).** `math/foundations/vectors.mjs::D2R / R2D / TWO_PI / radians / degrees` (lines 93–99). Explicit constants and finite conversion. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::D2R / R2D / TWO_PI` (lines 3–3).
+**Implementation Reference — ANG-001, Equation (11).** `math/foundations/vectors.mjs::D2R / R2D / TWO_PI / radians / degrees` (lines 93–99). Explicit constants and finite conversion. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::D2R / R2D / TWO_PI` (lines 3–3).
 
 Let $`x`$ be an angle and $`P`$ a full revolution in the same units. Equation (12) wraps the angle into the interval from zero up to, but not including, $`P`$. The floor symbol rounds its argument down to an integer. The implementation uses the JavaScript remainder and adds $`P`$ only when needed, preserving tiny positive angles. If rounding produces the upper endpoint, it returns zero. Very large angles can already have lost precision before wrapping.
 
@@ -138,7 +138,7 @@ Let $`x`$ be an angle and $`P`$ a full revolution in the same units. Equation (1
 w_+(x;P)=x-P\left\lfloor x/P\right\rfloor\in[0,P) \tag{12}
 ```
 
-**Implementation Reference — ANG-002, Equation (12).** `math/foundations/vectors.mjs::wrapPositive` (lines 101–107); `math/foundations/vectors.mjs::wrap360` (lines 118–118). Conditional remainder, boundary and tiny-angle tests. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::wrap360` (lines 3–3).
+**Implementation Reference — ANG-002, Equation (12).** `math/foundations/vectors.mjs::wrapPositive` (lines 101–107); `math/foundations/vectors.mjs::wrap360` (lines 118–118). Conditional remainder, boundary and tiny-angle tests. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::wrap360` (lines 3–3).
 
 Signed wrapping instead chooses an angle greater than $`-P/2`$ and no greater than $`P/2`$. Here $`r`$ is the remainder of $`x`$ divided by $`P`$, with the quotient truncated toward zero. The negative half-turn is represented by the positive half-turn. The code preserves small negative angles and returns ordinary zero rather than negative zero. The tested periods are a full turn in degrees or radians.
 
@@ -149,7 +149,7 @@ r+P&r\leq-P/2\\
 r&\text{otherwise}\end{cases},\quad r=x\bmod_{\mathrm{trunc}}P \tag{13}
 ```
 
-**Implementation Reference — ANG-003, Equation (13).** `math/foundations/vectors.mjs::wrapSigned` (lines 109–117); `math/foundations/vectors.mjs::wrap180 / wrapPi` (lines 119–120). Signed remainder with half-period boundaries; exact boundary checks. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/orbit-units.mjs::wrap180 / wrapPi` (lines 3–3).
+**Implementation Reference — ANG-003, Equation (13).** `math/foundations/vectors.mjs::wrapSigned` (lines 109–117); `math/foundations/vectors.mjs::wrap180 / wrapPi` (lines 119–120). Signed remainder with half-period boundaries; exact boundary checks. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/orbit-units.mjs::wrap180 / wrapPi` (lines 3–3).
 
 ## 2. Supporting numerical methods
 
@@ -186,7 +186,7 @@ Let $`h`$ be the signed interval duration in seconds. The dimensionless fraction
 h=t_1-t_0,\qquad s=(t-t_0)/h,\quad s\in[0,1] \tag{16}
 ```
 
-**Implementation Reference — NUM-003, Equation (16).** `math/foundations/numerics.mjs::quinticHermite` (lines 37–45). Normalized time, interval checks and endpoint copies. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — NUM-003, Equation (16).** `math/foundations/numerics.mjs::quinticHermite` (lines 37–45). Normalized time, interval checks and endpoint copies. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
 
 The coefficient vectors $`\mathbf c_0`$ through $`\mathbf c_5`$ all have units km. The first three match position, velocity and acceleration at the first endpoint. At the second endpoint the remaining differences are $`\mathbf d_0,\mathbf d_1,\mathbf d_2`$. Matching the value and first two derivatives gives three linear equations: $`\mathbf c_3+\mathbf c_4+\mathbf c_5=\mathbf d_0`$, $`3\mathbf c_3+4\mathbf c_4+5\mathbf c_5=\mathbf d_1`$ and $`6\mathbf c_3+12\mathbf c_4+20\mathbf c_5=\mathbf d_2`$. Solving gives the coefficients below.
 
@@ -202,7 +202,7 @@ The coefficient vectors $`\mathbf c_0`$ through $`\mathbf c_5`$ all have units k
 \end{aligned} \tag{17}
 ```
 
-**Implementation Reference — NUM-004, Equation (17).** `math/foundations/numerics.mjs::quinticHermite` (lines 46–50). Monomial coefficients, independently compared to SciPy Bernstein polynomial. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — NUM-004, Equation (17).** `math/foundations/numerics.mjs::quinticHermite` (lines 46–50). Monomial coefficients, independently compared to SciPy Bernstein polynomial. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
 
 Position is the polynomial in $`s`$. Since $`ds/dt=1/h`$, differentiate once for velocity and twice for acceleration. The code evaluates nested polynomials to reduce repeated arithmetic. It returns exact copies of the endpoint values at the endpoint times. Accuracy depends on how far apart the samples are, their accuracy, and how smoothly the trajectory changes.
 
@@ -211,7 +211,7 @@ Position is the polynomial in $`s`$. Since $`ds/dt=1/h`$, differentiate once for
 \mathbf r=\sum_{k=0}^{5}\mathbf c_k s^k,\quad \mathbf v=\frac{1}{h}\sum_{k=1}^{5}k\mathbf c_k s^{k-1},\quad \mathbf a=\frac{1}{h^2}\sum_{k=2}^{5}k(k-1)\mathbf c_k s^{k-2} \tag{18}
 ```
 
-**Implementation Reference — NUM-005, Equation (18).** `math/foundations/numerics.mjs::quinticHermite` (lines 42–56). Position and analytic derivatives compared to SciPy BPoly, including reversed intervals. **Status:** Confirmed Correct (stated scope). Related classic callers or course-specific implementation: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — NUM-005, Equation (18).** `math/foundations/numerics.mjs::quinticHermite` (lines 42–56). Position and analytic derivatives compared to SciPy BPoly, including reversed intervals. **Status:** Confirmed Correct (stated scope). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
 
 ### 2.3 Linear systems and scaled partial pivoting
 
@@ -596,7 +596,7 @@ A&=2-\mathbf u\cdot\mathbf u,\quad \eta=(\mathbf r_0/R_0)\cdot\mathbf u,\quad \t
 \end{aligned}\tag{50}
 ```
 
-**Implementation Reference — KEP-003, Equation (50).** `math/propagation/kepler.mjs::setup` (lines 5–13). Explicit mu, units and energy scaling; independent state and invalid-input checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::universal` (lines 13–13); `app/two-body-display.mjs::kepler` (lines 14–14).
+**Implementation Reference — KEP-003, Equation (50).** `math/propagation/kepler.mjs::setup` (lines 5–13). Explicit mu, units and energy scaling; independent state and invalid-input checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::universal` (lines 13–13); `app/two-body-display.mjs::kepler` (lines 14–14).
 
 For a bound nonradial orbit, after a complete period the position and velocity are unchanged. Let $`n_{*}=A\sqrt A`$ be the dimensionless mean motion, $`n=n_{*}/T_{*}`$ be mean motion in rad/s, and $`P_{*}=2\pi/n_{*}`$ the orbital period divided by $`T_{*}`$. The solver discards whole revolutions using the signed remainder. Call the resulting scaled interval $`t_{*}`$. For unbound or radial motion, do not discard turns. A zero reduced interval returns a copy of the initial state. Very large time values can lose precision before the remainder is taken.
 
@@ -605,7 +605,7 @@ For a bound nonradial orbit, after a complete period the position and velocity a
 P_{*}=\frac{2\pi}{A\sqrt A},\qquad t_{*}=\tau\bmod_{\mathrm{trunc}}P_{*}\quad(A>0)\tag{51}
 ```
 
-**Implementation Reference — KEP-004, Equation (51).** `math/propagation/kepler.mjs::reducedTime` (lines 14–19). Signed time remainder; tests for 1,000 forward and backward revolutions. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::kepler` (lines 14–14).
+**Implementation Reference — KEP-004, Equation (51).** `math/propagation/kepler.mjs::reducedTime` (lines 14–19). Signed time remainder; tests for 1,000 forward and backward revolutions. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::kepler` (lines 14–14).
 
 ### 8.3 Supporting numerical functions
 
@@ -625,7 +625,7 @@ Universal variables use two dimensionless functions, $`C(z)`$ and $`S(z)`$, call
 C(z)=\sum_{k=0}^{\infty}\frac{(-z)^k}{(2k+2)!},\qquad S(z)=\sum_{k=0}^{\infty}\frac{(-z)^k}{(2k+3)!}\tag{53}
 ```
 
-**Implementation Reference — KEP-006, Equation (53).** `math/propagation/kepler.mjs::stumpff` (lines 29–35). Seventeen series terms; compared with 60-digit mpmath series. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::c2` (lines 10–10); `app/two-body-display.mjs::c3` (lines 11–11).
+**Implementation Reference — KEP-006, Equation (53).** `math/propagation/kepler.mjs::stumpff` (lines 29–35). Seventeen series terms; compared with 60-digit mpmath series. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::c2` (lines 10–10); `app/two-body-display.mjs::c3` (lines 11–11).
 
 For larger arguments use trigonometric functions for positive $`z`$, and hyperbolic functions for negative $`z`$. Here sinh and cosh are defined as half the difference and half the sum of the positive and negative exponential functions, respectively. Put $`y=\sqrt{|z|}`$. The code evaluates the half-angle identity for $`1-\cos y`$ or $`\cosh y-1`$ to improve numerical accuracy.
 
@@ -643,7 +643,7 @@ S(z)&=\begin{cases}
 \end{aligned}\tag{54}
 ```
 
-**Implementation Reference — KEP-007, Equation (54).** `math/propagation/kepler.mjs::stumpff` (lines 29–40). Equivalent half-angle closed forms; 60-digit reference over both signs and switch boundary. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::c2` (lines 10–10); `app/two-body-display.mjs::c3` (lines 11–11).
+**Implementation Reference — KEP-007, Equation (54).** `math/propagation/kepler.mjs::stumpff` (lines 29–40). Equivalent half-angle closed forms; 60-digit reference over both signs and switch boundary. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::c2` (lines 10–10); `app/two-body-display.mjs::c3` (lines 11–11).
 
 Both Kepler methods require solving an equation of the form $`F(x)=0`$. The variable $`x`$ represents an anomaly change, or a scaled universal anomaly; its meaning will be defined for each method. Newton's method uses the tangent line to estimate the next root. Its correction is $`F(x)/F'(x)`$, where the prime denotes differentiation with respect to the solver variable. The solver keeps a bracket $`[l,h]`$ around the root. If a Newton step would leave that interval, or its derivative is not positive, it uses the midpoint instead. After each evaluation it tightens the bracket according to the sign of the residual. Let $`u_m=2^{-52}`$ be machine epsilon and $`b_F`$ be the absolute target in the time equation. The default limit is 128 evaluations. Except for a computed zero, both the residual and correction must satisfy the following checks. A failure throws an error instead of returning an unconverged spacecraft state.
 
@@ -655,7 +655,7 @@ x_{\mathrm{next}}&=x-F(x)/F'(x)\\
 \end{aligned}\tag{55}
 ```
 
-**Implementation Reference — KEP-008, Equation (55).** `math/propagation/kepler.mjs::solveRoot` (lines 42–60). Bracketed Newton or midpoint, residual and correction checks, explicit failure; iteration-limit test. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::kepler` (lines 14–14); `app/two-body-display.mjs::universal` (lines 13–13).
+**Implementation Reference — KEP-008, Equation (55).** `math/propagation/kepler.mjs::solveRoot` (lines 42–60). Bracketed Newton or midpoint, residual and correction checks, explicit failure; iteration-limit test. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::kepler` (lines 14–14); `app/two-body-display.mjs::universal` (lines 13–13).
 
 Here $`x_{\min}`$ is JavaScript's smallest positive representable number. The acceptance test uses the calculated residual and Newton correction, not an independently proven state-error bound. A computed zero is not proof of an exact mathematical root. The midpoint fallback uses Equation (14).
 
@@ -700,7 +700,7 @@ For an ellipse, eccentric anomaly $`E`$ (rad) is an angle defined on an auxiliar
 c_0=1-A,\qquad s_0=\eta\sqrt A,\qquad \Delta M=A\sqrt A\,t_{*}\tag{58}
 ```
 
-**Implementation Reference — KEP-011, Equation (58).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–86). Difference-form anomaly components from scaled inputs; independent elliptical trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::kepler` (lines 14–14).
+**Implementation Reference — KEP-011, Equation (58).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–86). Difference-form anomaly components from scaled inputs; independent elliptical trajectories. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::kepler` (lines 14–14).
 
 Subtract the target change in mean anomaly to form the root equation. Its derivative equals the orbital radius divided by $`a`$ and is positive for a nonradial ellipse. The code starts at $`x=\Delta M`$ with a bracket from $`\Delta M-2`$ to $`\Delta M+2`$. Because $`e<1`$, the difference between changes in mean and eccentric anomaly has magnitude less than two radians; the root lies inside this bracket. The code uses Equation (52) and $`1-\cos x=2\sin^2(x/2)`$ to avoid subtracting almost equal numbers. The new method delegates near-parabolic ellipses ($`0<A<10^{-4}`$) to universal variables to avoid poorly scaled elliptical coefficients.
 
@@ -712,7 +712,7 @@ F'(x)&=1-c_0\cos x+s_0\sin x
 \end{aligned}\tag{59}
 ```
 
-**Implementation Reference — KEP-012, Equation (59).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–89). Stable residual and analytic derivative; independent DOP853 state checks, including signed time. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::kepler` (lines 14–14).
+**Implementation Reference — KEP-012, Equation (59).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–89). Stable residual and analytic derivative; independent DOP853 state checks, including signed time. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::kepler` (lines 14–14).
 
 ### 8.6 Reconstruct the state using Lagrange coefficients
 
@@ -726,7 +726,7 @@ f&=1-\frac{1-\cos x}{A},\qquad g=T_{*}\left(t_{*}-\frac{x-\sin x}{A\sqrt A}\righ
 \end{aligned}\tag{60}
 ```
 
-**Implementation Reference — KEP-013, Equation (60).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–96). Position and velocity coefficients in scaled form; reference states and Lagrange identity. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::kepler` (lines 14–14).
+**Implementation Reference — KEP-013, Equation (60).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–96). Position and velocity coefficients in scaled form; reference states and Lagrange identity. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::kepler` (lines 14–14).
 
 Evaluate $`f`$ and $`g`$ first, calculate position and its radius, then evaluate their derivatives and calculate velocity. Conservation of angular momentum implies $`f\dot g-\dot f g=1`$ for nonradial motion, since taking the cross product of the two expressions below multiplies the initial angular momentum by that scalar. This provides an independent consistency check, not a sufficient proof of correct propagation.
 
@@ -735,7 +735,7 @@ Evaluate $`f`$ and $`g`$ first, calculate position and its radius, then evaluate
 \mathbf r_f=f\mathbf r_0+g\mathbf v_0,\qquad \mathbf v_f=\dot f\mathbf r_0+\dot g\mathbf v_0\tag{61}
 ```
 
-**Implementation Reference — KEP-014, Equation (61).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–100); `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Linear combination of the initial state; independent DOP853 states and nonradial invariant checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::kepler` (lines 14–14); `app/two-body-display.mjs::universal` (lines 13–13).
+**Implementation Reference — KEP-014, Equation (61).** `math/propagation/kepler.mjs::propagateElliptical` (lines 78–100); `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Linear combination of the initial state; independent DOP853 states and nonradial invariant checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::kepler` (lines 14–14); `app/two-body-display.mjs::universal` (lines 13–13).
 
 ### 8.7 Universal-variable Kepler equation
 
@@ -749,7 +749,7 @@ F'(x)&=1+\eta x(1-zS(z))+(1-A)x^2 C(z)
 \end{aligned}\tag{62}
 ```
 
-**Implementation Reference — KEP-015, Equation (62).** `math/propagation/kepler.mjs::propagateUniversal` (lines 102–111). Dimensionless signed root; independent conic and radial reference states. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::universal` (lines 13–13).
+**Implementation Reference — KEP-015, Equation (62).** `math/propagation/kepler.mjs::propagateUniversal` (lines 102–111). Dimensionless signed root; independent conic and radial reference states. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::universal` (lines 13–13).
 
 The solver brackets the nonnegative anomaly magnitude, starting at zero and an upper bound equal to the smaller of one and $`|t_{*}|`$. It doubles the upper bound until the time equation has opposite signs at the two ends. For radial motion it caps the upper bound at the first collision anomaly (Equation 64). Newton's method then solves inside the bracket. Finite arithmetic, extreme hyperbolic arguments and nearly singular trajectories may limit the representable domain; the solver throws if it cannot bracket or converge.
 
@@ -763,7 +763,7 @@ f&=1-x^2 C(z),\qquad g=T_{*}(t_{*}-x^3 S(z))\\
 \end{aligned}\tag{63}
 ```
 
-**Implementation Reference — KEP-016, Equation (63).** `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Scaled Stumpff coefficients and derivatives; DOP853 comparisons and Lagrange identity. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::universal` (lines 13–13).
+**Implementation Reference — KEP-016, Equation (63).** `math/propagation/kepler.mjs::propagateUniversal` (lines 102–132). Scaled Stumpff coefficients and derivatives; DOP853 comparisons and Lagrange identity. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::universal` (lines 13–13).
 
 For radial motion the root must not be bracketed past the first collision. In the bound case the change in eccentric anomaly to collision is $`E`$ toward the point or $`2\pi-E`$ away from it, using $`E`$ from Equation (56). In the unbound case moving toward the point, the change in hyperbolic anomaly is $`H`$ from that equation. The parabolic limit is $`\sqrt 2`$. Let $`b_{\mathrm{cap}}`$ be the upper limit on the magnitude of the universal anomaly. The bound radial case at rest has $`E=\pi`$, so either choice gives the same limit. This cap only applies to radial states.
 
@@ -790,7 +790,7 @@ The public dispatcher selects the elliptical difference equation for ordinary bo
 \end{cases}\tag{65}
 ```
 
-**Implementation Reference — KEP-018, Equation (65).** `math/propagation/kepler.mjs::propagateKepler` (lines 134–138). Explicit bound/nonradial selection; near-parabolic delegation and open/radial tests. **Status:** Confirmed Correct (stated test domain; mathematical API). Related classic callers or course-specific implementation: `app/two-body-display.mjs::kepler` (lines 14–14).
+**Implementation Reference — KEP-018, Equation (65).** `math/propagation/kepler.mjs::propagateKepler` (lines 134–138). Explicit bound/nonradial selection; near-parabolic delegation and open/radial tests. **Status:** Confirmed Correct (stated test domain; mathematical API). Related application or course callers: `app/two-body-display.mjs::kepler` (lines 14–14).
 
 ### 8.8 Worked example — one orbit, both Kepler formulations
 
@@ -1317,7 +1317,7 @@ The sampling interval is chosen using the local time scale from Equation (83). S
 h_s=\min\left(h_{\max},\frac{2\pi}{N_s}\min\left(\sqrt{\frac{r^3}{\mu}},\frac{r}{v}\right)\right) \tag{87}
 ```
 
-**Implementation Reference — SVC-001, Equation (87).** `math/propagation/propagate.mjs::trajectorySampleStep` (lines 17–23). Resolution heuristic verified for circular and high-speed cases; no global error bound. **Status:** Confirmed Correct (stated scope; portable implementation). Related classic callers or course-specific implementation: `app/trajectory.mjs::sampleStep` (lines 41–41).
+**Implementation Reference — SVC-001, Equation (87).** `math/propagation/propagate.mjs::trajectorySampleStep` (lines 17–23). Resolution heuristic verified for circular and high-speed cases; no global error bound. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::sampleStep` (lines 41–41).
 
 ### 10.2 Finding the surrounding samples
 
@@ -1328,7 +1328,7 @@ Store forward and backward nodes separately. In either list, the distance in tim
 d t_i\le d t\le d t_{i+1},\qquad d\in\{-1,+1\} \tag{88}
 ```
 
-**Implementation Reference — SVC-002, Equation (88).** `math/propagation/propagate.mjs::sampleBracket` (lines 26–34). Verified exact nodes, positive/negative bracketing and rejection of extrapolation. **Status:** Confirmed Correct (stated scope; portable implementation). Related classic callers or course-specific implementation: `app/trajectory.mjs::cowell` (lines 77–96).
+**Implementation Reference — SVC-002, Equation (88).** `math/propagation/propagate.mjs::sampleBracket` (lines 26–34). Verified exact nodes, positive/negative bracketing and rejection of extrapolation. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::cowell` (lines 77–96).
 
 ### 10.3 Using the correct time for the force model
 
@@ -1339,7 +1339,7 @@ The base epoch is supplied explicitly as a POSIX UTC timestamp in milliseconds (
 T_{\mathrm{ms}}(t)=T_{\mathrm{base}}+1000t \tag{89}
 ```
 
-**Implementation Reference — SVC-003, Equation (89).** `math/propagation/propagate.mjs::createPropagationService` (lines 44–64). Explicit base epoch verified with time-dependent sectoral gravity. **Status:** Confirmed Correct (stated scope; portable implementation). Related classic callers or course-specific implementation: `app/trajectory.mjs::gridFor` (lines 42–57).
+**Implementation Reference — SVC-003, Equation (89).** `math/propagation/propagate.mjs::createPropagationService` (lines 44–64). Explicit base epoch verified with time-dependent sectoral gravity. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::gridFor` (lines 42–57).
 
 ### 10.4 Checking whether a Kepler orbit can approach a protected radius
 
@@ -1372,7 +1372,7 @@ Each propagation call begins with a known position and velocity at time $`t_{\ma
 \Delta t=t_{\mathrm{request}}-t_{\mathrm{node}} \tag{92}
 ```
 
-**Implementation Reference — SVC-006, Equation (92).** `math/propagation/propagate.mjs::advance` (lines 82–93). Verified with forward/backward cases, nonzero anchor time and failure metadata. **Status:** Confirmed Correct (stated scope; portable implementation). Related classic callers or course-specific implementation: `app/trajectory.mjs::stateAt` (lines 108–114).
+**Implementation Reference — SVC-006, Equation (92).** `math/propagation/propagate.mjs::advance` (lines 82–93). Verified with forward/backward cases, nonzero anchor time and failure metadata. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::stateAt` (lines 108–114).
 
 ### 10.6 Limiting the analytical step near a physical surface
 
@@ -1396,7 +1396,7 @@ For sampled Cowell motion, use the quintic polynomial in Equations (16)–(18) b
 \mathbf a_{\mathrm{force}}=\mathbf a_{\mathrm{total}}(\mathbf r_H,\mathbf v_H,T_{\mathrm{ms}}(t)),\qquad \mathbf a_H=\frac{d^2\mathbf r_H}{dt^2} \tag{94}
 ```
 
-**Implementation Reference — SVC-008, Equation (94).** `math/propagation/propagate.mjs::node` (lines 59–60); `math/propagation/propagate.mjs::cached` (lines 98–135). Verified against independent acceleration fixtures and derivative consistency; polynomial and physical accelerations are separately exposed. **Status:** Confirmed Correct (stated scope; portable implementation). Related classic callers or course-specific implementation: `app/trajectory.mjs::hermite` (lines 73–76).
+**Implementation Reference — SVC-008, Equation (94).** `math/propagation/propagate.mjs::node` (lines 59–60); `math/propagation/propagate.mjs::cached` (lines 98–135). Verified against independent acceleration fixtures and derivative consistency; polynomial and physical accelerations are separately exposed. **Status:** Confirmed Correct (stated scope; portable implementation). Related application or course callers: `app/trajectory.mjs::hermite` (lines 73–76).
 
 A cache belongs to one copied initial state and one configuration. Changing the initial state or force settings requires a new service. Arrays returned to the caller are copies; mutating them does not modify stored nodes. A sample budget limits storage to 20,000 nodes in each direction by default, including the initial node. The caller can set a different budget, change the sample spacing, clear the cache or request direct propagation. The service maintains the supplied order of trajectory times, including repeated or negative requests. Interpolation error is not automatically bounded by the integrator tolerance; check representative arcs and use tighter spacing or direct propagation when necessary. Each sampled segment also restarts the numerical integration; in particular, RK4 has a fixed nominal step *within* a segment, not necessarily the same step over all segments. Backward integration with dissipative forces is a mathematical reversal of the modeled differential equation, not a guarantee of reliable historical reconstruction.
 
@@ -1440,7 +1440,7 @@ Let the circular target radius be $`a`$ in km and the central body's gravitation
 n=\sqrt{\frac{\mu}{a^3}}\tag{95}
 ```
 
-**Implementation Reference — CW-001, Equation (95).** `math/relative-motion/cw.mjs::circularMeanMotion` (lines 9–13). Computes the equivalent square root of the circular speed squared divided by radius squared; requires positive radius and gravitational parameter. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-display.mjs::meanMotion` (lines 21–21).
+**Implementation Reference — CW-001, Equation (95).** `math/relative-motion/cw.mjs::circularMeanMotion` (lines 9–13). Computes the equivalent square root of the circular speed squared divided by radius squared; requires positive radius and gravitational parameter. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-display.mjs::meanMotion` (lines 21–21).
 
 
 ### 11.3 Deriving the CW differential equations
@@ -1479,7 +1479,7 @@ The term with relative velocity is the Coriolis term; it comes from differentiat
 \begin{aligned}\ddot x-2n\dot y-3n^2x&=0\\\ddot y+2n\dot x&=0\\\ddot z+n^2z&=0\end{aligned}\tag{96}
 ```
 
-**Implementation Reference — CW-002, Equation (96).** `math/relative-motion/cw.mjs::cwDerivative` (lines 15–19). Returns the six state derivatives; the first three are velocity, the last three are the isolated accelerations. The matrix-exponential reference uses these differential equations independently of the closed-form solution. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::cwPropagate` (lines 35–35); `study/test-2-practice/test-2-practice-math.js::cwPropagate` (lines 135–147).
+**Implementation Reference — CW-002, Equation (96).** `math/relative-motion/cw.mjs::cwDerivative` (lines 15–19). Returns the six state derivatives; the first three are velocity, the last three are the isolated accelerations. The matrix-exponential reference uses these differential equations independently of the closed-form solution. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::cwPropagate` (lines 35–35); `study/test-2-practice/test-2-practice-math.js::cwPropagate` (lines 52–54).
 
 
 These equations do not say that the chase is pushed outward by a new physical force. The terms describe differences in gravity and the effect of measuring motion from rotating axes. The cross-track equation has the form of simple harmonic motion, so its solution is a sine and cosine at angular frequency $`n`$.
@@ -1496,7 +1496,7 @@ For numerical accuracy, let $`s=\sin q`$, $`c=\cos q`$ and $`d=1-c`$. Directly s
 \begin{aligned}d&=2\sin^2(q/2)\\\sin q-q&\approx -q^3/6+q^5/120-q^7/5040\quad (|q|<0.01)\end{aligned}\tag{97}
 ```
 
-**Implementation Reference — CW-003, Equation (97).** `math/relative-motion/cw.mjs::cwStm` (lines 21–32). Stable half-angle identity and short Taylor series for sine minus its argument. Matrix comparisons use dimensionless scaling to avoid treating a large time-unit factor as an error. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::stm` (lines 36–36).
+**Implementation Reference — CW-003, Equation (97).** `math/relative-motion/cw.mjs::cwStm` (lines 21–32). Stable half-angle identity and short Taylor series for sine minus its argument. Matrix comparisons use dimensionless scaling to avoid treating a large time-unit factor as an error. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::stm` (lines 36–36).
 
 
 ### 11.4 What a state-transition matrix is
@@ -1513,7 +1513,7 @@ The matrix is six rows by six columns. To make it easier to read, divide it into
 \begin{aligned}\Phi_{rr}&=\begin{bmatrix}4-3c&0&0\\6(s-q)&1&0\\0&0&c\end{bmatrix}\\\Phi_{rv}&=\begin{bmatrix}s/n&2(1-c)/n&0\\-2(1-c)/n&(4s-3q)/n&0\\0&0&s/n\end{bmatrix}\end{aligned}\tag{98}
 ```
 
-**Implementation Reference — CW-004, Equation (98).** `math/relative-motion/cw.mjs::cwStm` (lines 21–32). Position blocks of the closed-form linear solution. Uses the stable expressions of Equation (97). **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::stm` (lines 36–36); `study/test-2-practice/test-2-practice-math.js::stm` (lines 149–158).
+**Implementation Reference — CW-004, Equation (98).** `math/relative-motion/cw.mjs::cwStm` (lines 21–32). Position blocks of the closed-form linear solution. Uses the stable expressions of Equation (97). **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::stm` (lines 36–36); `study/test-2-practice/test-2-practice-math.js::stm` (lines 52–54).
 
 
 <!-- @eq CW-005 -->
@@ -1521,7 +1521,7 @@ The matrix is six rows by six columns. To make it easier to read, divide it into
 \begin{aligned}\Phi_{vr}&=\begin{bmatrix}3ns&0&0\\-6n(1-c)&0&0\\0&0&-ns\end{bmatrix}\\\Phi_{vv}&=\begin{bmatrix}c&2s&0\\-2s&4c-3&0\\0&0&c\end{bmatrix}\end{aligned}\tag{99}
 ```
 
-**Implementation Reference — CW-005, Equation (99).** `math/relative-motion/cw.mjs::cwStm` (lines 21–32). Velocity blocks from differentiation of the position blocks. The reference uses SciPy matrix exponentiation, not these trigonometric formulas. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::stm` (lines 36–36); `study/test-2-practice/test-2-practice-math.js::stm` (lines 149–158).
+**Implementation Reference — CW-005, Equation (99).** `math/relative-motion/cw.mjs::cwStm` (lines 21–32). Velocity blocks from differentiation of the position blocks. The reference uses SciPy matrix exponentiation, not these trigonometric formulas. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::stm` (lines 36–36); `study/test-2-practice/test-2-practice-math.js::stm` (lines 52–54).
 
 
 Let $`\vec{\rho}_0`$ and $`\dot{\vec{\rho}}_0`$ be the initial relative position and velocity. Form the complete STM $`\Phi(t)`$ using the four blocks and multiply by the initial six-component state:
@@ -1532,7 +1532,7 @@ Let $`\vec{\rho}_0`$ and $`\dot{\vec{\rho}}_0`$ be the initial relative position
 \begin{bmatrix}\vec{\rho}(t)\\\dot{\vec{\rho}}(t)\end{bmatrix}=\underbrace{\begin{bmatrix}\Phi_{rr}&\Phi_{rv}\\\Phi_{vr}&\Phi_{vv}\end{bmatrix}}_{\Phi(t)}\begin{bmatrix}\vec{\rho}_0\\\dot{\vec{\rho}}_0\end{bmatrix}\tag{100}
 ```
 
-**Implementation Reference — CW-006, Equation (100).** `math/relative-motion/cw.mjs::cwPropagate` (lines 33–37). Multiplies the blocks by the appropriate initial vector and adds each pair of products. The legacy closed form evaluates the same six expressions directly. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::cwPropagate` (lines 35–35); `study/test-2-practice/test-2-practice-math.js::cwPropagate` (lines 135–147).
+**Implementation Reference — CW-006, Equation (100).** `math/relative-motion/cw.mjs::cwPropagate` (lines 33–37). Multiplies the blocks by the appropriate initial vector and adds each pair of products. The practice and visualization paths use the same canonical closed form through the display boundary. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::cwPropagate` (lines 35–35); `study/test-2-practice/test-2-practice-math.js::cwPropagate` (lines 52–54).
 
 
 At zero elapsed time, the STM is the identity matrix: it leaves every state component unchanged. A negative time propagates the CW state backward. Within this linear, time-independent model, applying the matrix for one time interval and then another gives the same result as using their sum. These are useful verification properties.
@@ -1549,7 +1549,7 @@ A rendezvous problem may specify the initial relative position and a desired fin
 \mathbf b=\mathbf r_d-\Phi_{rr}\vec{\rho}_0,\qquad \Phi_{rv}\dot{\vec{\rho}}_{\mathrm{required}}=\mathbf b\tag{101}
 ```
 
-**Implementation Reference — CW-007, Equation (101).** `math/relative-motion/cw.mjs::cwTransferVelocity` (lines 41–55). Uses the position blocks of the STM and forms the remaining displacement. The routine solves the in-plane and cross-track problems separately. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::transferVelocity` (lines 37–37); `study/test-2-practice/test-2-practice-math.js::transferVelocity` (lines 161–177).
+**Implementation Reference — CW-007, Equation (101).** `math/relative-motion/cw.mjs::cwTransferVelocity` (lines 41–55). Uses the position blocks of the STM and forms the remaining displacement. The routine solves the in-plane and cross-track problems separately. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::transferVelocity` (lines 37–37); `study/test-2-practice/test-2-practice-math.js::transferVelocity` (lines 52–54).
 
 
 Let $`A=n\Phi_{rv}`$ be the dimensionless velocity-to-position block. Its in-plane two-by-two submatrix has entries $`A_{11},A_{12},A_{21},A_{22}`$, and its cross-track entry is $`A_{33}=\sin q`$. The determinant $`D`$ of the in-plane block determines whether the two in-plane equations have a unique solution. The cross-track equation can be solved separately. The code scales the entries by their largest absolute value before calculating the determinant to reduce numerical problems.
@@ -1560,7 +1560,7 @@ Let $`A=n\Phi_{rv}`$ be the dimensionless velocity-to-position block. Its in-pla
 \begin{aligned}D&=A_{11}A_{22}-A_{12}A_{21}\\\dot x_{\mathrm{required}}&=n(A_{22}b_x-A_{12}b_y)/D\\\dot y_{\mathrm{required}}&=n(A_{11}b_y-A_{21}b_x)/D\\\dot z_{\mathrm{required}}&=nb_z/A_{33}\end{aligned}\tag{102}
 ```
 
-**Implementation Reference — CW-008, Equation (102).** `math/relative-motion/cw.mjs::cwTransferVelocity` (lines 41–55). Solves the scaled two-by-two system and scalar cross-track equation. Returns a diagnostic instead of dividing by a singular or numerically small factor. **Status:** Confirmed Correct (portable implementation; stated scope). The selected dimensionless determinant and cross-track thresholds (default 1e-10) are rejection heuristics, not a complete condition-number analysis. No pseudoinverse or optimization is implemented. Related classic callers or course-specific implementation: `app/cw-display.mjs::transferVelocity` (lines 37–37); `study/test-2-practice/test-2-practice-math.js::transferVelocity` (lines 161–177).
+**Implementation Reference — CW-008, Equation (102).** `math/relative-motion/cw.mjs::cwTransferVelocity` (lines 41–55). Solves the scaled two-by-two system and scalar cross-track equation. Returns a diagnostic instead of dividing by a singular or numerically small factor. **Status:** Confirmed Correct (portable implementation; stated scope). The selected dimensionless determinant and cross-track thresholds (default 1e-10) are rejection heuristics, not a complete condition-number analysis. No pseudoinverse or optimization is implemented. Related application or course callers: `app/cw-display.mjs::transferVelocity` (lines 37–37); `study/test-2-practice/test-2-practice-math.js::transferVelocity` (lines 52–54).
 
 
 If the in-plane block cannot be safely inverted, no unique in-plane velocity is returned. When the cross-track factor is zero or too small, the endpoint may be unreachable, or multiple cross-track velocities may satisfy the same endpoint position. At half a target period, for instance, the cross-track final position is the negative of its initial position regardless of the initial cross-track velocity. The portable routine distinguishes these cases; when the cross-track position is compatible within the position tolerance (default $`10^{-9}`$ km), it selects zero cross-track velocity and marks the result nonunique. At a nearly singular time, this is a conservative numerical policy, not a proof of exact mathematical rank. These calculations target position only, not final velocity. A further burn may be required to match velocity at arrival.
@@ -1573,7 +1573,7 @@ An impulsive burn is modeled as an instantaneous change of velocity while positi
 \vec{\rho}^{+}=\vec{\rho}^{-},\qquad \dot{\vec{\rho}}^{+}=\dot{\vec{\rho}}^{-}+\Delta\mathbf v\tag{103}
 ```
 
-**Implementation Reference — CW-009, Equation (103).** `math/relative-motion/cw.mjs::applyRelativeBurn` (lines 56–60). Adds the velocity increment to the final three state components only; + and − indicate immediately after and before the burn. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::applyBurn` (lines 38–38); `study/test-2-practice/test-2-practice-math.js::applyBurn` (lines 179–181).
+**Implementation Reference — CW-009, Equation (103).** `math/relative-motion/cw.mjs::applyRelativeBurn` (lines 56–60). Adds the velocity increment to the final three state components only; + and − indicate immediately after and before the burn. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::applyBurn` (lines 38–38); `study/test-2-practice/test-2-practice-math.js::applyBurn` (lines 52–54).
 
 
 ### 11.6 Rectilinear and curvilinear relative coordinates
@@ -1590,7 +1590,7 @@ Let $`r_T`$ be the target radius (km), with radial rate $`\dot r_T=\mathbf r_T\c
 \mathbf p=\begin{bmatrix}r_T+x\\y\\z\end{bmatrix},\qquad \dot{\mathbf p}=\begin{bmatrix}\dot r_T+\dot x\\\dot y\\\dot z\end{bmatrix},\qquad P=\|\mathbf p\|,\quad H=\sqrt{p_x^2+p_y^2}\tag{104}
 ```
 
-**Implementation Reference — REL-001, Equation (104).** `math/relative-motion/exact.mjs::curvilinearFromRect` (lines 9–21). Forms the Earth-centered chase position and its rate, total radius P and projected radius H in the R–I plane. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-trajectory.mjs::curvilinearFromRect` (lines 96–98).
+**Implementation Reference — REL-001, Equation (104).** `math/relative-motion/exact.mjs::curvilinearFromRect` (lines 9–21). Forms the Earth-centered chase position and its rate, total radius P and projected radius H in the R–I plane. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-trajectory.mjs::curvilinearFromRect` (lines 96–98).
 
 
 The curvilinear in-track angle $`\theta`$ is the angle from R toward I of the projection onto the target orbital plane. The cross-track angle $`\phi`$ is the angle above that plane, positive toward C. Both are in radians. The function `atan2` uses both input signs to determine the correct quadrant. Let $`\dot P`$ be the chase's radial rate (km/s). Differentiate the length of the chase position to obtain it.
@@ -1601,7 +1601,7 @@ The curvilinear in-track angle $`\theta`$ is the angle from R toward I of the pr
 \theta=\tan^{-1}_{2}(p_y,p_x),\qquad \phi=\tan^{-1}_{2}(p_z,H),\qquad \dot P=\frac{\mathbf p\cdot\dot{\mathbf p}}{P}\tag{105}
 ```
 
-**Implementation Reference — REL-002, Equation (105).** `math/relative-motion/exact.mjs::curvilinearFromRect` (lines 9–21). Uses Math.atan2 for both angles (the two-argument inverse tangent), and a normalized position dot product for the radial rate. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-trajectory.mjs::curvilinearFromRect` (lines 96–98).
+**Implementation Reference — REL-002, Equation (105).** `math/relative-motion/exact.mjs::curvilinearFromRect` (lines 9–21). Uses Math.atan2 for both angles (the two-argument inverse tangent), and a normalized position dot product for the radial rate. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-trajectory.mjs::curvilinearFromRect` (lines 96–98).
 
 
 Differentiate the two angles using the derivative of the two-argument inverse tangent: for inputs $`u,v`$, its derivative is $`(v\dot u-u\dot v)/(v^2+u^2)`$. The result describes the rate of change of the angles measured in RIC (rad/s).
@@ -1612,7 +1612,7 @@ Differentiate the two angles using the derivative of the two-argument inverse ta
 \begin{aligned}\dot H&=(p_x\dot p_x+p_y\dot p_y)/H\\\dot\theta&=(p_x\dot p_y-p_y\dot p_x)/H^2\\\dot\phi&=(H\dot p_z-p_z\dot H)/P^2\end{aligned}\tag{106}
 ```
 
-**Implementation Reference — REL-003, Equation (106).** `math/relative-motion/exact.mjs::curvilinearFromRect` (lines 9–21). Uses algebraically equivalent normalized expressions to reduce unnecessary large products. Rejects origin or unresolved longitude at a pole. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-trajectory.mjs::curvilinearFromRect` (lines 96–98).
+**Implementation Reference — REL-003, Equation (106).** `math/relative-motion/exact.mjs::curvilinearFromRect` (lines 9–21). Uses algebraically equivalent normalized expressions to reduce unnecessary large products. Rejects origin or unresolved longitude at a pole. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-trajectory.mjs::curvilinearFromRect` (lines 96–98).
 
 
 Write the curvilinear position as $`(x_c^{\mathrm{arc}},y_c^{\mathrm{arc}},z_c^{\mathrm{arc}})`$ (km). These subscripts refer to arc coordinates, not the CW modal center introduced later. Multiply both angles by the target radius. For the rates, apply the product rule because the target radius itself can change.
@@ -1623,7 +1623,7 @@ Write the curvilinear position as $`(x_c^{\mathrm{arc}},y_c^{\mathrm{arc}},z_c^{
 \begin{aligned}(x_c^{\mathrm{arc}},y_c^{\mathrm{arc}},z_c^{\mathrm{arc}})&=(P-r_T,r_T\theta,r_T\phi)\\(\dot x_c^{\mathrm{arc}},\dot y_c^{\mathrm{arc}},\dot z_c^{\mathrm{arc}})&=(\dot P-\dot r_T,\dot r_T\theta+r_T\dot\theta,\dot r_T\phi+r_T\dot\phi)\end{aligned}\tag{107}
 ```
 
-**Implementation Reference — REL-004, Equation (107).** `math/relative-motion/exact.mjs::curvilinearFromRect` (lines 9–21). Returns radius difference, two arc coordinates and their time derivatives. These rates are not physical velocity components along a new orthonormal basis. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-trajectory.mjs::curvilinearFromRect` (lines 96–98).
+**Implementation Reference — REL-004, Equation (107).** `math/relative-motion/exact.mjs::curvilinearFromRect` (lines 9–21). Returns radius difference, two arc coordinates and their time derivatives. These rates are not physical velocity components along a new orthonormal basis. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-trajectory.mjs::curvilinearFromRect` (lines 96–98).
 
 
 **Reverse conversion.** To convert curvilinear coordinates back to rectilinear, recover the chase radius, the angles and their rates from the six curvilinear values. Use the same target radius and radial rate as the forward transformation.
@@ -1634,7 +1634,7 @@ Write the curvilinear position as $`(x_c^{\mathrm{arc}},y_c^{\mathrm{arc}},z_c^{
 \begin{aligned}P&=r_T+x_c^{\mathrm{arc}},\quad \theta=y_c^{\mathrm{arc}}/r_T,\quad \phi=z_c^{\mathrm{arc}}/r_T\\\dot P&=\dot r_T+\dot x_c^{\mathrm{arc}}\\\dot\theta&=(\dot y_c^{\mathrm{arc}}-\dot r_T\theta)/r_T,\quad \dot\phi=(\dot z_c^{\mathrm{arc}}-\dot r_T\phi)/r_T\end{aligned}\tag{108}
 ```
 
-**Implementation Reference — REL-005, Equation (108).** `math/relative-motion/exact.mjs::rectFromCurvilinear` (lines 22–33). Inverts the product rule. Requires positive chase radius, principal longitude and a latitude away from the poles. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-trajectory.mjs::rectFromCurvilinear` (lines 99–99).
+**Implementation Reference — REL-005, Equation (108).** `math/relative-motion/exact.mjs::rectFromCurvilinear` (lines 22–33). Inverts the product rule. Requires positive chase radius, principal longitude and a latitude away from the poles. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-trajectory.mjs::rectFromCurvilinear` (lines 99–99).
 
 
 The unit direction from Earth to the chase is $`\mathbf e`$. Its partial derivatives with respect to the two angles are $`\mathbf e_\theta`$ and $`\mathbf e_\phi`$. Multiply the direction by the radius to recover the Earth-centered vector, and use the product rule for its rate. Subtract the target position and radial rate to recover the rectilinear state.
@@ -1645,7 +1645,7 @@ The unit direction from Earth to the chase is $`\mathbf e`$. Its partial derivat
 \begin{aligned}\mathbf e&=(\cos\phi\cos\theta,\cos\phi\sin\theta,\sin\phi)^T\\\mathbf e_\theta&=(-\cos\phi\sin\theta,\cos\phi\cos\theta,0)^T\\\mathbf e_\phi&=(-\sin\phi\cos\theta,-\sin\phi\sin\theta,\cos\phi)^T\\\vec{\rho}&=P\mathbf e-(r_T,0,0)^T\\\dot{\vec{\rho}}&=\dot P\mathbf e+P(\mathbf e_\theta\dot\theta+\mathbf e_\phi\dot\phi)-(\dot r_T,0,0)^T\end{aligned}\tag{109}
 ```
 
-**Implementation Reference — REL-006, Equation (109).** `math/relative-motion/exact.mjs::rectFromCurvilinear` (lines 22–33). Reconstructs both position and derivative of position in straight RIC coordinates. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-trajectory.mjs::rectFromCurvilinear` (lines 99–99).
+**Implementation Reference — REL-006, Equation (109).** `math/relative-motion/exact.mjs::rectFromCurvilinear` (lines 22–33). Reconstructs both position and derivative of position in straight RIC coordinates. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-trajectory.mjs::rectFromCurvilinear` (lines 99–99).
 
 
 Curvilinear longitude is undefined when the chase lies exactly above or below the orbital plane's pole, and neither angle is defined at the central origin. The code also rejects a numerically unresolved longitude near a pole (projected radius divided by total radius no greater than 32 machine epsilons). Longitude is returned on the principal interval from negative pi to positive pi; crossing the opposite radial direction can cause the displayed longitude to jump by a full revolution. Rates are local derivatives away from that branch discontinuity. Continuous unwrapped longitude is not implemented. Always compute physical spacecraft range from the rectilinear position or from the inertial difference, not from the length of the curvilinear coordinate vector.
@@ -1662,7 +1662,7 @@ Let $`t_T,t_C`$ be the actual times of the returned states and $`E_T,E_C`$ their
 \begin{aligned}t_T=t_C&=t_{\mathrm{requested}},\quad E_T=E_C\\(\vec{\rho},\dot{\vec{\rho}})&=\left(Q(\mathbf r_C-\mathbf r_T),\ Q(\mathbf v_C-\mathbf v_T)-\vec{\varpi}\times\vec{\rho}\right)\\d&=\|\mathbf r_C-\mathbf r_T\|=\|\vec{\rho}\|\end{aligned}\tag{110}
 ```
 
-**Implementation Reference — REL-007, Equation (110).** `math/relative-motion/exact.mjs::relativeAt` (lines 39–47). Checks successful simultaneous states; delegates the transformation to relativeRic in frames.mjs (Equation (36)). Computes range before any curvilinear conversion. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-trajectory.mjs::relativeFromRv` (lines 101–106); `app/relative-trajectory.mjs::relativeStateSats` (lines 110–124); `study/test-2-practice/test-2-practice-math.js::relativeState` (lines 357–367).
+**Implementation Reference — REL-007, Equation (110).** `math/relative-motion/exact.mjs::relativeAt` (lines 39–47). Checks successful simultaneous states; delegates the transformation to relativeRic in frames.mjs (Equation (36)). Computes range before any curvilinear conversion. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-trajectory.mjs::relativeFromRv` (lines 101–106); `app/relative-trajectory.mjs::relativeStateSats` (lines 110–124); `study/test-2-practice/test-2-practice-math.js::relativeState` (lines 145–151).
 
 
 The inverse is useful when the user enters a relative initial state rather than a chase orbit. If the entered state is curvilinear, first convert it to rectilinear. The target position and velocity are in ECI. Use the inverse of the rotating-frame transformation (Equation (37)) to construct the chase's inertial state at the same epoch.
@@ -1673,7 +1673,7 @@ The inverse is useful when the user enters a relative initial state rather than 
 \mathbf r_C=\mathbf r_T+Q^T\vec{\rho},\qquad \mathbf v_C=\mathbf v_T+Q^T(\dot{\vec{\rho}}+\vec{\varpi}\times\vec{\rho})\tag{111}
 ```
 
-**Implementation Reference — REL-008, Equation (111).** `math/relative-motion/exact.mjs::chaseInitialFromRelative` (lines 49–56). Calls chaseFromRic from frames.mjs; performs inverse curvilinear conversion first when needed. Retains actual initial time. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-trajectory.mjs::chaseSatFromRic` (lines 137–147); `app/relative-trajectory.mjs::chaseRvFromRic` (lines 157–160); `study/test-2-practice/test-2-practice-math.js::chaseRvFromRic` (lines 271–276).
+**Implementation Reference — REL-008, Equation (111).** `math/relative-motion/exact.mjs::chaseInitialFromRelative` (lines 49–56). Calls chaseFromRic from frames.mjs; performs inverse curvilinear conversion first when needed. Retains actual initial time. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-trajectory.mjs::chaseSatFromRic` (lines 137–147); `app/relative-trajectory.mjs::chaseRvFromRic` (lines 157–160); `study/test-2-practice/test-2-practice-math.js::chaseRvFromRic` (lines 117–122).
 
 
 The relative-motion service exposes a state request and a trajectory request. A trajectory is a sequence of relative states evaluated at the times supplied by the caller. It retains the rectilinear state for inertial reconstruction even if curvilinear coordinates are displayed. If a propagation stops or the epochs do not agree, the engine returns an unavailable relative state, not a mixture of states from different times. A radial target has no RIC plane; the transformation rejects it. The default is direct propagation. A caller can request sampled states for speed, but then the force-model acceleration at an interpolated state is not necessarily the derivative of the interpolated velocity. For derivative-sensitive work, use direct propagation or verify sampling error independently.
@@ -1694,7 +1694,7 @@ From the solution in Section 11.3, $`x_c=2k/n`$. At the initial time the oscilla
 \begin{aligned}x_c&=4x_0+2\dot y_0/n,\quad y_{c0}=y_0-2\dot x_0/n\\C&=\sqrt{(x_c-x_0)^2+(\dot x_0/n)^2},\quad M_0=\mathrm{atan2}(\dot x_0/n,x_c-x_0)\\z_{\max}&=\sqrt{z_0^2+(\dot z_0/n)^2},\quad D_0=\mathrm{atan2}(z_0,\dot z_0/n)\end{aligned}\tag{112}
 ```
 
-**Implementation Reference — RMO-001, Equation (112).** `math/relative-motion/rmoe.mjs::rmoeFromState` (lines 8–13). Extracts amplitudes and phases from the initial state; wraps nonzero-amplitude phases into [0, 2pi). **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::rmoeFromState` (lines 16–19); `study/test-2-practice/test-2-practice-math.js::rmoeFromState` (lines 47–58).
+**Implementation Reference — RMO-001, Equation (112).** `math/relative-motion/rmoe.mjs::rmoeFromState` (lines 8–13). Extracts amplitudes and phases from the initial state; wraps nonzero-amplitude phases into [0, 2pi). **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::rmoeFromState` (lines 16–19); `study/test-2-practice/test-2-practice-math.js::rmoeFromState` (lines 52–54).
 
 
 Advance the phases by the reference angle $`nt`$. The in-track center drifts at a constant rate $`\dot y_c=-3nx_c/2`$ (km/s). The six modal equations below give the same CW trajectory as the STM. This form is convenient for visualizing and adjusting its shape.
@@ -1705,7 +1705,7 @@ Advance the phases by the reference angle $`nt`$. The in-track center drifts at 
 \begin{aligned}M&=M_0+nt,\quad D=D_0+nt,\quad \dot y_c=-3nx_c/2\\x&=x_c-C\cos M,\quad y=y_{c0}+\dot y_ct+2C\sin M,\quad z=z_{\max}\sin D\\\dot x&=nC\sin M,\quad \dot y=\dot y_c+2nC\cos M,\quad \dot z=nz_{\max}\cos D\end{aligned}\tag{113}
 ```
 
-**Implementation Reference — RMO-002, Equation (113).** `math/relative-motion/rmoe.mjs::stateFromRmoe` (lines 14–19). Evaluates the modal solution; zero-amplitude undefined phases are replaced by zero only for evaluation. Tested against an independent matrix exponential. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::stateFromRmoe` (lines 20–20); `study/test-2-practice/test-2-practice-math.js::stateFromRmoe` (lines 60–73).
+**Implementation Reference — RMO-002, Equation (113).** `math/relative-motion/rmoe.mjs::stateFromRmoe` (lines 14–19). Evaluates the modal solution; zero-amplitude undefined phases are replaced by zero only for evaluation. Tested against an independent matrix exponential. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::stateFromRmoe` (lines 20–20); `study/test-2-practice/test-2-practice-math.js::stateFromRmoe` (lines 52–54).
 
 
 To describe the same relative trajectory starting at a later epoch, advance the center and both phases to that time. The radial center and amplitudes do not change during CW coasting.
@@ -1716,7 +1716,7 @@ To describe the same relative trajectory starting at a later epoch, advance the 
 y_c(t)=y_{c0}-\frac32nx_ct,\qquad M(t)=M_0+nt,\qquad D(t)=D_0+nt\tag{114}
 ```
 
-**Implementation Reference — RMO-003, Equation (114).** `math/relative-motion/rmoe.mjs::rmoeAt` (lines 20–24). Wraps the defined phases and leaves the amplitudes and radial center unchanged. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::rmoeAt` (lines 22–25); `study/test-2-practice/test-2-practice-math.js::rmoeAt` (lines 91–101).
+**Implementation Reference — RMO-003, Equation (114).** `math/relative-motion/rmoe.mjs::rmoeAt` (lines 20–24). Wraps the defined phases and leaves the amplitudes and radial center unchanged. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::rmoeAt` (lines 22–25); `study/test-2-practice/test-2-practice-math.js::rmoeAt` (lines 52–54).
 
 
 A positive radial center produces negative in-track drift: an orbit slightly farther from Earth has a lower mean motion and falls behind. Over one reference period, multiply the rate by $`2\pi/n`$. Dividing the in-track distance by the target radius gives an approximate angular drift (rad per revolution).
@@ -1727,7 +1727,7 @@ A positive radial center produces negative in-track drift: an orbit slightly far
 \dot y_c=-\frac32nx_c,\qquad \Delta y_{\mathrm{rev}}=-3\pi x_c,\qquad \Delta\lambda_{\mathrm{rev}}=-\frac{3\pi x_c}{a}\tag{115}
 ```
 
-**Implementation Reference — RMO-004, Equation (115).** `math/relative-motion/rmoe.mjs::driftRate` (lines 25–29). Returns km/s, km per reference revolution and rad per reference revolution. The angular drift is a first-order conversion, not a general curvilinear trajectory. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::driftRate` (lines 26–26); `study/test-2-practice/test-2-practice-math.js::driftRate` (lines 103–109).
+**Implementation Reference — RMO-004, Equation (115).** `math/relative-motion/rmoe.mjs::driftRate` (lines 25–29). Returns km/s, km per reference revolution and rad per reference revolution. The angular drift is a first-order conversion, not a general curvilinear trajectory. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::driftRate` (lines 26–26); `study/test-2-practice/test-2-practice-math.js::driftRate` (lines 52–54).
 
 
 To draw a relative path from $`t_0`$ to $`t_1`$, request a sequence of N equally spaced times and evaluate Equation (113) at each time. With one sample the engine returns the initial time. The trajectory can run forward or backward.
@@ -1738,7 +1738,7 @@ To draw a relative path from $`t_0`$ to $`t_1`$, request a sequence of N equally
 t_k=t_0+\frac{k}{N-1}(t_1-t_0),\qquad k=0,\ldots,N-1\quad(N>1)\tag{116}
 ```
 
-**Implementation Reference — RMO-005, Equation (116).** `math/relative-motion/rmoe.mjs::sampleCwTrajectory` (lines 31–35). Returns six-component samples at evenly spaced times. N is a positive integer, capped to bound allocation. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::sampleTrajectory` (lines 44–44).
+**Implementation Reference — RMO-005, Equation (116).** `math/relative-motion/rmoe.mjs::sampleCwTrajectory` (lines 31–35). Returns six-component samples at evenly spaced times. N is a positive integer, capped to bound allocation. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::sampleTrajectory` (lines 44–44).
 
 
 The visualization can also draw a closed geometric loop showing the oscillating shape independently of its drift. Freeze the in-track center and advance both phases by a common angle $`\alpha_k`$ from zero to one full revolution. This loop is not a propagated trajectory when the radial center is nonzero; the real in-track center would move during that interval.
@@ -1749,7 +1749,7 @@ The visualization can also draw a closed geometric loop showing the oscillating 
 \alpha_k=2\pi k/N,\qquad (x_k,y_k,z_k)=(x_c-C\cos(M_0+\alpha_k),y_{c0}+2C\sin(M_0+\alpha_k),z_{\max}\sin(D_0+\alpha_k))\tag{117}
 ```
 
-**Implementation Reference — RMO-006, Equation (117).** `math/relative-motion/rmoe.mjs::nmcLoop` (lines 36–40). Returns N+1 positions, including the closing point. Holds the drifting center fixed deliberately. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::nmcLoop` (lines 21–21); `study/test-2-practice/test-2-practice-math.js::nmcLoop` (lines 78–89).
+**Implementation Reference — RMO-006, Equation (117).** `math/relative-motion/rmoe.mjs::nmcLoop` (lines 36–40). Returns N+1 positions, including the closing point. Holds the drifting center fixed deliberately. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::nmcLoop` (lines 21–21); `study/test-2-practice/test-2-practice-math.js::nmcLoop` (lines 52–54).
 
 
 Because each phase advances at rate n, the time until a desired phase is the positive angular difference divided by n. Wrap the difference into one revolution to obtain the next occurrence. If the phases already agree the result is zero, not a full revolution.
@@ -1760,7 +1760,7 @@ Because each phase advances at rate n, the time until a desired phase is the pos
 \Delta t=\frac{\mathrm{wrap}(\alpha_{\mathrm{desired}}-\alpha_{\mathrm{current}})}{n}\tag{118}
 ```
 
-**Implementation Reference — RMO-007, Equation (118).** `math/relative-motion/rmoe.mjs::timeToPhase` (lines 41–45). Uses positive wrapping on [0, 2pi), followed by division by mean motion. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::timeToAngle` (lines 31–31); `study/test-2-practice/test-2-practice-math.js::timeToAngle` (lines 130–132).
+**Implementation Reference — RMO-007, Equation (118).** `math/relative-motion/rmoe.mjs::timeToPhase` (lines 41–45). Uses positive wrapping on [0, 2pi), followed by division by mean motion. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::timeToAngle` (lines 31–31); `study/test-2-practice/test-2-practice-math.js::timeToAngle` (lines 52–54).
 
 
 The course also provides quick burn rules. They follow by examining Equation (112) before and after an instantaneous velocity change. A radial impulse changes the in-track center by $`-2\Delta\dot x/n`$; an in-track impulse changes the radial center by $`2\Delta\dot y/n`$. At the phase where the radial oscillation passes through its center, the amplitude change is proportional to the change in radial speed. At a cross-track plane crossing, the cross-track amplitude change is proportional to the cross-track speed change. The drift rule chooses a change in radial center so the resulting change in in-track drift over K revolutions reaches the desired displacement. Let $`\Delta y_c,\Delta C,\Delta x_c,\Delta z_{\max}`$ denote desired changes in km; K is a positive revolution count. Let $`\sigma_x,\sigma_z`$ be signs of the corresponding initial oscillator velocity (−1 if negative, +1 otherwise). The five rules give velocity increments in km/s.
@@ -1771,7 +1771,7 @@ The course also provides quick burn rules. They follow by examining Equation (11
 \begin{aligned}\Delta\dot x_{\mathrm{recenter}}&=-n\Delta y_c/2,\quad \Delta\dot x_{\mathrm{resize}}=\sigma_x n\Delta C\\\Delta\dot y_{\mathrm{raise}}&=n\Delta x_c/2,\quad \Delta\dot y_{\mathrm{drift}}=-n\Delta y_c/(6\pi K)\\\Delta\dot z_{\mathrm{resize}}&=\sigma_z n\Delta z_{\max}\end{aligned}\tag{119}
 ```
 
-**Implementation Reference — RMO-008, Equation (119).** `math/relative-motion/rmoe.mjs::rmoeBurnRules` (lines 46–50). Returns the existing course rules in explicit units. At other phases, or if an impulse reverses an oscillation velocity, the simple amplitude rules may not produce the intended new amplitude. A burn may change other parameters too. Use the targeting equation or recompute the full state for general burns. **Status:** Confirmed Correct (portable implementation; stated scope). Algebra and selected phase cases tested; these are restricted course rules, not an optimal maneuver planner. Related classic callers or course-specific implementation: `app/cw-display.mjs::rule` (lines 41–41).
+**Implementation Reference — RMO-008, Equation (119).** `math/relative-motion/rmoe.mjs::rmoeBurnRules` (lines 46–50). Returns the existing course rules in explicit units. At other phases, or if an impulse reverses an oscillation velocity, the simple amplitude rules may not produce the intended new amplitude. A burn may change other parameters too. Use the targeting equation or recompute the full state for general burns. **Status:** Confirmed Correct (portable implementation; stated scope). Algebra and selected phase cases tested; these are restricted course rules, not an optimal maneuver planner. Related application or course callers: `app/cw-display.mjs::rule` (lines 41–41).
 
 
 ### 11.9 Approximate mapping between classical orbital elements and RMOEs
@@ -1786,7 +1786,7 @@ First convert the chase's true anomaly to eccentric anomaly E and then to mean a
 E=\mathrm{atan2}(\sqrt{1-e^2}\sin\nu,e+\cos\nu),\qquad M=E-e\sin E\tag{120}
 ```
 
-**Implementation Reference — RMO-009, Equation (120).** `math/propagation/kepler.mjs::ellipticMeanFromEccentric` (lines 172–176). Shared mathematical operation. `math/propagation/kepler.mjs::ellipticEccentricFromTrue` (lines 153–157); `math/propagation/kepler.mjs::ellipticMeanFromTrue` (lines 159–163). Calculates the chase mean anomaly; angles may initially be signed. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or study implementation: `app/relative-trajectory.mjs::meanFromTrue` (lines 21–25); `study/test-1-practice/test-1-practice-math.js::trueFromMean` (lines 37–48); `study/test-1-practice/test-1-practice-math.js::meanFromTrue` (lines 50–55); `tools/inertial-frame/ground-track/ground-track-math.js::eccentricAnomaly / meanAnomaly` (lines 49–50); `tools/inertial-frame/mechanical-energy/mechanical-energy-math.js::meanFromTrue` (lines 30–30).
+**Implementation Reference — RMO-009, Equation (120).** `math/propagation/kepler.mjs::ellipticMeanFromEccentric` (lines 172–176). Shared mathematical operation. `math/propagation/kepler.mjs::ellipticEccentricFromTrue` (lines 153–157); `math/propagation/kepler.mjs::ellipticMeanFromTrue` (lines 159–163). Calculates the chase mean anomaly; angles may initially be signed. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or study implementation: `app/relative-trajectory.mjs::meanFromTrue` (lines 21–25); `study/test-1-practice/test-1-practice-math.js::trueFromMean` (lines 38–42); `study/test-1-practice/test-1-practice-math.js::meanFromTrue` (lines 44–48); `tools/inertial-frame/ground-track/ground-track-math.js::eccentricAnomaly / meanAnomaly` (lines 49–50); `tools/inertial-frame/mechanical-energy/mechanical-energy-math.js::meanFromTrue` (lines 30–30).
 
 
 The inverse solves the elliptical Kepler equation for E with a bracket from negative pi to positive pi after wrapping mean anomaly, then reconstructs the true anomaly. The monotone equation is solved with the safeguarded Newton iteration of Equation (55), using bisection when the trial leaves its bracket. Near zero, the residual is evaluated as the equivalent difference E minus sin E plus (1 minus e) times sin E, less M; Equation (52) avoids cancellation. The scalar solver restores complete revolutions, while the relative-motion mapping wraps its result. This is not an independent orbital propagation.
@@ -1797,7 +1797,7 @@ The inverse solves the elliptical Kepler equation for E with a bracket from nega
 E-e\sin E=M,\qquad \nu=\mathrm{atan2}(\sqrt{1-e^2}\sin E,\cos E-e)\tag{121}
 ```
 
-**Implementation Reference — RMO-010, Equation (121).** `math/propagation/kepler.mjs::solveEllipticAnomaly` (lines 142–150); `math/propagation/kepler.mjs::ellipticTrueFromEccentric` (lines 165–169). Uses a safeguarded Newton solution of the monotone Kepler equation, with a stable residual near zero and equivalent half-angle true-anomaly reconstruction. Whole mean-anomaly revolutions are restored; the relative-motion caller wraps the result. Near-parabolic states are outside the intended nearby low-eccentricity mapping. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or study implementation: `app/relative-trajectory.mjs::trueFromMean` (lines 26–28); `study/test-1-practice/test-1-practice-math.js::trueFromMean` (lines 37–48); `app/orbit-units.mjs::solve / trueFromEccentric` (lines 6–6); `tools/inertial-frame/mechanical-energy/mechanical-energy-math.js::trueFromMean` (lines 29–29).
+**Implementation Reference — RMO-010, Equation (121).** `math/propagation/kepler.mjs::solveEllipticAnomaly` (lines 142–150); `math/propagation/kepler.mjs::ellipticTrueFromEccentric` (lines 165–169). Uses a safeguarded Newton solution of the monotone Kepler equation, with a stable residual near zero and equivalent half-angle true-anomaly reconstruction. Whole mean-anomaly revolutions are restored; the relative-motion caller wraps the result. Near-parabolic states are outside the intended nearby low-eccentricity mapping. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or study implementation: `app/relative-trajectory.mjs::trueFromMean` (lines 26–28); `study/test-1-practice/test-1-practice-math.js::trueFromMean` (lines 38–42); `app/orbit-units.mjs::solve / trueFromEccentric` (lines 6–6); `tools/inertial-frame/mechanical-energy/mechanical-energy-math.js::trueFromMean` (lines 29–29).
 
 
 For the circular target let $`u=\omega_T+\nu_T`$ be its argument of latitude, measured along the orbit from its ascending node. Let $`\Delta i=i_C-i_T`$ and $`\Delta\Omega`$ be the signed, wrapped RAAN difference. The in-track angular difference includes the chase mean anomaly, the difference in orbital phase, and the projection of the RAAN change onto the target orbital plane. Multiply this small angle by target radius a to obtain the in-track center. The radial center is the difference in semimajor axes. The radial amplitude is the chase semimajor axis times its eccentricity; the in-plane phase is its initial mean anomaly.
@@ -1808,7 +1808,7 @@ For the circular target let $`u=\omega_T+\nu_T`$ be its argument of latitude, me
 \begin{aligned}x_c&=a_C-a_T,\quad C=a_Ce_C,\quad M_0=M_C\\y_{c0}&=a_T\,\mathrm{wrap}_{\pm\pi}(\omega_C+M_C-u+\Delta\Omega\cos i_T)\end{aligned}\tag{122}
 ```
 
-**Implementation Reference — RMO-011, Equation (122).** `math/relative-motion/rmoe.mjs::rmoeFromCoes` (lines 65–74). Uses wrapped phase difference. The expressions are first-order orbit-difference approximations. The phase is null when C is zero. **Status:** Confirmed Correct (portable implementation; stated scope). Verified shrinking-offset comparisons against independent COE geometry for selected inclinations. Large differences or near-equatorial coordinate ambiguities require direct state conversion. Related classic callers or course-specific implementation: `app/relative-display.mjs::rmoeFromCoes` (lines 28–31); `study/test-2-practice/test-2-practice-math.js::rmoeFromCoes` (lines 279–315).
+**Implementation Reference — RMO-011, Equation (122).** `math/relative-motion/rmoe.mjs::rmoeFromCoes` (lines 65–74). Uses wrapped phase difference. The expressions are first-order orbit-difference approximations. The phase is null when C is zero. **Status:** Confirmed Correct (portable implementation; stated scope). Verified shrinking-offset comparisons against independent COE geometry for selected inclinations. Large differences or near-equatorial coordinate ambiguities require direct state conversion. Related application or course callers: `app/relative-display.mjs::rmoeFromCoes` (lines 28–31); `study/test-2-practice/test-2-practice-math.js::rmoeFromCoes` (lines 125–129).
 
 
 For the cross-track components, a small inclination difference tilts the plane and a small RAAN difference rotates it. Project those two changes onto the instantaneous target axes. Write $`z_0`$ for the initial cross-track position and $`w_0=\dot z_0/n`$ for the initial cross-track rate divided by mean motion (both km). If the target is nearly equatorial, its node direction becomes poorly defined. Instead of dividing by a small sine of inclination, use the chase plane normal $`\hat{\mathbf h}_C`$ and the target RIC unit vectors. Let $`h_R=\hat{\mathbf h}_C\cdot\hat{\mathbf R}`$, $`h_I=\hat{\mathbf h}_C\cdot\hat{\mathbf I}`$, $`s_h=\sqrt{h_R^2+h_I^2}`$, and $`c_h=\hat{\mathbf h}_C\cdot\hat{\mathbf C}`$. The angle between the planes is $`\beta=\mathrm{atan2}(s_h,c_h)`$. The near-equatorial branch scales the projected tilt by $`f=\beta/s_h`$ (or 1 when the planes coincide). This retains the desired small-angle interpretation without depending on the poorly defined node.
@@ -1819,7 +1819,7 @@ For the cross-track components, a small inclination difference tilts the plane a
 \begin{aligned}z_0&=a_T(\Delta i\sin u-\Delta\Omega\sin i_T\cos u),\quad w_0=a_T(\Delta i\cos u+\Delta\Omega\sin i_T\sin u)\\(z_0,w_0)&=(-a_Tfh_R,-a_Tfh_I)\quad\text{if }|\sin i_T|<0.02\\z_{\max}&=\sqrt{z_0^2+w_0^2},\quad D_0=\mathrm{atan2}(z_0,w_0)\end{aligned}\tag{123}
 ```
 
-**Implementation Reference — RMO-012, Equation (123).** `math/relative-motion/rmoe.mjs::rmoeFromCoes` (lines 65–74). Uses an angle-between-planes branch near either equatorial orientation. Rejects non-nearby opposing planes in that branch. The 0.02 switch is the course convention, not a physical discontinuity. **Status:** Confirmed Correct (portable implementation; stated scope). Small-difference cases tested at prograde equatorial, inclined and retrograde equatorial references. Finite differences near the branch boundary and arbitrary node representations require further review. Related classic callers or course-specific implementation: `app/relative-display.mjs::rmoeFromCoes` (lines 28–31); `study/test-2-practice/test-2-practice-math.js::rmoeFromCoes` (lines 279–315).
+**Implementation Reference — RMO-012, Equation (123).** `math/relative-motion/rmoe.mjs::rmoeFromCoes` (lines 65–74). Uses an angle-between-planes branch near either equatorial orientation. Rejects non-nearby opposing planes in that branch. The 0.02 switch is the course convention, not a physical discontinuity. **Status:** Confirmed Correct (portable implementation; stated scope). Small-difference cases tested at prograde equatorial, inclined and retrograde equatorial references. Finite differences near the branch boundary and arbitrary node representations require further review. Related application or course callers: `app/relative-display.mjs::rmoeFromCoes` (lines 28–31); `study/test-2-practice/test-2-practice-math.js::rmoeFromCoes` (lines 125–129).
 
 
 To reverse the mapping, recover $`a_C=a_T+x_c`$ and $`e_C=C/a_C`$. For the cross-track motion, use $`z_0=z_{\max}\sin D_0`$ and $`w_0=z_{\max}\cos D_0`$. In the ordinary inclined branch, solve the two linear equations of (123) for inclination and RAAN. In the near-equatorial branch, tilt the target normal by $`\beta=z_{\max}/a_T`$ in the direction determined by D0. Extract the inclination and RAAN of the resulting normal using the same node geometry as Section 7. The implementation rejects inclinations outside the valid range instead of silently clipping them.
@@ -1830,7 +1830,7 @@ To reverse the mapping, recover $`a_C=a_T+x_c`$ and $`e_C=C/a_C`$. For the cross
 \begin{aligned}i_C&=i_T+(z_0\sin u+w_0\cos u)/a_T\\\Omega_C&=\Omega_T+(w_0\sin u-z_0\cos u)/(a_T\sin i_T)\\\hat{\mathbf h}_C&=\cos\beta\,\hat{\mathbf C}-\sin\beta(\sin D_0\,\hat{\mathbf R}+\cos D_0\,\hat{\mathbf I})\quad\text{if }|\sin i_T|<0.02\end{aligned}\tag{124}
 ```
 
-**Implementation Reference — RMO-013, Equation (124).** `math/relative-motion/rmoe.mjs::coesFromRmoe` (lines 75–85). Uses the inverse inclined mapping or constructs the tilted plane normal; the near-equatorial branch rejects tilt of 90 degrees or more. Uses a canonical RAAN when the node is unresolved. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-display.mjs::coesFromRmoe` (lines 32–35); `study/test-2-practice/test-2-practice-math.js::coesFromRmoe` (lines 326–354).
+**Implementation Reference — RMO-013, Equation (124).** `math/relative-motion/rmoe.mjs::coesFromRmoe` (lines 75–85). Uses the inverse inclined mapping or constructs the tilted plane normal; the near-equatorial branch rejects tilt of 90 degrees or more. Uses a canonical RAAN when the node is unresolved. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-display.mjs::coesFromRmoe` (lines 32–35); `study/test-2-practice/test-2-practice-math.js::coesFromRmoe` (lines 137–142).
 
 
 The in-plane relation gives the argument of periapsis. Recover the true anomaly using Equation (121). The resulting COEs reproduce the intended modal parameters within the course mapping, not necessarily the exact physical relative state. For an exact initial state use Equation (111) and the general Cartesian-to-COE converter.
@@ -1841,7 +1841,7 @@ The in-plane relation gives the argument of periapsis. Recover the true anomaly 
 a_C=a_T+x_c,\qquad e_C=C/a_C,\qquad \omega_C=u+y_{c0}/a_T-\Delta\Omega\cos i_T-M_C,\qquad \nu_C=\nu(M_C,e_C)\tag{125}
 ```
 
-**Implementation Reference — RMO-014, Equation (125).** `math/relative-motion/rmoe.mjs::coesFromRmoe` (lines 75–85). Wraps RAAN and argument of periapsis and computes true anomaly with the checked Kepler root. A null phase is used as zero for reconstruction. Requires an elliptic chase. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-display.mjs::coesFromRmoe` (lines 32–35); `study/test-2-practice/test-2-practice-math.js::coesFromRmoe` (lines 326–354).
+**Implementation Reference — RMO-014, Equation (125).** `math/relative-motion/rmoe.mjs::coesFromRmoe` (lines 75–85). Wraps RAAN and argument of periapsis and computes true anomaly with the checked Kepler root. A null phase is used as zero for reconstruction. Requires an elliptic chase. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-display.mjs::coesFromRmoe` (lines 32–35); `study/test-2-practice/test-2-practice-math.js::coesFromRmoe` (lines 137–142).
 
 
 ### 11.10 Interpreting relative trajectory shapes
@@ -1854,7 +1854,7 @@ With no in-track drift, the in-plane motion is an ellipse centered at the target
 \begin{aligned}x&=x_c-C\cos M,\quad y=y_{c0}+2C\sin M,\quad \dot x=nC\sin M,\quad \dot y=\dot y_c+2nC\cos M\\z&=z_{\max}\sin D,\quad \dot z=nz_{\max}\cos D,\qquad M,D\in\{0,\pi/2,\pi,3\pi/2\}\end{aligned}\tag{126}
 ```
 
-**Implementation Reference — RMO-015, Equation (126).** `math/relative-motion/rmoe.mjs::boundaryTable` (lines 86–91). Samples the special phases of the modal solution for instructional boundary tables. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/cw-display.mjs::boundaryTable` (lines 27–30); `study/test-2-practice/test-2-practice-math.js::boundaryTable` (lines 111–128).
+**Implementation Reference — RMO-015, Equation (126).** `math/relative-motion/rmoe.mjs::boundaryTable` (lines 86–91). Samples the special phases of the modal solution for instructional boundary tables. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/cw-display.mjs::boundaryTable` (lines 27–30); `study/test-2-practice/test-2-practice-math.js::boundaryTable` (lines 52–54).
 
 
 For naming purposes, the course considers three quantities: radial center, radial oscillation amplitude, and cross-track amplitude. If a quantity is smaller than a display tolerance, the label treats it as absent. This does not set the actual calculated quantity to zero. The tolerance $`\epsilon_{\mathrm{label}}`$ is in km.
@@ -1865,7 +1865,7 @@ For naming purposes, the course considers three quantities: radial center, radia
 \epsilon_{\mathrm{label}}=\max(0.01\ \mathrm{km},\ 0.002\max(|x_c|,C,z_{\max},1\ \mathrm{km}))\tag{127}
 ```
 
-**Implementation Reference — RMO-016, Equation (127).** `math/relative-motion/rmoe.mjs::classifyRelativeMotion` (lines 51–57). Classifies based on each quantity exceeding the tolerance; all three absent gives a perch, with a separate at-target flag if the in-track center is also small. **Status:** Optional Improvement (portable implementation; stated scope). Course naming heuristic, not a physical classification threshold. Selected classification labels tested. Related classic callers or course-specific implementation: `app/cw-display.mjs::classifyMotion` (lines 43–43); `study/test-2-practice/test-2-practice-math.js::classifyMotion` (lines 413–419).
+**Implementation Reference — RMO-016, Equation (127).** `math/relative-motion/rmoe.mjs::classifyRelativeMotion` (lines 51–57). Classifies based on each quantity exceeding the tolerance; all three absent gives a perch, with a separate at-target flag if the in-track center is also small. **Status:** Optional Improvement (portable implementation; stated scope). Course naming heuristic, not a physical classification threshold. Selected classification labels tested. Related application or course callers: `app/cw-display.mjs::classifyMotion` (lines 43–43); `study/test-2-practice/test-2-practice-math.js::classifyMotion` (lines 52–54).
 
 
 | Radial center present | In-plane oscillation present | Cross-track oscillation present | Course name |
@@ -1890,7 +1890,7 @@ The course tools also display the difference between the target and chase COEs. 
 \begin{aligned}(\Delta a,\Delta e,\Delta i)&=(a_C-a_T,e_C-e_T,i_C-i_T)\\(\Delta\Omega,\Delta\omega,\Delta\nu)&=\mathrm{wrap}_{\pm\pi}(\Omega_C-\Omega_T,\omega_C-\omega_T,\nu_C-\nu_T)\end{aligned}\tag{128}
 ```
 
-**Implementation Reference — RMO-017, Equation (128).** `math/relative-motion/rmoe.mjs::coeDifference` (lines 93–97). Wraps each angular difference independently into (-pi, pi]. **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-display.mjs::coeDifference` (lines 37–42); `study/test-2-practice/test-2-practice-math.js::coeDifference` (lines 379–388).
+**Implementation Reference — RMO-017, Equation (128).** `math/relative-motion/rmoe.mjs::coeDifference` (lines 93–97). Wraps each angular difference independently into (-pi, pi]. **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-display.mjs::coeDifference` (lines 37–42); `study/test-2-practice/test-2-practice-math.js::coeDifference` (lines 163–170).
 
 
 Add the differences to the target elements to obtain the chase elements. Wrap the periodic angles into one full revolution. The inclination is not a periodic angle in this classical representation; the mathematical helper rejects invalid inclination rather than clamping it, and requires physically valid elliptical inputs. The editor separately clamps candidate inclination to its permitted interval and checks candidate orbital validity before use.
@@ -1901,7 +1901,7 @@ Add the differences to the target elements to obtain the chase elements. Wrap th
 \begin{aligned}(a_C,e_C,i_C)&=(a_T+\Delta a,e_T+\Delta e,i_T+\Delta i)\\(\Omega_C,\omega_C,\nu_C)&=\mathrm{wrap}_{2\pi}(\Omega_T+\Delta\Omega,\omega_T+\Delta\omega,\nu_T+\Delta\nu)\end{aligned}\tag{129}
 ```
 
-**Implementation Reference — RMO-018, Equation (129).** `math/relative-motion/rmoe.mjs::coeFromDifference` (lines 98–102). Adds the differences, wraps periodic angles, checks ellipse and inclination domain.  **Status:** Confirmed Correct (portable implementation; stated scope). Related classic callers or course-specific implementation: `app/relative-display.mjs::coeFromDifference` (lines 43–50); `study/test-2-practice/test-2-practice-math.js::coeFromDifference` (lines 390–399).
+**Implementation Reference — RMO-018, Equation (129).** `math/relative-motion/rmoe.mjs::coeFromDifference` (lines 98–102). Adds the differences, wraps periodic angles, checks ellipse and inclination domain.  **Status:** Confirmed Correct (portable implementation; stated scope). Related application or course callers: `app/relative-display.mjs::coeFromDifference` (lines 43–50); `study/test-2-practice/test-2-practice-math.js::coeFromDifference` (lines 172–181).
 
 
 ### 11.12 Putting the models and the rotation together
@@ -2007,7 +2007,7 @@ Inclination changes and changes in node longitude are special cases of plane cha
 \|\Delta\mathbf v\|=\sqrt{(v_2-v_1)^2+4v_1v_2\sin^2(\beta/2)} \tag{137}
 ```
 
-**Implementation Reference — MAN-007, Equation (137).** `math/maneuvers/maneuvers.mjs::combinedBurnMagnitude` (lines 53–57). Speeds in km/s; angle in [0, pi] rad. This is the angle between velocities, not necessarily the plane angle for eccentric motion with nonzero radial velocity. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombined` (lines 130–157). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveInclinationChange` (lines 182–233); `study/test-1-practice/test-1-practice-math.js::solvePolarRaanChange` (lines 236–288); `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 291–319); `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::planeChangeDv / combinedBurnDv` (lines 160–163).
+**Implementation Reference — MAN-007, Equation (137).** `math/maneuvers/maneuvers.mjs::combinedBurnMagnitude` (lines 53–57). Speeds in km/s; angle in [0, pi] rad. This is the angle between velocities, not necessarily the plane angle for eccentric motion with nonzero radial velocity. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveCombined` (lines 130–157). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveInclinationChange` (lines 139–190); `study/test-1-practice/test-1-practice-math.js::solvePolarRaanChange` (lines 193–245); `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 248–276); `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::planeChangeDv / combinedBurnDv` (lines 160–163).
 
 ### 12.4 Hohmann transfers
 
@@ -2018,14 +2018,14 @@ A Hohmann transfer joins two circular orbits with an ellipse tangent to both. It
 \begin{aligned}a_t&=(r_1+r_2)/2,\qquad t_f=\pi\sqrt{a_t^3/\mu},\\v_j&=\sqrt{\mu/r_j},\qquad v_{tj}=\sqrt{\mu(2/r_j-1/a_t)},\quad j=1,2.\end{aligned} \tag{138}
 ```
 
-**Implementation Reference — MAN-008, Equation (138).** `math/maneuvers/maneuvers.mjs::hohmannTransfer` (lines 58–65). Evaluates equivalent scaled transfer-speed formulas; all radii are km, speeds km/s and time s. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 15–18). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveHohmann` (lines 142–179); `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 291–319); `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 149–250).
+**Implementation Reference — MAN-008, Equation (138).** `math/maneuvers/maneuvers.mjs::hohmannTransfer` (lines 58–65). Evaluates equivalent scaled transfer-speed formulas; all radii are km, speeds km/s and time s. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 15–18). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveHohmann` (lines 130–136); `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 248–276); `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 149–250).
 
 <!-- @eq MAN-009 -->
 ```math
 \Delta v_1=v_{t1}-v_1,\quad \Delta v_2=v_2-v_{t2},\quad \Delta V=|\Delta v_1|+|\Delta v_2| \tag{139}
 ```
 
-**Implementation Reference — MAN-009, Equation (139).** `math/maneuvers/maneuvers.mjs::hohmannTransfer` (lines 58–65). Positive is transverse/prograde for circular or tangential apsis motion; negative is retrograde. The total cost is the sum of magnitudes. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 15–18). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveHohmann` (lines 142–179); `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 291–319); `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 149–250).
+**Implementation Reference — MAN-009, Equation (139).** `math/maneuvers/maneuvers.mjs::hohmannTransfer` (lines 58–65). Positive is transverse/prograde for circular or tangential apsis motion; negative is retrograde. The total cost is the sum of magnitudes. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js::solveHohmann` (lines 15–18). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveHohmann` (lines 130–136); `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 248–276); `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 149–250).
 
 Raising an orbit takes two positive tangential impulses; lowering an orbit takes two negative ones. Hohmann transfers assume an unperturbed point-mass gravity field, instantaneous burns and circular endpoints. The formula is not a general solution for arbitrary transfer positions or flight times. At an apsis, a tangential burn can also circularize a noncircular orbit: set the velocity to the local circular speed in the intended orbital plane, using Equation (135) for the general velocity-difference operation.
 
@@ -2038,7 +2038,7 @@ A transfer changes orbits. A rendezvous also requires the two spacecraft to arri
 \begin{aligned}\phi_d&=\mathrm{wrap}(n_t t_f-\pi,2\pi),\quad q=n_c-n_t,\\t_w&=\frac{\mathrm{wrap}(\mathrm{sign}(q)(\phi_d-\phi),2\pi)}{|q|},\quad t_a=t_w+t_f.\end{aligned} \tag{140}
 ```
 
-**Implementation Reference — MAN-010, Equation (140).** `math/maneuvers/maneuvers.mjs::rendezvousPhaseTiming` (lines 177–188). Shared mathematical operation. `math/maneuvers/maneuvers.mjs::coplanarRendezvous` (lines 67–73). Equal or numerically indistinguishable angular rates return a same-rate diagnostic; no finite wait is inferred. Applies to same-direction coplanar circular orbits. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 149–250). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 663–792).
+**Implementation Reference — MAN-010, Equation (140).** `math/maneuvers/maneuvers.mjs::rendezvousPhaseTiming` (lines 177–188). Shared mathematical operation. `math/maneuvers/maneuvers.mjs::coplanarRendezvous` (lines 67–73). Equal or numerically indistinguishable angular rates return a same-rate diagnostic; no finite wait is inferred. Applies to same-direction coplanar circular orbits. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoplanar` (lines 149–250). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 507–614).
 
 When both spacecraft are on the same circular orbit, their phase does not change naturally. A phasing maneuver temporarily changes the chase orbital period. The chase completes k revolutions on a tangent ellipse and returns to the departure point. The target must move through $`2\pi k+\phi`$ during this time, so the phasing period follows by dividing by k and the target's angular rate. Choose the signed phase in the interval (-pi, pi]. Other choices of complete target revolutions can produce other phasing solutions.
 
@@ -2047,14 +2047,14 @@ When both spacecraft are on the same circular orbit, their phase does not change
 P_p=\frac{2\pi+\phi/k}{n_t},\qquad t_f=kP_p,\qquad a_p=\sqrt[3]{\mu(P_p/2\pi)^2},\qquad r_p=\min(r,2a_p-r) \tag{141}
 ```
 
-**Implementation Reference — MAN-011, Equation (141).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 75–84). k is a positive integer. Rejects a phasing orbit whose periapsis is at or below the specified minimum radius. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 255–373). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 797–927).
+**Implementation Reference — MAN-011, Equation (141).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 75–84). k is a positive integer. Rejects a phasing orbit whose periapsis is at or below the specified minimum radius. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 255–373). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 619–735).
 
 <!-- @eq MAN-012 -->
 ```math
 v_p=\sqrt{\mu(2/r-1/a_p)},\quad \Delta v_1=v_p-\sqrt{\mu/r},\quad \Delta v_2=-\Delta v_1,\quad \Delta V=2|\Delta v_1| \tag{142}
 ```
 
-**Implementation Reference — MAN-012, Equation (142).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 75–84). A positive phase increases the period so the target can catch up; a negative phase decreases it. The second burn restores the initial circular speed. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 255–373). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 797–927).
+**Implementation Reference — MAN-012, Equation (142).** `math/maneuvers/maneuvers.mjs::coorbitalPhasing` (lines 75–84). A positive phase increases the period so the target can catch up; a negative phase decreases it. The second burn restores the initial circular speed. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::solveCoOrbital` (lines 255–373). Related application or study implementation: `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 619–735).
 
 ### 12.6 Executing a sequence of impulses
 
@@ -2219,7 +2219,7 @@ The previous sections calculate the required change in velocity. Propulsion dete
 \Delta V=\frac{I_{sp}g_0}{1000}\ln\left(\frac{m_0}{m_f}\right) \tag{157}
 ```
 
-**Implementation Reference — PRP-001, Equation (157).** `math/propulsion/propulsion.mjs::rocketDeltaV` (lines 4–9). Requires positive mass, specific impulse and reference gravity, with final mass no greater than initial mass. Uses a stable logarithm near equal masses. **Status:** Confirmed Correct (stated mathematical and test scope). Related course formula: `study/test-1-practice/test-1-propulsion-problems.js::availableDv` (lines 335–353), with delta-v in m/s.
+**Implementation Reference — PRP-001, Equation (157).** `math/propulsion/propulsion.mjs::rocketDeltaV` (lines 4–9). Requires positive mass, specific impulse and reference gravity, with final mass no greater than initial mass. Uses a stable logarithm near equal masses. **Status:** Confirmed Correct (stated mathematical and test scope). Related course formula: `study/test-1-practice/test-1-propulsion-problems.js::availableDv` (lines 342–358), with delta-v in m/s.
 
 To estimate the propellant required for a commanded impulse, rearrange the rocket equation for final mass. The propellant used is the difference between initial and final mass. A spacecraft cannot consume its dry mass $`m_d`$ (kg). The available ideal delta-v is the rocket equation evaluated at dry mass.
 
@@ -2228,7 +2228,7 @@ To estimate the propellant required for a commanded impulse, rearrange the rocke
 m_f=m_0e^{-1000\Delta V/(I_{sp}g_0)},\quad m_{used}=m_0-m_f,\quad \Delta V\leq\frac{I_{sp}g_0}{1000}\ln(m_0/m_d) \tag{158}
 ```
 
-**Implementation Reference — PRP-002, Equation (158).** `math/propulsion/propulsion.mjs::impulsePropellant` (lines 10–17). Returns estimated final mass, propellant used and feasibility. An infeasible result is not executed by the sequence service. Evaluates small mass changes with expm1 to reduce cancellation. **Status:** Confirmed Correct (stated mathematical and test scope). Related course formula: `study/test-1-practice/test-1-propulsion-problems.js::propellantBudget` (lines 381–402), with delta-v in m/s.
+**Implementation Reference — PRP-002, Equation (158).** `math/propulsion/propulsion.mjs::impulsePropellant` (lines 10–17). Returns estimated final mass, propellant used and feasibility. An infeasible result is not executed by the sequence service. Evaluates small mass changes with expm1 to reduce cancellation. **Status:** Confirmed Correct (stated mathematical and test scope). Related course formula: `study/test-1-practice/test-1-propulsion-problems.js::propellantBudget` (lines 388–407), with delta-v in m/s.
 
 If thrust F (newtons) and specific impulse are constant, the magnitude of the mass-flow rate is thrust divided by effective exhaust speed. The estimated burn time equals propellant consumed divided by this rate. Acceleration increases as the spacecraft becomes lighter. The initial and final thrust accelerations below are in km/s².
 
@@ -2669,7 +2669,7 @@ The stationkeeping lesson assigns an empirical maximum annual east–west budget
 
 ## 17. Educational and practice mathematics
 
-The practice library `TestReviewMath` independently implements course equations. By default it uses the course constants; its `bind` interface permits comparison under other constant sets. A problem's printed givens, requested units and rounding conventions define the grading calculation. A teaching convention is not necessarily a general physical model. This chapter explains those conventions and connects the course calculations to the equations already derived, without repeating their derivations.
+The practice library `TestReviewMath` calls shared scientific functions and retains course-specific composition and grading conventions. By default it uses the course constants; its `bind` interface permits comparison under other constant sets. A problem's printed givens, requested units and rounding conventions define the grading calculation. A teaching convention is not necessarily a general physical model. This chapter explains those conventions and connects the course calculations to the equations already derived, without repeating their derivations.
 
 ### 17.1 Physical laws and introductory problems
 
@@ -2702,23 +2702,23 @@ D=(u_1-u_0)\bmod 2\pi,\quad t=D/n,\quad u_1=(u_0+nt)\bmod 2\pi \tag{200}
 
 ### 17.2 Classical elements and maneuvers
 
-The state-to-elements practice calculation uses an algebraically equivalent eccentricity vector. Expanding the triple product of velocity crossed with angular momentum gives the expression below. The generator rounds some circular speeds, so a small eccentricity threshold of 0.001 classifies the intended circular problem. It also uses an equatorial threshold based on the node-vector norm divided by angular momentum. Undefined directions are replaced by specified reference directions to calculate course angles; this does not make the physical classical angles defined. In particular, a speed greater than circular speed identifies periapsis only when the state is known to be at an apsis.
+Expanding the triple product of velocity crossed with angular momentum gives the equivalent eccentricity vector below. The practice calculation uses the canonical cross-product implementation of Equation (40); the expanded expression is useful for instructional working. The generator rounds some circular speeds, so a small eccentricity threshold of 0.001 classifies the intended circular problem. It also uses an equatorial threshold based on the node-vector norm divided by angular momentum. Undefined directions are replaced by specified reference directions to calculate course angles; this does not make the physical classical angles defined. In particular, a speed greater than circular speed identifies periapsis only when the state is known to be at an apsis.
 
 <!-- @eq EDU-004 -->
 ```math
 \mathbf e=\frac{(v^2-\mu/r)\mathbf r-(\mathbf r\cdot\mathbf v)\mathbf v}{\mu} \tag{201}
 ```
 
-**Implementation Reference — EDU-004, Equation (201).** `study/test-1-practice/test-1-practice-math.js::solve` (lines 77–126). Course circular/apsis classifications are valid for the intended generated geometries, not arbitrary Cartesian states. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-004, Equation (201).** `study/test-1-practice/test-1-practice-math.js::solve` (lines 70–114). Course circular/apsis classifications are valid for the intended generated geometries, not arbitrary Cartesian states. **Status:** Confirmed Correct (stated scope).
 
-At periapsis and apoapsis, vis-viva and the radius relationships give the following speed formulas. Rearranging vis-viva recovers semimajor axis from a radius and speed. The inverse is undefined at zero energy (parabolic case).
+At periapsis and apoapsis, vis-viva and the radius relationships give the following speed formulas. Rearranging vis-viva recovers semimajor axis from a radius and speed. At zero energy the reciprocal semimajor axis is zero; no finite semimajor axis exists (parabolic case).
 
 <!-- @eq EDU-005 -->
 ```math
 v_p=\sqrt{\mu(1+e)/r_p},\quad v_a=\sqrt{\mu(1-e)/r_a},\quad 1/a=2/r-v^2/\mu \tag{202}
 ```
 
-**Implementation Reference — EDU-005, Equation (202).** `study/test-1-practice/test-1-practice-math.js::apsisSpeed` (lines 130–130); `study/test-1-practice/test-1-practice-math.js::inverseA` (lines 131–131). The function inverseA returns 1/a, not a; bound course scenarios use its reciprocal. General conic handling is in the elements chapter. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-005, Equation (202).** `math/orbital-elements/elements.mjs::apsisSpeed` (lines 122–127); `math/orbital-elements/elements.mjs::reciprocalSemimajorAxis` (lines 129–133). Course callers: `study/test-1-practice/test-1-practice-math.js::apsisSpeed` (lines 118–118); `study/test-1-practice/test-1-practice-math.js::inverseA` (lines 119–119). The function inverseA returns 1/a, not a; bound course scenarios use its reciprocal. General conic handling is in the elements chapter. **Status:** Confirmed Correct (stated scope).
 
 Practice transfer and rendezvous problems use the Hohmann, plane-change and phasing equations from Section 12. The requested unknown determines which equation is rearranged. A combined burn is the magnitude of the difference between the initial and desired velocity vectors, not the sum of independent scalar speed and direction changes. Practice rendezvous problems assume ideal circular, coplanar trajectories and exact planned arrival geometry; perturbed rendezvous requires actual propagated state comparison.
 
@@ -2731,7 +2731,7 @@ The ground-track exercise generator uses a uniform 15-degree-per-hour Earth rate
 t_{90}=\frac{P}{2\pi}(\arccos e-e\sqrt{1-e^2}) \tag{203}
 ```
 
-**Implementation Reference — EDU-006, Equation (203).** `study/test-1-practice/test-1-practice-math.js::eccentricityFor` (lines 396–405). Uses 60 bisection iterations over 0 ≤ e ≤ 0.95; generated inputs are restricted to the intended range. A general inverse solver would need explicit bracketing validation. **Status:** Potential Concern (stated scope).
+**Implementation Reference — EDU-006, Equation (203).** `study/test-1-practice/test-1-practice-math.js::eccentricityFor` (lines 344–353). Uses 60 bisection iterations over 0 ≤ e ≤ 0.95; generated inputs are restricted to the intended range. A general inverse solver would need explicit bracketing validation. **Status:** Potential Concern (stated scope).
 
 The latitude and longitude of the practice orbit can be calculated directly from the orbital argument of latitude u and inclination i. The longitude reference λ₁ is the first ascending node, t is elapsed seconds from that node. Use radians for trigonometric functions; the practice display converts to degrees. For a positive westward shift Δλ_deg in degrees, the period in hours is the shift divided by 15. This intentionally differs from precision sidereal-day calculations.
 
@@ -2740,7 +2740,7 @@ The latitude and longitude of the practice orbit can be calculated directly from
 \phi=\arcsin(\sin i\sin u),\quad\lambda=\lambda_1+\mathrm{atan2}(\cos i\sin u,\cos u)-\omega_E t,\quad P_{hours}=\Delta\lambda_{deg}/15 \tag{204}
 ```
 
-**Implementation Reference — EDU-007, Equation (204).** `study/test-1-practice/test-1-practice-math.js::trackPoint` (lines 426–436); `study/test-1-practice/test-1-ground-track-problems.js::build` (lines 135–358). Course longitude wraps to ±180 degrees. Geostationary geometry is a point with no distinct nodes. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-007, Equation (204).** `study/test-1-practice/test-1-practice-math.js::trackPoint` (lines 368–382); `study/test-1-practice/test-1-ground-track-problems.js::build` (lines 135–358). Course longitude wraps to ±180 degrees. Geostationary geometry is a point with no distinct nodes. **Status:** Confirmed Correct (stated scope).
 
 ### 17.4 Propulsion practice
 
@@ -2751,7 +2751,7 @@ The practice problems use SI propulsion units: kg, m/s, N and seconds. The rocke
 \begin{aligned}R_m&=\exp(d/(I_{sp}g_0)),\quad I_{sp}=d/(g_0\ln R_m),\quad m_i=m_fR_m\\m_p&=m_i-m_f,\quad m_{dry,max}=m_p/(R_m-1),\quad N=\lfloor\Delta V_{available}/\Delta V_{burn}\rfloor\end{aligned} \tag{205}
 ```
 
-**Implementation Reference — EDU-008, Equation (205).** `study/test-1-practice/test-1-propulsion-problems.js::minimumIsp` (lines 426–445); `study/test-1-practice/test-1-propulsion-problems.js::disposalReserve` (lines 527–552); `study/test-1-practice/test-1-propulsion-problems.js::maximumDryMass` (lines 555–580); `study/test-1-practice/test-1-propulsion-problems.js::stationkeepingBudget` (lines 587–619). Requires positive mass and valid nonzero burn/ratio denominators. Seventeen templates use these relations and the mass accounting equation. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-008, Equation (205).** `math/propulsion/propulsion.mjs::rocketMassRatio` (lines 26–31); `math/propulsion/propulsion.mjs::rocketFinalMass` (lines 33–40); `math/propulsion/propulsion.mjs::rocketInitialMass` (lines 42–46); `math/propulsion/propulsion.mjs::rocketSpecificImpulse` (lines 48–53). Canonical API uses km/s; practice converts to SI m/s. `study/test-1-practice/test-1-propulsion-problems.js::minimumIsp` (lines 433–452); `study/test-1-practice/test-1-propulsion-problems.js::disposalReserve` (lines 534–559); `study/test-1-practice/test-1-propulsion-problems.js::maximumDryMass` (lines 562–587); `study/test-1-practice/test-1-propulsion-problems.js::stationkeepingBudget` (lines 594–626). Requires positive mass and valid nonzero burn/ratio denominators. Seventeen templates use these relations and the mass accounting equation. **Status:** Confirmed Correct (stated scope).
 
 Many practice problems estimate burn duration from acceleration at ignition. With thrust F (N), ignition mass m_i (kg), and approximate constant acceleration a₀ (m/s²), the duration is delta-v divided by a₀. This is an approximation because actual mass decreases during thrust. The exact ideal constant-thrust mass-flow duration is given in Section 14; the practice estimate should not be used in its place for a large fuel expenditure. The feasibility problems compare required and available delta-v and compare the approximate duration with the allowed duration.
 
@@ -2760,42 +2760,42 @@ Many practice problems estimate burn duration from acceleration at ignition. Wit
 a_0=F/m_i,\quad\Delta V\approx a_0\Delta t,\quad\Delta t\approx\Delta V/a_0,\quad F\approx m_i\Delta V/\Delta t \tag{206}
 ```
 
-**Implementation Reference — EDU-009, Equation (206).** `study/test-1-practice/test-1-propulsion-problems.js::stationkeepingBurn` (lines 313–332); `study/test-1-practice/test-1-propulsion-problems.js::timedBurnThrust` (lines 354–378); `study/test-1-practice/test-1-propulsion-problems.js::maneuverFeasibility` (lines 622–667). Approximation at ignition mass, intentionally distinct from finite-burn dynamics. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-009, Equation (206).** `math/propulsion/propulsion.mjs::thrustAcceleration` (lines 55–59); `math/propulsion/propulsion.mjs::ignitionBurnDuration` (lines 61–65); `math/propulsion/propulsion.mjs::ignitionThrust` (lines 67–72). Canonical API uses km/s; practice converts to SI m/s. `study/test-1-practice/test-1-propulsion-problems.js::stationkeepingBurn` (lines 320–339); `study/test-1-practice/test-1-propulsion-problems.js::timedBurnThrust` (lines 361–385); `study/test-1-practice/test-1-propulsion-problems.js::maneuverFeasibility` (lines 629–674). Approximation at ignition mass, intentionally distinct from finite-burn dynamics. **Status:** Confirmed Correct (stated scope).
 
 ### 17.5 Relative motion practice
 
 Test 2 teaches the relation between an instantaneous relative state and the six CW modal quantities. Positions are in km, while the practice questions often display relative velocity in m/s. Divide by 1000 to convert into km/s before CW calculation. Course phases and classical elements are displayed in degrees; the analytical functions use radian trigonometry internally. The modal equations in Sections 11 and 15 explain each parameter and the bottom/front/top/back phases. When the oscillation amplitude is essentially zero, phase is undefined. The geometric natural-motion loop intentionally omits in-track drift; the actual CW trajectory includes it when the radial center is nonzero. The course COE-to-RMOE relationship uses small element differences around a circular target; it is not a general nonlinear element-to-relative-state transform. In the course mapping the target semimajor axis sets the cross-track length scale, while Section 15 separately describes the chase-radius approximation. Both coincide to first order for nearby orbits.
 
-The practice library calculates linear CW results, and also provides an independent two-body state calculation for comparing the actual relative geometry. A difference between these models is not necessarily a numerical defect: the linear model discards higher-order terms. Perturbed relative velocity requires the full RIC angular velocity from Section 6, whereas the course two-body comparison needs only the cross-track rotation term. The following source crosswalk connects the course formulas to their mathematical definitions.
+The practice library calls the shared canonical CW solution and separately evaluates two-body relative geometry for comparison. A difference between these models is not necessarily a numerical defect: the linear model discards higher-order terms. Perturbed relative velocity requires the full RIC angular velocity from Section 6, whereas the course two-body comparison needs only the cross-track rotation term. The following source crosswalk connects the course computations to their mathematical definitions; grouped CW aliases delegate through the shared degree/typed-buffer display boundary.
 
 | Course calculation and source | Related equation(s) |
 |---|---|
-| `study/test-1-practice/test-1-practice-math.js::trueFromMean` (lines 37–48) | (120), (121) |
-| `study/test-1-practice/test-1-practice-math.js::meanFromTrue` (lines 50–55) | (120) |
-| `study/test-1-practice/test-1-practice-math.js::solveHohmann` (lines 142–179) | (138), (139) |
-| `study/test-1-practice/test-1-practice-math.js::solveInclinationChange` (lines 182–233) | (136), (137) |
-| `study/test-1-practice/test-1-practice-math.js::solvePolarRaanChange` (lines 236–288) | (136), (137) |
-| `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 291–319) | (137), (138), (139) |
-| `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 663–792) | (140) |
-| `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 797–927) | (141), (142) |
-| `study/test-2-practice/test-2-practice-math.js::rmoeFromState` (lines 47–58) | (112) |
-| `study/test-2-practice/test-2-practice-math.js::stateFromRmoe` (lines 60–73) | (113) |
-| `study/test-2-practice/test-2-practice-math.js::rmoeAt` (lines 91–101) | (114) |
-| `study/test-2-practice/test-2-practice-math.js::driftRate` (lines 103–109) | (115) |
-| `study/test-2-practice/test-2-practice-math.js::nmcLoop` (lines 78–89) | (117) |
-| `study/test-2-practice/test-2-practice-math.js::timeToAngle` (lines 130–132) | (118) |
-| `study/test-2-practice/test-2-practice-math.js::cwPropagate` (lines 135–147) | (96), (100) |
-| `study/test-2-practice/test-2-practice-math.js::stm` (lines 149–158) | (98), (99) |
-| `study/test-2-practice/test-2-practice-math.js::transferVelocity` (lines 161–177) | (101), (102) |
-| `study/test-2-practice/test-2-practice-math.js::applyBurn` (lines 179–181) | (103) |
-| `study/test-2-practice/test-2-practice-math.js::rmoeFromCoes` (lines 279–315) | (122), (123) |
-| `study/test-2-practice/test-2-practice-math.js::coesFromRmoe` (lines 326–354) | (124), (125) |
-| `study/test-2-practice/test-2-practice-math.js::boundaryTable` (lines 111–128) | (126) |
-| `study/test-2-practice/test-2-practice-math.js::classifyMotion` (lines 413–419) | (127) |
-| `study/test-2-practice/test-2-practice-math.js::coeDifference` (lines 379–388) | (128) |
-| `study/test-2-practice/test-2-practice-math.js::coeFromDifference` (lines 390–399) | (129) |
-| `study/test-2-practice/test-2-practice-math.js::relativeState` (lines 357–367) | (110) |
-| `study/test-2-practice/test-2-practice-math.js::chaseRvFromRic` (lines 271–276) | (111) |
+| `study/test-1-practice/test-1-practice-math.js::trueFromMean` (lines 38–42) | (120), (121) |
+| `study/test-1-practice/test-1-practice-math.js::meanFromTrue` (lines 44–48) | (120) |
+| `study/test-1-practice/test-1-practice-math.js::solveHohmann` (lines 130–136) | (138), (139) |
+| `study/test-1-practice/test-1-practice-math.js::solveInclinationChange` (lines 139–190) | (136), (137) |
+| `study/test-1-practice/test-1-practice-math.js::solvePolarRaanChange` (lines 193–245) | (136), (137) |
+| `study/test-1-practice/test-1-practice-math.js::solveCombined` (lines 248–276) | (137), (138), (139) |
+| `study/test-1-practice/test-1-practice-math.js::solveCoplanar` (lines 507–614) | (140) |
+| `study/test-1-practice/test-1-practice-math.js::solveCoOrbital` (lines 619–735) | (141), (142) |
+| `study/test-2-practice/test-2-practice-math.js::rmoeFromState` (lines 52–54) | (112) |
+| `study/test-2-practice/test-2-practice-math.js::stateFromRmoe` (lines 52–54) | (113) |
+| `study/test-2-practice/test-2-practice-math.js::rmoeAt` (lines 52–54) | (114) |
+| `study/test-2-practice/test-2-practice-math.js::driftRate` (lines 52–54) | (115) |
+| `study/test-2-practice/test-2-practice-math.js::nmcLoop` (lines 52–54) | (117) |
+| `study/test-2-practice/test-2-practice-math.js::timeToAngle` (lines 52–54) | (118) |
+| `study/test-2-practice/test-2-practice-math.js::cwPropagate` (lines 52–54) | (96), (100) |
+| `study/test-2-practice/test-2-practice-math.js::stm` (lines 52–54) | (98), (99) |
+| `study/test-2-practice/test-2-practice-math.js::transferVelocity` (lines 52–54) | (101), (102) |
+| `study/test-2-practice/test-2-practice-math.js::applyBurn` (lines 52–54) | (103) |
+| `study/test-2-practice/test-2-practice-math.js::rmoeFromCoes` (lines 125–129) | (122), (123) |
+| `study/test-2-practice/test-2-practice-math.js::coesFromRmoe` (lines 137–142) | (124), (125) |
+| `study/test-2-practice/test-2-practice-math.js::boundaryTable` (lines 52–54) | (126) |
+| `study/test-2-practice/test-2-practice-math.js::classifyMotion` (lines 52–54) | (127) |
+| `study/test-2-practice/test-2-practice-math.js::coeDifference` (lines 163–170) | (128) |
+| `study/test-2-practice/test-2-practice-math.js::coeFromDifference` (lines 172–181) | (129) |
+| `study/test-2-practice/test-2-practice-math.js::relativeState` (lines 145–151) | (110) |
+| `study/test-2-practice/test-2-practice-math.js::chaseRvFromRic` (lines 117–122) | (111) |
 
 ### 17.6 Answer acceptance and problem generation
 

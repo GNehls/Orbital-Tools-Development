@@ -67,7 +67,7 @@ export function createGroundTrackModel(C, OC, K){
         const E0 = eccentricAnomaly(el.nu, e);
         const behind = (((E0 - eccentricAnomaly(-el.argp, e)) % TWO_PI) + TWO_PI) % TWO_PI;
         const start = E0 - behind;
-        const elapsed = (behind + e * (Math.sin(start) - Math.sin(E0))) / meanMotion(el.a);
+        const elapsed = (API.ellipticMeanFromEccentric(E0,e)-API.ellipticMeanFromEccentric(start,e)) / meanMotion(el.a);
         return { start, elapsed };
     }
 

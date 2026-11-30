@@ -117,3 +117,17 @@ export function ellipsePeriod(a,mu){
     // @eq EDU-001 — Equation (198)
     return finite(TWO_PI*a/Math.sqrt(mu/a));
 }
+
+/** Speed at a bound elliptical apsis; radius in km, speed in km/s. */
+export function apsisSpeed(kind,r,e,mu){
+    validateMu(mu);finite(r);finite(e);
+    if(!(r>0&&e>=0&&e<1)||!['perigee','apogee'].includes(kind))throw new RangeError('Expected a bound elliptical apsis');
+    // @eq EDU-005 — Equation (202)
+    return finite(Math.sqrt(mu*(kind==='perigee'?1+e:1-e)/r));
+}
+/** Reciprocal semimajor axis, km^-1; zero for exact parabolic energy. */
+export function reciprocalSemimajorAxis(r,v,mu){
+    validateMu(mu);finite(r);finite(v);if(!(r>0&&v>=0))throw new RangeError('Positive radius and nonnegative speed required');
+    // @eq EDU-005 — Equation (202)
+    return finite(2/r-v*v/mu);
+}

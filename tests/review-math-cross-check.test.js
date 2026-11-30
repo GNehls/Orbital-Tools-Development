@@ -1,7 +1,7 @@
 // Run with: node tests/review-math-cross-check.test.js
-// The practice math (math/practice-common.js and each practice page's <page>-math.js) keeps its
-// own copy of the course equations and never calls OrbitMath. This test runs both files on the same random inputs under the same constant
-// set and checks that they agree, so a fix made in one file and not the other shows up here.
+// Compare the practice and visualization paths under matched constant profiles.
+// They now share canonical scientific algorithms; this checks composition and conventions,
+// not independent scientific accuracy. Independent references are tested separately.
 const assert = require('node:assert');
 globalThis.window = globalThis;
 const OM = require('./load-math.js');
