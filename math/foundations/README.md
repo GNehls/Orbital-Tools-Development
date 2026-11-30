@@ -12,6 +12,6 @@ Each module guide defines public functions, inputs and outputs, units, assumptio
 
 ## Verification
 
-- `_tests/foundations.test.js`
+- `tests/foundations.test.js`
 
 Classic `.js` files, where present, are existing compatibility implementations and remain active until the production migration is verified.

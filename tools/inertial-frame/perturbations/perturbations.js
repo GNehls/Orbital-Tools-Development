@@ -1,3 +1,4 @@
+import {getPerturbationModel} from "./perturbations-math.js";
 // Perturbations Explorer. Each mode shows one perturbation from the lesson "Perturbations & Orbit Types":
 // a gray ghost of the two-body orbit, fixed at its starting state, and a colored orbit that actually changes.
 //
@@ -16,9 +17,9 @@
     const Kit = window.ToolKit;
     // Physics from perturbations-math.js (section perturbation), on the constants the site's
     // settings choose.
-    let M = window.OrbitMath.perturbation;
+    let M = getPerturbationModel();
     // Read the math again after the constants setting changes.
-    function rebindMath() { M = window.OrbitMath.perturbation; }
+    function rebindMath() { M = getPerturbationModel(); }
     // A constant as the text prints it, digits grouped by thousands.
     const groupDigits = (x, sep) => {
         const [whole, frac] = String(x).split('.');

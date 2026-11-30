@@ -13,6 +13,7 @@ Use the explicit function signatures in the source for the required input fields
 - `epochMilliseconds`
 - `julianDate`
 - `earthRotation`
+- `advanceUniformAngle` — uniform, unwrapped angle in radians from initial angle, rate (rad/s) and elapsed seconds.
 
 ## Assumptions and limitations
 
@@ -31,9 +32,10 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 - Equation (26) — `TIM-002`: Days and centuries from J2000
 - Equation (27) — `TIM-003`: GMST angle
 - Equation (28) — `TIM-004`: GMST angular rate
+- Equation (171) — `GND-002`: uniform angle advance
 
 ## Verification
 
-- `_tests/frames-elements.test.js`
+- `tests/frames-elements.test.js`
 
-Run `node --test --test-concurrency=1 _tests/frames-elements.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.
+Run `node --test --test-concurrency=1 tests/frames-elements.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.

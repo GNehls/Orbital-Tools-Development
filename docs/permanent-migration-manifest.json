@@ -1,0 +1,813 @@
+{
+  "originalArchiveSha256": "b7ba0d15a1dbbaadd2adabef19be73bb8a185cdb367cb3535cd3ce365517bd43",
+  "changes": [
+    {
+      "path": ".gitignore",
+      "destination": ".gitignore",
+      "originalSha256": "1b0d0e01741c12dcef1e5c85221b771cd015b8741f4f4a5160810eda8f72f9fb",
+      "sha256": "15250b510956d93263b0e00355453cea3ec9c9afea3d5fb8ad4d589373c26142",
+      "reason": "Development repository documentation and deployment configuration."
+    },
+    {
+      "path": "README.md",
+      "destination": "README.md",
+      "originalSha256": "95df77e7879f8fe02476e923eecda2d3622a3a54ead6f4909211ac00d4a33292",
+      "sha256": "2af06e878890a10f079ebd997f147ae2e91ae6888c6263fba3b360e94ea79724",
+      "reason": "Development repository documentation and deployment configuration."
+    },
+    {
+      "path": "_tests/cache-busting.test.js",
+      "destination": "tests/cache-busting.test.js",
+      "originalSha256": "cd35c9be0d75aed1eec9c14c4cd8f75c6fa8b7cf52b549dd0a53791e61e249dc",
+      "sha256": "33532f3cb76fde827b2d4965e294fc596c5d5f5527fd0036a744120393171950",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/cowell.test.js",
+      "destination": "tests/cowell.test.js",
+      "originalSha256": "8710772d382ba17e64779cce79671eaa912a05c689889ec64e0306e9bfeb58de",
+      "sha256": "d271c372eaf814d01103f2d7cc338f3083234c34795a2e4e666c94adbcd41ab7",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/cw-error-table.js",
+      "destination": "tests/cw-error-table.js",
+      "originalSha256": "3de0a4c782afd342007749717eae7d4ce973db569abd6b6c0c914103e6277cd0",
+      "sha256": "c65f6f77f24e5bacd01318bd9af4d3df003224c1835b57ac71ebafc98c7e2c44",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/elements-propagate.test.js",
+      "destination": "tests/elements-propagate.test.js",
+      "originalSha256": "a3d8efe1abdf1a17ad622cadf1162bfef78a5c3d39fd65c1619082d85a471bba",
+      "sha256": "bcb5563fbae515114d0db871570318d306d72f45c7db6b2c3f0d79754d666058",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/gmat-cases.test.js",
+      "destination": "tests/gmat-cases.test.js",
+      "originalSha256": "22c0b83c36d10427cb1f61557306aef5040993f8e6767d48bd8385d862809f51",
+      "sha256": "6e8190544d46b37b845e8d6d21eaec10fc060f0b0115eb0920c57cf050979d53",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/golden/capture-practice.js",
+      "destination": "tests/golden/capture-practice.js",
+      "originalSha256": "de82fccd3d82e332b1f7fe76dea0e9babc1fc692d92e0e56a8347b8b87f521c7",
+      "sha256": "bbbddbc1ae4e72a54c9295c4d0eee911c7ed1e6fd5fd5752ac48680ae31ac69a",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/golden/compare.js",
+      "destination": "tests/golden/compare.js",
+      "originalSha256": "c5eeda87af6d024eafabf07c74ea7414efca46a607401c382cd0874220cf5240",
+      "sha256": "4e0df536365ec6d0f7ead4caf00e6f7a6e564664074d48da463d965ba997d12f",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/load-math.js",
+      "destination": "tests/load-math.js",
+      "originalSha256": "1ed7c11782d9b45be69dc2445ccff27dd87907cbb9c6507b61c26561cc5c8d0e",
+      "sha256": "58610ae00fb0c7a2d2ca19f1754d3f01f53796ca23cbbe14c73cad335a9790c4",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/orbits-math.test.js",
+      "destination": "tests/orbits-math.test.js",
+      "originalSha256": "325a564d3db72d604fc167b1ea9eeb7f476635c91166c13177c6c701d685c8a2",
+      "sha256": "e1a5f5285255c213a6271db87419857f6c7b6a17bc18c19de8b2549062142a1a",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/perturbations.test.js",
+      "destination": "tests/perturbations.test.js",
+      "originalSha256": "fb660dbd4bbd50532ac62a587565de0f5630502c3f29b7e69968a8c2e3c5fba5",
+      "sha256": "610b4d814d14bef7bb2cc90129a3298e0e232a5f3f809c057a5fb9a32df853f1",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/propagator-setting.test.js",
+      "destination": "tests/propagator-setting.test.js",
+      "originalSha256": "6368833cb21668db9d836c0c04a150e912cac0abcc93853addfcb87f40d04974",
+      "sha256": "bab205849abfe25d15e88418b9d03ed7fab87fe297d0acdf266d629e1d4df2b2",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/relative-motion-explorer.test.js",
+      "destination": "tests/relative-motion-explorer.test.js",
+      "originalSha256": "6494159738c0b82b2744766a3df8ee8ae04aa7dfce01fc1ae93d3fa854ff294b",
+      "sha256": "4cb340bd2265f11750183cf686cf0f1bac9c89a52e1ec8b4f618091c4886aaab",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/review-math-cross-check.test.js",
+      "destination": "tests/review-math-cross-check.test.js",
+      "originalSha256": "9eb07e6a7916ec8793c11a05c363b24953f0de55366ca9d3fea3c560553d6639",
+      "sha256": "c41f02445c9efdfe9f7578bb58c874b7e7235cd43d110d88e41c8f553ebcca47",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/ric-model.test.js",
+      "destination": "tests/ric-model.test.js",
+      "originalSha256": "180c2fea0dbffb8af8aecc595c1c631fde72ba5785b3f6f29c2ae1b6494da6f2",
+      "sha256": "002f9c8d492d760ab10414c7bbb809aeb52c3b6b9cafea6ab42261b763da0024",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/rpo-math.test.js",
+      "destination": "tests/rpo-math.test.js",
+      "originalSha256": "98943d59484d6f4abed9b8c00e03230145e69705fd02dfb08b6099ccef3e3679",
+      "sha256": "fec3920205ff9f79bb3b943bed4d6f8e980cdce3cb947bce7f842e79295b211b",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/settings.test.js",
+      "destination": "tests/settings.test.js",
+      "originalSha256": "29ccc9ef7755cc4d09b28cb7e33f35f900ebf9b875130d44dce2abd613f0fabe",
+      "sha256": "47215ad89f0737156aec2d108bf394976058856dd3ecd8a0ead6ec4b664b5f48",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/test-1-problems.test.js",
+      "destination": "tests/test-1-problems.test.js",
+      "originalSha256": "51382ae86bb230a620c6f384a884deabbd1e7528da8da1bdab05feff6f27b004",
+      "sha256": "bf43309b41d4759516b566e33833727f912345b4a542c7922b4042b578d63256",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/test-2-problems.test.js",
+      "destination": "tests/test-2-problems.test.js",
+      "originalSha256": "a559d0e35759ac3b22e1b0f3eebef703a948da6181e066bc397f56429e3a0c2b",
+      "sha256": "c871495a6a64382151fc8c04c7e0f02b8fce82646abee44d60054de5abf692df",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "_tests/views-check.html",
+      "destination": "tests/views-check.html",
+      "originalSha256": "f1b6a92d67ce913ef4fd7b91e0df03be4f4301d84bb28f109680d320513442ec",
+      "sha256": "3489da43b8ddef9842589c4b3e8e1e161639d90834e12e30f689c5e6c0ebf30e",
+      "reason": "Rename verification directory and update test harness imports; retain scientific checks."
+    },
+    {
+      "path": "assets/orbit-settings-panel.js",
+      "destination": "assets/orbit-settings-panel.js",
+      "originalSha256": "a0200f3860d0fd258f16682c5069ba99429916eda2b114f0540d0234820a03a4",
+      "sha256": "c802073591e339477729c2b9ac8ff1806e7e9bfe19bb5cb7e0dffa93362883e2",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "assets/rpo-views.js",
+      "destination": "assets/rpo-views.js",
+      "originalSha256": "efca48528dacaac987a4870b5cb2ae3a6fc5a16896e8b7764b1fb5a18c982ad2",
+      "sha256": "2417a49cd3d2f86ca1897743b2c30358b9137d1180714f1985540fe57d8666bf",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "frames/frame-observatory.html",
+      "destination": null,
+      "originalSha256": "7dcf786d358a7d359dbc13c8126f432a0ae8573a5a2bdda620eb4e9895f74627",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "index.html",
+      "destination": "index.html",
+      "originalSha256": "c61901fe62e85968ed5a31370e20a77b7e7f318a8a785520767c11486c9e89cf",
+      "sha256": "f45bac57b5ce1d6e0f7797294d19d39c78fed56ec51aae4a89f0d4115ccb095a",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "math/README.md",
+      "destination": "math/README.md",
+      "originalSha256": "ec5907730c37b342d386e582d6331eca914a5e60dda038b6636c3ddd42878fb2",
+      "sha256": "86d2309db4bf2ff5a29ebd3215e4d8d483da0b05f77918dd1fcb803f225c146b",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "math/SETTINGS-EFFECTS.md",
+      "destination": "math/SETTINGS-EFFECTS.md",
+      "originalSha256": "616e5f4e679cb015d976f9f78cd9a3eaed06d1b641dda8f966cb63cde9849ec5",
+      "sha256": "3701d04fed577a993239fa527ef5273c48055ae9cfabd48cda0ba3d7bf3aeba5",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "math/common.js",
+      "destination": null,
+      "originalSha256": "dacee48a9999eae340e174173887f84e60f03dd28f67b9a00c6e044f3ae283b9",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/constants/course.js",
+      "destination": null,
+      "originalSha256": "a243adc0413028ccd8de675d073633ed24d247ffe69c1b84859a34685d54a8d1",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/constants/shared.js",
+      "destination": null,
+      "originalSha256": "e3e45a101cba3db4e89b82ed3bd021c69febe89af8ad67e16ff0bc031c97ee90",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/constants/wgs84.js",
+      "destination": null,
+      "originalSha256": "d86f036e30f13b57cebc01ded17c0baf0febb0da8ed780577a5c4ccabb9a90d5",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/elements.js",
+      "destination": null,
+      "originalSha256": "aaadf011c2ac1abf4deaf2d2ad93ac00aeb159e8d89ce6fe06fc64dcbe109089",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/index.js",
+      "destination": null,
+      "originalSha256": "92795933235171906d3b183d538bda39434d2170b146f1a98cab89811839dc88",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/practice-common.js",
+      "destination": null,
+      "originalSha256": "b7b8ae65861753ac7ae916a93a2467b6b7b83276b9e827f362ad20014eaade1e",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/propagation/cowell.js",
+      "destination": null,
+      "originalSha256": "f73b18c35d9d908250f6f5bf0ecfc3217a1940a5982559b14d8bf770fcbe8e22",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/propagation/kepler.js",
+      "destination": null,
+      "originalSha256": "0a6fc5126296823af9295b402f658fad01e629686964d3ee4dbb46e7b0316815",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/propagation/perturbations.js",
+      "destination": null,
+      "originalSha256": "a3f2dbd963511b8b2afe25b05ee458dd00e899cb5320328f4f4aa169007d9e19",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/propagation/propagate.js",
+      "destination": null,
+      "originalSha256": "c7e67f4ef10fe7adb1d8368b8833b0ab7a08f6c853b1a21edcbcafe76b1d0f4d",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/propagation/solvers.js",
+      "destination": null,
+      "originalSha256": "69215dbcecd2c55fbb4399ced4c4a927297d504363b840a13d8e2fa6a459aa2f",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/relative-motion/cw.js",
+      "destination": null,
+      "originalSha256": "7219a1edf62101c8dd627f77f680fe3efad3df40e8c765ff36c1d4daf77a20c7",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/relative-motion/exact.js",
+      "destination": null,
+      "originalSha256": "51609fed299e5adeeaacc2c04ee93c45d8ea3379e751490e07e97a113eaef816",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/relative-motion/rpo.js",
+      "destination": null,
+      "originalSha256": "70852a76591c414b684fc4795452eb441646b3121d36c8310e1b26b16f118dbb",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/settings.js",
+      "destination": null,
+      "originalSha256": "6f81397935695bbe4aefcd50f5749ac961a179f3299db4f9eeda7e210551715d",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "math/time.js",
+      "destination": null,
+      "originalSha256": "07dfdc64efe20177d828c8120eb2e00d9ac117b021654d70e892b3f224dac324",
+      "sha256": null,
+      "reason": "Retire classic math file; canonical modules and explicit application imports replace its interface."
+    },
+    {
+      "path": "orbits/ground-track.html",
+      "destination": null,
+      "originalSha256": "d01854dea56e03b11a01a0f4af445983057ec5197a9ddb14a516813ab8f4753c",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "orbits/inertial-rendezvous.html",
+      "destination": null,
+      "originalSha256": "c805e3e778deebabe04bc738a621df519bea4a852d713edc4e187da656901c82",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "orbits/mechanical-energy.html",
+      "destination": null,
+      "originalSha256": "81ee106fa659bc133dd0fd944dd873650ea00f7bd1601d1e79f3ae7ee895d35d",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "orbits/orbit-equation.html",
+      "destination": null,
+      "originalSha256": "58f2f35b6f649b395d8bfe2f81b5023c9c2052913096fdf4e879ddf1dba87cd4",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "orbits/orbital-elements.html",
+      "destination": null,
+      "originalSha256": "72d3e58343c7516a87d69e4cc62b70aa25a1c63e4ffbe180f841382a7495e3fe",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "orbits/orbital-maneuvers.html",
+      "destination": null,
+      "originalSha256": "f397dae7c99eb04016fedc10025bd781e28c670fd5e82b9df4519e942a3e2b8e",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "orbits/perturbations.html",
+      "destination": null,
+      "originalSha256": "fd742573c2c883ffd3ba97f6adb74cd977a65d65eedcfa25d9fceb306053716b",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "orbits/sun-synchronous.html",
+      "destination": null,
+      "originalSha256": "a939f41b1b62394add30873afd7dc488fef73e9a22dbf8f3df37d59632e4c8a7",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "practice/test-1-practice.html",
+      "destination": null,
+      "originalSha256": "db75805b1bdcd1a80be0cc7c5b6a8613cd8633d09b13b8b66c54c256fb54cc5b",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "practice/test-2-practice.html",
+      "destination": null,
+      "originalSha256": "b776b160c2f11d1cca931c70569492d2d0f5c7652e39675a03d4500b6014d3c0",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "rpo/burn-sandbox.html",
+      "destination": null,
+      "originalSha256": "d97f7b47a3de14fd285daf4f1f2bc6f98128353c666622a52bf0a967a7a8b2b7",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "rpo/relative-motion-explorer.html",
+      "destination": null,
+      "originalSha256": "c47e2c3ab0af64e634d7b6433643b3b3a27d3d9c794a227f0e1a87e1dbad8478",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "rpo/rmoe-explorer.html",
+      "destination": null,
+      "originalSha256": "c47e2c3ab0af64e634d7b6433643b3b3a27d3d9c794a227f0e1a87e1dbad8478",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "rpo/two-views.html",
+      "destination": null,
+      "originalSha256": "c47e2c3ab0af64e634d7b6433643b3b3a27d3d9c794a227f0e1a87e1dbad8478",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "study/test-1-practice/index.html",
+      "destination": "study/test-1-practice/index.html",
+      "originalSha256": "6dff0b95d679fd3b058c9ebbf3380d8cdd66f6708c0b92f0f2a03495d3e23b17",
+      "sha256": "0b2519ffb6e7613532764f858daab2e06c7b21f872e4bb1d9e9d6cf78066ef89",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "study/test-1-practice/maneuvers-problems.js",
+      "destination": "study/test-1-practice/maneuvers-problems.js",
+      "originalSha256": "01859481c75df20d794d7ce9c420554ab95a4ae0903068fac8006941c7a46615",
+      "sha256": "7585389d8fe55f6e2fd9a67c2677746c4af759562f3873975a95e5bfe9de539f",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "study/test-1-practice/test-1-practice-math.js",
+      "destination": "study/test-1-practice/test-1-practice-math.js",
+      "originalSha256": "8c000fec0d17d211ffde996a6a3714384be9ba615587b39fb7f1f112564fe78f",
+      "reason": "Native module migration documentation and integration instructions.",
+      "sha256": "cab8da8e526f3a8d925d97a8289ced64b9d4b2621164219a115ff7dc679b8f91"
+    },
+    {
+      "path": "study/test-2-practice/index.html",
+      "destination": "study/test-2-practice/index.html",
+      "originalSha256": "b5f6e88478d50cdee03dbb05ac72271cdf87207d937727d3bc4d885100fbf242",
+      "sha256": "16ee65d51df8a21429c94fb28bf02cd5d8fad6667593d8eacf47f3576e801adf",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "study/test-2-practice/test-2-practice-math.js",
+      "destination": "study/test-2-practice/test-2-practice-math.js",
+      "originalSha256": "7bae783bf6643335338e048f4896cb13dc76040c928acb70070922cadf82f83e",
+      "reason": "Native module migration documentation and integration instructions.",
+      "sha256": "06783ec47750369e5ee1d4ad324279fc14e903534dac0a414910674def99ac8d"
+    },
+    {
+      "path": "time/solar-sidereal-day.html",
+      "destination": null,
+      "originalSha256": "119c3ec5897c8cd633538e2f16959c7c95a6c6bd5b97e7ebd306c8e2699e8452",
+      "sha256": null,
+      "reason": "User-approved removal of historical URL redirect; no scientific or visualization implementation."
+    },
+    {
+      "path": "tools/_template/README.md",
+      "destination": "tools/_template/README.md",
+      "originalSha256": "af5564d741e4581062da1787a1f31efb3e9292f71e4299b53cbf9a6e1a82e601",
+      "reason": "Native module migration documentation and integration instructions.",
+      "sha256": "97f147529bdcdfe9374693dfd499e206d41400a4a4c4649341a10034d7927ee5"
+    },
+    {
+      "path": "tools/_template/tool-template/index.html",
+      "destination": "tools/_template/tool-template/index.html",
+      "originalSha256": "15386dcfd6e0ca89035eb085a9861b77abb96d1cb5ea8120d87ed2b1c493b645",
+      "sha256": "37aaca34394814fd25060ee998ffe10a8e0b922a4eb5b6aa1224ce6a471a4a4a",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/_template/tool-template/tool-template-2d.js",
+      "destination": "tools/_template/tool-template/tool-template-2d.js",
+      "originalSha256": "f0e8cd62be7823889ef1caa40e2927820ea68c6e7be8277e4fb1812550bd297f",
+      "sha256": "f0ba75c5c1c41d363eb62063242245923e51df4113bbe80f71367f5d60b80c67",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/_template/tool-template/tool-template-3d.js",
+      "destination": "tools/_template/tool-template/tool-template-3d.js",
+      "originalSha256": "db6c454f3693635aedce3c85ec2c9afd2d3960b1a7f3b31f5dc1db0503d94056",
+      "sha256": "0f36cc49d3c94ef3fb927dabf97c053f252e5ad7666803c9204680d2eb84ffea",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/_template/tool-template/tool-template-math.js",
+      "destination": "tools/_template/tool-template/tool-template-math.js",
+      "originalSha256": "993da0582e01d7bbadf390baa73581b758ce1bbde1a24a9ac3883b51b92daab1",
+      "sha256": "12ecc7c65427152a868d6abc5b47f4989fef7955460a085efa4b8a923ef5dea0",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
+      "destination": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
+      "originalSha256": "a859d2e21e02cfae10dc7ce4d38fedc27d1ef9263c88bfa843d89bc7d7060c95",
+      "sha256": "e9d080b9916f58df81795a81bedabd7ebd7104f93157ffab27e1737681dcc7d0",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/frames-and-time/frame-observatory/frame-observatory.js",
+      "destination": "tools/frames-and-time/frame-observatory/frame-observatory.js",
+      "originalSha256": "e29ab8655f714fda253923c0d3fe13ed75c17c1adae9347b3ccc4e840930ef6a",
+      "sha256": "7d0e0352e2a831ca75f2b9da9e30d4295236889d95fcb8c523d134516827286e",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/frames-and-time/frame-observatory/index.html",
+      "destination": "tools/frames-and-time/frame-observatory/index.html",
+      "originalSha256": "d9c527681d531ea2540c5ef9b30ad1e9ad39d60eea2aa5e1e604fefd11060fb4",
+      "sha256": "48ec0431bdd666e11e5d0df3c30fe0002366970ebb555502e018014dabb1e45f",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/frames-and-time/solar-sidereal-day/index.html",
+      "destination": "tools/frames-and-time/solar-sidereal-day/index.html",
+      "originalSha256": "28de954c519fba58f1f43b23cacf1ebb722752c891405a7eaff0035b8aa6e9ae",
+      "sha256": "88b9b48ae598996da368d7b69eaf1feaf4705339464886e8b60044ba7cc3ede8",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/frames-and-time/solar-sidereal-day/solar-sidereal-day-math.js",
+      "destination": "tools/frames-and-time/solar-sidereal-day/solar-sidereal-day-math.js",
+      "originalSha256": "cea9a3bfa688840ccc7e9eb87e9fc13df0c0e8acdd3bddaf8d1acb1ac8525223",
+      "sha256": "027531572ee56c82620ad270bfa3be2dee466339879fe2dd2b8d74ea999b68fc",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/frames-and-time/solar-sidereal-day/solar-sidereal-day.js",
+      "destination": "tools/frames-and-time/solar-sidereal-day/solar-sidereal-day.js",
+      "originalSha256": "574301b585366fe9bf7f99b3d9c1836e174ffc749e31a7dda28ea0d3f8cb199f",
+      "sha256": "835db97bc1493699b75fdec2d4a9510bea98fe6aa5a983d13e0a206f9398b169",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/ground-track/ground-track-math.js",
+      "destination": "tools/inertial-frame/ground-track/ground-track-math.js",
+      "originalSha256": "8c86fe426e2d41c9be7269cce4937fe14b5748d2cebbb7986a18cd7839d252b9",
+      "sha256": "63e02d557b5f3f732beac945c50c366976aa11bb20655fdd1e7e0bed213ea3b0",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/ground-track/ground-track.js",
+      "destination": "tools/inertial-frame/ground-track/ground-track.js",
+      "originalSha256": "703db865428d820da9bcb65ea43492c01daf82838bb39dc54370b7c902c18899",
+      "sha256": "019b59882b795f67ce4f845b92c20df013a9a70836b87fa6c945604359f48075",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/ground-track/index.html",
+      "destination": "tools/inertial-frame/ground-track/index.html",
+      "originalSha256": "7ce73f84464d540781c71d85405afa50a03f6d4e859aa380b2e40478b22fb503",
+      "sha256": "554155776e6e3abb6254c4e03810d4a1394fe160a0b83b9f600b376f54c594cc",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/inertial-rendezvous/index.html",
+      "destination": "tools/inertial-frame/inertial-rendezvous/index.html",
+      "originalSha256": "9f273b7da8e2662c8af236748bdec651cc2cebf0d37777743ddf58023238ed46",
+      "sha256": "144b8010ca2a3eb4862bba30edf0bc882c922c82a36dbf78f767ebc5dbd18f83",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
+      "destination": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
+      "originalSha256": "7257bf7a5a193284e34101fed79d1c623b4e764076b13107aa7dd293ebef43f1",
+      "sha256": "477e99dac98403689d30a1377febd2a72ffdd4afd460e7fc60b30737123bd889",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-scene.js",
+      "destination": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-scene.js",
+      "originalSha256": "5cf8fbcb2292851793fdd073c000f0c91bd53029a77eb0bd308b29acdb6891de",
+      "sha256": "d5b7a17e3c5d2e534c8636f6681cbf007d31185338c0e081373114a9e1992360",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous.js",
+      "destination": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous.js",
+      "originalSha256": "32a4ffd1083ed6b398ed098d2fc2d187c35184f551cc56fbacb0b88d73ed7f4e",
+      "sha256": "25efbd1d931c5b2821dd2f75cc98c872a7ea1c4aae86748a4cd5d8f0e57fbf78",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/mechanical-energy/index.html",
+      "destination": "tools/inertial-frame/mechanical-energy/index.html",
+      "originalSha256": "21a964fe300e13c028fa1f18fa18bfca72aa8f0edd9c90baf543014fa07eb02f",
+      "sha256": "7f877d789e04ccde278e468b27083f727ca79b5c2ffcbc553e5f152c915a6e61",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/mechanical-energy/mechanical-energy-math.js",
+      "destination": "tools/inertial-frame/mechanical-energy/mechanical-energy-math.js",
+      "originalSha256": "01d0847ff9a8da5c7a6073444bdc863fe0bef6331f98108ae280f72db8ec5ee9",
+      "sha256": "c317ff28df5cdd237b5aa66dd72889b42ab46f6cd00192e3b8c3f39a2e035563",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/mechanical-energy/mechanical-energy.js",
+      "destination": "tools/inertial-frame/mechanical-energy/mechanical-energy.js",
+      "originalSha256": "75c3011c26fa7a07bda7dd19bde9e4926ba836c4acb9ab6a8558c1ed9bdef311",
+      "sha256": "e96467789522d2d5fc4ca463dd4c6067d13d240be942d34b1dfc88598baa2f49",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbit-equation/index.html",
+      "destination": "tools/inertial-frame/orbit-equation/index.html",
+      "originalSha256": "532cc4de3225874cae6128bc3422cb500286b755cf3a0657715c7e551bc925cf",
+      "sha256": "6f42d2cddfa36ae552f30702133709faa95b493435b1809ff19a6b183904df18",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbit-equation/orbit-equation-math.js",
+      "destination": "tools/inertial-frame/orbit-equation/orbit-equation-math.js",
+      "originalSha256": "8b7fcded68c94831507502770ad5c4ea965d1d3385d5c07ba4866f48b6b0d330",
+      "sha256": "e5199586536e7a35bc8b5775cd8022d07e8faec9751e6bb3a75362d52a0dbb5d",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbit-equation/orbit-equation.js",
+      "destination": "tools/inertial-frame/orbit-equation/orbit-equation.js",
+      "originalSha256": "e6f5fba95e4bacc0ef24c73f3f44ff6967faefc7eab45cd6e3163c5d38d0a46e",
+      "sha256": "34a19c197de542d6da0c6670f8fcc0e10c6168e5c6b4831339a8b4a29e152588",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbital-elements/index.html",
+      "destination": "tools/inertial-frame/orbital-elements/index.html",
+      "originalSha256": "ff1a398776b69ebf094444f4a3264d75ccb3cd888f9eb162620f2c12207c9348",
+      "sha256": "f4b373f40fb44de2ccc241a09f3a04d76e008d02f5f39421887c9854b3b8d79e",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbital-elements/orbital-elements-math.js",
+      "destination": "tools/inertial-frame/orbital-elements/orbital-elements-math.js",
+      "originalSha256": "4158de609604710a7887abe22d85687c4fc46254a210130b4c2820d1fe9a5101",
+      "sha256": "26096e484d2b18101750d290f2bc9503d2f0b678719c153fd0f429a6389d2f44",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbital-elements/orbital-elements.js",
+      "destination": "tools/inertial-frame/orbital-elements/orbital-elements.js",
+      "originalSha256": "bfdac05c15e9fbe0600894b7c16b897a49b952e1b5389c4fa5c266f53d790d1d",
+      "sha256": "3910d06ccf1d48c73641f5af3c0093aff5ddde530004b2f56e6799064d9c7877",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbital-maneuvers/index.html",
+      "destination": "tools/inertial-frame/orbital-maneuvers/index.html",
+      "originalSha256": "1ab4d51e742fc3a5107d5c7d77e7724b95de27315ec6cb9e5a2c5b8ca518fb6d",
+      "sha256": "36c33d957658e597ebebaba3f2262ff6a83a38aa6d95e92ca3f447ef2fe3ef06",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
+      "destination": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
+      "originalSha256": "3afa6128f9722f6e390ec294579a3e77030470f25a595632aee901c16b9ac0d3",
+      "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
+      "destination": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
+      "originalSha256": "78ed38ffce59692f7a094aa530e53848db1944af6d329bced09dbd76122693a5",
+      "sha256": "9472bc2d04ecf5a4f48ad857e2e26203181f9cd05738c2c8ae2d956df8960f9f",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers.js",
+      "destination": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers.js",
+      "originalSha256": "c787ade0486750e9af2f3c670d58c4df5812b6f4c0cd50fbd446242aafad91b2",
+      "sha256": "477f0f8d67d253a2f58fd87dcf51e2c510a3eea5005440d2b293a208f33cb602",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/perturbations/index.html",
+      "destination": "tools/inertial-frame/perturbations/index.html",
+      "originalSha256": "e0d3a6e8c7de1781799a4d78c231462bb0ce3f49ec19e18b69d9bd84bbdb1b1c",
+      "sha256": "bedf943fbc105c46532bc170ebc51775e73fe0c2a85fe7352879a0e652afaf75",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+      "destination": "tools/inertial-frame/perturbations/perturbations-math.js",
+      "originalSha256": "eca9ccb8047e52b84073b5b753f5401a8d3c33ad3c6ce295cbcdef7e487ac9b8",
+      "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/perturbations/perturbations.js",
+      "destination": "tools/inertial-frame/perturbations/perturbations.js",
+      "originalSha256": "0f88ee7003d49c2cdfd9940ee0afc4b72d6a2d1df2d215dd3ed96f19585938e9",
+      "sha256": "d0ff3bb1441caa3d65859fe1e562c842cb6e6179fa004842b35aa23e5778648d",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/sun-synchronous/index.html",
+      "destination": "tools/inertial-frame/sun-synchronous/index.html",
+      "originalSha256": "d2ab827862dcc9928b2fdd0fb2a4004aa64a4b2cba8da19ac607614b2bfbb79c",
+      "sha256": "fdde45a12e12184726eeea4ccbb58f71425d2636c80ae2e3a135233ff4cd9d8a",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/sun-synchronous/sun-synchronous-math.js",
+      "destination": "tools/inertial-frame/sun-synchronous/sun-synchronous-math.js",
+      "originalSha256": "f7cbb05e74d1040d2789ddb00910520c11e2cfaff17e347e1916e58c07b92583",
+      "sha256": "18b7242e577bd70966917ff998523a351ab27840bf47981d1f4451acc70b88f4",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/inertial-frame/sun-synchronous/sun-synchronous.js",
+      "destination": "tools/inertial-frame/sun-synchronous/sun-synchronous.js",
+      "originalSha256": "116123e64d15f5dcdaff32a1907962e1e04e8e19583367224881745f30b360d4",
+      "sha256": "f661c951211b7b33585604bf07fdbb67dd9e37df344315f4ae00a256bd3be04a",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/relative-frame/burn-sandbox/burn-sandbox-math.js",
+      "destination": "tools/relative-frame/burn-sandbox/burn-sandbox-math.js",
+      "originalSha256": "f396c51459f305d8870532ae608a93778eb4a74bc5511da6f8a06d8d3b7e08b8",
+      "sha256": "94b7a0460057c69347d7466f7fbdaa8697146925e1999dbef562fdcd9c757115",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/relative-frame/burn-sandbox/burn-sandbox.js",
+      "destination": "tools/relative-frame/burn-sandbox/burn-sandbox.js",
+      "originalSha256": "fa48d9b8fbf24cfb84e7e5e4cc4536d9b7dbc4b99342d4c44e9b929cc8343ba4",
+      "sha256": "740eba8a00ece41d1d3161bae7df4b5d0e3c1a06359ce68d23457db0d23b05cb",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/relative-frame/burn-sandbox/index.html",
+      "destination": "tools/relative-frame/burn-sandbox/index.html",
+      "originalSha256": "1b5f36a819647c73e52ea28411cbad2fe0490a84964750a0adf869db476b208f",
+      "sha256": "333c2cee6f3c1bd4304f2e2a9733441a05d26b034df111968bfdbc8e47fe03f7",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/relative-frame/relative-motion-explorer/index.html",
+      "destination": "tools/relative-frame/relative-motion-explorer/index.html",
+      "originalSha256": "3455b9b62236339d81961bee26389b9c0ca7072a1455ee264c093dcbb5540550",
+      "sha256": "0d6506e09342478847eaabaf2113b1aa92fafbe6a2947aae6b4b51f2e0efc28c",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    },
+    {
+      "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+      "destination": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+      "originalSha256": "88d5f9dcc7828e54635459de2a911a07337bf4da5c8bed3c9e482d4bf4de0ed4",
+      "sha256": "420819c7b808ba79d5858b912b6878ac643865c07203369b267b42b40c97c741",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+    }
+  ],
+  "protectedMarkup": [
+    {
+      "path": "index.html",
+      "sha256": "f4cfd7776ba9434e4a72ca7953005bee14563af314e52b6880a3757a03c058d1"
+    },
+    {
+      "path": "tools/inertial-frame/ground-track/index.html",
+      "sha256": "716210ca0fe54ada6b2f195f823cfe81cdee5c448a4aaf0367d0c19701cb2cc5"
+    },
+    {
+      "path": "tools/inertial-frame/mechanical-energy/index.html",
+      "sha256": "9e47819c222ad64884d1deb79e8a64d36a0005638feedadd55cdbc34d019f01b"
+    },
+    {
+      "path": "tools/inertial-frame/orbital-maneuvers/index.html",
+      "sha256": "a97b583f8983af2f04f6ea0d1ddf44baa0d9e638ce0e068f15ad33118ab7292b"
+    },
+    {
+      "path": "tools/inertial-frame/orbital-elements/index.html",
+      "sha256": "4c8341f1f082726f9b39c903ebac5f670d8d77b7030b1d3869a810075b731eaf"
+    },
+    {
+      "path": "tools/inertial-frame/perturbations/index.html",
+      "sha256": "a369e2211ee7c14a8bcd2a578141e9667a46796592ebacad6861331277757d05"
+    },
+    {
+      "path": "tools/inertial-frame/sun-synchronous/index.html",
+      "sha256": "3f59b779b8153cfad2f8b9e9c523de9434618eb7109c9efa303b7a6152b6e57b"
+    },
+    {
+      "path": "tools/inertial-frame/orbit-equation/index.html",
+      "sha256": "b60bebd8a37b6bf1bd746323ca2904b358d734ca1c85ce942e1585a6cbdfb096"
+    },
+    {
+      "path": "tools/inertial-frame/inertial-rendezvous/index.html",
+      "sha256": "6cda5d55c2468d5754a91e3055b23479b8cbd590467d1b06682dd6470ea7bf09"
+    },
+    {
+      "path": "tools/relative-frame/burn-sandbox/index.html",
+      "sha256": "211b3b5268b583e46f1d4f9f001466b73d3746e7849ca44c2b7c4637562fad65"
+    },
+    {
+      "path": "tools/relative-frame/relative-motion-explorer/index.html",
+      "sha256": "ed04e6253d1227294800a11436728cecd8c6da5c12b6c11cefbc94f643a69261"
+    },
+    {
+      "path": "tools/_template/tool-template/index.html",
+      "sha256": "975b0c2e777d1157a22b7f0f78e79dcd8c9827d383a542fe55a3334052ba1b5a"
+    },
+    {
+      "path": "tools/frames-and-time/frame-observatory/index.html",
+      "sha256": "476eb16c03bd325a912283874d6071567af34c63d894a51d76e8bd83709e6c28"
+    },
+    {
+      "path": "tools/frames-and-time/solar-sidereal-day/index.html",
+      "sha256": "9a916230c22c0c5f433a13e05b0e4287ea13b63ab9aec3d48551799765161e6d"
+    },
+    {
+      "path": "study/test-1-practice/index.html",
+      "sha256": "5f22a3c73513d82f39099fde8e665007770493a5a346ad69478eb3c6bcdedb1d"
+    },
+    {
+      "path": "study/test-2-practice/index.html",
+      "sha256": "de4b057aee7afddda8e4b1e2ad83e0457e51a072f4432b3c79f6931d737ee7b7"
+    }
+  ]
+}

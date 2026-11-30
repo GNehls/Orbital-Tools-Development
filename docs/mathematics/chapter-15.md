@@ -41,7 +41,7 @@ A nearby elliptical chase orbit around a circular target can be described using 
 \begin{aligned}\theta&=\mathrm{atan2}(\|\hat{\mathbf h}_{tgt}\times\hat{\mathbf h}_{chase}\|,\hat{\mathbf h}_{tgt}\cdot\hat{\mathbf h}_{chase})\\x_C&\approx a_{chase}-a_{tgt},\quad C\approx a_{chase}e_{chase},\quad z_{\max}\approx a_{chase}\theta\end{aligned} \tag{160}
 ```
 
-**Implementation Reference — NMC-001, Equation (160).** `math/relative-motion/rmoe.mjs::chaseOrbitCharacteristics` (lines 116–122). Returns the course chase-radius approximation, using the actual angle between orbital normals. Verified against independent three-dimensional rotations, including equatorial and retrograde equatorial references. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — NMC-001, Equation (160).** `math/relative-motion/rmoe.mjs::chaseOrbitCharacteristics` (lines 107–113). Returns the course chase-radius approximation, using the actual angle between orbital normals. Verified against independent three-dimensional rotations, including equatorial and retrograde equatorial references. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 These estimates describe the course geometry. The element-difference map in Equations (122)–(125) instead scales its cross-track components with the target radius. The two conventions agree to first order when the relative orbit is small. Neither should be treated as an exact nonlinear cross-track amplitude. For example, the exact height above the target orbital plane for a circular tilted chase orbit of radius $`a_{chase}`$ reaches $`a_{chase}\sin\theta`$, not $`a_{chase}\theta`$; the latter replaces sine by its small-angle approximation. For an actual propagated state, calculate the instantaneous RIC coordinates and use Equation (112) if a CW description is appropriate.
 
@@ -54,7 +54,7 @@ A spacecraft may coast to a burn time chosen by the operator. Alternatively, cho
 d=\mathrm{wrap}_{[0,2\pi)}(\alpha_d-\alpha_0),\qquad t_b=\begin{cases}2\pi/n&d=0\text{ and strictly future}\\d/n&\text{otherwise}\end{cases} \tag{161}
 ```
 
-**Implementation Reference — NMC-002, Equation (161).** `math/relative-motion/rmoe.mjs::nextNmcPhase` (lines 124–133). Treats differences within a small floating-point angular tolerance of zero as the same phase. Returns the elapsed time and state at that phase; phase is undefined at zero amplitude. **Status:** Confirmed Correct (stated mathematical and test scope).
+**Implementation Reference — NMC-002, Equation (161).** `math/relative-motion/rmoe.mjs::nextNmcPhase` (lines 115–124). Treats differences within a small floating-point angular tolerance of zero as the same phase. Returns the elapsed time and state at that phase; phase is undefined at zero amplitude. **Status:** Confirmed Correct (stated mathematical and test scope).
 
 ### 15.4 Signed axis burns and before/after trajectories
 

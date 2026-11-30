@@ -14,9 +14,9 @@ Each module guide defines public functions, inputs and outputs, units, assumptio
 
 ## Verification
 
-- `_tests/cowell-integration.test.js`
-- `_tests/kepler.test.js`
-- `_tests/orbital-closure.test.js`
-- `_tests/propagation-services.test.js`
+- `tests/cowell-integration.test.js`
+- `tests/kepler.test.js`
+- `tests/orbital-closure.test.js`
+- `tests/propagation-services.test.js`
 
 Classic `.js` files, where present, are existing compatibility implementations and remain active until the production migration is verified.

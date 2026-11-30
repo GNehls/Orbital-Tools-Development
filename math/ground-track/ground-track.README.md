@@ -25,7 +25,9 @@ Spherical geocentric latitude is not geodetic latitude. Node times use bound con
 - `math/foundations/constants/profiles.mjs`
 - `math/frames/frames.mjs`
 - `math/propagation/propagate.mjs`
+- `math/propagation/kepler.mjs`
 - `math/foundations/vectors.mjs`
+- `math/time/time.mjs`
 
 ## Mathematical references
 
@@ -38,6 +40,6 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 
 ## Verification
 
-- `_tests/supplementary.test.js`
+- `tests/supplementary.test.js`
 
-Run `node --test --test-concurrency=1 _tests/supplementary.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.
+Run `node --test --test-concurrency=1 tests/supplementary.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.

@@ -34,7 +34,7 @@ Bounded NMC requires zero radial-center offset; zero oscillation amplitude makes
 ## Dependencies
 
 - `math/frames/frames.mjs`
-- `math/foundations/numerics.mjs`
+- `math/propagation/kepler.mjs`
 - `math/relative-motion/cw.mjs`
 - `math/foundations/vectors.mjs`
 
@@ -52,8 +52,8 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 - Equation (117) — `RMO-006`: Natural-motion geometric loop
 - Equation (118) — `RMO-007`: Time to phase
 - Equation (119) — `RMO-008`: Phase-specific CW burn rules
-- Equation (120) — `RMO-009`: True anomaly to mean anomaly
-- Equation (121) — `RMO-010`: Mean anomaly to true anomaly
+- Equation (120) — `RMO-009`: True anomaly to mean anomaly (delegated to Kepler module)
+- Equation (121) — `RMO-010`: Mean anomaly to true anomaly (delegated to Kepler module)
 - Equation (122) — `RMO-011`: Course in-plane COE-to-RMOE mapping
 - Equation (123) — `RMO-012`: Course cross-track COE-to-RMOE mapping
 - Equation (124) — `RMO-013`: Inverse cross-track course mapping
@@ -65,6 +65,7 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 
 ## Verification
 
-- `_tests/nmc-targeting.test.js`
+- `tests/nmc-targeting.test.js`
+- `tests/remaining-integration.test.js`
 
-Run `node --test --test-concurrency=1 _tests/nmc-targeting.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.
+Run `node --test --test-concurrency=1 tests/nmc-targeting.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.

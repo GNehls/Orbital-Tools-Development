@@ -1,3 +1,4 @@
+import {getRendezvousModel, getRendezvousPlanModel} from "./inertial-rendezvous-math.js";
 // tools/inertial-frame/inertial-rendezvous/inertial-rendezvous.js
 // Controller, UI bindings, equations rendering, trade panel, and state management
 // for the Inertial Rendezvous tool.
@@ -13,17 +14,17 @@
     /* In inertial-rendezvous-math.js, section rendezvousPlan.                */
     /* Constants follow the site settings (orbit-settings-panel.js).      */
     /* ================================================================== */
-    const OM = window.OrbitMath;   // its sections follow the constants setting
+    
     let {
         MU, R_EARTH, MIN_ALT, R2D, LESSON_MU, LESSON_R_EARTH, solveRendezvous
-    } = OM.rendezvousPlan;
+    } = getRendezvousPlanModel();
     // Read the math again after the constants setting changes.
     function rebindMath() {
         ({
             MU, R_EARTH, MIN_ALT, R2D, LESSON_MU, LESSON_R_EARTH, solveRendezvous
-        } = OM.rendezvousPlan);
+        } = getRendezvousPlanModel());
     }
-    const RM = OM.rendezvous;
+    const RM = getRendezvousModel();
 
     /* ================================================================== */
     /* RENDERING AND CONTROLS                                             */
@@ -574,7 +575,7 @@
             }
         }
         // With Cowell, the plan is flown under the chosen forces: how far it misses the target.
-        const miss = OM.rendezvous.missAtArrival ? OM.rendezvous.missAtArrival(model) : null;
+        const miss = getRendezvousModel().missAtArrival ? getRendezvousModel().missAtArrival(model) : null;
         if (miss !== null && !isSameOrbit(model)) {
             const text = miss < 1 ? `${(miss * 1000).toFixed(miss < 0.001 ? 3 : 0)} m` : `${group(Math.round(miss))} km`;
             chipsHtml += `<span class="constraint-chip ${miss < 1 ? 'ok' : 'warn'}">Flown with Cowell: misses the target by ${text} at arrival</span>`;

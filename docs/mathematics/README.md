@@ -19,3 +19,4 @@
 - [15. Natural motion circumnavigation and relative maneuver targeting](chapter-15.md)
 - [16. Supplementary orbital mathematics](chapter-16.md)
 - [17. Educational and practice mathematics](chapter-17.md)
+- [18. Bound-orbit geometry and ideal mean Sun](chapter-18.md)

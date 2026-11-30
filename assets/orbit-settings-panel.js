@@ -1,11 +1,14 @@
+import {modelInputs} from "../app/model-inputs.mjs";
+import {LOAD_TIME_MS} from "../app/settings.mjs";
+export const shareCodec = {};
 // orbit-settings-panel.js
 // The Model badge in the top bar and the settings panel it opens: which constants the tools use,
-// Reset, and Share. Display only: the choices live in OrbitConstants.Settings and the math reads
+// Reset, and Share. Display only: the choices live in model inputs.Settings and the math reads
 // them; this file only shows them and changes them.
 //
 // A tool page tells the panel how to redraw and how to save and restore its own options:
 //   OrbitSettingsPanel.registerPage({
-//       onSettingsChange(settings, changedKeys) { ... },   // re-read OrbitMath and redraw
+//       onSettingsChange(settings, changedKeys) { ... },   // re-read canonical math and redraw
 //       getShareState() { return {...} },                    // optional; default: every input
 //       applyShareState(obj) { ... }                         // optional; default: every input
 //   });
@@ -13,7 +16,7 @@
 // applies them for that visit only and cleans the address bar; nothing is saved until the reader
 // presses "Keep these settings".
 //
-// On the practice pages (no OrbitMath loaded) the panel is shown greyed out: practice always uses
+// On the practice pages (no canonical math loaded) the panel is shown greyed out: practice always uses
 // the course material. The home page has its own Settings button in the nav bar, marked
 // data-orbit-settings; the panel opens from it and changes the settings every tool reads.
 // Works in the browser (window.OrbitSettingsPanel); the link encoding also loads in Node for tests.
@@ -48,15 +51,15 @@
     }
 
     const api = { PARAM, VERSION, encodeShare, decodeShare };
-    if (typeof module !== 'undefined' && module.exports) module.exports = api;
+    Object.assign(shareCodec, api);
     if (typeof document === 'undefined') return;   // Node: the encoding only
 
-    const OC = global.OrbitConstants;
+    const OC = modelInputs;
     if (!OC) throw new Error('orbit-settings-panel.js: load math/settings.js first');
     const S = OC.Settings;
     // The home page's Settings button. With it, the panel sets the site's settings with no tool open.
     const SITE_BUTTON = document.querySelector('[data-orbit-settings]');
-    const PRACTICE = !global.OrbitMath && !SITE_BUTTON;
+    const PRACTICE = !SITE_BUTTON && /\/study\//.test(location.pathname);
     const PRACTICE_NOTE = 'Test 1 and Test 2 Practice always use the course material: course constants, two-body motion, and CW.';
 
     /* Propagation choices --------------------------------------------------------------------------- */
@@ -70,7 +73,7 @@
         ['srp', 'Solar radiation pressure']
     ];
     const SOLAR_LEVELS = { min: 'Solar minimum', mean: 'Average', max: 'Solar maximum' };
-    const loadTimeMs = () => (global.OrbitMath ? global.OrbitMath.LOAD_TIME_MS : Date.now());
+    const loadTimeMs = () => LOAD_TIME_MS;
     // The start time as the datetime-local field shows it, in UTC.
     const toField = (ms) => new Date(ms).toISOString().slice(0, 16);
     const fromField = (text) => Date.parse(text + 'Z');
@@ -407,7 +410,7 @@
     function shareLink() {
         const s = S.get();
         // A page on the computer clock shares the instant it is showing.
-        if (s.startMs === null && global.OrbitMath) s.startMs = global.OrbitMath.LOAD_TIME_MS;
+        if (s.startMs === null && !PRACTICE) s.startMs = LOAD_TIME_MS;
         let pageState = null;
         try { pageState = page && page.getShareState ? page.getShareState() : genericState(); }
         catch (err) { console.error(err); }

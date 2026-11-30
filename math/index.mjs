@@ -1,4 +1,4 @@
-// Portable mathematical API; existing website continues using classic OrbitMath.
+// Authoritative scientific API. Applications import explicitly; no app dependencies.
 export * from './foundations/vectors.mjs';
 export * from './foundations/numerics.mjs';
 export {constants,getProfile,validateMu} from './foundations/constants/profiles.mjs';
@@ -19,3 +19,6 @@ export * from './relative-motion/maneuvers.mjs';
 export * from './ground-track/ground-track.mjs';
 export * from './celestial/celestial.mjs';
 export * from './secular/secular.mjs';
+export {shared} from './foundations/constants/shared.mjs';
+export {course} from './foundations/constants/profiles/course.mjs';
+export {wgs84} from './foundations/constants/profiles/wgs84.mjs';

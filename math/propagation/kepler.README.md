@@ -14,6 +14,10 @@ Use the explicit function signatures in the source for the required input fields
 - `propagateElliptical`
 - `propagateUniversal`
 - `propagateKepler`
+- `solveEllipticAnomaly(M,e)` — radians; signed mean anomaly with complete revolutions restored, for 0 ≤ e < 1
+- `ellipticEccentricFromTrue(nu,e)` — principal eccentric anomaly, radians
+- `ellipticMeanFromTrue(nu,e)` — principal mean anomaly, radians
+- `ellipticTrueFromEccentric(E,e)` — true anomaly modulo a revolution, radians
 
 ## Assumptions and limitations
 
@@ -45,9 +49,13 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 - Equation (64) — `KEP-017`: Radial anomaly bracket cap
 - Equation (65) — `KEP-018`: Kepler method selection
 
+- Equation (120) — `RMO-009`: True anomaly to mean anomaly
+- Equation (121) — `RMO-010`: Mean anomaly to true anomaly
+
 ## Verification
 
-- `_tests/kepler.test.js`
-- `_tests/orbital-closure.test.js`
+- `tests/kepler.test.js`
+- `tests/orbital-closure.test.js`
+- `tests/remaining-integration.test.js`
 
-Run `node --test --test-concurrency=1 _tests/kepler.test.js _tests/orbital-closure.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.
+Run `node --test --test-concurrency=1 tests/kepler.test.js tests/orbital-closure.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.

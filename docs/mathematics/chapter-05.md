@@ -13,7 +13,7 @@ An epoch is the time at which a state is defined. The engine accepts a timestamp
 JD=2440587.5+\frac{t_{ms}/1000+\Delta_{UT1}}{86400} \tag{25}
 ```
 
-**Implementation Reference — TIM-001, Equation (25).** `math/time/time.mjs::julianDate` (lines 17–20). Seconds and day conversion; independent Python datetime and Decimal reference. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/time.js::julianDate` (lines 29–29).
+**Implementation Reference — TIM-001, Equation (25).** `math/time/time.mjs::julianDate` (lines 17–20). Seconds and day conversion; independent Python datetime and Decimal reference. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/time-display.mjs::julianDate` (lines 20–20).
 
 The Earth rotation calculation uses days $`d`$ since the J2000 reference epoch (JD 2451545.0) and Julian centuries $`T`$ since that epoch. One Julian century is 36,525 days. The code keeps whole and fractional days separate to avoid losing precision when subtracting large dates. J2000 here names the reference time, not a precision astronomical frame.
 
@@ -22,7 +22,7 @@ The Earth rotation calculation uses days $`d`$ since the J2000 reference epoch (
 d=JD-2451545.0,\qquad T=d/36525 \tag{26}
 ```
 
-**Implementation Reference — TIM-002, Equation (26).** `math/time/time.mjs::earthRotation` (lines 23–28). Equivalent split-day implementation; the intermediate JD is not formed. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/time.js::gmst` (lines 30–31).
+**Implementation Reference — TIM-002, Equation (26).** `math/time/time.mjs::earthRotation` (lines 23–28). Equivalent split-day implementation; the intermediate JD is not formed. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/time-display.mjs::gmst` (lines 21–22).
 
 ### 5.2 Greenwich mean sidereal time (GMST)
 
@@ -33,7 +33,7 @@ Greenwich mean sidereal time (GMST) is an angle that describes Earth rotation re
 \theta=\mathrm{wrap}_{2\pi}\!\left[\frac{\pi}{180}(k_0+k_1d+k_2T^2+k_3T^3)\right] \tag{27}
 ```
 
-**Implementation Reference — TIM-003, Equation (27).** `math/time/time.mjs::earthRotation` (lines 23–32). Reduces the integer turns before evaluation; the decimal precision of the supplied linear coefficient is retained. Decimal independent evaluation over 1960–2050. **Status:** Confirmed Correct (stated test domain; mathematical API). Compatibility calls: `math/time.js::gmst` (lines 30–31).
+**Implementation Reference — TIM-003, Equation (27).** `math/time/time.mjs::earthRotation` (lines 23–32). Reduces the integer turns before evaluation; the decimal precision of the supplied linear coefficient is retained. Decimal independent evaluation over 1960–2050. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/time-display.mjs::gmst` (lines 21–22).
 
 Velocity in a rotating coordinate system depends on the rotation rate. Differentiate the same sidereal angle polynomial with respect to seconds, keeping the supplied UT1 offset constant. The wrap at a full revolution is only a change in angle representation; it is not a physical jump in the rotation.
 

@@ -1,0 +1,38 @@
+TAP version 13
+# 23 registered portable modules, acyclic dependency graph and complete entry point
+# Subtest: Portable module registry covers every module and test; dependencies are acyclic
+ok 1 - Portable module registry covers every module and test; dependencies are acyclic
+  ---
+  duration_ms: 16.934009
+  type: 'test'
+  ...
+# 200 unambiguous public exports
+# Subtest: Public API exports every registered symbol without ambiguity
+ok 2 - Public API exports every registered symbol without ambiguity
+  ---
+  duration_ms: 42.331397
+  type: 'test'
+  ...
+# 142 original files unchanged; 90 reviewed changes/moves/removals; 16 page-markup prefixes preserved.
+# Subtest: Original source integrity and explicitly reviewed integration changes
+ok 3 - Original source integrity and explicitly reviewed integration changes
+  ---
+  duration_ms: 27.661478
+  type: 'test'
+  ...
+# 222 requirement records and 211 draft equations checked; final manuscript/production integration remain open.
+# Subtest: Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments
+ok 4 - Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments
+  ---
+  duration_ms: 70.258313
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 155.162331

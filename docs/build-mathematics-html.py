@@ -56,5 +56,5 @@ css='''body{font:16px/1.65 system-ui,sans-serif;color:#20252b;background:#fff;ma
 page='<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mathematics of Orbital Motion and Propagation</title><style>'+css+'</style></head><body><nav aria-label="Chapter contents"><strong>Chapter contents</strong><ul>'+''.join(toc)+'</ul></nav>'+body+'</body></html>\n'
 output=ROOT/'docs'/'mathematics'/'index.html'; output.write_text(page,encoding='utf-8')
 assert len(svgs)==len(expressions)
-assert sorted(int(x) for x in re.findall(r'id="eq-(\d+)"',page))==list(range(1,208))
-print(f'Rendered {len(expressions)} expressions; 207 numbered equation anchors; {output.stat().st_size:,} bytes')
+assert sorted(int(x) for x in re.findall(r'id="eq-(\d+)"',page))==list(range(1,1+json.loads((ROOT/'docs/traceability.json').read_text())['draftEquationCount']))
+print(f'Rendered {len(expressions)} expressions; {json.loads((ROOT / "docs/traceability.json").read_text())["draftEquationCount"]} numbered equation anchors; {output.stat().st_size:,} bytes')

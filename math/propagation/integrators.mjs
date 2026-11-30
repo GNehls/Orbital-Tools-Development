@@ -85,3 +85,24 @@ export function stepFactor(e){
     // @eq INT-006 — Equation (70)
     return Math.min(5,Math.max(.2,.9*Math.pow(Math.max(e,1e-16),-1/8)));
 }
+
+/** Check explicit Runge–Kutta tableau row/weight consistency; not a proof of order. */
+export function validateTableau(t) {
+    const problems = [];
+    const sum = (row) => row.reduce((s, x) => s + x, 0);
+    const close = (x, y) => Math.abs(x - y) <= 1e-13;
+    const s = t.c.length;
+    if (t.a.length !== s || t.b.length !== s || (t.bHat && t.bHat.length !== s)) problems.push('lengths of c, a, b, bHat differ');
+    t.a.forEach((row, i) => {
+        if (row.length !== i) problems.push(`row ${i} of a has ${row.length} entries, want ${i}`);
+        if (!close(sum(row), t.c[i])) problems.push(`row ${i} of a sums to ${sum(row)}, c is ${t.c[i]}`);
+    });
+    if (!close(sum(t.b), 1)) problems.push(`b sums to ${sum(t.b)}`);
+    if (t.bHat && !close(sum(t.bHat), 1)) problems.push(`bHat sums to ${sum(t.bHat)}`);
+    if (!!t.bHat !== (t.errOrder !== null)) problems.push('bHat and errOrder disagree');
+    if (t.fsal) {
+        const last = t.a[s - 1];
+        if (t.c[s - 1] !== 1 || !last.every((x, j) => close(x, t.b[j])) || t.b[s - 1] !== 0) problems.push('fsal set but the last stage is not the solution');
+    }
+    return problems;
+}

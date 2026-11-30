@@ -52,10 +52,68 @@ export function stateFromElements({p,e,i,raan,argp,nu},mu) {
     const c=Math.cos(nu),s=Math.sin(nu),den=1+e*c;
     if(!(den>0)) throw new RangeError('True anomaly outside physical conic branch');
     // @eq COE-009 — Equation (46)
-    const R=finite(p/den), rp=scale([c,s,0],R);
+    const R=conicRadius(p,e,nu), rp=scale([c,s,0],R);
     // @eq COE-010 — Equation (47)
-    const vp=scale([-s,e+c,0],Math.sqrt(mu/p));
+    const vp=conicVelocity(p,e,nu,mu);
     // @eq COE-011 — Equation (48)
     const Q=pqwToEciMatrix(raan,i,argp);
     return {r:matVec(Q,rp),v:matVec(Q,vp)};
+}
+
+/** Ellipse geometry (km, rad). Signed eccentricity is permitted for an apsis-referenced
+ * transfer drawing: a negative value means the reference point is apoapsis. */
+export function ellipseGeometry(a,e){
+    finite(a);finite(e);if(!(a>0)||Math.abs(e)>=1)throw new RangeError('Expected a positive semimajor axis and |e| < 1');
+    // @eq ELL-001 — Equation (208)
+    const p=finite(a*(1-e)*(1+e)),b=finite(a*Math.sqrt((1-e)*(1+e)));
+    return {p,b,rp:finite(a*(1-Math.abs(e))),ra:finite(a*(1+Math.abs(e)))};
+}
+/** Radius on the physical branch, with signed e allowed for apsis-referenced geometry. */
+export function conicRadius(p,e,nu){
+    finite(p);finite(e);finite(nu);const den=1+e*Math.cos(nu);
+    if(!(p>0&&den>0))throw new RangeError('Invalid conic radius');
+    // @eq COE-009 — Equation (46)
+    return finite(p/den);
+}
+/** Radius from semimajor axis and eccentricity of a bound ellipse. */
+export function ellipseRadius(a,e,nu){return conicRadius(ellipseGeometry(a,e).p,e,nu);}
+/** Planar polar coordinates, also useful for circular orbits and plotting. */
+export function planarPosition(r,nu){finite(r);finite(nu);return [finite(r*Math.cos(nu)),finite(r*Math.sin(nu)),0];}
+/** Focus-centered PQW ellipse point at eccentric anomaly E, km. */
+export function ellipsePositionFromE(a,e,E){
+    const {b}=ellipseGeometry(a,e);finite(E);
+    // @eq ELL-002 — Equation (209)
+    return [finite(a*(Math.cos(E)-e)),finite(b*Math.sin(E)),0];
+}
+/** Perifocal velocity on a conic, km/s. */
+export function conicVelocity(p,e,nu,mu){
+    validateMu(mu);finite(p);finite(e);finite(nu);if(!(p>0))throw new RangeError('Positive semilatus rectum required');
+    // @eq COE-010 — Equation (47)
+    return scale([-Math.sin(nu),e+Math.cos(nu),0],Math.sqrt(mu/p));
+}
+/** Vis-viva for a bound ellipse, km/s. */
+export function ellipticalSpeed(r,a,mu){
+    validateMu(mu);finite(r);finite(a);if(!(r>0&&a>0&&r<=2*a))throw new RangeError('Radius outside bound energy domain');
+    // @eq ELL-003 — Equation (210)
+    return finite(Math.sqrt(mu*(2/r-1/a)));
+}
+/** Circular speed, km/s. */
+export function circularSpeed(r,mu){return ellipticalSpeed(r,r,mu);}
+/** Specific kinetic and potential energy, km²/s². */
+export function specificEnergies(r,v,mu){
+    validateMu(mu);finite(r);finite(v);if(!(r>0&&v>=0))throw new RangeError('Positive radius and nonnegative speed required');
+    // @eq COE-002 — Equation (39)
+    return {ke:finite(v*v/2),pe:finite(-mu/r)};
+}
+/** Specific mechanical energy of a bound ellipse. */
+export function ellipseEnergy(a,mu){
+    validateMu(mu);if(!(finite(a)>0))throw new RangeError('Positive semimajor axis required');
+    // @eq ELL-003 — Equation (210)
+    return finite(-mu/(2*a));
+}
+/** Kepler period in seconds, for any bound ellipse. */
+export function ellipsePeriod(a,mu){
+    validateMu(mu);if(!(finite(a)>0))throw new RangeError('Positive semimajor axis required');
+    // @eq EDU-001 — Equation (198)
+    return finite(TWO_PI*a/Math.sqrt(mu/a));
 }

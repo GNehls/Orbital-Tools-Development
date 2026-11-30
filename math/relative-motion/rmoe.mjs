@@ -2,7 +2,7 @@
 import {finite,wrapPositive,TWO_PI,wrapSigned,dot,add,scale} from '../foundations/vectors.mjs';
 import {relativeState6,validateMeanMotion,circularMeanMotion} from './cw.mjs';
 import {pqwToEciMatrix} from '../frames/frames.mjs';
-import {solveBracketed} from '../foundations/numerics.mjs';
+import {solveEllipticAnomaly,ellipticMeanFromTrue,ellipticTrueFromEccentric} from '../propagation/kepler.mjs';
 function mode(m){for(const k of ['xc','yc0','C','zmax'])finite(m[k]);if(m.C<0||m.zmax<0)throw new RangeError('Negative amplitude');for(const [k,a] of [['M0',m.C],['dM0',m.zmax]]){if(m[k]===null){if(a!==0)throw new RangeError('Nonzero amplitude requires phase');}else finite(m[k]);}return m;}
 const phase=(y,x,a)=>a===0?null:wrapPositive(Math.atan2(y,x),TWO_PI);
 export function rmoeFromState(state,n){
@@ -58,17 +58,8 @@ export function classifyRelativeMotion(m){
 // Course element-difference approximation: circular target, nearby elliptic chase.
 // COEs here use radians and semimajor axis, unlike the p-based general converter.
 function coe(c,target=false){for(const k of ['a','e','i','raan','argp','nu'])finite(c[k]);if(!(c.a>0&&c.e>=0&&c.e<1&&c.i>=0&&c.i<=Math.PI)||target&&c.e>1e-10)throw new RangeError('Requires circular target and elliptic chase');return c;}
-function meanFromTrue(c){
-    // @eq RMO-009 — Equation (120)
-    const E=Math.atan2(Math.sqrt((1-c.e)*(1+c.e))*Math.sin(c.nu),c.e+Math.cos(c.nu));return E-c.e*Math.sin(E);
-}
-function trueFromMean(M,e){
-    M=wrapSigned(M,TWO_PI);if(M===0)return 0;
-    // @eq RMO-010 — Equation (121)
-    const root=solveBracketed(E=>E-e*Math.sin(E)-M,-Math.PI,Math.PI,{xTol:1e-13,fTol:1e-13});
-    if(!root.converged)throw new RangeError('Element mapping Kepler solve failed');const E=root.root;
-    return wrapPositive(Math.atan2(Math.sqrt((1-e)*(1+e))*Math.sin(E),Math.cos(E)-e),TWO_PI);
-}
+function meanFromTrue(c){return ellipticMeanFromTrue(c.nu,c.e);}
+function trueFromMean(M,e){return wrapPositive(ellipticTrueFromEccentric(solveEllipticAnomaly(wrapSigned(M,TWO_PI),e),e),TWO_PI);}
 function orbitAxes(c){const Q=pqwToEciMatrix(c.raan,c.i,c.argp+c.nu);return [0,1,2].map(j=>Q.map(row=>row[j]));}
 function planeNormal(c){return pqwToEciMatrix(c.raan,c.i,0).map(row=>row[2]);}
 export function rmoeFromCoes(target,chase,mu){

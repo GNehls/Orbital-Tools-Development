@@ -1,78 +1,93 @@
-# Orbital Tools mathematical architecture
+# Permanent architecture
 
-**Current development snapshot:** M11B core production integration. This document distinguishes active canonical algorithms, retained application-specific policies and outstanding migration work.
+This is the native ECMAScript module (ESM) architecture for Orbital Tools. Scientific equations have one intended authoritative home in `math/`. This migration retires the classic mathematical registration system, its generated bundle, and the global `OrbitMath` and `OrbitConstants` objects. It preserves the existing website presentation and current tool URLs. Historical URL redirects are intentionally removed. A mathematical correction or a new tool should not require changing the architecture.
 
-## 1. Two interfaces, one canonical core
+## Dependency rule
 
-The existing website loads classic scripts in a fixed synchronous order. `OrbitMath` retains its named sections and profile/settings-dependent construction. `math/index.mjs` is the independent public ESM entry point (20 modules, 174 exports). Its generated classic representation is embedded in `math/propagation/solvers.js` at the existing bootstrap location; `OrbitConstants.Canonical` and `OrbitMath.canonical` expose it. Build with the pinned TypeScript compiler, not by editing generated code.
+`math/` has no dependency on `app/`, `tools/`, `study/`, `assets/`, the DOM or website preferences. Applications import the public `math/index.mjs` API and pass physical parameters explicitly. `app/` manages application state and composes scientific functions for existing page conventions. Tool-specific composition lives in each tool's own `*-math.js`, never in a generic lesson-model library. Rendering assets may consume results or application services, but do not own physical equations. Native imports share one module instance within a document; navigation between pages creates a new document. Shared preferences persist through browser storage.
 
-```text
-Website tools → classic OrbitMath adapters → generated canonical library
-                                                 ↑
-New applications / Burn → math/index.mjs → canonical ESM sources
+## Repository map
 
-Practice pages → TestReviewMath (independent course equations)
-```
+| Directory/file | Role | Keep? |
+|---|---|---|
+| `math/` | Reusable, testable scientific algorithms and constant catalog | Required |
+| `app/` | Shared application settings, loader, unit/format adaptation and trajectory policy | Required by current website, not by math engine |
+| `tools/` | Individual feature folders following the website's navigation | Required |
+| `study/` | Course exercises and problem generation; course-specific approximations | Required for study features |
+| `assets/` | Shared styles, rendering and UI | Required by website |
+| `tests/` | Regression, independent numerical references, browser and documentation checks | Development/verification only |
+| `scripts/` | Dependency and image maintenance utilities | Optional at runtime |
+| `vendor/` | Third-party dependencies and fonts; Three.js can be downloaded or loaded from CDN | Required as used by pages |
+| `docs/` | Traceability, generated reading copies, historical audits/evidence | Documentation |
+| `index.html`, `study-guides.html` | Website entry points | Required |
+| `MATHEMATICS.md` | Authoritative mathematical manuscript; equation IDs are stable | Required for verification |
+| `AGENTS.md`, `CONTRIBUTING.md` | Development rules | Required for consistent contributions |
+| `LICENSE` | Original license and attribution | Required |
 
-Adapters handle degrees, legacy state shapes, settings, typed arrays and JD conversions. Core vector/angle operations, orbital element conversions, time/ephemerides, analytical propagation, Cowell RK4/PD78, perturbation accelerations, interpolation, CW/RMOEs and instantaneous RIC conversions delegate to the canonical library. Legacy cache and termination bookkeeping, scalar anomaly solving, COE-to-RMOE mappings, application-specific maneuver/lesson calculations and practice mathematics remain separate; this is not complete deduplication. Supplemental canonical APIs are available but existing applications do not all call them yet.
+## Scientific modules
 
-## 2. Module map
+| Path under `math/` | Function |
+|---|---|
+| `index.mjs` | Public named exports; no settings or side effects |
+| `foundations/vectors.mjs` | Vector/matrix operations, angle wrapping and unit conversion |
+| `foundations/numerics.mjs` | Numerical root solving and interpolation |
+| `foundations/constants/shared.mjs` | Common physical data, atmospheric table, ephemeris coefficients and educational constants |
+| `foundations/constants/profiles/course.mjs` | Original course constant values |
+| `foundations/constants/profiles/wgs84.mjs` | WGS84-based Earth values and documented supplementary EGM96 data |
+| `foundations/constants/profiles.mjs` | Immutable profile registry, explicit lookup and validation |
+| `time/time.mjs` | Julian date, sidereal angle and approximate solar/lunar ephemerides |
+| `frames/frames.mjs` | ECI/ECEF, RIC and rotating-frame transformations |
+| `orbital-elements/elements.mjs` | Orbital invariants, state/element conversion, conic geometry, energy and periods |
+| `propagation/kepler.mjs` | Elliptical/universal two-body propagation and anomaly conversions |
+| `propagation/integrators.mjs` | RK4 and PD78 numerical stages, tableau validation |
+| `propagation/forces.mjs` | Gravity, drag, third-body and radiation-pressure accelerations |
+| `propagation/cowell.mjs` | Cowell integration and prepared stepping |
+| `propagation/propagate.mjs` | General-purpose propagation services, interpolation and directional caching |
+| `relative-motion/cw.mjs` | CW differential equations, state transition and targeting |
+| `relative-motion/exact.mjs` | Nonlinear relative states and curvilinear transformations |
+| `relative-motion/rmoe.mjs` | RMOE geometry and element mappings |
+| `relative-motion/maneuvers.mjs` | Relative impulsive targeting, periodic coasts and NMC plans |
+| `maneuvers/maneuvers.mjs` | Inertial impulses, transfers, plane changes and phasing |
+| `propulsion/propulsion.mjs` | Rocket equation, propellant use, thrust and duration |
+| `ground-track/ground-track.mjs` | Ground tracks, geocentric latitude and longitude, node calculations |
+| `celestial/celestial.mjs` | Mean solar/sidereal periods and Sun/Earth/Moon geometry |
+| `secular/secular.mjs` | Averaged perturbation effects, SSO and GEO behavior |
 
-See [math/index.README.md](math/index.README.md) for the complete index and adjacent per-module guides. Each guide states the mathematical domain, units, public functions, assumptions, dependencies and associated equation and verification references.
+Each module guide explains API, units, applicability and equation references. See `docs/module-registry.json` and `docs/traceability.json` for exact paths and tests.
 
-- [`math/celestial/`](math/celestial/README.md): celestial.mjs.
-- [`math/foundations/`](math/foundations/README.md): vectors.mjs, numerics.mjs, profiles.mjs.
-- [`math/frames/`](math/frames/README.md): frames.mjs.
-- [`math/ground-track/`](math/ground-track/README.md): ground-track.mjs.
-- [`math/maneuvers/`](math/maneuvers/README.md): maneuvers.mjs.
-- [`math/orbital-elements/`](math/orbital-elements/README.md): elements.mjs.
-- [`math/propagation/`](math/propagation/README.md): kepler.mjs, integrators.mjs, forces.mjs, cowell.mjs, propagate.mjs.
-- [`math/propulsion/`](math/propulsion/README.md): propulsion.mjs.
-- [`math/relative-motion/`](math/relative-motion/README.md): cw.mjs, exact.mjs, rmoe.mjs, maneuvers.mjs.
-- [`math/secular/`](math/secular/README.md): secular.mjs.
-- [`math/time/`](math/time/README.md): time.mjs.
+## Application modules
 
-The original `math/README.md` describes the classic website implementation; `math/index.README.md` and the subsystem guides describe the portable engine. Classic script paths and file order remain unchanged.
+| File in `app/` | Responsibility |
+|---|---|
+| `settings.mjs` | Selected profile, propagator/force settings, persistence and listeners |
+| `model-inputs.mjs` | Explicit imported collection of catalog and preferences for application model composition |
+| `profile-cache.mjs` | Memoizes models per immutable profile |
+| `load-page.mjs` | Loads existing presentation assets and native page entry points in required order |
+| `orbit-units.mjs` | Canonical operations adapted to display units and typed-array conventions |
+| `time-display.mjs` | Dates and angle formats needed by visualizations |
+| `orbit-display.mjs` | Degree-based orbital-element inputs and output names |
+| `two-body-display.mjs` | Existing display contract for canonical Kepler solutions |
+| `force-inputs.mjs` | Constructs force configurations from settings and profiles |
+| `cowell-service.mjs` | Prepared canonical Cowell stepper; application stop/return contracts |
+| `trajectory.mjs` | Page trajectory sampling, caching, epoch and termination policy |
+| `cw-display.mjs` | CW/RMOE degree conventions and display formats |
+| `relative-trajectory.mjs` | Simultaneous trajectory requests and relative state composition |
+| `relative-display.mjs` | Relative display conventions, editor candidates and model selection |
 
-Dependency direction runs from services and mission planning to propagation and geometry, then to foundational math. Internal modules import other named modules, never the public barrel. The module registry (`docs/module-registry.json`) and `module-contract.test.js` check dependency cycles, registration and export collisions.
+These are not interchangeable with the mathematical public API. Some existing service policies and course-specific approximations remain to be scientifically reconciled. Do not add competing general-purpose formulas here. Convert reusable scientific logic to a canonical function, verify independently, and trace it before replacing any remaining application-specific calculations.
 
-## 3. Adopt the portable API in a new application
+## Tool folders
 
-Use standard ES modules. For example, from a file at the repository root:
+Each `index.html` is the existing page layout; its main `.js` is the controller (input/events/animation), its `*-math.js` composes canonical equations, and any `*-scene.js` handles rendering. The Relative Motion Explorer uses the shared relative services directly. The template is a starting point, not a deployed tool. Use native imports and keep composition next to its caller. Each folder's README describes its purpose. Shared rendering: `earth-scene.js` Earth/space objects; `earth-land.js` land geometry; `rpo-views.js` RIC views; `tool-kit.js` canvas/controls; `tex-render.js` equation display; `vendor.js` library loading; `orbit-settings-panel.js` model controls; CSS files define presentation. These are not independent scientific libraries.
 
-```js
-import {getProfile, propagateKepler, propagateCowell, elementsFromState} from './math/index.mjs';
-const {mu} = getProfile('wgs84');
-const r = [7000, 0, 0], v = [0, 8, 0], dt = 1800;
-const epoch = Date.UTC(2026, 0, 1);
-const analytical = propagateKepler(r, v, dt, mu);
-const numerical = propagateCowell(r, v, dt, {mu, epoch, solver:'PD78'});
-const elements = elementsFromState(numerical.r, numerical.v, mu);
-```
+## Constants and settings
 
-Use `createPropagationService` when repeatedly requesting trajectory states; check the returned stop/status and actual time before combining states. Use `createRelativeMotionService` for nonlinear motion and the CW service only for valid circular reference conditions. `applyImpulse` changes velocity instantaneously without changing position; use `executeManeuvers` to coast between burns and evaluate the achieved orbit. Read individual module guides and signatures before selecting options. Use Earth-specific force options only with compatible Earth constants. Internal units: km, km/s, km/s², seconds, radians, kg; SI-specific physical inputs are explicitly documented. Absolute epochs are POSIX milliseconds.
+Add a new profile in `math/foundations/constants/profiles/`, with stable ID, name, units, cited course source and all required fields. Register it in `profiles.mjs`; do not modify existing profiles to add a course. The current settings panel derives choices from the catalog. Profiles are immutable, and canonical scientific functions receive required values explicitly. Existing practice pages intentionally use course values. No additional university profile is invented here. The profile system does not automatically make an Earth-specific force model applicable to another body.
 
-## 4. Classic compatibility and build workflow
+## Removed infrastructure
 
-Do not edit HTML, CSS, renderer, camera, animation or control files without authorization. The classic loader order is unchanged. See [compatibility build guide](math/compatibility/README.md). The generated block is a derived artifact, not a second mathematical source. Update canonical modules and rebuild whenever source changes. RK4 and PD78 are the only active Cowell tableaux. Retired solver names may occur in stale-settings normalization and historical documentation, not in the active solver table.
+The old classic `math/index.js`, `common.js`, `settings.js`, constant scripts, element/time/propagation/relative scripts, generated classic bundle and registration mechanism are retired. No `lesson-models.mjs` library remains. The test-only fixture in `tests/load-math.js` groups explicit imports for regression tests; it is not a browser interface. The 16 historical redirect pages in root `frames/`, `orbits/`, `rpo/`, `time/`, and `practice/` are removed by explicit approval; current tool and study routes remain. Historic milestone reports retain their old paths and describe their own snapshots, not this architecture.
 
-The original-source changes (including reviewed test updates) are recorded with original and current hashes in `docs/approved-math-changes.json`. No existing tool, study or presentation files were altered by this integration pass. The earlier inertial rendezvous math-only correction is retained. The previous cache stop test now injects a failure at the prepared-stepper boundary rather than the superseded per-arc call boundary; stop assertions are unchanged.
+## Acceptance and deferred work
 
-## 5. Verification and adoption gates
-
-From the repository root (Node.js 22 recommended):
-
-```sh
-node --test --test-concurrency=1 _tests/*.test.js
-CONSTANTS=wgs84 node --test --test-concurrency=1 _tests/*.test.js
-node --test _tests/orbital-closure.test.js _tests/scientific-regression.test.js
-python _tests/reference.py --check
-```
-
-Windows PowerShell uses `$env:CONSTANTS='wgs84'` before the second command. The previously failing scientific tests are now mandatory, with no TODO exemption. Full-period closure tests use initial states generated from independent conic geometry and compare both position and velocity after signed periods. Independent fixtures remain in `_tests/`. Original tool snapshots are preserved; corrected snapshots and material changes are recorded separately. Hash tests verify approved source scope, not scientific correctness. Check the current verification report for executed results.
-
-Outstanding release gates: remaining application-specific mathematical migration and legacy cache policy reconciliation, real-browser interaction verification, continuous Cowell event detection, stricter multi-orbit accuracy, nine GMAT comparisons and observational ephemeris comparisons, exhaustive equation coverage/annotations and final PDF/LaTeX/GitHub rendering. This is a development snapshot, not the final website release.
-
-## 6. Future contributors
-
-Read `AGENTS.md`, `CONTRIBUTING.md`, this architecture, the module guides, `MATHEMATICS.md`, the module registry and the traceability records. Define the mathematical domain and independent references before implementation. Add focused functions with explicit inputs and units, register exports/dependencies/guide/tests, add numbered equations and matching comments, and run required scientific and protected-file tests. Never change visualization files without explicit authorization. Future conjunction assessment, multibody dynamics, orbit determination, launch, constellations, interplanetary, sensor and SATCOM modules are planned extension domains, not implemented features. Follow the same pattern without adding unnecessary frameworks.
+Model-availability restrictions are explicitly deferred; no change to supported tool choices is introduced here. Existing trajectory event handling, cache policy, near-equal-radius rendezvous timing, practice-specific approximations and embedded scientific display calculations require the next scientific audit. Full hosted visual/interaction acceptance is required before merging to `main`. Preserve existing UI layouts, styling, current tool URLs and mathematical model assumptions unless explicitly approved. Architecture is the stable target, not a claim that all future scientific work is finished.

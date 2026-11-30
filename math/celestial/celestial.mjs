@@ -54,3 +54,10 @@ export function sampleSunEarthMoon(epochs,options){
     if(!Array.isArray(epochs)||epochs.length>20000)throw new RangeError('Expected at most 20000 epochs');
     return Array.from(epochs,epoch=>sunEarthMoonGeometry(epoch,options));
 }
+
+/** Ideal mean Sun at uniform longitude, zero at March equinox; unit ECI direction. */
+export function uniformSunDirection(t,year,obliquity){
+    positive(year);finite(t);finite(obliquity);const l=TWO_PI*t/year;
+    // @eq CEL-006 — Equation (211)
+    return matVec(rotationX(obliquity),[Math.cos(l),Math.sin(l),0]);
+}

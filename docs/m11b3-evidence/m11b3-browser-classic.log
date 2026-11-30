@@ -1,0 +1,31 @@
+{
+  "chromium": "144.0.7559.96",
+  "classicLoader": "PASS",
+  "scriptCount": 15,
+  "toolAdapters": 12,
+  "result": {
+    "exports": 211,
+    "solvers": [
+      "PD78",
+      "RK4"
+    ],
+    "results": [
+      {
+        "profile": "course",
+        "positionDifferenceKm": 2.1106454958356545e-09,
+        "cwDifference": 0
+      },
+      {
+        "profile": "wgs84",
+        "positionDifferenceKm": 2.0930842413405813e-09,
+        "cwDifference": 0
+      }
+    ],
+    "lesson": 86164.09053899306,
+    "lessonModels": true
+  },
+  "html": {
+    "equationAnchors": 211,
+    "svgExpressions": 932
+  }
+}

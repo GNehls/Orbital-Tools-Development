@@ -37,6 +37,6 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 
 ## Verification
 
-- `_tests/foundations.test.js`
+- `tests/foundations.test.js`
 
-Run `node --test --test-concurrency=1 _tests/foundations.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.
+Run `node --test --test-concurrency=1 tests/foundations.test.js` from the repository root. Passing cases establish evidence within their documented domains, not universal accuracy.

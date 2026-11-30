@@ -34,3 +34,9 @@ export function earthRotation(epoch, dut1=0) {
     const rate=radians(k[1]+(2*k[2]*c+3*k[3]*c*c)/T.DAYS_PER_CENTURY)/T.DAY_S;
     return {theta,rate:finite(rate),dut1};
 }
+
+/** Uniform angular motion, unwrapped radians, no epoch or GMST inference. */
+export function advanceUniformAngle(theta0,omega,t){
+    // @eq GND-002 — Equation (171) (before reduction modulo 2pi)
+    return finite(finite(theta0)+finite(omega)*finite(t));
+}

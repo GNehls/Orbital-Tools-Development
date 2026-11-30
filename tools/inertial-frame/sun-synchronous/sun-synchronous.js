@@ -1,3 +1,5 @@
+import {getOrbitDisplay} from "../../../app/orbit-display.mjs";
+import {getSunSyncModel} from "./sun-synchronous-math.js";
 // A year of orbit-plane motion: a sun-synchronous orbit that turns with the mean Sun under J2,
 // compared with a polar orbit at the same altitude, whose plane J2 does not turn.
 (async function () {
@@ -8,19 +10,19 @@
     /* In sun-synchronous-math.js, section sunSync.                       */
     /* Constants follow the site settings (orbit-settings-panel.js).      */
     /* ================================================================== */
-    const OM = window.OrbitMath;   // its sections follow the constants setting
+    
     let {
         MU, RE, J2, YEAR_DAYS, DAY_S, SUN_RATE, D2R, R2D, wrap180, wrap360, wrap12, meanMotion,
         j2Factor, nodalRate, sunSyncCos, sunSyncInclination, sunRightAscension, raanAfter,
         nodeLocalTime, raanForNodeTime, circularOrbitPosition
-    } = OM.sunSync;
+    } = getSunSyncModel();
     // Read the math again after the constants setting changes.
     function rebindMath() {
         ({
             MU, RE, J2, YEAR_DAYS, DAY_S, SUN_RATE, D2R, R2D, wrap180, wrap360, wrap12, meanMotion,
             j2Factor, nodalRate, sunSyncCos, sunSyncInclination, sunRightAscension, raanAfter,
             nodeLocalTime, raanForNodeTime, circularOrbitPosition
-        } = OM.sunSync);
+        } = getSunSyncModel());
     }
 
     /* ================================================================== */
@@ -242,12 +244,12 @@
         if (el.textContent !== text) el.textContent = text;
     };
 
-    // The satellite is drawn from its r (OrbitMath.elements): a circular orbit of radius a, at
+    // The satellite is drawn from its r (canonical math.elements): a circular orbit of radius a, at
     // argument of latitude satelliteDeg, scaled down to the drawn radius.
     function placeOrbit(orbit, radius, satelliteDeg, a) {
         orbit.group.rotation.set(orbit.inc, 0, orbit.raanDeg * D2R);
         orbit.group.scale.setScalar(radius);
-        const { r } = OM.elements.rvFromElements({ a, e: 0, i: orbit.inc * R2D, raan: orbit.raanDeg, argp: 0, nu: satelliteDeg });
+        const { r } = getOrbitDisplay().rvFromElements({ a, e: 0, i: orbit.inc * R2D, raan: orbit.raanDeg, argp: 0, nu: satelliteDeg });
         const k = radius / a;
         orbit.satellite.position.set(r[0] * k, r[1] * k, r[2] * k);
         const node = circularOrbitPosition(radius, orbit.raanDeg, orbit.inc, 0);

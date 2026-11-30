@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "entryPoint": "math/index.mjs",
-  "scope": "Portable modules only; protected classic scripts and practice files are separate. Suggested future domains are documented in CONTRIBUTING.md; no future stubs.",
+  "scope": "Native scientific modules only; application composition resides in app/ and tools/.",
   "modules": [
     {
       "path": "math/foundations/vectors.mjs",
       "purpose": "Vector, matrix and angle operations",
       "dependencies": [],
       "tests": [
-        "_tests/foundations.test.js"
+        "tests/foundations.test.js"
       ],
       "equationIds": [
         "ANG-001",
@@ -35,7 +35,7 @@
         "math/foundations/vectors.mjs"
       ],
       "tests": [
-        "_tests/foundations.test.js"
+        "tests/foundations.test.js"
       ],
       "equationIds": [
         "NUM-001",
@@ -53,9 +53,13 @@
     {
       "path": "math/foundations/constants/profiles.mjs",
       "purpose": "Frozen constant profiles and gravitational parameter validation",
-      "dependencies": [],
+      "dependencies": [
+        "math/foundations/constants/profiles/course.mjs",
+        "math/foundations/constants/profiles/wgs84.mjs",
+        "math/foundations/constants/shared.mjs"
+      ],
       "tests": [
-        "_tests/foundations.test.js"
+        "tests/foundations.test.js"
       ],
       "equationIds": [],
       "guide": "math/foundations/constants/profiles.README.md",
@@ -69,9 +73,11 @@
         "math/foundations/vectors.mjs"
       ],
       "tests": [
-        "_tests/frames-elements.test.js"
+        "tests/frames-elements.test.js",
+        "tests/lesson-models.test.js"
       ],
       "equationIds": [
+        "GND-002",
         "TIM-001",
         "TIM-002",
         "TIM-003",
@@ -88,7 +94,8 @@
         "math/time/time.mjs"
       ],
       "tests": [
-        "_tests/frames-elements.test.js"
+        "tests/frames-elements.test.js",
+        "tests/lesson-models.test.js"
       ],
       "equationIds": [
         "FRM-004",
@@ -114,7 +121,8 @@
         "math/frames/frames.mjs"
       ],
       "tests": [
-        "_tests/frames-elements.test.js"
+        "tests/frames-elements.test.js",
+        "tests/lesson-models.test.js"
       ],
       "equationIds": [
         "COE-001",
@@ -127,7 +135,11 @@
         "COE-008",
         "COE-009",
         "COE-010",
-        "COE-011"
+        "COE-011",
+        "EDU-001",
+        "ELL-001",
+        "ELL-002",
+        "ELL-003"
       ],
       "guide": "math/orbital-elements/elements.README.md",
       "subsystem": "orbital-elements"
@@ -140,8 +152,10 @@
         "math/foundations/vectors.mjs"
       ],
       "tests": [
-        "_tests/kepler.test.js",
-        "_tests/orbital-closure.test.js"
+        "tests/kepler.test.js",
+        "tests/orbital-closure.test.js",
+        "tests/remaining-integration.test.js",
+        "tests/lesson-models.test.js"
       ],
       "equationIds": [
         "KEP-003",
@@ -159,7 +173,9 @@
         "KEP-015",
         "KEP-016",
         "KEP-017",
-        "KEP-018"
+        "KEP-018",
+        "RMO-009",
+        "RMO-010"
       ],
       "guide": "math/propagation/kepler.README.md",
       "subsystem": "propagation"
@@ -171,7 +187,8 @@
         "math/foundations/vectors.mjs"
       ],
       "tests": [
-        "_tests/cowell-integration.test.js"
+        "tests/cowell-integration.test.js",
+        "tests/remaining-integration.test.js"
       ],
       "equationIds": [
         "INT-003",
@@ -191,7 +208,8 @@
         "math/time/time.mjs"
       ],
       "tests": [
-        "_tests/cowell-integration.test.js"
+        "tests/cowell-integration.test.js",
+        "tests/remaining-integration.test.js"
       ],
       "equationIds": [
         "FOR-001",
@@ -221,8 +239,9 @@
         "math/time/time.mjs"
       ],
       "tests": [
-        "_tests/cowell-integration.test.js",
-        "_tests/orbital-closure.test.js"
+        "tests/cowell-integration.test.js",
+        "tests/orbital-closure.test.js",
+        "tests/remaining-integration.test.js"
       ],
       "equationIds": [
         "INT-007",
@@ -248,7 +267,8 @@
         "math/time/time.mjs"
       ],
       "tests": [
-        "_tests/propagation-services.test.js"
+        "tests/propagation-services.test.js",
+        "tests/remaining-integration.test.js"
       ],
       "equationIds": [
         "SVC-001",
@@ -271,7 +291,8 @@
         "math/foundations/vectors.mjs"
       ],
       "tests": [
-        "_tests/relative-dynamics.test.js"
+        "tests/relative-dynamics.test.js",
+        "tests/remaining-integration.test.js"
       ],
       "equationIds": [
         "CW-001",
@@ -298,7 +319,8 @@
         "math/relative-motion/cw.mjs"
       ],
       "tests": [
-        "_tests/relative-dynamics.test.js"
+        "tests/relative-dynamics.test.js",
+        "tests/remaining-integration.test.js"
       ],
       "equationIds": [
         "CW-010",
@@ -318,13 +340,14 @@
       "path": "math/relative-motion/rmoe.mjs",
       "purpose": "Relative motion elements and course mapping",
       "dependencies": [
-        "math/foundations/numerics.mjs",
         "math/foundations/vectors.mjs",
         "math/frames/frames.mjs",
+        "math/propagation/kepler.mjs",
         "math/relative-motion/cw.mjs"
       ],
       "tests": [
-        "_tests/nmc-targeting.test.js"
+        "tests/nmc-targeting.test.js",
+        "tests/remaining-integration.test.js"
       ],
       "equationIds": [
         "NMC-001",
@@ -337,8 +360,6 @@
         "RMO-006",
         "RMO-007",
         "RMO-008",
-        "RMO-009",
-        "RMO-010",
         "RMO-011",
         "RMO-012",
         "RMO-013",
@@ -358,7 +379,7 @@
         "math/foundations/vectors.mjs"
       ],
       "tests": [
-        "_tests/maneuvers.test.js"
+        "tests/maneuvers.test.js"
       ],
       "equationIds": [
         "PRP-001",
@@ -381,7 +402,9 @@
         "math/propulsion/propulsion.mjs"
       ],
       "tests": [
-        "_tests/maneuvers.test.js"
+        "tests/maneuvers.test.js",
+        "tests/remaining-integration.test.js",
+        "tests/lesson-models.test.js"
       ],
       "equationIds": [
         "MAN-001",
@@ -420,7 +443,9 @@
         "math/relative-motion/rmoe.mjs"
       ],
       "tests": [
-        "_tests/nmc-targeting.test.js"
+        "tests/nmc-targeting.test.js",
+        "tests/remaining-integration.test.js",
+        "tests/lesson-models.test.js"
       ],
       "equationIds": [
         "NMC-003",
@@ -449,10 +474,14 @@
         "math/foundations/constants/profiles.mjs",
         "math/foundations/vectors.mjs",
         "math/frames/frames.mjs",
-        "math/propagation/propagate.mjs"
+        "math/propagation/kepler.mjs",
+        "math/propagation/propagate.mjs",
+        "math/time/time.mjs"
       ],
       "tests": [
-        "_tests/supplementary.test.js"
+        "tests/supplementary.test.js",
+        "tests/remaining-integration.test.js",
+        "tests/lesson-models.test.js"
       ],
       "equationIds": [
         "GND-001",
@@ -474,14 +503,16 @@
         "math/time/time.mjs"
       ],
       "tests": [
-        "_tests/supplementary.test.js"
+        "tests/supplementary.test.js",
+        "tests/lesson-models.test.js"
       ],
       "equationIds": [
         "CEL-001",
         "CEL-002",
         "CEL-003",
         "CEL-004",
-        "CEL-005"
+        "CEL-005",
+        "CEL-006"
       ],
       "guide": "math/celestial/celestial.README.md",
       "subsystem": "celestial"
@@ -496,7 +527,8 @@
         "math/propagation/integrators.mjs"
       ],
       "tests": [
-        "_tests/supplementary.test.js"
+        "tests/supplementary.test.js",
+        "tests/remaining-integration.test.js"
       ],
       "equationIds": [
         "SEC-001",
@@ -521,6 +553,41 @@
       ],
       "guide": "math/secular/secular.README.md",
       "subsystem": "secular"
+    },
+    {
+      "path": "math/foundations/constants/shared.mjs",
+      "purpose": "Authoritative physical constant definitions and provenance",
+      "dependencies": [],
+      "tests": [
+        "tests/foundations.test.js"
+      ],
+      "equationIds": [],
+      "guide": "math/foundations/constants/shared.README.md",
+      "subsystem": "foundations"
+    },
+    {
+      "path": "math/foundations/constants/profiles/course.mjs",
+      "purpose": "Authoritative physical constant definitions and provenance",
+      "dependencies": [],
+      "tests": [
+        "tests/foundations.test.js"
+      ],
+      "equationIds": [],
+      "guide": "math/foundations/constants/profiles/course.README.md",
+      "subsystem": "foundations"
+    },
+    {
+      "path": "math/foundations/constants/profiles/wgs84.mjs",
+      "purpose": "Authoritative physical constant definitions and provenance",
+      "dependencies": [
+        "math/foundations/constants/shared.mjs"
+      ],
+      "tests": [
+        "tests/foundations.test.js"
+      ],
+      "equationIds": [],
+      "guide": "math/foundations/constants/profiles/wgs84.README.md",
+      "subsystem": "foundations"
     }
   ],
   "subsystems": [

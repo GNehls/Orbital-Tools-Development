@@ -1,3 +1,5 @@
+import {modelInputs} from "../../../app/model-inputs.mjs";
+import {getManeuverModel} from "./orbital-maneuvers-math.js";
 // Orbital Maneuvers Visualizer
 // Controller, UI event bindings, state management, equations rendering, and live budget.
 (async function () {
@@ -12,17 +14,17 @@
     /* In orbital-maneuvers-math.js, section maneuver.                      */
     /* Constants follow the site settings (orbit-settings-panel.js).      */
     /* ================================================================== */
-    const OM = window.OrbitMath;   // its sections follow the constants setting
+    
     let {
         MU, R_EARTH, D2R, solveHohmann, solveInclinationChange, solvePolarRaanChange, solveCombined,
         planeChangeDv, combinedBurnDv, solveCombinedOptions, solveManeuver
-    } = OM.maneuver;
+    } = getManeuverModel();
     // Read the math again after the constants setting changes.
     function rebindMath() {
         ({
             MU, R_EARTH, D2R, solveHohmann, solveInclinationChange, solvePolarRaanChange, solveCombined,
             planeChangeDv, combinedBurnDv, solveCombinedOptions, solveManeuver
-        } = OM.maneuver);
+        } = getManeuverModel());
     }
 
     /* ================================================================== */
@@ -182,7 +184,7 @@
             if (leoGeoBtn) {
                 leoGeoBtn.addEventListener('click', () => {
                     vals.R1 = 6678;
-                    vals.R2 = window.OrbitConstants.LESSON.rGeo;
+                    vals.R2 = modelInputs.LESSON.rGeo;
                     $('sl-r1').value = vals.R1;
                     $('sl-r2').value = vals.R2;
                     $('val-r1').textContent = fmtKm(vals.R1);

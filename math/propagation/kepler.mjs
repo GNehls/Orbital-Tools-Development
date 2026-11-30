@@ -1,5 +1,5 @@
 // Portable, explicit-mu two-body propagation. km, km/s, seconds; point-mass gravity.
-import {finite,norm,dot,cross,scale,add,unit,TWO_PI} from '../foundations/vectors.mjs';
+import {finite,norm,dot,cross,scale,add,unit,TWO_PI,wrapPi} from '../foundations/vectors.mjs';
 import {validateMu} from '../foundations/constants/profiles.mjs';
 const EPS=Number.EPSILON;
 function setup(r,v,dt,mu) {
@@ -135,4 +135,42 @@ export function propagateKepler(r,v,dt,mu,options={}) {
     const {A,radial}=setup(r,v,dt,mu);
     // @eq KEP-018 — Equation (65)
     return A>=1e-4&&!radial?propagateElliptical(r,v,dt,mu,options):propagateUniversal(r,v,dt,mu,options);
+}
+
+/** Scalar elliptic Kepler equation. Signed mean anomaly in radians; preserve whole revolutions.
+ * For very large angles the original binary64 phase resolution is a limiting factor. */
+export function solveEllipticAnomaly(M,e){
+    finite(M);validateEllipticEccentricity(e);
+    const m=wrapPi(M),target=Math.abs(m);
+    if(target===0||e===0)return M;
+    // @eq RMO-010 — Equation (121): monotonic Kepler equation, stable near E=0.
+    const evaluate=E=>[xMinusSin(E)+(1-e)*Math.sin(E)-target,(1-e)+2*e*Math.sin(E/2)**2];
+    const root=solveRoot(evaluate,0,Math.PI,Math.min(Math.PI,target+e*Math.sin(target)),target,128);
+    return finite(M-m+Math.sign(m)*root.x);
+}
+function validateEllipticEccentricity(e){if(!(finite(e)>=0&&e<1))throw new RangeError('Expected 0 <= e < 1');}
+/** Principal eccentric anomaly in radians. */
+export function ellipticEccentricFromTrue(nu,e){
+    finite(nu);validateEllipticEccentricity(e);
+    // @eq RMO-009 — Equation (120)
+    return Math.atan2(Math.sqrt((1-e)*(1+e))*Math.sin(nu),e+Math.cos(nu));
+}
+/** Principal mean anomaly in radians. */
+export function ellipticMeanFromTrue(nu,e){
+    const E=ellipticEccentricFromTrue(nu,e);
+    // @eq RMO-009 — Equation (120): algebraically E-e sin E.
+    return ellipticMeanFromEccentric(E,e);
+}
+/** True anomaly in radians, half-angle representation (equivalent modulo 2pi to Eq. 121). */
+export function ellipticTrueFromEccentric(E,e){
+    finite(E);validateEllipticEccentricity(e);
+    // @eq RMO-010 — Equation (121)
+    return 2*Math.atan2(Math.sqrt(1+e)*Math.sin(E/2),Math.sqrt(1-e)*Math.cos(E/2));
+}
+
+/** Unwrapped mean anomaly for a supplied eccentric anomaly; preserve full revolutions. */
+export function ellipticMeanFromEccentric(E,e){
+    finite(E);validateEllipticEccentricity(e);
+    // @eq RMO-009 — Equation (120)
+    return finite(xMinusSin(E)+(1-e)*Math.sin(E));
 }

@@ -13,7 +13,8 @@ Each module guide defines public functions, inputs and outputs, units, assumptio
 
 ## Verification
 
-- `_tests/nmc-targeting.test.js`
-- `_tests/relative-dynamics.test.js`
+- `tests/nmc-targeting.test.js`
+- `tests/relative-dynamics.test.js`
 
 Classic `.js` files, where present, are existing compatibility implementations and remain active until the production migration is verified.
+

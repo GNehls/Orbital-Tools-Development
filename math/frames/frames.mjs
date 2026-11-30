@@ -82,3 +82,16 @@ export function chaseFromRic(target,rho,rhoDot) {
     const d=inertialState(rho,rhoDot,Q,omega);
     return {r:add(target.r,d.r),v:add(target.v,d.v)};
 }
+
+/** Perifocal basis columns and ascending-node direction in inertial axes. */
+export function perifocalBasis(raan,i,argp){
+    const A=pqwToEciMatrix(raan,i,argp),[P,Q,W]=transpose(A);
+    return {P,Q,W,n:[Math.cos(raan),Math.sin(raan),0]};
+}
+/** Map two in-plane components through an explicitly supplied basis. */
+export function inPlaneVector(P,Q,u,v){return add(scale(P,u),scale(Q,v));}
+/** Circular-orbit position/direction from argument of latitude (km/rad). */
+export function circularOrbitGeometry(radius,i,raan,u){
+    finite(radius);finite(u);const {P,Q,W}=perifocalBasis(raan,i,0);
+    return {r:inPlaneVector(P,Q,radius*Math.cos(u),radius*Math.sin(u)),direction:inPlaneVector(P,Q,-Math.sin(u),Math.cos(u)),normal:W};
+}

@@ -21,7 +21,9 @@ To visit several waypoints, use the actual calculated arrival state as the initi
 
 <!-- @eq RMV-002 -->
 ```math
-t_j=\sum_{k<j}\tau_k,\qquad \Delta V=\sum_j\|\Delta\mathbf u_j\| \tag{151}
+t_j=\sum_{k\lt j}\tau_k,\qquad
+\Delta V=\sum_j\lVert\Delta\mathbf u_j\rVert
+\tag{151}
 ```
 
 **Implementation Reference — RMV-002, Equation (151).** `math/relative-motion/maneuvers.mjs::planCwWaypoints` (lines 21–31). Each coast interval tau is positive; the plan starts at elapsed time zero. Stops at a singular or inaccurate leg; does not overwrite achieved positions. Final arrival velocity matching is optional. **Status:** Confirmed Correct (stated mathematical and test scope).
@@ -55,7 +57,7 @@ A forced circle places N waypoints on a circle of radius b (km) in the R–I pla
 \vec{\rho}_j=[-b\cos(2\pi j/N),\ b\sin(2\pi j/N),\ 0]^T,\quad \tau=T_{lap}/N \tag{154}
 ```
 
-**Implementation Reference — RMV-005, Equation (154).** `math/relative-motion/maneuvers.mjs::forcedCwCircle` (lines 51–56). Requires at least three waypoints and positive radius and lap duration. Uses the periodic waypoint planner. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/relative-frame/burn-sandbox/burn-sandbox-math.js::forcedCircle` (lines 60–77).
+**Implementation Reference — RMV-005, Equation (154).** `math/relative-motion/maneuvers.mjs::forcedCwCircle` (lines 51–56). Requires at least three waypoints and positive radius and lap duration. Uses the periodic waypoint planner. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/relative-frame/burn-sandbox/burn-sandbox-math.js::forcedCircle` (lines 57–66).
 
 A teardrop hold is a special periodic path with a single waypoint. Find a departure velocity that returns to that same point after a specified coast duration, then repeat the departure velocity by burning at the waypoint. A particular time and position may not yield a unique CW solution.
 
@@ -64,7 +66,7 @@ A teardrop hold is a special periodic path with a single waypoint. Find a depart
 \vec{\rho}_f=\vec{\rho}_0,\qquad \Delta\mathbf u=\mathbf u_d-\mathbf u_a \tag{155}
 ```
 
-**Implementation Reference — RMV-006, Equation (155).** `math/relative-motion/maneuvers.mjs::teardropCwHold` (lines 57–60). Calls the periodic waypoint planner with one waypoint and one coast duration. Its shape depends on the initial point and chosen duration; the name does not imply a universal shape. **Status:** Confirmed Correct (stated mathematical and test scope). Related classic implementation: `tools/relative-frame/burn-sandbox/burn-sandbox-math.js::teardropHold` (lines 79–84).
+**Implementation Reference — RMV-006, Equation (155).** `math/relative-motion/maneuvers.mjs::teardropCwHold` (lines 57–60). Calls the periodic waypoint planner with one waypoint and one coast duration. Its shape depends on the initial point and chosen duration; the name does not imply a universal shape. **Status:** Confirmed Correct (stated mathematical and test scope). Related tool implementation: `tools/relative-frame/burn-sandbox/burn-sandbox-math.js::teardropHold` (lines 69–74).
 
 ### 13.4 Nonlinear replay of relative burn plans
 

@@ -1,8 +1,10 @@
 // Earth-centered ground tracks; radial projection (geocentric, not geodetic).
 import {finite,norm,unit,matVec,wrapPositive,wrapPi,TWO_PI} from '../foundations/vectors.mjs';
 import {earthFrame,rotationZ} from '../frames/frames.mjs';
+import {advanceUniformAngle} from '../time/time.mjs';
 
 import {validateMu} from '../foundations/constants/profiles.mjs';
+import {ellipticMeanFromTrue} from '../propagation/kepler.mjs';
 import {createPropagationService} from '../propagation/propagate.mjs';
 
 /** Earth-fixed direction and spherical sub-satellite coordinates, radians. */
@@ -17,7 +19,7 @@ export function groundTrackPoint(r,epoch,{dut1=0,rotationAngle}={}) {
 /** Constant-rate educational Earth model; angle at reference elapsed time zero. */
 export function uniformEarthAngle(theta0,omega,t){
     // @eq GND-002 — Equation (171)
-    return wrapPositive(finite(theta0)+finite(omega)*finite(t),TWO_PI);
+    return wrapPositive(advanceUniformAngle(theta0,omega,t),TWO_PI);
 }
 /** Elliptical orbit time since most recent ascending node, plus future node times. */
 export function groundTrackNodes({a,e,i,argp,nu},mu){
@@ -25,7 +27,7 @@ export function groundTrackNodes({a,e,i,argp,nu},mu){
     if(!(a>0)||e<0||e>=1||i<0||i>Math.PI)throw new RangeError('Expected an ellipse and physical inclination');
     if(Math.abs(Math.sin(i))<=32*Number.EPSILON)return {defined:false,reason:'equatorial'};
     // @eq GND-003 — Equation (172)
-    const M=f=>{const E=Math.atan2(Math.sqrt((1-e)*(1+e))*Math.sin(f),e+Math.cos(f));return E-e*Math.sin(E);};
+    const M=f=>ellipticMeanFromTrue(f,e);
     const n=Math.sqrt(mu/a)/a,P=TWO_PI/n,cur=M(nu),up=M(-argp),down=M(Math.PI-argp);
     const elapsed=wrapPositive(cur-up,TWO_PI)/n;
     return {defined:true,period:P,sinceAscending:elapsed,nextAscending:P-elapsed,nextDescending:(wrapPositive(down-cur,TWO_PI)||TWO_PI)/n,

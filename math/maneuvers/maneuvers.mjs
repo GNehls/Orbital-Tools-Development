@@ -67,10 +67,9 @@ export function hohmannTransfer(r1,r2,mu){
 export function coplanarRendezvous(rChase,rTarget,phase,mu){
     finite(phase);const h=hohmannTransfer(rChase,rTarget,mu),nc=h.v1/rChase,nt=h.v2/rTarget;
     // @eq MAN-010 — Equation (140)
-    const desired=wrapPositive(nt*h.time-Math.PI,TWO_PI),rate=nc-nt;
-    if(Math.abs(rate)<=32*Number.EPSILON*Math.max(nc,nt))return {status:'same-rate',wait:null,desired,transfer:h};
-    const wait=finite(wrapPositive(Math.sign(rate)*(desired-wrapPositive(phase,TWO_PI)),TWO_PI)/Math.abs(rate));
-    return {status:'planned',wait,desired,arrivalTime:finite(wait+h.time),transfer:h};
+    const q=rendezvousPhaseTiming(nc,nt,h.time,phase);
+    if(q.status==='same-rate')return {status:'same-rate',wait:null,desired:q.desired,transfer:h};
+    return {status:'planned',wait:q.wait,desired:q.desired,arrivalTime:finite(q.wait+h.time),transfer:h};
 }
 /** Same circular orbit, k complete phasing revolutions. Positive phase means chase ahead. */
 export function coorbitalPhasing(radius,phase,k,mu,{minRadius=0}={}){
@@ -170,4 +169,20 @@ export function planGaussImpulse(state,changes,mu,{maxDeltaV,pivotTolerance=1e-1
     const predicted=gaussVariation(state,dv,mu),jump=applyImpulse(state,dv,mu,{frame:'RIC'});
     const actual=Object.fromEntries(keys.map(k=>[k,['raan','argp','nu','i'].includes(k)&&jump.after[k]!=null?wrapPi(jump.after[k]-jump.before[k]):jump.after[k]==null?null:jump.after[k]-jump.before[k]]));
     return {status:'planned',dv,predicted,actual,jump};
+}
+
+/** Circular coplanar phase matching, radians and seconds. Rates positive; phase = chase minus target.
+ * Legacy time wrapping is provided only for reproducing the lesson's near-boundary policy;
+ * the default reduces phase before dividing to avoid adding a large synodic period. */
+export function rendezvousPhaseTiming(nc,nt,tof,phase,{rateTolerance=32*Number.EPSILON*Math.max(nc,nt),lessonTimeWrap=false}={}){
+    pos(nc);pos(nt);nonneg(tof);finite(phase);nonneg(rateTolerance);
+    // @eq MAN-010 — Equation (140)
+    const targetTravel=nt*tof,desired=wrapPositive(targetTravel-Math.PI,TWO_PI),rate=nc-nt;
+    const sameRate=lessonTimeWrap?Math.abs(rate)<rateTolerance:Math.abs(rate)<=rateTolerance;
+    if(sameRate||rate===0)return {status:'same-rate',desired,rate,targetTravel,synodicPeriod:Infinity,wait:null,rawWait:null,k:0};
+    const synodicPeriod=TWO_PI/Math.abs(rate),delta=desired-wrapPositive(phase,TWO_PI),rawWait=delta/rate;
+    let wait=lessonTimeWrap?((rawWait%synodicPeriod)+synodicPeriod)%synodicPeriod:wrapPositive(Math.sign(rate)*delta,TWO_PI)/Math.abs(rate);
+    if(lessonTimeWrap&&Math.abs(wait-synodicPeriod)<1e-4)wait=0;
+    const k=Math.round((wait*rate-delta)/TWO_PI);
+    return {status:'planned',desired,rate,targetTravel,synodicPeriod,wait:finite(wait),rawWait,k};
 }

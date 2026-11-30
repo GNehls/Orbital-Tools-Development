@@ -1,4 +1,4 @@
-[Previous chapter](chapter-16.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md)
+[Previous chapter](chapter-16.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-18.md)
 
 <!-- Generated from MATHEMATICS.md; edit the master, then regenerate. -->
 
@@ -15,7 +15,7 @@ Kepler's first law describes the conic shape in inverse-square gravity; a bound 
 \frac{dA}{dt}=\frac12\|\mathbf r\times\mathbf v\|=h/2,\qquad P^2=4\pi^2a^3/\mu \tag{198}
 ```
 
-**Implementation Reference — EDU-001, Equation (198).** `study/test-1-practice/test-1-law-matching.js::LAWS` (lines 18–68). Area rate in km²/s, period in s; law card text/formulas, not a new numerical method. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-001, Equation (198).** `math/orbital-elements/elements.mjs::ellipsePeriod` (lines 115–119). Shared mathematical operation. `study/test-1-practice/test-1-law-matching.js::LAWS` (lines 18–68). Area rate in km²/s, period in s; law card text/formulas, not a new numerical method. **Status:** Confirmed Correct (stated scope).
 
 Newton’s laws express the relation between force and motion. For constant mass the net applied force is mass times acceleration; interaction forces between two bodies are equal and opposite. In the force expression below, the unit direction points from the attracting body to the attracted body, so the gravitational force is inward. Masses are in kg, force in N when distance and G use SI units. The constant-mass form must not be used to describe variable-mass rocket dynamics without accounting for momentum carried by expelled mass.
 
@@ -145,4 +145,4 @@ Numerical grading compares the entered value with the answer calculated from the
 
 The practice verification regenerates seeded problems, reads the stated givens back from the problem text, independently computes answers, and checks grading behavior. The relative-motion tests also compare course calculations with independent matrix-exponential results. Repeated agreement between two JavaScript implementations is useful for regression checks but is not independent scientific evidence. The exercise generators select restricted physical domains and rounding conventions; their mathematics should not be used as a general-purpose propagator outside those domains.
 
-[Previous chapter](chapter-16.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md)
+[Previous chapter](chapter-16.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-18.md)

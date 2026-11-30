@@ -1,0 +1,474 @@
+TAP version 13
+# {"id":"CE-01","profile":"course","steps":969,"drKm":1.7691066017597533e-7,"dvKmS":6.063826706771312e-11}
+# {"id":"CE-01","profile":"wgs84","steps":969,"drKm":1.7701970080662262e-7,"dvKmS":6.069668531750981e-11}
+# {"id":"CE-02-forward","profile":"course","rho":[5.3290705182007514e-14,5.684341886080802e-14,100.00000000000001],"rhoDot":[-2.905256951852451e-14,3.033899899970022e-14,-1.6816059518968313e-14]}
+# {"id":"CE-02-inverse","profile":"course","drKm":0,"dvKmS":4.5262255476930977e-14}
+# {"id":"CE-02-forward","profile":"wgs84","rho":[5.3290705182007514e-14,5.684341886080802e-14,100.00000000000001],"rhoDot":[-8.486037879282675e-14,-5.048691770637853e-14,1.6030269715384794e-13]}
+# {"id":"CE-02-inverse","profile":"wgs84","drKm":0,"dvKmS":1.8822520907043023e-13}
+# {"id":"CE-03","profile":"course","expected":"circular","actual":"circular equatorial","a":7000.000000000001,"e":2.220446049250313e-16}
+# {"id":"CE-03","profile":"course","expected":"elliptical","actual":"elliptical equatorial","a":7990.252143694483,"e":0.12393252752054162}
+# {"id":"CE-03","profile":"course","expected":"parabolic","actual":"parabolic equatorial","a":null,"e":1.0000000000000004}
+# {"id":"CE-03","profile":"course","expected":"hyperbolic","actual":"hyperbolic equatorial","a":-13236.312751210728,"e":1.5288481869212185}
+# {"id":"CE-03","profile":"wgs84","expected":"circular","actual":"circular equatorial","a":6999.999999999999,"e":1.1102230246251565e-16}
+# {"id":"CE-03","profile":"wgs84","expected":"elliptical","actual":"elliptical equatorial","a":7990.252097403342,"e":0.1239325224450869}
+# {"id":"CE-03","profile":"wgs84","expected":"parabolic","actual":"parabolic equatorial","a":null,"e":1}
+# {"id":"CE-03","profile":"wgs84","expected":"hyperbolic","actual":"hyperbolic equatorial","a":-13236.313037031301,"e":1.5288481755014454}
+# {"id":"TEST-SVC-STOP","profile":"course","actualTime":37,"returnedTime":37,"stopped":{"t":37,"message":"Controlled forward integrator failure"}}
+# {"id":"TEST-SVC-STOP","profile":"course","oppositeStopped":false}
+# {"id":"TEST-SVC-STOP","profile":"wgs84","actualTime":37,"returnedTime":37,"stopped":{"t":37,"message":"Controlled forward integrator failure"}}
+# {"id":"TEST-SVC-STOP","profile":"wgs84","oppositeStopped":false}
+# {"id":"TEST-RENDEZVOUS-SNAP","profile":"course","missKm":216.94180590745097,"returnedKm":216.94180590745097}
+# {"id":"TEST-RENDEZVOUS-SNAP","profile":"wgs84","missKm":216.9411147603371,"returnedKm":216.9411147603371}
+# Subtest: KEP-001/KEP-002 course-circular-0
+ok 1 - KEP-001/KEP-002 course-circular-0
+  ---
+  duration_ms: 2.532096
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-0
+ok 2 - INT-002 course-circular-0
+  ---
+  duration_ms: 1.659346
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-1
+ok 3 - KEP-001/KEP-002 course-circular-1
+  ---
+  duration_ms: 0.355708
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-1
+ok 4 - INT-002 course-circular-1
+  ---
+  duration_ms: 1.402939
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-2
+ok 5 - KEP-001/KEP-002 course-circular-2
+  ---
+  duration_ms: 0.214874
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-2
+ok 6 - INT-002 course-circular-2
+  ---
+  duration_ms: 2.470942
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-circular-3
+ok 7 - KEP-001/KEP-002 course-circular-3
+  ---
+  duration_ms: 0.792747
+  type: 'test'
+  ...
+# Subtest: INT-002 course-circular-3
+ok 8 - INT-002 course-circular-3
+  ---
+  duration_ms: 3.643455
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-4
+ok 9 - KEP-001/KEP-002 course-example-4
+  ---
+  duration_ms: 0.50967
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-4
+ok 10 - INT-002 course-example-4
+  ---
+  duration_ms: 0.632445
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-5
+ok 11 - KEP-001/KEP-002 course-example-5
+  ---
+  duration_ms: 0.160913
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-5
+ok 12 - INT-002 course-example-5
+  ---
+  duration_ms: 0.52266
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-example-6
+ok 13 - KEP-001/KEP-002 course-example-6
+  ---
+  duration_ms: 0.221004
+  type: 'test'
+  ...
+# Subtest: INT-002 course-example-6
+ok 14 - INT-002 course-example-6
+  ---
+  duration_ms: 0.86695
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-high-e-7
+ok 15 - KEP-001/KEP-002 course-high-e-7
+  ---
+  duration_ms: 0.144598
+  type: 'test'
+  ...
+# Subtest: INT-002 course-high-e-7
+ok 16 - INT-002 course-high-e-7
+  ---
+  duration_ms: 1.513716
+  type: 'test'
+  ...
+# Subtest: TEST-RK4-HIGH-E course
+ok 17 - TEST-RK4-HIGH-E course
+  ---
+  duration_ms: 11.124345
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-parabolic-8
+ok 18 - KEP-001/KEP-002 course-parabolic-8
+  ---
+  duration_ms: 0.464832
+  type: 'test'
+  ...
+# Subtest: INT-002 course-parabolic-8
+ok 19 - INT-002 course-parabolic-8
+  ---
+  duration_ms: 0.700128
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-parabolic-9
+ok 20 - KEP-001/KEP-002 course-parabolic-9
+  ---
+  duration_ms: 0.098469
+  type: 'test'
+  ...
+# Subtest: INT-002 course-parabolic-9
+ok 21 - INT-002 course-parabolic-9
+  ---
+  duration_ms: 0.709592
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-hyperbolic-10
+ok 22 - KEP-001/KEP-002 course-hyperbolic-10
+  ---
+  duration_ms: 0.106701
+  type: 'test'
+  ...
+# Subtest: INT-002 course-hyperbolic-10
+ok 23 - INT-002 course-hyperbolic-10
+  ---
+  duration_ms: 0.773328
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-hyperbolic-11
+ok 24 - KEP-001/KEP-002 course-hyperbolic-11
+  ---
+  duration_ms: 0.149496
+  type: 'test'
+  ...
+# Subtest: INT-002 course-hyperbolic-11
+ok 25 - INT-002 course-hyperbolic-11
+  ---
+  duration_ms: 0.881232
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 course-radial-out-12
+ok 26 - KEP-001/KEP-002 course-radial-out-12
+  ---
+  duration_ms: 0.256807
+  type: 'test'
+  ...
+# Subtest: INT-002 course-radial-out-12
+ok 27 - INT-002 course-radial-out-12
+  ---
+  duration_ms: 0.233924
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-13
+ok 28 - KEP-001/KEP-002 wgs84-circular-13
+  ---
+  duration_ms: 0.088904
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-13
+ok 29 - INT-002 wgs84-circular-13
+  ---
+  duration_ms: 0.094803
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-14
+ok 30 - KEP-001/KEP-002 wgs84-circular-14
+  ---
+  duration_ms: 0.143247
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-14
+ok 31 - INT-002 wgs84-circular-14
+  ---
+  duration_ms: 0.194955
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-15
+ok 32 - KEP-001/KEP-002 wgs84-circular-15
+  ---
+  duration_ms: 0.067311
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-15
+ok 33 - INT-002 wgs84-circular-15
+  ---
+  duration_ms: 0.119501
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-16
+ok 34 - KEP-001/KEP-002 wgs84-circular-16
+  ---
+  duration_ms: 0.054913
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-16
+ok 35 - INT-002 wgs84-circular-16
+  ---
+  duration_ms: 0.513245
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-17
+ok 36 - KEP-001/KEP-002 wgs84-example-17
+  ---
+  duration_ms: 0.050065
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-17
+ok 37 - INT-002 wgs84-example-17
+  ---
+  duration_ms: 0.119541
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-18
+ok 38 - KEP-001/KEP-002 wgs84-example-18
+  ---
+  duration_ms: 0.050086
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-18
+ok 39 - INT-002 wgs84-example-18
+  ---
+  duration_ms: 0.150187
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-19
+ok 40 - KEP-001/KEP-002 wgs84-example-19
+  ---
+  duration_ms: 0.088083
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-19
+ok 41 - INT-002 wgs84-example-19
+  ---
+  duration_ms: 0.212221
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-high-e-20
+ok 42 - KEP-001/KEP-002 wgs84-high-e-20
+  ---
+  duration_ms: 0.069695
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-high-e-20
+ok 43 - INT-002 wgs84-high-e-20
+  ---
+  duration_ms: 0.37718
+  type: 'test'
+  ...
+# Subtest: TEST-RK4-HIGH-E wgs84
+ok 44 - TEST-RK4-HIGH-E wgs84
+  ---
+  duration_ms: 5.967405
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-parabolic-21
+ok 45 - KEP-001/KEP-002 wgs84-parabolic-21
+  ---
+  duration_ms: 0.128604
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-parabolic-21
+ok 46 - INT-002 wgs84-parabolic-21
+  ---
+  duration_ms: 0.908012
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-parabolic-22
+ok 47 - KEP-001/KEP-002 wgs84-parabolic-22
+  ---
+  duration_ms: 0.085419
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-parabolic-22
+ok 48 - INT-002 wgs84-parabolic-22
+  ---
+  duration_ms: 0.62885
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-hyperbolic-23
+ok 49 - KEP-001/KEP-002 wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.183517
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-hyperbolic-23
+ok 50 - INT-002 wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.759488
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-hyperbolic-24
+ok 51 - KEP-001/KEP-002 wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.1057
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-hyperbolic-24
+ok 52 - INT-002 wgs84-hyperbolic-24
+  ---
+  duration_ms: 1.468378
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-radial-out-25
+ok 53 - KEP-001/KEP-002 wgs84-radial-out-25
+  ---
+  duration_ms: 0.089675
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-radial-out-25
+ok 54 - INT-002 wgs84-radial-out-25
+  ---
+  duration_ms: 0.144549
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE forward course
+ok 55 - TEST-RIC-PERTURBED-RATE forward course
+  ---
+  duration_ms: 0.634318
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE inverse course
+ok 56 - TEST-RIC-PERTURBED-RATE inverse course
+  ---
+  duration_ms: 0.239152
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE forward wgs84
+ok 57 - TEST-RIC-PERTURBED-RATE forward wgs84
+  ---
+  duration_ms: 0.115314
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE inverse wgs84
+ok 58 - TEST-RIC-PERTURBED-RATE inverse wgs84
+  ---
+  duration_ms: 0.108564
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS course circular
+ok 59 - ORB-CLASS course circular
+  ---
+  duration_ms: 0.749472
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS course elliptical
+ok 60 - ORB-CLASS course elliptical
+  ---
+  duration_ms: 0.3441
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC course parabolic
+ok 61 - TEST-COE-CONIC course parabolic
+  ---
+  duration_ms: 0.349879
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC course hyperbolic
+ok 62 - TEST-COE-CONIC course hyperbolic
+  ---
+  duration_ms: 0.15206
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC course radial
+ok 63 - TEST-COE-CONIC course radial
+  ---
+  duration_ms: 0.33785
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS wgs84 circular
+ok 64 - ORB-CLASS wgs84 circular
+  ---
+  duration_ms: 0.140082
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS wgs84 elliptical
+ok 65 - ORB-CLASS wgs84 elliptical
+  ---
+  duration_ms: 0.107293
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC wgs84 parabolic
+ok 66 - TEST-COE-CONIC wgs84 parabolic
+  ---
+  duration_ms: 0.188195
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC wgs84 hyperbolic
+ok 67 - TEST-COE-CONIC wgs84 hyperbolic
+  ---
+  duration_ms: 0.179511
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC wgs84 radial
+ok 68 - TEST-COE-CONIC wgs84 radial
+  ---
+  duration_ms: 0.15911
+  type: 'test'
+  ...
+# Subtest: TEST-SVC-STOP course actual-time
+ok 69 - TEST-SVC-STOP course actual-time
+  ---
+  duration_ms: 2.203298
+  type: 'test'
+  ...
+# Subtest: TEST-SVC-STOP course opposite-direction
+ok 70 - TEST-SVC-STOP course opposite-direction
+  ---
+  duration_ms: 2.087574
+  type: 'test'
+  ...
+# Subtest: TEST-SVC-STOP wgs84 actual-time
+ok 71 - TEST-SVC-STOP wgs84 actual-time
+  ---
+  duration_ms: 0.494957
+  type: 'test'
+  ...
+# Subtest: TEST-SVC-STOP wgs84 opposite-direction
+ok 72 - TEST-SVC-STOP wgs84 opposite-direction
+  ---
+  duration_ms: 2.275878
+  type: 'test'
+  ...
+# Subtest: TEST-RENDEZVOUS-SNAP course
+ok 73 - TEST-RENDEZVOUS-SNAP course
+  ---
+  duration_ms: 14.252401
+  type: 'test'
+  ...
+# Subtest: TEST-RENDEZVOUS-SNAP wgs84
+ok 74 - TEST-RENDEZVOUS-SNAP wgs84
+  ---
+  duration_ms: 4.718998
+  type: 'test'
+  ...
+1..74
+# tests 74
+# suites 0
+# pass 74
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 173.778036

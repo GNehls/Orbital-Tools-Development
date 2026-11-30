@@ -1,0 +1,86 @@
+TAP version 13
+# ok    docs/mathematics/index.html has Cache-Control meta tag in head
+# ok    docs/mathematics/index.html does not contain static un-busted local script tags
+# ok    index.html has Cache-Control meta tag in head
+# ok    index.html does not contain static un-busted local script tags
+# ok    study/test-1-practice/index.html has Cache-Control meta tag in head
+# ok    study/test-1-practice/index.html does not contain static un-busted local script tags
+# ok    study/test-2-practice/index.html has Cache-Control meta tag in head
+# ok    study/test-2-practice/index.html does not contain static un-busted local script tags
+# ok    study-guides.html has Cache-Control meta tag in head
+# ok    study-guides.html does not contain static un-busted local script tags
+# ok    tests/views-check.html has Cache-Control meta tag in head
+# ok    tests/views-check.html does not contain static un-busted local script tags
+# ok    tools/_template/tool-template/index.html has Cache-Control meta tag in head
+# ok    tools/_template/tool-template/index.html does not contain static un-busted local script tags
+# ok    tools/frames-and-time/frame-observatory/index.html has Cache-Control meta tag in head
+# ok    tools/frames-and-time/frame-observatory/index.html does not contain static un-busted local script tags
+# ok    tools/frames-and-time/solar-sidereal-day/index.html has Cache-Control meta tag in head
+# ok    tools/frames-and-time/solar-sidereal-day/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/ground-track/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/ground-track/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/inertial-rendezvous/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/inertial-rendezvous/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/mechanical-energy/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/mechanical-energy/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbit-equation/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbit-equation/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbital-elements/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbital-elements/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbital-maneuvers/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbital-maneuvers/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/perturbations/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/perturbations/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/sun-synchronous/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/sun-synchronous/index.html does not contain static un-busted local script tags
+# ok    tools/relative-frame/burn-sandbox/index.html has Cache-Control meta tag in head
+# ok    tools/relative-frame/burn-sandbox/index.html does not contain static un-busted local script tags
+# ok    tools/relative-frame/relative-motion-explorer/index.html has Cache-Control meta tag in head
+# ok    tools/relative-frame/relative-motion-explorer/index.html does not contain static un-busted local script tags
+# ok    tools/_template/tool-template/index.html sets up cache-busting for all new pages
+# ok    tools/_template/README.md documents the cache-busting rule for new tools
+# ok    study/test-1-practice/index.html has native dependency loader and no legacy math scripts
+# ok    study/test-2-practice/index.html has native dependency loader and no legacy math scripts
+# ok    tools/_template/tool-template/index.html has native dependency loader and no legacy math scripts
+# ok    tools/frames-and-time/frame-observatory/index.html has native dependency loader and no legacy math scripts
+# ok    tools/frames-and-time/solar-sidereal-day/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/ground-track/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/inertial-rendezvous/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/mechanical-energy/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/orbit-equation/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/orbital-elements/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/orbital-maneuvers/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/perturbations/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/sun-synchronous/index.html has native dependency loader and no legacy math scripts
+# ok    tools/relative-frame/burn-sandbox/index.html has native dependency loader and no legacy math scripts
+# ok    tools/relative-frame/relative-motion-explorer/index.html has native dependency loader and no legacy math scripts
+# Cache busting verification: 55 passed, 0 failed
+# Subtest: tests/cache-busting.test.js
+ok 1 - tests/cache-busting.test.js
+  ---
+  duration_ms: 109.69813
+  type: 'test'
+  ...
+# 126 original files unchanged; 106 reviewed changes/moves/removals; 16 page-markup prefixes preserved.
+# Subtest: Original source integrity and explicitly reviewed integration changes
+ok 2 - Original source integrity and explicitly reviewed integration changes
+  ---
+  duration_ms: 14.832034
+  type: 'test'
+  ...
+# 222 requirement records and 211 draft equations checked; final manuscript/production integration remain open.
+# Subtest: Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments
+ok 3 - Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments
+  ---
+  duration_ms: 44.458966
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 118.366587
