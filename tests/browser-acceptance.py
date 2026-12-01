@@ -91,7 +91,38 @@ def main():
                         page.locator('input[name="orbit-constants"][value="otc"]').check()
                         require(state()['constants']=='otc', 'OTC selection')
                     if mode == 'relative':
-                        exact.check(); require(state()['ricModel']=='exact' and cowell.is_enabled(), 'Exact enables Cowell')
+                        exact.check()
+                    
+                        if 'relative-motion-explorer' in filename:
+                            dialog = page.locator('#choice-dialog')
+                            dialog.wait_for(state='visible')
+                    
+                            require(
+                                dialog.locator('#choice-title').inner_text()
+                                == 'RMOEs need the CW model',
+                                'Expected RMOE compatibility dialog'
+                            )
+                    
+                            dialog.get_by_role(
+                                'button', name='Use COEs', exact=True
+                            ).click()
+                    
+                            dialog.wait_for(state='hidden')
+                    
+                            require(
+                                page.evaluate(
+                                    'window.relativeMotionExplorer.state.mode'
+                                ) == 'coe',
+                                'COE input mode selected'
+                            )
+                    
+                            row['checks'].append('RMOE compatibility dialog')
+                    
+                        require(
+                            state()['ricModel'] == 'exact'
+                            and cowell.is_enabled(),
+                            'Exact enables Cowell'
+                        )
                     if mode in ('both','relative','site'):
                         cowell.check(); require(state()['propagator']=='cowell', 'Cowell selection')
                         solver=page.locator('#orbit-settings-solver')
