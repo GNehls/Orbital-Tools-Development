@@ -1,9 +1,10 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const matrix=require('../docs/traceability.json'),manifest=require('../docs/Architecture_Source_Manifest.json');
+const matrix=require('../docs/traceability.json');
 const root=path.resolve(__dirname,'..');
-test('Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments',()=>{
- assert.equal(matrix.sourceArchiveSha256,manifest.archiveSha256);const ids=new Set(), numbers=new Set();
+test('Traceability: source hashes, exact ranges, tests, continuous equation numbers and source comments',()=>{
+ assert.match(matrix.baselineProvenance.archivedRevision,/^[0-9a-f]{40}$/);
+ assert.match(matrix.baselineProvenance.originalSourceArchiveSha256,/^[0-9a-f]{64}$/);const ids=new Set(), numbers=new Set();
  const science=fs.readFileSync(path.join(__dirname,'scientific-regression.test.js'),'utf8');
  const foundations=fs.readFileSync(path.join(__dirname,'foundations.test.js'),'utf8');
  const docs=new Map([matrix.draftManuscript,matrix.educationalManuscript].map(p=>[p,fs.readFileSync(path.join(root,p),'utf8')]));

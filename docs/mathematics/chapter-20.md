@@ -4,7 +4,7 @@
 
 ## 20. Engineering application composition and final audit qualifications
 
-The canonical library is independent of the website. Application adapters select models, units, time grids and display conventions. These relationships affect the engineering visualizations even when they are not alternative force laws. The following groups retain permanent equation identifiers and document additional application-level behavior. Reference evidence in `docs/m12-evidence/application-probes.jsonl` is from actual execution. All source references are relative to the reconciled development snapshot and the authorized M12 corrections.
+The canonical library is independent of the website. Application adapters select models, units, time grids and display conventions. These relationships affect the engineering visualizations even when they are not alternative force laws. The following groups retain permanent equation identifiers and document additional application-level behavior. The independent application probes and their evidence are identified in [Verification](../VERIFICATION.md). Source references identify the current implementation and its registered hashes.
 
 ### 20.1 Sampling and display trajectory policies
 
@@ -147,7 +147,7 @@ For OTC the phase is −15°; the stable pair is 75° and −105°. WGS-84 phase
 
 ### 20.9 Verification scope and limitations
 
-The initial M12 audit reran both complete regression suites (759/759 each after reconciliation of the documentation-only integrity manifest), the strict scientific suite (74/74), independent reference generators and the 90 long-arc records. New application probes include 600 independent conic reconstructions and ten exact singular-reference cases. The WGS-84 marker discrepancy was corrected subsequently and tested by the added equilibrium regression suite. The user confirmed 15/15 automated offline pages at M11E; raw browser output was not supplied. Individual browser inspection and hosted acceptance remain deferred. The detailed findings, exact source inventory, and coverage matrix accompany this reference.
+The numerical verification record includes both physical-profile regression suites, 74 strict scientific checks, independent reference generators, 90 long-arc records, 600 independent conic reconstructions and ten exact singular-reference cases. The corrected WGS-84 marker and ideal maneuver continuity have dedicated regression tests. The owner reported 15/15 automated offline pages on an earlier revision; raw browser output was not supplied. Individual browser inspection and hosted acceptance remain deferred. See [Verification](../VERIFICATION.md) and [Known limitations](../KNOWN_LIMITATIONS.md) for evidence, open findings and the scope of acceptance.
 
 The canonical Sun and Moon series (Equations 80–81) retain their physical-accuracy/epoch limitations, independent of arithmetic verification. Relative-motion naming (Equation 127) is a heuristic. Fixed nominal GEO radius in the perturbation lesson is an approximation, not an exact profile-specific synchronous radius. The supplementary application audit below distinguishes equations, delegated calculations, display diagnostics and presentation geometry. Source inspection and registered references are not equivalent to independent runtime verification of every private branch.
 

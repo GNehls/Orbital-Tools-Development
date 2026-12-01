@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceArchiveSha256": "b7ba0d15a1dbbaadd2adabef19be73bb8a185cdb367cb3535cd3ce365517bd43",
-  "scope": "Engineering and separately scoped OTC educational relationships. Permanent IDs are stable; consecutive display numbers are local to each manuscript. Engineering (1)–(241); educational (E1)–(E6). Related caller locations remain in legacyImplementation for schema compatibility. See equation-number-crosswalk.csv for historical numbers.",
+  "scope": "Engineering and separately scoped OTC educational relationships. Permanent IDs are stable; consecutive display numbers are local to each manuscript. Engineering (1)–(241); educational (E1)–(E6). Related caller locations remain in legacyImplementation for schema compatibility. Historical equation-number mappings are preserved in the pinned archive revision.",
   "testFile": "tests/scientific-regression.test.js",
   "records": [
     {
@@ -24,7 +23,7 @@
         "tests": [
           "ORB-CLASS",
           "TEST-COE-CONIC",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Previously failing regression now passes under both constant profiles; verification limited to tested domains. Full integration and browser gate remain open."
@@ -51,10 +50,10 @@
         "tests": [
           "tests/elements-propagate.test.js",
           "tests/tool-baseline.js",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
-        "remaining": "M12 independent rotation and conic reconstruction: 300 cases per profile (elliptic, parabolic explicit p, hyperbolic); maximum errors 2.23e-12 km and 7.50e-15 km/s. Ten exact singular display-reference reconstructions. UI and near-singular display behavior not exhaustively verified."
+        "remaining": "independent rotation and conic reconstruction: 300 cases per profile (elliptic, parabolic explicit p, hyperbolic); maximum errors 2.23e-12 km and 7.50e-15 km/s. Ten exact singular display-reference reconstructions. UI and near-singular display behavior not exhaustively verified."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -78,10 +77,10 @@
         "tests": [
           "KEP-001/KEP-002",
           "tests/elements-propagate.test.js",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
-        "remaining": "M11E independent conic reference and 1–1000-revolution bound-arc comparisons pass for sampled domains; arbitrary extreme intervals and all failure modes are not exhaustively proven."
+        "remaining": "independent conic reference and 1–1000-revolution bound-arc comparisons pass for sampled domains; arbitrary extreme intervals and all failure modes are not exhaustively proven."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -122,10 +121,10 @@
       "verification": {
         "tests": [
           "KEP-001/KEP-002",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
-        "remaining": "M11E direct signed universal propagation against independent conic/radial reference cases and randomized near-parabolic cases passes; extreme intervals and nonconvergence outside tested domains remain limitations."
+        "remaining": "direct signed universal propagation against independent conic/radial reference cases and randomized near-parabolic cases passes; extreme intervals and nonconvergence outside tested domains remain limitations."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -202,11 +201,11 @@
         "tests": [
           "INT-002",
           "tests/cowell.test.js",
-          "tests/m11e-acceptance.test.js",
+          "tests/numerical-acceptance.test.js",
           "tests/cowell-integration.test.js"
         ],
         "status": "Confirmed Correct",
-        "remaining": "293 rooted-tree order conditions, M11E primary/embedded convergence, adaptive rejection and matched-force tests pass. This establishes numerical behavior on the stated scenarios, not arbitrary global error control."
+        "remaining": "293 rooted-tree order conditions, primary/embedded convergence, adaptive rejection and matched-force tests pass. This establishes numerical behavior on the stated scenarios, not arbitrary global error control."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -303,7 +302,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "VEC-001..006"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -345,7 +343,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "VEC-001..006"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -387,7 +384,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "VEC-001..006"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -429,7 +425,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "VEC-001..006"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -480,7 +475,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "VEC-001..006"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -522,7 +516,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "VEC-001..006"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -564,7 +557,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "MAT-001..004"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -593,7 +585,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "MAT-001..004"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -622,7 +613,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "MAT-001..004"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -651,7 +641,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "MAT-001..004"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -680,7 +669,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "ANG-001..003"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -731,7 +719,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "ANG-001..003"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -782,7 +769,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "ANG-001..003"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -835,7 +821,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "NUM-001..002"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -865,7 +850,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "NUM-001..002"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -895,7 +879,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "NUM-003..005"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -938,7 +921,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "NUM-003..005"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -981,7 +963,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "NUM-003..005"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "legacyImplementation": [
         {
@@ -1024,7 +1005,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "NUM-006..008"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -1054,7 +1034,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "NUM-006..008"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -1084,7 +1063,6 @@
         "remaining": "Selected portable-domain cases verified; final integration and full numerical envelope remain open.",
         "testSelector": "NUM-006..008"
       },
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "commentStatus": "Draft number present in portable implementation.",
       "manuscript": "MATHEMATICS.md"
@@ -1113,7 +1091,6 @@
         "remaining": "Numerical relationship verified; source attribution and force model are not yet fully audited.",
         "testSelector": "CON-002..004 derived"
       },
-      "stage": "M3 draft",
       "activation": "legacy-derived constant; portable snapshot",
       "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot.",
       "manuscript": "MATHEMATICS.md"
@@ -1142,7 +1119,6 @@
         "remaining": "Coefficient conversion verified; actual tesseral force and physical orientation still to audit.",
         "testSelector": "CON-002..004 derived"
       },
-      "stage": "M3 draft",
       "activation": "legacy-derived constant; portable snapshot",
       "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot.",
       "manuscript": "MATHEMATICS.md"
@@ -1171,7 +1147,6 @@
         "remaining": "Coefficient conversion verified; actual tesseral force and primary-source provenance still to audit.",
         "testSelector": "CON-002..004 derived"
       },
-      "stage": "M3 draft",
       "activation": "legacy-derived constant; portable snapshot",
       "commentStatus": "Deferred: legacy source remains frozen; no new formula in generated snapshot.",
       "manuscript": "MATHEMATICS.md"
@@ -1181,7 +1156,6 @@
       "title": "Explicit immutable constant profiles",
       "equationNumber": null,
       "equationLabel": null,
-      "stage": "M3 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1210,7 +1184,6 @@
       "title": "Julian date from explicit epoch",
       "equationNumber": 25,
       "equationLabel": "tim-001",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1250,7 +1223,6 @@
       "title": "Days and centuries from J2000",
       "equationNumber": 26,
       "equationLabel": "tim-002",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1290,7 +1262,6 @@
       "title": "GMST angle",
       "equationNumber": 27,
       "equationLabel": "tim-003",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1330,7 +1301,6 @@
       "title": "GMST angular rate",
       "equationNumber": 28,
       "equationLabel": "tim-004",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1358,7 +1328,6 @@
       "title": "Elementary right-handed rotations",
       "equationNumber": 29,
       "equationLabel": "frm-004",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1404,7 +1373,6 @@
       "title": "Perifocal to inertial rotation",
       "equationNumber": 30,
       "equationLabel": "frm-005",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1444,7 +1412,6 @@
       "title": "Inertial to rotating state",
       "equationNumber": 31,
       "equationLabel": "frm-006",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1484,7 +1451,6 @@
       "title": "Rotating to inertial state",
       "equationNumber": 32,
       "equationLabel": "frm-007",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1524,7 +1490,6 @@
       "title": "Earth-fixed frame",
       "equationNumber": 33,
       "equationLabel": "frm-008",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1590,7 +1555,6 @@
       "title": "RIC orthonormal basis",
       "equationNumber": 34,
       "equationLabel": "frm-009",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1639,7 +1603,6 @@
       "title": "General RIC angular velocity",
       "equationNumber": 35,
       "equationLabel": "frm-010",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1679,7 +1642,6 @@
       "title": "Inertial to relative RIC state",
       "equationNumber": 36,
       "equationLabel": "frm-011",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1719,7 +1681,6 @@
       "title": "RIC relative state to chase inertial state",
       "equationNumber": 37,
       "equationLabel": "frm-012",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1759,7 +1720,6 @@
       "title": "Specific angular momentum",
       "equationNumber": 38,
       "equationLabel": "coe-001",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1799,7 +1759,6 @@
       "title": "Specific mechanical energy",
       "equationNumber": 39,
       "equationLabel": "coe-002",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1849,7 +1808,6 @@
       "title": "Eccentricity vector and magnitude",
       "equationNumber": 40,
       "equationLabel": "coe-003",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1889,7 +1847,6 @@
       "title": "Semilatus rectum",
       "equationNumber": 41,
       "equationLabel": "coe-004",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1929,7 +1886,6 @@
       "title": "Energy scale, conic classification and semimajor axis",
       "equationNumber": 42,
       "equationLabel": "coe-005",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -1969,7 +1925,6 @@
       "title": "Oriented angle",
       "equationNumber": 43,
       "equationLabel": "coe-006",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2009,7 +1964,6 @@
       "title": "Node vector and inclination",
       "equationNumber": 44,
       "equationLabel": "coe-007",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2025,7 +1979,7 @@
       "verification": {
         "tests": [
           "tests/frames-elements.test.js",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
@@ -2050,7 +2004,6 @@
       "title": "Classical angle extraction",
       "equationNumber": 45,
       "equationLabel": "coe-008",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2066,7 +2019,7 @@
       "verification": {
         "tests": [
           "tests/frames-elements.test.js",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
@@ -2091,7 +2044,6 @@
       "title": "Polar radius and perifocal position",
       "equationNumber": 46,
       "equationLabel": "coe-009",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2117,7 +2069,7 @@
         "tests": [
           "tests/frames-elements.test.js",
           "tests/lesson-models.test.js",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Near asymptote, denominator cancellation is ill conditioned; only selected finite states tested."
@@ -2188,7 +2140,6 @@
       "title": "Perifocal velocity",
       "equationNumber": 47,
       "equationLabel": "coe-010",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2214,7 +2165,7 @@
         "tests": [
           "tests/frames-elements.test.js",
           "tests/lesson-models.test.js",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Production activation and final equation numbering remain open."
@@ -2258,7 +2209,6 @@
       "title": "Inertial reconstruction",
       "equationNumber": 48,
       "equationLabel": "coe-011",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2308,7 +2258,6 @@
       "title": "Proper rotation quality gate",
       "equationNumber": 49,
       "equationLabel": "frm-013",
-      "stage": "M4 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2336,7 +2285,6 @@
       "title": "Initial-state scaling and energy",
       "equationNumber": 50,
       "equationLabel": "kep-003",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2384,7 +2332,6 @@
       "title": "Signed bound period reduction",
       "equationNumber": 51,
       "equationLabel": "kep-004",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2423,7 +2370,6 @@
       "title": "Stable anomaly difference series",
       "equationNumber": 52,
       "equationLabel": "kep-005",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2452,7 +2398,6 @@
       "title": "Near-zero Stumpff series",
       "equationNumber": 53,
       "equationLabel": "kep-006",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2500,7 +2445,6 @@
       "title": "Stumpff closed forms",
       "equationNumber": 54,
       "equationLabel": "kep-007",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2548,7 +2492,6 @@
       "title": "Safeguarded Newton root acceptance",
       "equationNumber": 55,
       "equationLabel": "kep-008",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2596,7 +2539,6 @@
       "title": "Radial flight time",
       "equationNumber": 56,
       "equationLabel": "kep-009",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2625,7 +2567,6 @@
       "title": "Radial collision guard",
       "equationNumber": 57,
       "equationLabel": "kep-010",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2654,7 +2595,6 @@
       "title": "Initial eccentric anomaly components",
       "equationNumber": 58,
       "equationLabel": "kep-011",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2693,7 +2633,6 @@
       "title": "Elliptical difference-form root",
       "equationNumber": 59,
       "equationLabel": "kep-012",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2732,7 +2671,6 @@
       "title": "Elliptical Lagrange coefficients",
       "equationNumber": 60,
       "equationLabel": "kep-013",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2771,7 +2709,6 @@
       "title": "Lagrange state reconstruction",
       "equationNumber": 61,
       "equationLabel": "kep-014",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2828,7 +2765,6 @@
       "title": "Universal time equation and derivative",
       "equationNumber": 62,
       "equationLabel": "kep-015",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2867,7 +2803,6 @@
       "title": "Universal Lagrange coefficients",
       "equationNumber": 63,
       "equationLabel": "kep-016",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2906,7 +2841,6 @@
       "title": "Radial anomaly bracket cap",
       "equationNumber": 64,
       "equationLabel": "kep-017",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2935,7 +2869,6 @@
       "title": "Kepler method selection",
       "equationNumber": 65,
       "equationLabel": "kep-018",
-      "stage": "M5 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -2974,7 +2907,6 @@
       "title": "Cowell state derivative",
       "equationNumber": 66,
       "equationLabel": "int-007",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3014,7 +2946,6 @@
       "title": "Runge–Kutta stages",
       "equationNumber": 67,
       "equationLabel": "int-003",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3073,7 +3004,6 @@
       "title": "Runge–Kutta output and embedded difference",
       "equationNumber": 68,
       "equationLabel": "int-004",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3132,7 +3062,6 @@
       "title": "Component-scaled local error",
       "equationNumber": 69,
       "equationLabel": "int-005",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3191,7 +3120,6 @@
       "title": "PD78 step factor",
       "equationNumber": 70,
       "equationLabel": "int-006",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3250,7 +3178,6 @@
       "title": "Central gravitational acceleration",
       "equationNumber": 71,
       "equationLabel": "for-001",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3290,7 +3217,6 @@
       "title": "Legendre polynomials and their derivatives",
       "equationNumber": 72,
       "equationLabel": "for-002",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3330,7 +3256,6 @@
       "title": "Zonal gravitational acceleration",
       "equationNumber": 73,
       "equationLabel": "for-003",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3370,7 +3295,6 @@
       "title": "Sectoral gravity acceleration",
       "equationNumber": 74,
       "equationLabel": "for-004",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3419,7 +3343,6 @@
       "title": "Piecewise exponential density",
       "equationNumber": 75,
       "equationLabel": "for-005",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3459,7 +3382,6 @@
       "title": "Atmospheric drag acceleration",
       "equationNumber": 76,
       "equationLabel": "for-006",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3499,7 +3421,6 @@
       "title": "Third-body differential gravity",
       "equationNumber": 77,
       "equationLabel": "for-007",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3549,7 +3470,6 @@
       "title": "Cylindrical shadow condition",
       "equationNumber": 78,
       "equationLabel": "for-008",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3589,7 +3509,6 @@
       "title": "Solar radiation pressure acceleration",
       "equationNumber": 79,
       "equationLabel": "for-009",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3629,7 +3548,6 @@
       "title": "Approximate Sun ephemeris",
       "equationNumber": 80,
       "equationLabel": "for-010",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3678,7 +3596,6 @@
       "title": "Approximate Moon ephemeris",
       "equationNumber": 81,
       "equationLabel": "for-011",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3727,7 +3644,6 @@
       "title": "Total acceleration",
       "equationNumber": 82,
       "equationLabel": "for-012",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3767,7 +3683,6 @@
       "title": "Local motion timescale",
       "equationNumber": 83,
       "equationLabel": "int-008",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3807,7 +3722,6 @@
       "title": "Osculating periapsis timescale",
       "equationNumber": 84,
       "equationLabel": "int-009",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3847,7 +3761,6 @@
       "title": "Fixed RK4 step selection",
       "equationNumber": 85,
       "equationLabel": "int-010",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3887,7 +3800,6 @@
       "title": "Local step safeguards",
       "equationNumber": 86,
       "equationLabel": "int-011",
-      "stage": "M6 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3927,7 +3839,6 @@
       "title": "Local trajectory sampling interval",
       "equationNumber": 87,
       "equationLabel": "svc-001",
-      "stage": "M7 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -3966,7 +3877,6 @@
       "title": "Signed-time sample bracket",
       "equationNumber": 88,
       "equationLabel": "svc-002",
-      "stage": "M7 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -4006,7 +3916,6 @@
       "title": "Absolute state epoch",
       "equationNumber": 89,
       "equationLabel": "svc-003",
-      "stage": "M7 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -4045,7 +3954,6 @@
       "title": "Periapsis screening for spherical exclusion",
       "equationNumber": 90,
       "equationLabel": "svc-004",
-      "stage": "M7 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -4075,7 +3983,6 @@
       "title": "Conservative speed bound outside sphere",
       "equationNumber": 91,
       "equationLabel": "svc-005",
-      "stage": "M7 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -4105,7 +4012,6 @@
       "title": "Signed propagation interval",
       "equationNumber": 92,
       "equationLabel": "svc-006",
-      "stage": "M7 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -4144,7 +4050,6 @@
       "title": "Conservative analytical surface step",
       "equationNumber": 93,
       "equationLabel": "svc-007",
-      "stage": "M7 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -4173,7 +4078,6 @@
       "title": "Physical acceleration at interpolated state",
       "equationNumber": 94,
       "equationLabel": "svc-008",
-      "stage": "M7 draft",
       "activation": "inactive portable pilot",
       "implementation": [
         {
@@ -7502,7 +7406,7 @@
       "verification": {
         "tests": [
           "tests/supplementary.test.js",
-          "tests/m11e-acceptance.test.js"
+          "tests/numerical-acceptance.test.js"
         ],
         "status": "Confirmed Correct",
         "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
@@ -10381,7 +10285,10 @@
   "numbering": {
     "engineeringPrefix": "",
     "educationalPrefix": "E",
-    "scope": "per-manuscript",
-    "crosswalk": "docs/m12-evidence/equation-number-crosswalk.csv"
+    "scope": "per-manuscript"
+  },
+  "baselineProvenance": {
+    "archivedRevision": "ef7d3a223844460188271109166cb11790ae9d92",
+    "originalSourceArchiveSha256": "b7ba0d15a1dbbaadd2adabef19be73bb8a185cdb367cb3535cd3ce365517bd43"
   }
 }

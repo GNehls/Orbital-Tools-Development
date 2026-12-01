@@ -43,7 +43,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--chromium', help='Optional installed Chromium executable')
     ap.add_argument('--headed', action='store_true')
-    ap.add_argument('--output', type=Path, default=ROOT / 'm11e-local-acceptance')
+    ap.add_argument('--output', type=Path, default=ROOT / 'browser-acceptance-output')
     args = ap.parse_args()
     subprocess.run([sys.executable, str(ROOT / 'scripts/fetch_vendor.py'), '--verify-three'], check=True)
     args.output.mkdir(parents=True, exist_ok=True)

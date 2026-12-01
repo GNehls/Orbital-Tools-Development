@@ -41,5 +41,5 @@ node_modules/
 /*.patch
 
 # Local browser acceptance screenshots and logs
-/m11e-local-acceptance/
+/browser-acceptance-output/
 __pycache__/

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent M2 fixtures; no production JS imported. Run from any cwd.
+"""Independent numerical fixtures; no production JS imported. Run from any cwd.
 Use --check to verify stored fixtures against recalculation (numeric tolerance).
 """
 import argparse, json, platform

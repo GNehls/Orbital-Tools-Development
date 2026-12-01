@@ -89,4 +89,4 @@ This program is free software: you can redistribute it and/or modify it under th
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the [GNU General Public License](LICENSE) for more details.
 
-M11E scientific acceptance evidence and local offline browser procedure: [M11E acceptance](docs/M11E_ACCEPTANCE.md).
+[Verification](docs/VERIFICATION.md) · [Known limitations](docs/KNOWN_LIMITATIONS.md) · [Deployment](docs/DEPLOYMENT.md) · [Technical changelog](CHANGELOG.md).

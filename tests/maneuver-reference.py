@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent M9 fixtures: NumPy, SciPy, no JavaScript imports."""
+"""Independent maneuver fixtures: NumPy, SciPy, no JavaScript imports."""
 import argparse,json
 from pathlib import Path
 import numpy as np

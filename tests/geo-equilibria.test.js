@@ -1,4 +1,4 @@
-// M12: independent equilibrium and amplitude checks for both physical profiles.
+// independent equilibrium and amplitude checks for both physical profiles.
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const {getProfile}=require('../math/index.mjs');

@@ -37,4 +37,4 @@ for(const profile of ['otc','wgs84'])for(const [name,propagator,solver,j2] of [[
  compare(fixture.propagationModes[profile][name],clean({rect:m.exact.relativeStateSats(t,ch,600,'rectilinear'),curv:m.exact.relativeStateSats(t,ch,600,'curvilinear')}),profile+'.'+name);
 }
 assert.equal(globalThis.OrbitMath,undefined);assert.equal(globalThis.OrbitConstants,undefined);
-console.log(`${fixture.pages.length} page numerical baselines × 2 profiles and eight propagation cases verified; native imports. Historical classic-loader pilot no longer applies.`);
+console.log(`${fixture.pages.length} page numerical baselines × 2 profiles and eight propagation cases verified; native imports. `);

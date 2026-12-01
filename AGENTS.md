@@ -4,7 +4,7 @@ Read `ARCHITECTURE.md`, `MATHEMATICS.md`, the relevant module guide, `docs/modul
 
 Give every substantive engineering equation a permanent ID, verified source line references, units, assumptions, limitations, independent numerical tests and robust scientific comments. Update the engineering manuscript, registry and traceability hashes in the same change for engineering equations. Keep educational-only equations and grading outside MATHEMATICS.md. Preserve the original license, verified fixtures, UI design and existing URLs. Never silently change course approximations. Use `tests/` and do not relax numerical acceptance criteria. Only RK4 and PD78 are supported Cowell solvers. Model-availability controls are enforced by app/tool-capabilities.mjs; declare capabilities for every new tool.
 
-Run the commands in `CONTRIBUTING.md`; report any unverified item explicitly. Historical evidence is immutable.
+Run the commands in `CONTRIBUTING.md`; report any unverified item explicitly. Historical evidence is immutable; see the archive link in `docs/VERIFICATION.md`. Preserve open findings in `docs/KNOWN_LIMITATIONS.md` and maintain `CHANGELOG.md`. Do not add milestone-coded files or temporary update instructions to the permanent tree.
 
 Use the OTC Constants (`otc`) identifier for the current default profile; do not conflate constants with course mathematical models. Follow the configurable educational model extension contract in `ARCHITECTURE.md` for future variants. Apply the release acceptance policy in `docs/SCIENTIFIC_ACCEPTANCE.md`; independent analytical/numerical verification is required, but exhaustive external equation sourcing and independent human peer review are not release gates.
 

@@ -13,13 +13,14 @@ STRICT_SCIENCE=1 node --test tests/scientific-regression.test.js
 node tests/verify-constant-profiles.js
 python tests/reference.py --check
 node tests/render-math.js
-node docs/build-mathematics-chapters.js
-python docs/build-mathematics-html.py
+node scripts/build-mathematics-chapters.js
+python scripts/build-mathematics-html.py
 python tests/browser-foundations.py
+python tests/browser-acceptance.py
 python tests/browser-check.py --online
 ```
 
-Review any browser/CDN errors. Complete actual tool interaction and visual verification before merging. Keep original source manifest immutable; record each approved source change and new digest in the migration manifest. Do not regenerate golden scientific fixtures to hide regressions. Edit the master manuscript, not generated reading copies.
+Review any browser/CDN errors. Complete actual tool interaction and visual verification before merging. Keep archived evidence immutable. Record substantive changes in `CHANGELOG.md`, and update live implementation references and source hashes in `docs/traceability.json` when changing referenced scientific code. Do not regenerate golden scientific fixtures to hide regressions. Edit the master manuscript, not generated reading copies.
 
 Follow [Scientific acceptance](docs/SCIENTIFIC_ACCEPTANCE.md) for release qualification and the educational model extension contract in `ARCHITECTURE.md`.
 

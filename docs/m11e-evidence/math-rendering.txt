@@ -1,1 +1,0 @@
-MathJax 3.2.1: rendered 928/928 expressions (220 display, 708 inline)

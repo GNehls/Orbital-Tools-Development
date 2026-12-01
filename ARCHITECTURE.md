@@ -18,9 +18,10 @@ This is the native ECMAScript module (ESM) architecture for Orbital Tools. Scien
 | `tests/` | Regression, independent numerical references, browser and documentation checks | Development/verification only |
 | `scripts/` | Dependency and image maintenance utilities | Optional at runtime |
 | `vendor/` | Third-party dependencies and fonts; pinned Three.js module and license required for offline release | Required as used by pages |
-| `docs/` | Traceability, generated reading copies, historical audits/evidence | Documentation |
+| `docs/` | Permanent model, verification, deployment and limitations references; machine-readable traceability and generated reading copies | Required supporting documentation |
 | `index.html`, `study-guides.html` | Website entry points | Required |
-| `MATHEMATICS.md` | Authoritative mathematical manuscript; equation IDs are stable | Required for verification |
+| `MATHEMATICS.md`, `MATHEMATICS.tex` | Authoritative engineering manuscript and synchronized formal LaTeX source | Required for verification |
+| `CHANGELOG.md` | Technical baseline comparison and ongoing change history | Required |
 | `AGENTS.md`, `CONTRIBUTING.md` | Development rules | Required for consistent contributions |
 | `LICENSE` | Original license and attribution | Required |
 
@@ -87,15 +88,15 @@ Add a new profile in `math/foundations/constants/profiles/`, with stable ID, nam
 
 ## Removed infrastructure
 
-The old classic `math/index.js`, `common.js`, `settings.js`, constant scripts, element/time/propagation/relative scripts, generated classic bundle and registration mechanism are retired. No `lesson-models.mjs` library remains. The test-only fixture in `tests/load-math.js` groups explicit imports for regression tests; it is not a browser interface. The 16 historical redirect pages in root `frames/`, `orbits/`, `rpo/`, `time/`, and `practice/` are removed by explicit approval; current tool and study routes remain. Historic milestone reports retain their old paths and describe their own snapshots, not this architecture.
+The old classic `math/index.js`, `common.js`, `settings.js`, constant scripts, element/time/propagation/relative scripts, generated classic bundle and registration mechanism are retired. No `lesson-models.mjs` library remains. The test-only fixture in `tests/load-math.js` groups explicit imports for regression tests; it is not a browser interface. The 16 historical redirect pages in root `frames/`, `orbits/`, `rpo/`, `time/`, and `practice/` are removed by explicit approval; current tool and study routes remain. Historical records are preserved on the [archive branch](https://github.com/GNehls/Orbital-Tools-Development/tree/ef7d3a223844460188271109166cb11790ae9d92); they are not live dependencies.
 
 ## Acceptance and deferred work
 
-Model-availability restrictions are enforced by the M11D capability policy below. Existing trajectory event handling, cache policy, near-equal-radius rendezvous timing, practice-specific approximations and embedded scientific display calculations require the next scientific audit. Full hosted visual/interaction acceptance is required before merging to `main`. Preserve existing UI layouts, styling, current tool URLs and mathematical model assumptions unless explicitly approved. Architecture is the stable target, not a claim that all future scientific work is finished.
+The capability policy below enforces supported models. [Scientific acceptance](docs/SCIENTIFIC_ACCEPTANCE.md), [Verification](docs/VERIFICATION.md), and [Known limitations](docs/KNOWN_LIMITATIONS.md) govern qualification. Full hosted visual/interaction acceptance remains required before merging to `main`. Preserve existing UI layouts, styling, current tool URLs and mathematical model assumptions unless explicitly approved. Architecture is the stable target, not a claim that all future scientific work is finished.
 
 ## Scientific safeguards
 
-M11C retains the native architecture. Positive spherical exclusion radii trigger conservative Cowell trial refinement and interpolant checks; actual stopped time/state must not be replaced by requested time/state. The application uses this protection for drag-enabled Cowell trajectories. Course practice keeps the prescribed educational models. See `docs/M11C_SCIENTIFIC_AUDIT.md` for test scope and limitations. Tool-specific capability controls are enforced in M11D; M11E specifies pinned local Three.js vendoring and byte verification. See the acceptance report for completion status.
+Positive spherical exclusion radii trigger conservative Cowell trial refinement and interpolant checks; actual stopped time/state must not be replaced by requested time/state. The application uses this protection for drag-enabled Cowell trajectories. Course practice keeps the prescribed educational models. See [Verification](docs/VERIFICATION.md) for test scope and [Known limitations](docs/KNOWN_LIMITATIONS.md) for residual limitations. Tool-specific capability controls are enforced in `app/tool-capabilities.mjs`; local Three.js is pinned and verified by `scripts/fetch_vendor.py`.
 
 ## Future configurable educational mathematical models
 
@@ -106,10 +107,54 @@ Future course/instructor/learner customization must use explicit, immutable, ver
 The existing practice binding permits explicit constant injection, but the default practice problem scripts capture their selected solver and grading conventions. Future customization requires passing a validated model context into problem generation, solution steps, answers, grading and visualization together; those consumers must use the same revision. Persist the model/constant IDs and revisions with a generated problem, and include them in cache keys. Do not silently change an already generated problem when preferences change. Test equivalence to the default course and independently verify every new variant within its own stated assumptions. This is an extension contract, not an implemented user-facing editor or model selector.
 
 
-## Engineering and educational model boundary (M11D)
+## Engineering and educational model boundary
 
 All standalone visualization tools use engineering mathematics from `math/`. Valid analytical approximations (CW, averaged J2, ideal mean Sun, analytical transfers) remain engineering models with explicitly limited assumptions; an approximate model is not automatically a course model. The engineering settings store applies the route capability policy in `app/tool-capabilities.mjs` before returning effective settings or accepting edits/shared links. It preserves unrelated requested site preferences. New tools must opt in to supported capabilities. A tool may combine an analytical plan with separately identified numerical replay, but the replay does not validate the plan's assumptions or guarantee a successful maneuver.
 
 Practice and test-preparation applications are educational consumers. The current OTC educational model is independent of engineering settings, and practice imports the constant catalog directly. Future course models may select separately validated equation variants and constant sets. Course-bound visualizations within practice follow that educational model, not the standalone engineering tool settings. Do not import `study/` into standalone engineering tools or use course selections to change engineering functions. All share the canonical mathematical library, without duplicating identical equations.
 
-`MATHEMATICS.md` and its generated engineering HTML/LaTeX/PDF reading copies cover engineering equations only. Shared engineering equations remain even if originally introduced by practice work. Educational-only methods, grading and custom equations are not required in the engineering report. Preserve permanent IDs; equation display numbers must be continuous within each manuscript. The educational series uses E-prefixed numbers independent of the engineering series; the separate `docs/EDUCATIONAL_MATHEMATICS.md` retains previously documented OTC-specific relationships. `docs/traceability.json` explicitly distinguishes the two scopes. See `docs/M11D_MODEL_CAPABILITIES.md` for capability and acceptance requirements.
+`MATHEMATICS.md` and its generated engineering HTML/LaTeX/PDF reading copies cover engineering equations only. Shared engineering equations remain even if originally introduced by practice work. Educational-only methods, grading and custom equations are not required in the engineering report. Preserve permanent IDs; equation display numbers must be continuous within each manuscript. The educational series uses E-prefixed numbers independent of the engineering series; the separate `docs/EDUCATIONAL_MATHEMATICS.md` retains previously documented OTC-specific relationships. `docs/traceability.json` explicitly distinguishes the two scopes. See the supported-model table below and [Scientific acceptance](docs/SCIENTIFIC_ACCEPTANCE.md).
+
+## Supported tool options
+
+| Tool | Engineering model and assumptions | Propagation controls | Relative controls |
+|---|---|---|---|
+| Frame Observatory | Inertial and rotating axes, actual state velocities; spherical rotating Earth and approximate celestial geometry | Kepler or Cowell; supported force settings under Cowell | Fixed physical rectilinear RIC frame, not a CW trajectory selector |
+| Solar/Sidereal Day | Uniform mean-Sun geometry, mean solar day and tropical year; not a precision apparent-Sun ephemeris | None; profile-independent | None |
+| Orbit Equation | Bound conic geometry, inverse-square gravity and vis-viva | Two-body only | None |
+| Mechanical Energy | Bound central two-body motion; energy curves and trajectory use the same assumptions | Two-body only | None |
+| Orbital Elements | Fixed Keplerian classical-element geometry and state conversion; singular angles follow canonical conventions | Kepler two-body only | None |
+| Ground Track | Fixed two-body orbital plane and spherical Earth, uniform/profile Earth rate; start-date orientation uses the existing GMST model | Two-body only | None |
+| Orbital Maneuvers | Ideal analytical impulsive plans and Keplerian playback within each maneuver's circular/apsis/plane assumptions | Kepler two-body only | None |
+| Inertial Rendezvous | Ideal circular coplanar transfer/phasing plans; actual replay and residuals under Cowell. Worked-example geometry no longer overrides the selected physical constants | Kepler or Cowell replay; no guarantee of successful perturbed arrival | None |
+| Perturbations | Explicit secular, averaged, empirical and magnitude-estimate models with their own assumptions; not general Cowell trajectories | None | None |
+| Sun-Synchronous | Circular averaged J2 nodal model and mean Sun; feasible inclination must exist | None | None |
+| Relative Motion Explorer | CW linear model on circular target and small separation, or nonlinear difference of independently propagated states | Kepler for CW; Kepler or Cowell for exact difference | CW or exact; rectilinear CW, rectilinear/curvilinear exact; optional labeled CW comparison |
+| Burn Sandbox | CW impulsive planning on circular reference, or nonlinear replay under selected engineering forces; no automatic nonlinear guidance guarantee | Kepler for CW; Kepler or Cowell for exact difference | Same as explorer |
+| Template | Must explicitly declare applicable equations and capability policy before becoming a tool | None by default | None |
+
+OTC and WGS84 remain selectable in profile-dependent engineering tools. Only the existing supported RK4 and PD78 solvers and visible force settings are exposed; the existing hidden J3/J4 and old solver preference policy is unchanged. The mathematical API itself retains its documented force capability. The controls do not imply that every possible force-model combination is suitable for a real mission. Existing dynamic CW input guards and tool input limits remain. Approximate engineering models are retained when they are physically meaningful under stated assumptions; the engineering/education boundary is about selection and intended scope, not fidelity alone.
+
+## Permanent documentation map
+
+| Path | Ownership |
+|---|---|
+| `docs/EDUCATIONAL_MATHEMATICS.md` | Educational-only equation reference |
+| `docs/SCIENTIFIC_ACCEPTANCE.md` | Required scientific release gates and finite numerical budgets |
+| `docs/VERIFICATION.md` | Reproducible tests, evidence provenance and results |
+| `docs/KNOWN_LIMITATIONS.md` | Open scientific and application findings |
+| `docs/DEPLOYMENT.md` | Static hosting, dependencies and browser inspection |
+| `docs/module-registry.json` | Scientific module registry and declared dependencies |
+| `docs/traceability.json` | Permanent equation IDs, exact source locations/hashes, test links and statuses |
+| `docs/mathematics/` | Generated chapter Markdown and static HTML at stable public URLs |
+
+Build scripts live under `scripts/`; never edit generated reading copies directly. Detailed past audit reports, transient evidence and migration manifests are archived rather than mixed with live architecture. Keep the archive revision immutable.
+
+## Adding a new visualization
+
+1. Identify the physical model, reference frame, units, supported domain and failure conditions before implementing the scene. Locate the existing canonical functions using `math/index.mjs`, the module guides and `docs/module-registry.json`.
+2. If an equation is genuinely new, add it to the matching scientific subsystem, with explicit physical inputs and no DOM/settings dependency. Independently verify it, add a permanent equation ID and implementation reference, and update `MATHEMATICS.md`, `MATHEMATICS.tex`, `docs/traceability.json` and the module registry. Maintain continuous display numbering separately in each manuscript.
+3. Start from `tools/_template/tool-template/`. Keep page HTML, controller, tool-local mathematical composition and scene code separate where useful. Use `app/` for settings, time/units, force construction and trajectory services. Do not copy general equations into a scene or controller.
+4. Declare the new route in `app/tool-capabilities.mjs`; restrict settings to the actual physical model. Keep unsupported preferences from influencing the tool, including when restoring shared links.
+5. Bind visualization coordinates and readouts to the same computed states. Distinguish true frames, ideal plans, numerical replays and illustrative geometry. Three.js is a renderer, not the physics engine.
+6. Add reference tests for the new math and input boundaries, application checks for model selection and numerical readouts, and representative browser interactions. Run the documented checks and inspect the scene manually. Update the tool README, navigation, mathematical documentation and changelog.
