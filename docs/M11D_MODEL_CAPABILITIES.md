@@ -14,7 +14,7 @@ The native engineering settings store scopes requested site preferences through 
 | Solar/Sidereal Day | Uniform mean-Sun geometry, mean solar day and tropical year; not a precision apparent-Sun ephemeris | None; profile-independent | None |
 | Orbit Equation | Bound conic geometry, inverse-square gravity and vis-viva | Two-body only | None |
 | Mechanical Energy | Bound central two-body motion; energy curves and trajectory use the same assumptions | Two-body only | None |
-| Orbital Elements | Initial classical elements and osculating state conversion; singular angles follow canonical conventions | Kepler or Cowell | None |
+| Orbital Elements | Fixed Keplerian classical-element geometry and state conversion; singular angles follow canonical conventions | Kepler two-body only (M11E correction) | None |
 | Ground Track | Fixed two-body orbital plane and spherical Earth, uniform/profile Earth rate; start-date orientation uses the existing GMST model | Two-body only | None |
 | Orbital Maneuvers | Ideal analytical impulsive plans within each maneuver's circular/apsis/plane assumptions; numerical replay is a separate prediction under selected forces | Kepler or Cowell replay; not perturbed transfer optimization | None |
 | Inertial Rendezvous | Ideal circular coplanar transfer/phasing plans; actual replay and residuals under Cowell. Worked-example geometry no longer overrides the selected physical constants | Kepler or Cowell replay; no guarantee of successful perturbed arrival | None |
