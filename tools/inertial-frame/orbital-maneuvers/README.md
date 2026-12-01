@@ -1,6 +1,6 @@
 # Orbital Maneuvers
 
-Impulsive transfers and plane changes.
+Ideal impulsive transfers and plane changes. Both the analytical plan and animation use Keplerian two-body motion only. OTC and WGS-84 constant profiles remain selectable; Cowell, integrator and perturbation controls are unavailable. This is not a perturbed transfer or targeting tool.
 
 `index.html` defines the existing presentation and loads the native controller. 
 - `orbital-maneuvers-math.js`: tool-specific scientific composition using the canonical engine.

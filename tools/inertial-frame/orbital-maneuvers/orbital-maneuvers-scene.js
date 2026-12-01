@@ -857,7 +857,7 @@ import {getManeuverGeometryModel} from "./orbital-maneuvers-math.js";
 
         // The satellite on the transfer, from r and v: burn 1 leaves it at the start of the transfer
         // moving at v_tx1 along its path, and r and v are propagated for the share k of the flight
-        // time (canonical math.propagate, read live so it follows the settings).
+        // time (canonical Kepler two-body propagation, using the selected physical profile).
         function transferPropagated(d, k, out) {
             const m = d.model;
             if (!d.transferSat) {
@@ -867,8 +867,8 @@ import {getManeuverGeometryModel} from "./orbital-maneuvers-math.js";
                 d.transferSat = getTrajectory().satellite(r0, v0, 0);
                 d.transferTime = ellipsePeriod(a,getActiveProfile().mu)/2;
             }
-            // The propagator the settings choose (Kepler, or Cowell with its forces).
-            const { r } = getTrajectory().stateAt(d.transferSat, k * d.transferTime);
+            // Ideal transfer only: explicitly use Kepler, even if this scene is reused on another page.
+            const { r } = getTrajectory().kepler(d.transferSat.r, d.transferSat.v, k * d.transferTime);
             return out.set(r[0] / R_E, r[1] / R_E, r[2] / R_E);
         }
 

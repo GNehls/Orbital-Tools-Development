@@ -23,3 +23,4 @@
 - [19. Spherical surface protection and stable circular rendezvous timing](chapter-19.md)
 - [20. Engineering application composition and final audit qualifications](chapter-20.md)
 - [21. Supplementary semantic reconciliation](chapter-21.md)
+- [22. Source-first semantic review: replay, frame and display relationships](chapter-22.md)

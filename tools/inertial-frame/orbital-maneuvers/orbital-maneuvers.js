@@ -1138,8 +1138,8 @@ import {getManeuverModel} from "./orbital-maneuvers-math.js";
 
     // The model settings panel (../../assets/orbit-settings-panel.js): redraw on a settings change.
     if (window.OrbitSettingsPanel) window.OrbitSettingsPanel.registerPage({
-        // Shown in the settings panel when Cowell is chosen.
-        modelNote: "The Δv values are the two-body solutions. With Cowell, the transfer is flown under the chosen forces after burn 1, so it can arrive a little off the target orbit.",
+        // The capability policy enforces Keplerian two-body motion.
+        modelNote: "Ideal impulsive maneuvers use two-body motion for both planning and playback.",
         onSettingsChange() {
             rebindMath();
             updateAll();

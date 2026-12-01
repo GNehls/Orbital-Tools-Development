@@ -95,7 +95,7 @@ export function exteriorHermiteSegment(n0,n1,radius){
     const h=n1.t-n0.t,R=Math.hypot(...n0.r);if(!Number.isFinite(h)||h===0||!(R>radius))return false;
     const qx=n0.r[0]/R,qy=n0.r[1]/R,qz=n0.r[2]/R,projection=v=>v[0]*qx+v[1]*qy+v[2]*qz;
     const p0=R,p5=projection(n1.r),v0=h*projection(n0.v),v1=h*projection(n1.v),a0=h*h*projection(n0.a),a1=h*h*projection(n1.a);
-    // @eq EVT-001 — Equation (212)
+    // @eq EVT-001 — Equation (206)
     const b1=p0+v0/5,b2=p0+2*v0/5+a0/20,b3=p5-2*v1/5+a1/20,b4=p5-v1/5;
     const margin=64*Number.EPSILON*Math.max(radius,Math.abs(p0),Math.abs(b1),Math.abs(b2),Math.abs(b3),Math.abs(b4),Math.abs(p5));
     return Math.min(p0,b1,b2,b3,b4,p5)>radius+margin;

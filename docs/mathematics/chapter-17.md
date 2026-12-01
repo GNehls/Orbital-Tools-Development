@@ -4,7 +4,7 @@
 
 ## 17. Shared engineering relationships
 
-The following reusable relationships complement the state, ground-track and propulsion equations above. They are defined independently of any course syllabus or grading convention. Equation identifiers are permanent; the gaps in the numbering correspond to educational-only relationships documented separately.
+The following reusable relationships complement the state, ground-track and propulsion equations above. They are defined independently of any course syllabus or grading convention. Equation identifiers are permanent. Engineering display numbers are consecutive; educational-only relationships are documented and numbered separately.
 
 ### 17.1 Orbital period and swept area
 
@@ -23,10 +23,10 @@ At periapsis and apoapsis, vis-viva and the radius relationships give the speeds
 
 <!-- @eq EDU-005 -->
 ```math
-v_p=\sqrt{\mu(1+e)/r_p},\quad v_a=\sqrt{\mu(1-e)/r_a},\quad 1/a=2/r-v^2/\mu \tag{202}
+v_p=\sqrt{\mu(1+e)/r_p},\quad v_a=\sqrt{\mu(1-e)/r_a},\quad 1/a=2/r-v^2/\mu \tag{199}
 ```
 
-**Implementation Reference — EDU-005, Equation (202).** `math/orbital-elements/elements.mjs::apsisSpeed` (lines 129–134); `math/orbital-elements/elements.mjs::reciprocalSemimajorAxis` (lines 136–140). General conic handling is described in the elements chapter. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-005, Equation (199).** `math/orbital-elements/elements.mjs::apsisSpeed` (lines 129–134); `math/orbital-elements/elements.mjs::reciprocalSemimajorAxis` (lines 136–140). General conic handling is described in the elements chapter. **Status:** Confirmed Correct (stated scope).
 
 ### 17.3 Recovering eccentricity from elapsed time
 
@@ -34,10 +34,10 @@ For a bound ellipse, at true anomaly π/2 the eccentric anomaly is arccos(e). Ke
 
 <!-- @eq EDU-006 -->
 ```math
-t_{90}=\frac{P}{2\pi}(\arccos e-e\sqrt{1-e^2}) \tag{203}
+t_{90}=\frac{P}{2\pi}(\arccos e-e\sqrt{1-e^2}) \tag{200}
 ```
 
-**Implementation Reference — EDU-006, Equation (203).** `math/ground-track/ground-track.mjs::eccentricityFromQuarterAnomalyTime` (lines 54–63). Validated bracket, endpoints and bisection; default interval 0 ≤ e ≤ 0.95. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-006, Equation (200).** `math/ground-track/ground-track.mjs::eccentricityFromQuarterAnomalyTime` (lines 54–63). Validated bracket, endpoints and bisection; default interval 0 ≤ e ≤ 0.95. **Status:** Confirmed Correct (stated scope).
 
 ### 17.4 Inverse rocket equation
 
@@ -45,9 +45,9 @@ For the ideal rocket model of Section 14, the required mass ratio R_m, specific 
 
 <!-- @eq EDU-008 -->
 ```math
-R_m=\exp\left(\frac{1000\Delta V}{I_{sp}g_0}\right),\quad I_{sp}=\frac{1000\Delta V}{g_0\ln R_m},\quad m_i=m_fR_m,\quad m_f=m_i/R_m \tag{205}
+R_m=\exp\left(\frac{1000\Delta V}{I_{sp}g_0}\right),\quad I_{sp}=\frac{1000\Delta V}{g_0\ln R_m},\quad m_i=m_fR_m,\quad m_f=m_i/R_m \tag{201}
 ```
 
-**Implementation Reference — EDU-008, Equation (205).** `math/propulsion/propulsion.mjs::rocketMassRatio` (lines 26–31); `math/propulsion/propulsion.mjs::rocketFinalMass` (lines 33–40); `math/propulsion/propulsion.mjs::rocketInitialMass` (lines 42–46); `math/propulsion/propulsion.mjs::rocketSpecificImpulse` (lines 48–53). Positive masses and explicit reference gravity; stable evaluation near equal masses. **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — EDU-008, Equation (201).** `math/propulsion/propulsion.mjs::rocketMassRatio` (lines 26–31); `math/propulsion/propulsion.mjs::rocketFinalMass` (lines 33–40); `math/propulsion/propulsion.mjs::rocketInitialMass` (lines 42–46); `math/propulsion/propulsion.mjs::rocketSpecificImpulse` (lines 48–53). Positive masses and explicit reference gravity; stable evaluation near equal masses. **Status:** Confirmed Correct (stated scope).
 
 [Previous chapter](chapter-16.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-18.md)

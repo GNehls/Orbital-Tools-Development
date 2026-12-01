@@ -32,6 +32,21 @@ test('Orbital Elements always uses Kepler with no perturbations',()=>{
  assert.equal(s.constants,'wgs84');
  assert.deepEqual(permittedPatch(cap,raw,{propagator:'cowell',solver:'RK4',forces:{j2:true}}),{});
 });
+test('Orbital Maneuvers always uses ideal Kepler two-body motion',()=>{
+ const cap=capabilitiesForPath('/tools/inertial-frame/orbital-maneuvers/');
+ assert.equal(cap.propagation,'two-body');
+ for(const constants of ['otc','wgs84']){
+  const s=effectiveSettings(cap,{...raw,constants});
+  assert.equal(s.constants,constants);assert.equal(s.propagator,'kepler');assert.equal(anyForce(s),false);
+  assert.equal(cowellAvailable(cap,s),false);
+  assert.deepEqual(permittedPatch(cap,raw,{propagator:'cowell',solver:'RK4',forces:{j2:true}}),{});
+ }
+ // Check that the scene explicitly calls the analytical path rather than the selected stateAt dispatcher.
+ const src=fs.readFileSync(path.join(root,'tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js'),'utf8');
+ const transfer=src.slice(src.indexOf('function transferPropagated('),src.indexOf('function satelliteTransfer('));
+ assert.match(transfer,/getTrajectory\(\)\.kepler\(d\.transferSat\.r, d\.transferSat\.v, k \* d\.transferTime\)/);
+ assert.doesNotMatch(transfer,/\.stateAt\(/);
+});
 test('Engineering capability policy restricts propagation and RIC choices for every tool',()=>{
  for(const [id,cap] of Object.entries(TOOL_CAPABILITIES)){
   for(const ricModel of ['cw','exact']){

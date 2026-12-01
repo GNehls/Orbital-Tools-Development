@@ -71,7 +71,7 @@ export function stateFromElements({p,e,i,raan,argp,nu},mu) {
  * transfer drawing: a negative value means the reference point is apoapsis. */
 export function ellipseGeometry(a,e){
     finite(a);finite(e);if(!(a>0)||Math.abs(e)>=1)throw new RangeError('Expected a positive semimajor axis and |e| < 1');
-    // @eq ELL-001 — Equation (208)
+    // @eq ELL-001 — Equation (202)
     const p=finite(a*(1-e)*(1+e)),b=finite(a*Math.sqrt((1-e)*(1+e)));
     return {p,b,rp:finite(a*(1-Math.abs(e))),ra:finite(a*(1+Math.abs(e)))};
 }
@@ -89,7 +89,7 @@ export function planarPosition(r,nu){finite(r);finite(nu);return [finite(r*Math.
 /** Focus-centered PQW ellipse point at eccentric anomaly E, km. */
 export function ellipsePositionFromE(a,e,E){
     const {b}=ellipseGeometry(a,e);finite(E);
-    // @eq ELL-002 — Equation (209)
+    // @eq ELL-002 — Equation (203)
     return [finite(a*(Math.cos(E)-e)),finite(b*Math.sin(E)),0];
 }
 /** Perifocal velocity on a conic, km/s. */
@@ -101,7 +101,7 @@ export function conicVelocity(p,e,nu,mu){
 /** Vis-viva for a bound ellipse, km/s. */
 export function ellipticalSpeed(r,a,mu){
     validateMu(mu);finite(r);finite(a);if(!(r>0&&a>0&&r<=2*a))throw new RangeError('Radius outside bound energy domain');
-    // @eq ELL-003 — Equation (210)
+    // @eq ELL-003 — Equation (204)
     return finite(Math.sqrt(mu*(2/r-1/a)));
 }
 /** Circular speed, km/s. */
@@ -115,7 +115,7 @@ export function specificEnergies(r,v,mu){
 /** Specific mechanical energy of a bound ellipse. */
 export function ellipseEnergy(a,mu){
     validateMu(mu);if(!(finite(a)>0))throw new RangeError('Positive semimajor axis required');
-    // @eq ELL-003 — Equation (210)
+    // @eq ELL-003 — Equation (204)
     return finite(-mu/(2*a));
 }
 /** Kepler period in seconds, for any bound ellipse. */
@@ -129,13 +129,13 @@ export function ellipsePeriod(a,mu){
 export function apsisSpeed(kind,r,e,mu){
     validateMu(mu);finite(r);finite(e);
     if(!(r>0&&e>=0&&e<1)||!['perigee','apogee'].includes(kind))throw new RangeError('Expected a bound elliptical apsis');
-    // @eq EDU-005 — Equation (202)
+    // @eq EDU-005 — Equation (199)
     return finite(Math.sqrt(mu*(kind==='perigee'?1+e:1-e)/r));
 }
 /** Reciprocal semimajor axis, km^-1; zero for exact parabolic energy. */
 export function reciprocalSemimajorAxis(r,v,mu){
     validateMu(mu);finite(r);finite(v);if(!(r>0&&v>=0))throw new RangeError('Positive radius and nonnegative speed required');
-    // @eq EDU-005 — Equation (202)
+    // @eq EDU-005 — Equation (199)
     return finite(2/r-v*v/mu);
 }
 

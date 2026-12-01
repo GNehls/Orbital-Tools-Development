@@ -26,13 +26,13 @@ export function constantThrustEstimate(m0,mf,isp,g0,thrust){
 export function rocketMassRatio(dv,isp,g0){
     finite(dv);positive(isp,'specific impulse');positive(g0,'reference gravity');
     if(dv<0)throw new RangeError('Delta-v magnitude cannot be negative');
-    // @eq EDU-008 — Equation (205)
+    // @eq EDU-008 — Equation (201)
     return finite(Math.exp(1000*dv/(isp*g0)));
 }
 /** Ideal final mass [kg]; no feasibility claim for an unspecified dry mass. */
 export function rocketFinalMass(m0,dv,isp,g0){
     positive(m0,'initial mass');
-    // @eq EDU-008 — Equation (205)
+    // @eq EDU-008 — Equation (201)
     finite(dv);positive(isp,'specific impulse');positive(g0,'reference gravity');
     if(dv<0)throw new RangeError('Delta-v magnitude cannot be negative');
     // Evaluate reciprocal ratio directly rather than overflow exp(+q).
@@ -41,32 +41,32 @@ export function rocketFinalMass(m0,dv,isp,g0){
 /** Ideal initial mass [kg] required for final mass mf [kg]. */
 export function rocketInitialMass(mf,dv,isp,g0){
     positive(mf,'final mass');
-    // @eq EDU-008 — Equation (205)
+    // @eq EDU-008 — Equation (201)
     return finite(mf*rocketMassRatio(dv,isp,g0));
 }
 /** Required positive specific impulse [s] for prescribed positive dv [km/s]. */
 export function rocketSpecificImpulse(m0,mf,dv,g0){
     positive(m0,'initial mass');positive(mf,'final mass');positive(dv,'delta-v');positive(g0,'reference gravity');
     if(!(m0>mf))throw new RangeError('Initial mass must exceed final mass');
-    // @eq EDU-008 — Equation (205)
+    // @eq EDU-008 — Equation (201)
     return positive(1000*dv/(g0*(mf>m0/2?Math.log1p((m0-mf)/mf):Math.log(m0)-Math.log(mf))),'specific impulse');
 }
 /** Acceleration at the stated mass [km/s²], thrust [N], mass [kg]. */
 export function thrustAcceleration(thrust,mass){
     positive(thrust,'thrust');positive(mass,'mass');
-    // @eq EDU-009 — Equation (206)
+    // @eq EDU-009 — Equation (E5)
     return finite(thrust/mass/1000);
 }
 /** Course constant-ignition-acceleration duration [s], NOT mass-flow duration. */
 export function ignitionBurnDuration(dv,thrust,mass){
     finite(dv);if(dv<0)throw new RangeError('Delta-v magnitude cannot be negative');
-    // @eq EDU-009 — Equation (206)
+    // @eq EDU-009 — Equation (E5)
     return finite(dv/thrustAcceleration(thrust,mass));
 }
 /** Course constant-ignition-acceleration thrust [N], NOT a finite-thrust solution. */
 export function ignitionThrust(dv,duration,mass){
     finite(dv);positive(duration,'duration');positive(mass,'mass');
     if(dv<0)throw new RangeError('Delta-v magnitude cannot be negative');
-    // @eq EDU-009 — Equation (206)
+    // @eq EDU-009 — Equation (E5)
     return finite(1000*dv/duration*mass);
 }

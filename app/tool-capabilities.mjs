@@ -11,7 +11,7 @@ export const TOOL_CAPABILITIES = Object.freeze({
     'inertial-frame/mechanical-energy': engineering('two-body', false, true, 'The energy curves and orbit describe central two-body motion.'),
     'inertial-frame/orbit-equation': engineering('two-body', false, true, 'The conic and vis-viva equations describe two-body motion.'),
     'inertial-frame/orbital-elements': engineering('two-body', false, true, 'Classical element geometry and propagation use a fixed Keplerian two-body orbit.'),
-    'inertial-frame/orbital-maneuvers': engineering('both', false, true, 'Analytical two-body plan; Cowell is a separate propagated replay, not a perturbed transfer optimizer.'),
+    'inertial-frame/orbital-maneuvers': engineering('two-body', false, true, 'Ideal impulsive maneuvers use Keplerian two-body motion only; numerical perturbations do not apply.'),
     'inertial-frame/inertial-rendezvous': engineering('both', false, true, 'Analytical two-body plan; Cowell replays the impulses and reports arrival residuals.'),
     'inertial-frame/perturbations': engineering('none', false, true, 'Uses explicit averaged and approximate engineering perturbation models; the global propagator does not apply.'),
     'inertial-frame/sun-synchronous': engineering('none', false, true, 'Uses the circular, averaged J2 nodal model; the global propagator does not apply.'),

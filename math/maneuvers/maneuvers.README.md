@@ -10,7 +10,7 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Public functions and constants
 
-- `circularRendezvousTiming`: Stable differential circular mean motion and phase; no achieved-arrival certification. MAN-021, Equation (214).
+- `circularRendezvousTiming`: Stable differential circular mean motion and phase; no achieved-arrival certification. MAN-021, Equation (208).
 
 - `applyImpulse`
 - `gaussVariation`

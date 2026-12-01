@@ -54,7 +54,7 @@ export function createCowellStepper(options={}){
         const size=Math.min(nominal,eventCap),step=direction*size;
         if(!(size>0)||t+step===t)throw new RangeError('Step underflow');
         let res;
-        // @eq EVT-002 — Equation (213)
+        // @eq EVT-002 — Equation (207)
         // Trial stages below the sphere are not accepted physical states. Reduce the trial
         // and retain the last accepted exterior state; do not invent an impact epoch.
         const refine=()=>{if(Math.hypot(...y.slice(0,3))-minRadius<=surfaceTolerance||size<=Math.max(1e-9,16*Number.EPSILON*Math.abs(t))){const err=new RangeError('Minimum radius reached (conservative exterior stop)');err.lastState={t,r:y.slice(0,3),v:y.slice(3)};throw err;}eventCap=size/2;split=true;rejected++;};

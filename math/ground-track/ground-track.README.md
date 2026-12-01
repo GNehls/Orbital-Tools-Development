@@ -10,7 +10,7 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Public functions and constants
 
-- `eccentricityFromQuarterAnomalyTime`: Validated course bracket; boundary tolerance 1e-10 times period, with 60 bisections. EDU-006, Equation (203).
+- `eccentricityFromQuarterAnomalyTime`: Validated course bracket; boundary tolerance 1e-10 times period, with 60 bisections. EDU-006, Equation (200).
 
 - `groundTrackPoint`
 - `uniformEarthAngle`

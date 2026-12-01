@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceArchiveSha256": "b7ba0d15a1dbbaadd2adabef19be73bb8a185cdb367cb3535cd3ce365517bd43",
-  "scope": "Engineering equations and separately scoped OTC educational relationships. Permanent IDs and numbers are preserved; each record identifies its authoritative manuscript. Related caller locations remain in legacyImplementation for schema compatibility. M12 application policies and known marker discrepancy appended without changing existing IDs; uploaded snapshot SHA-256 recorded in docs/M12_AUDIT.md.",
+  "scope": "Engineering and separately scoped OTC educational relationships. Permanent IDs are stable; consecutive display numbers are local to each manuscript. Engineering (1)–(241); educational (E1)–(E6). Related caller locations remain in legacyImplementation for schema compatibility. See equation-number-crosswalk.csv for historical numbers.",
   "testFile": "tests/scientific-regression.test.js",
   "records": [
     {
@@ -813,7 +813,7 @@
             8,
             23
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 8
         },
         {
@@ -823,7 +823,7 @@
             28,
             31
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 8
         }
       ],
@@ -853,7 +853,7 @@
             8,
             31
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 8
         }
       ],
@@ -883,7 +883,7 @@
             37,
             45
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 37
         }
       ],
@@ -926,7 +926,7 @@
             46,
             50
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 37
         }
       ],
@@ -969,7 +969,7 @@
             42,
             56
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 37
         }
       ],
@@ -1012,7 +1012,7 @@
             62,
             74
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 62
         }
       ],
@@ -1042,7 +1042,7 @@
             75,
             81
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 62
         }
       ],
@@ -1072,7 +1072,7 @@
             82,
             86
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671",
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f",
           "declarationLine": 62
         }
       ],
@@ -1769,7 +1769,7 @@
             6,
             10
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -1809,7 +1809,7 @@
             6,
             12
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -1818,7 +1818,7 @@
             110,
             114
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -1859,7 +1859,7 @@
             6,
             14
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -1899,7 +1899,7 @@
             6,
             16
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -1939,7 +1939,7 @@
             6,
             24
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -1979,7 +1979,7 @@
             26,
             30
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -2019,7 +2019,7 @@
             33,
             39
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -2060,7 +2060,7 @@
             33,
             54
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -2101,7 +2101,7 @@
             56,
             68
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -2110,7 +2110,7 @@
             79,
             84
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -2198,7 +2198,7 @@
             56,
             68
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -2207,7 +2207,7 @@
             96,
             100
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -2268,7 +2268,7 @@
             56,
             68
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -2984,7 +2984,7 @@
             8,
             12
           ],
-          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+          "sha256": "d0e60a1cc0a8383f0c668670fb7b3044e2f55871ae843a9cc453538879c117fe"
         }
       ],
       "legacyImplementation": [
@@ -3151,7 +3151,7 @@
             25,
             82
           ],
-          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+          "sha256": "d0e60a1cc0a8383f0c668670fb7b3044e2f55871ae843a9cc453538879c117fe"
         }
       ],
       "legacyImplementation": [
@@ -3210,7 +3210,7 @@
             25,
             82
           ],
-          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+          "sha256": "d0e60a1cc0a8383f0c668670fb7b3044e2f55871ae843a9cc453538879c117fe"
         }
       ],
       "legacyImplementation": [
@@ -3530,7 +3530,7 @@
             167,
             169
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "verification": {
@@ -3777,7 +3777,7 @@
             13,
             17
           ],
-          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+          "sha256": "d0e60a1cc0a8383f0c668670fb7b3044e2f55871ae843a9cc453538879c117fe"
         }
       ],
       "legacyImplementation": [
@@ -3817,7 +3817,7 @@
             18,
             23
           ],
-          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+          "sha256": "d0e60a1cc0a8383f0c668670fb7b3044e2f55871ae843a9cc453538879c117fe"
         }
       ],
       "legacyImplementation": [
@@ -3857,7 +3857,7 @@
             25,
             82
           ],
-          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+          "sha256": "d0e60a1cc0a8383f0c668670fb7b3044e2f55871ae843a9cc453538879c117fe"
         }
       ],
       "legacyImplementation": [
@@ -3897,7 +3897,7 @@
             25,
             82
           ],
-          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+          "sha256": "d0e60a1cc0a8383f0c668670fb7b3044e2f55871ae843a9cc453538879c117fe"
         }
       ],
       "legacyImplementation": [
@@ -3956,7 +3956,7 @@
           "tests/propagation-services.test.js"
         ],
         "status": "Confirmed Correct",
-        "remaining": "Portable timescale only; the website uses the distinct radius-only Equation (215). Both are resolution policies, not global error bounds."
+        "remaining": "Portable timescale only; the website uses the distinct radius-only Equation (209). Both are resolution policies, not global error bounds."
       },
       "commentStatus": "Draft equation annotation in portable code.",
       "manuscript": "MATHEMATICS.md"
@@ -5408,7 +5408,7 @@
             38,
             42
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -5417,7 +5417,7 @@
             44,
             48
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "tools/inertial-frame/ground-track/ground-track-math.js",
@@ -5491,7 +5491,7 @@
             38,
             42
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "app/orbit-units.mjs",
@@ -5938,7 +5938,7 @@
             12,
             22
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -5964,7 +5964,7 @@
             12,
             22
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -5990,7 +5990,7 @@
             25,
             36
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6016,7 +6016,7 @@
             25,
             36
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6042,7 +6042,7 @@
             38,
             43
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6068,7 +6068,7 @@
             45,
             52
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6087,7 +6087,7 @@
             139,
             190
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6096,7 +6096,7 @@
             193,
             245
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -6114,7 +6114,7 @@
             53,
             57
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6143,7 +6143,7 @@
             139,
             190
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6152,7 +6152,7 @@
             193,
             245
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6161,7 +6161,7 @@
             248,
             276
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
@@ -6188,7 +6188,7 @@
             58,
             65
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6217,7 +6217,7 @@
             130,
             136
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6226,7 +6226,7 @@
             248,
             276
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6253,7 +6253,7 @@
             58,
             65
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6282,7 +6282,7 @@
             130,
             136
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -6291,7 +6291,7 @@
             248,
             276
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6318,7 +6318,7 @@
             67,
             73
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         },
         {
           "path": "math/maneuvers/maneuvers.mjs",
@@ -6327,7 +6327,7 @@
             177,
             189
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         },
         {
           "path": "math/maneuvers/maneuvers.mjs",
@@ -6336,7 +6336,7 @@
             195,
             202
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6366,7 +6366,7 @@
             503,
             608
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
@@ -6393,7 +6393,7 @@
             75,
             84
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6422,7 +6422,7 @@
             613,
             729
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -6440,7 +6440,7 @@
             75,
             84
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6469,7 +6469,7 @@
             613,
             729
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -6487,7 +6487,7 @@
             86,
             111
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6513,7 +6513,7 @@
             112,
             118
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6539,7 +6539,7 @@
             86,
             111
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6565,7 +6565,7 @@
             121,
             132
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6602,7 +6602,7 @@
             134,
             146
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6628,7 +6628,7 @@
             148,
             159
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6654,7 +6654,7 @@
             162,
             172
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -6886,7 +6886,7 @@
             4,
             9
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         }
       ],
       "verification": {
@@ -6923,7 +6923,7 @@
             10,
             17
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         }
       ],
       "verification": {
@@ -6960,7 +6960,7 @@
             18,
             23
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         }
       ],
       "verification": {
@@ -7294,7 +7294,7 @@
             11,
             18
           ],
-          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
+          "sha256": "34c284917fea7aa91b758ac72acde1e9732aab45ff054969cc3386ff1185203a"
         }
       ],
       "verification": {
@@ -7331,7 +7331,7 @@
             20,
             23
           ],
-          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
+          "sha256": "34c284917fea7aa91b758ac72acde1e9732aab45ff054969cc3386ff1185203a"
         },
         {
           "path": "math/time/time.mjs",
@@ -7387,7 +7387,7 @@
             25,
             35
           ],
-          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
+          "sha256": "34c284917fea7aa91b758ac72acde1e9732aab45ff054969cc3386ff1185203a"
         }
       ],
       "verification": {
@@ -7433,7 +7433,7 @@
             37,
             41
           ],
-          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
+          "sha256": "34c284917fea7aa91b758ac72acde1e9732aab45ff054969cc3386ff1185203a"
         }
       ],
       "verification": {
@@ -7459,7 +7459,7 @@
             10,
             15
           ],
-          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
+          "sha256": "e9ad37ba77265d471636c13a9f02db48a5daca31ca39006f9a7df7848e6595c8"
         }
       ],
       "verification": {
@@ -7496,7 +7496,7 @@
             17,
             21
           ],
-          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
+          "sha256": "e9ad37ba77265d471636c13a9f02db48a5daca31ca39006f9a7df7848e6595c8"
         }
       ],
       "verification": {
@@ -7523,7 +7523,7 @@
             25,
             32
           ],
-          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
+          "sha256": "e9ad37ba77265d471636c13a9f02db48a5daca31ca39006f9a7df7848e6595c8"
         },
         {
           "path": "math/celestial/celestial.mjs",
@@ -7532,7 +7532,7 @@
             23,
             23
           ],
-          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
+          "sha256": "e9ad37ba77265d471636c13a9f02db48a5daca31ca39006f9a7df7848e6595c8"
         }
       ],
       "verification": {
@@ -7558,7 +7558,7 @@
             36,
             52
           ],
-          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
+          "sha256": "e9ad37ba77265d471636c13a9f02db48a5daca31ca39006f9a7df7848e6595c8"
         }
       ],
       "verification": {
@@ -7584,7 +7584,7 @@
             36,
             52
           ],
-          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
+          "sha256": "e9ad37ba77265d471636c13a9f02db48a5daca31ca39006f9a7df7848e6595c8"
         }
       ],
       "verification": {
@@ -7630,7 +7630,7 @@
             113,
             118
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/sun-synchronous/sun-synchronous-math.js",
@@ -7695,7 +7695,7 @@
             124,
             127
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7771,7 +7771,7 @@
             34,
             36
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7809,7 +7809,7 @@
             62,
             66
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7847,7 +7847,7 @@
             70,
             90
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7885,7 +7885,7 @@
             135,
             135
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -7894,7 +7894,7 @@
             137,
             137
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -7903,7 +7903,7 @@
             136,
             136
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -7912,7 +7912,7 @@
             138,
             138
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -7921,7 +7921,7 @@
             162,
             162
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7959,7 +7959,7 @@
             141,
             144
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7997,7 +7997,7 @@
             153,
             155
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8035,7 +8035,7 @@
             157,
             160
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8072,7 +8072,7 @@
             174,
             176
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8110,7 +8110,7 @@
             184,
             187
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8148,7 +8148,7 @@
             191,
             194
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8185,7 +8185,7 @@
             172,
             172
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -8194,7 +8194,7 @@
             173,
             173
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8269,7 +8269,7 @@
             128,
             128
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8307,7 +8307,7 @@
             191,
             194
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8345,7 +8345,7 @@
             106,
             110
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8383,7 +8383,7 @@
             163,
             163
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8401,7 +8401,7 @@
             122,
             126
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8410,7 +8410,7 @@
             143,
             147
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -8440,7 +8440,7 @@
     {
       "id": "EDU-002",
       "title": "Newton law cards",
-      "equationNumber": 199,
+      "equationNumber": 1,
       "equationLabel": "EDU-002",
       "implementation": [
         {
@@ -8467,7 +8467,7 @@
     {
       "id": "EDU-003",
       "title": "Circular time of flight",
-      "equationNumber": 200,
+      "equationNumber": 2,
       "equationLabel": "EDU-003",
       "implementation": [
         {
@@ -8503,7 +8503,7 @@
     {
       "id": "EDU-004",
       "title": "Equivalent eccentricity vector",
-      "equationNumber": 201,
+      "equationNumber": 3,
       "equationLabel": "EDU-004",
       "implementation": [
         {
@@ -8513,7 +8513,7 @@
             70,
             114
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         }
       ],
       "verification": {
@@ -8530,7 +8530,7 @@
     {
       "id": "EDU-005",
       "title": "Apsis speeds and inverse vis-viva",
-      "equationNumber": 202,
+      "equationNumber": 199,
       "equationLabel": "EDU-005",
       "implementation": [
         {
@@ -8540,7 +8540,7 @@
             129,
             134
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8549,7 +8549,7 @@
             136,
             140
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -8571,7 +8571,7 @@
             118,
             118
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "study/test-1-practice/test-1-practice-math.js",
@@ -8580,14 +8580,14 @@
             119,
             119
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         }
       ]
     },
     {
       "id": "EDU-006",
       "title": "Eccentricity from quarter-true-anomaly time",
-      "equationNumber": 203,
+      "equationNumber": 200,
       "equationLabel": "EDU-006",
       "implementation": [
         {
@@ -8597,7 +8597,7 @@
             54,
             63
           ],
-          "sha256": "4de1346e59473b7954d4d0f2978e2904bafa20cf2cea225d4eb1de25c2501f3f"
+          "sha256": "34c284917fea7aa91b758ac72acde1e9732aab45ff054969cc3386ff1185203a"
         }
       ],
       "verification": {
@@ -8619,14 +8619,14 @@
             344,
             346
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         }
       ]
     },
     {
       "id": "EDU-007",
       "title": "Practice ground-track geometry",
-      "equationNumber": 204,
+      "equationNumber": 4,
       "equationLabel": "EDU-007",
       "implementation": [
         {
@@ -8636,7 +8636,7 @@
             361,
             375
           ],
-          "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+          "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
         },
         {
           "path": "study/test-1-practice/test-1-ground-track-problems.js",
@@ -8662,7 +8662,7 @@
     {
       "id": "EDU-008",
       "title": "Rocket equation rearrangements and fuel budget",
-      "equationNumber": 205,
+      "equationNumber": 201,
       "equationLabel": "EDU-008",
       "implementation": [
         {
@@ -8672,7 +8672,7 @@
             26,
             31
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         },
         {
           "path": "math/propulsion/propulsion.mjs",
@@ -8681,7 +8681,7 @@
             33,
             40
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         },
         {
           "path": "math/propulsion/propulsion.mjs",
@@ -8690,7 +8690,7 @@
             42,
             46
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         },
         {
           "path": "math/propulsion/propulsion.mjs",
@@ -8699,7 +8699,7 @@
             48,
             53
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         }
       ],
       "verification": {
@@ -8755,7 +8755,7 @@
     {
       "id": "EDU-009",
       "title": "Course constant-mass burn estimate",
-      "equationNumber": 206,
+      "equationNumber": 5,
       "equationLabel": "EDU-009",
       "implementation": [
         {
@@ -8792,7 +8792,7 @@
             55,
             59
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         },
         {
           "path": "math/propulsion/propulsion.mjs",
@@ -8801,7 +8801,7 @@
             61,
             65
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         },
         {
           "path": "math/propulsion/propulsion.mjs",
@@ -8810,7 +8810,7 @@
             67,
             72
           ],
-          "sha256": "a862121479f10b0c10b11d4e78521aa5021a0cc34f63ac616d84e1b1527e6124"
+          "sha256": "3c0ad514da15e57fead2d8b108606704610038f88f871dc12e20db95e7e648b4"
         }
       ],
       "verification": {
@@ -8828,7 +8828,7 @@
     {
       "id": "EDU-010",
       "title": "Numerical answer comparison",
-      "equationNumber": 207,
+      "equationNumber": 6,
       "equationLabel": "EDU-010",
       "implementation": [
         {
@@ -8874,7 +8874,7 @@
     {
       "id": "ELL-001",
       "title": "Ellipse geometry",
-      "equationNumber": 208,
+      "equationNumber": 202,
       "equationLabel": "ELL-001",
       "implementation": [
         {
@@ -8884,7 +8884,7 @@
             72,
             77
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -8900,7 +8900,7 @@
     {
       "id": "ELL-002",
       "title": "Focus-centered ellipse position",
-      "equationNumber": 209,
+      "equationNumber": 203,
       "equationLabel": "ELL-002",
       "implementation": [
         {
@@ -8910,7 +8910,7 @@
             90,
             94
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -8926,7 +8926,7 @@
     {
       "id": "ELL-003",
       "title": "Bound-orbit energy and speed",
-      "equationNumber": 210,
+      "equationNumber": 204,
       "equationLabel": "ELL-003",
       "implementation": [
         {
@@ -8936,7 +8936,7 @@
             116,
             120
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8945,7 +8945,7 @@
             102,
             106
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         },
         {
           "path": "math/orbital-elements/elements.mjs",
@@ -8954,7 +8954,7 @@
             108,
             108
           ],
-          "sha256": "190f398f9ad2bf661b1144e38a52c22d49e8be1bd782ca6e9b2fc43cdbd0e5da"
+          "sha256": "745b8b748369f80374bb1b14798834bf0b54b553a72f88c1cb7c71fd4f33539d"
         }
       ],
       "verification": {
@@ -8970,7 +8970,7 @@
     {
       "id": "CEL-006",
       "title": "Uniform mean Sun direction",
-      "equationNumber": 211,
+      "equationNumber": 205,
       "equationLabel": "CEL-006",
       "implementation": [
         {
@@ -8980,7 +8980,7 @@
             59,
             63
           ],
-          "sha256": "37ba5ca115426dc378a8434671d8b5dad570b046eb40391d424bbae087cb9355"
+          "sha256": "e9ad37ba77265d471636c13a9f02db48a5daca31ca39006f9a7df7848e6595c8"
         }
       ],
       "verification": {
@@ -8996,7 +8996,7 @@
     {
       "id": "EVT-001",
       "title": "Exterior Hermite segment certificate",
-      "equationNumber": 212,
+      "equationNumber": 206,
       "equationLabel": "EVT-001",
       "implementation": [
         {
@@ -9006,7 +9006,7 @@
             92,
             102
           ],
-          "sha256": "106cf0c7086d12e1ec18e5a40fad9659a68d60c0cebcc0c535cf3042f787d671"
+          "sha256": "d2df46b2d01b7b17b3ca9b29e03f3bee2bb861d94542b3102aa359ec83f2829f"
         }
       ],
       "verification": {
@@ -9022,7 +9022,7 @@
     {
       "id": "EVT-002",
       "title": "Conservative spherical surface refinement",
-      "equationNumber": 213,
+      "equationNumber": 207,
       "equationLabel": "EVT-002",
       "implementation": [
         {
@@ -9032,7 +9032,7 @@
             25,
             82
           ],
-          "sha256": "8d0d51b209b1065a54d9d08591e57b7e7f4049cec7c211f88e2c0a358dd2d8ea"
+          "sha256": "d0e60a1cc0a8383f0c668670fb7b3044e2f55871ae843a9cc453538879c117fe"
         }
       ],
       "verification": {
@@ -9048,7 +9048,7 @@
     {
       "id": "MAN-021",
       "title": "Cancellation-resistant circular rendezvous timing",
-      "equationNumber": 214,
+      "equationNumber": 208,
       "equationLabel": "MAN-021",
       "implementation": [
         {
@@ -9058,7 +9058,7 @@
             195,
             202
           ],
-          "sha256": "d0a23f75458cd4d51afe6ee21b2a050a6f62bfd9b7853a56c1628619d9acf09f"
+          "sha256": "7ad8c7899cc92ed0b59346b812e8dc6910d2a60d6773001f8abcc4cdd14005c4"
         }
       ],
       "verification": {
@@ -9074,7 +9074,7 @@
     {
       "id": "APP-001",
       "title": "Website trajectory cache interval",
-      "equationNumber": 215,
+      "equationNumber": 209,
       "equationLabel": "APP-001",
       "implementation": [
         {
@@ -9100,7 +9100,7 @@
     {
       "id": "APP-002",
       "title": "Reference-angle substitutes",
-      "equationNumber": 216,
+      "equationNumber": 210,
       "equationLabel": "APP-002",
       "implementation": [
         {
@@ -9135,7 +9135,7 @@
     {
       "id": "APP-003",
       "title": "Projected angle of a displayed orbit",
-      "equationNumber": 217,
+      "equationNumber": 211,
       "equationLabel": "APP-003",
       "implementation": [
         {
@@ -9168,7 +9168,7 @@
     {
       "id": "APP-004",
       "title": "Ground-track signed time and node window",
-      "equationNumber": 218,
+      "equationNumber": 212,
       "equationLabel": "APP-004",
       "implementation": [
         {
@@ -9203,7 +9203,7 @@
     {
       "id": "APP-005",
       "title": "Ground-track rendering grid",
-      "equationNumber": 219,
+      "equationNumber": 213,
       "equationLabel": "APP-005",
       "implementation": [
         {
@@ -9236,7 +9236,7 @@
     {
       "id": "APP-006",
       "title": "Circular node and pole burn timing",
-      "equationNumber": 220,
+      "equationNumber": 214,
       "equationLabel": "APP-006",
       "implementation": [
         {
@@ -9271,7 +9271,7 @@
     {
       "id": "APP-007",
       "title": "Signed transfer ellipse and animation time",
-      "equationNumber": 221,
+      "equationNumber": 215,
       "equationLabel": "APP-007",
       "implementation": [
         {
@@ -9306,7 +9306,7 @@
     {
       "id": "APP-008",
       "title": "Separate plane-change comparison",
-      "equationNumber": 222,
+      "equationNumber": 216,
       "equationLabel": "APP-008",
       "implementation": [
         {
@@ -9341,7 +9341,7 @@
     {
       "id": "APP-009",
       "title": "Averaged decay display policy",
-      "equationNumber": 223,
+      "equationNumber": 217,
       "equationLabel": "APP-009",
       "implementation": [
         {
@@ -9351,7 +9351,7 @@
             62,
             66
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -9360,7 +9360,7 @@
             70,
             90
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -9369,7 +9369,7 @@
             92,
             103
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "verification": {
@@ -9385,7 +9385,7 @@
     {
       "id": "APP-010",
       "title": "CW coast stopping policy",
-      "equationNumber": 224,
+      "equationNumber": 218,
       "equationLabel": "APP-010",
       "implementation": [
         {
@@ -9420,7 +9420,7 @@
     {
       "id": "APP-011",
       "title": "Active-profile tesseral equilibrium display and amplitude",
-      "equationNumber": 225,
+      "equationNumber": 219,
       "equationLabel": "APP-011",
       "implementation": [
         {
@@ -9430,7 +9430,7 @@
             131,
             138
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -9439,7 +9439,7 @@
             146,
             152
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -9448,7 +9448,7 @@
             156,
             160
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations.js",
@@ -9503,7 +9503,7 @@
     {
       "id": "APP-012",
       "title": "Explicit Runge–Kutta tableau consistency",
-      "equationNumber": 226,
+      "equationNumber": 220,
       "equationLabel": "APP-012",
       "implementation": [
         {
@@ -9529,7 +9529,7 @@
     {
       "id": "APP-013",
       "title": "Julian-date inverse in application adapters",
-      "equationNumber": 227,
+      "equationNumber": 221,
       "equationLabel": "APP-013",
       "implementation": [
         {
@@ -9564,7 +9564,7 @@
     {
       "id": "APP-014",
       "title": "Application RK4 step cap",
-      "equationNumber": 228,
+      "equationNumber": 222,
       "equationLabel": "APP-014",
       "implementation": [
         {
@@ -9599,7 +9599,7 @@
     {
       "id": "APP-015",
       "title": "RIC frame radial-rate suppression",
-      "equationNumber": 229,
+      "equationNumber": 223,
       "equationLabel": "APP-015",
       "implementation": [
         {
@@ -9625,7 +9625,7 @@
     {
       "id": "APP-016",
       "title": "Near-circular display conic basis",
-      "equationNumber": 230,
+      "equationNumber": 224,
       "equationLabel": "APP-016",
       "implementation": [
         {
@@ -9651,7 +9651,7 @@
     {
       "id": "APP-017",
       "title": "Frame Observatory initial scenario",
-      "equationNumber": 231,
+      "equationNumber": 225,
       "equationLabel": "APP-017",
       "implementation": [
         {
@@ -9695,7 +9695,7 @@
     {
       "id": "APP-018",
       "title": "Relative-motion sample epochs",
-      "equationNumber": 232,
+      "equationNumber": 226,
       "equationLabel": "APP-018",
       "implementation": [
         {
@@ -9741,7 +9741,7 @@
     {
       "id": "APP-019",
       "title": "Secular mean-angle display and node time",
-      "equationNumber": 233,
+      "equationNumber": 227,
       "equationLabel": "APP-019",
       "implementation": [
         {
@@ -9769,7 +9769,7 @@
             172,
             172
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "verification": {
@@ -9785,7 +9785,7 @@
     {
       "id": "APP-020",
       "title": "CW applicability display diagnostics",
-      "equationNumber": 234,
+      "equationNumber": 228,
       "equationLabel": "APP-020",
       "implementation": [
         {
@@ -9840,7 +9840,7 @@
     {
       "id": "APP-021",
       "title": "Perturbation display SRP scale",
-      "equationNumber": 235,
+      "equationNumber": 229,
       "equationLabel": "APP-021",
       "implementation": [
         {
@@ -9850,7 +9850,7 @@
             181,
             183
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
@@ -9859,7 +9859,7 @@
             188,
             188
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         }
       ],
       "verification": {
@@ -9875,7 +9875,7 @@
     {
       "id": "APP-022",
       "title": "Relative-motion editor domain and inclination clamp",
-      "equationNumber": 236,
+      "equationNumber": 230,
       "equationLabel": "APP-022",
       "implementation": [
         {
@@ -9910,7 +9910,7 @@
     {
       "id": "APP-023",
       "title": "Scalar drag magnitude and stationkeeping budget",
-      "equationNumber": 237,
+      "equationNumber": 231,
       "equationLabel": "APP-023",
       "implementation": [
         {
@@ -9920,7 +9920,7 @@
             56,
             58
           ],
-          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations.js",
@@ -9954,7 +9954,7 @@
     {
       "id": "APP-024",
       "title": "Relative-motion scene frame convention",
-      "equationNumber": 238,
+      "equationNumber": 232,
       "equationLabel": "APP-024",
       "implementation": [
         {
@@ -9989,7 +9989,7 @@
     {
       "id": "APP-025",
       "title": "RIC guide arc and coordinate magnification",
-      "equationNumber": 239,
+      "equationNumber": 233,
       "equationLabel": "APP-025",
       "implementation": [
         {
@@ -10024,7 +10024,7 @@
     {
       "id": "APP-026",
       "title": "Orbital-element display classification thresholds",
-      "equationNumber": 240,
+      "equationNumber": 234,
       "equationLabel": "APP-026",
       "implementation": [
         {
@@ -10073,10 +10073,315 @@
       },
       "commentStatus": "Deferred: supplemental application semantics",
       "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-027",
+      "title": "Continuity of an ideal two-body maneuver",
+      "equationNumber": 235,
+      "equationLabel": "APP-027",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
+          "function": "transferPropagated",
+          "lines": [
+            861,
+            873
+          ],
+          "sha256": "e3be5e4e80c3030cb7348146139f666101abeb26eaa43c486375ec6c04452c19"
+        },
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
+          "function": "satelliteTransfer",
+          "lines": [
+            875,
+            887
+          ],
+          "sha256": "e3be5e4e80c3030cb7348146139f666101abeb26eaa43c486375ec6c04452c19"
+        },
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
+          "function": "satellitePlane",
+          "lines": [
+            889,
+            896
+          ],
+          "sha256": "e3be5e4e80c3030cb7348146139f666101abeb26eaa43c486375ec6c04452c19"
+        },
+        {
+          "path": "app/tool-capabilities.mjs",
+          "function": "TOOL_CAPABILITIES",
+          "lines": [
+            7,
+            21
+          ],
+          "sha256": "4bdc198cbddbf64f32e8fc0b12d8567fdcce8a7c2dce2845f50120f37cde54c9"
+        },
+        {
+          "path": "app/tool-capabilities.mjs",
+          "function": "effectiveSettings",
+          "lines": [
+            35,
+            43
+          ],
+          "sha256": "4bdc198cbddbf64f32e8fc0b12d8567fdcce8a7c2dce2845f50120f37cde54c9"
+        },
+        {
+          "path": "app/tool-capabilities.mjs",
+          "function": "permittedPatch",
+          "lines": [
+            47,
+            61
+          ],
+          "sha256": "4bdc198cbddbf64f32e8fc0b12d8567fdcce8a7c2dce2845f50120f37cde54c9"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/ideal-maneuver-replay.test.js",
+          "tests/tool-capabilities.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "SEM-01 corrected by explicit Kepler replay and tool capability restriction. Ideal transfer position and arrival speed checked under both profiles; actual browser rendering deferred. Historical Cowell diagnostic retained outside supported scope."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-028",
+      "title": "Physical impulses and curvilinear coordinate derivatives",
+      "equationNumber": 236,
+      "equationLabel": "APP-028",
+      "implementation": [
+        {
+          "path": "tools/relative-frame/burn-sandbox/burn-sandbox.js",
+          "function": "burnNow",
+          "lines": [
+            376,
+            395
+          ],
+          "sha256": "740eba8a00ece41d1d3161bae7df4b5d0e3c1a06359ce68d23457db0d23b05cb"
+        },
+        {
+          "path": "tools/relative-frame/burn-sandbox/burn-sandbox.js",
+          "function": "exactChain",
+          "lines": [
+            96,
+            115
+          ],
+          "sha256": "740eba8a00ece41d1d3161bae7df4b5d0e3c1a06359ce68d23457db0d23b05cb"
+        },
+        {
+          "path": "tools/relative-frame/burn-sandbox/burn-sandbox.js",
+          "function": "updateBeforeAfter",
+          "lines": [
+            297,
+            324
+          ],
+          "sha256": "740eba8a00ece41d1d3161bae7df4b5d0e3c1a06359ce68d23457db0d23b05cb"
+        },
+        {
+          "path": "math/relative-motion/exact.mjs",
+          "function": "curvilinearFromRect",
+          "lines": [
+            9,
+            21
+          ],
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
+        },
+        {
+          "path": "math/relative-motion/exact.mjs",
+          "function": "rectFromCurvilinear",
+          "lines": [
+            22,
+            33
+          ],
+          "sha256": "0ab25ab6f2bad3a372566e387aeafa19ab9ec37017f0e430c5c25a7e6d556f67"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/semantic-audit-probes.mjs"
+        ],
+        "status": "Confirmed Error",
+        "remaining": "SEM-02. The required Jacobian is derived from the existing canonical transformations, not implemented as a new controller equation. Use actual pre/post inertial states and convert both to the selected axes; use actual target basis for the physical impulse. The recorded chaseBefore/chaseAfter also treat curvilinear coordinates as rectilinear. No implementation change made. Deferred by owner until Burn Sandbox redevelopment; remains a confirmed defect, not a passed acceptance case."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-029",
+      "title": "Historical trajectory and transitional frame drawing",
+      "equationNumber": 237,
+      "equationLabel": "APP-029",
+      "implementation": [
+        {
+          "path": "tools/frames-and-time/frame-observatory/frame-observatory.js",
+          "function": "computeTrail",
+          "lines": [
+            577,
+            595
+          ],
+          "sha256": "f3d8b3c7f96216467419c6e860c8969f3ba9e237d71ed8e88fc83eb3e30774f5"
+        },
+        {
+          "path": "tools/frames-and-time/frame-observatory/frame-observatory.js",
+          "function": "computeFrameMorph",
+          "lines": [
+            607,
+            629
+          ],
+          "sha256": "f3d8b3c7f96216467419c6e860c8969f3ba9e237d71ed8e88fc83eb3e30774f5"
+        },
+        {
+          "path": "tools/frames-and-time/frame-observatory/frame-observatory.js",
+          "function": "frameTransform",
+          "lines": [
+            690,
+            705
+          ],
+          "sha256": "f3d8b3c7f96216467419c6e860c8969f3ba9e237d71ed8e88fc83eb3e30774f5"
+        }
+      ],
+      "verification": {
+        "tests": [],
+        "status": "Optional Improvement",
+        "remaining": "Source-inspected. The intermediate morph is deliberately illustrative and not a physical frame transformation. Exact frame relations (33)–(37) remain separate; actual scene rendering not retested."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-030",
+      "title": "Relative-motion initial phase adjustment",
+      "equationNumber": 238,
+      "equationLabel": "APP-030",
+      "implementation": [
+        {
+          "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+          "function": "bindSegmented",
+          "lines": [
+            668,
+            675
+          ],
+          "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61"
+        }
+      ],
+      "verification": {
+        "tests": [],
+        "status": "Confirmed Correct",
+        "remaining": "Source-inspected phase edit; no claim of identical Cartesian state for eccentric cases."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-031",
+      "title": "Inertial and carried relative trajectory drawings",
+      "equationNumber": 239,
+      "equationLabel": "APP-031",
+      "implementation": [
+        {
+          "path": "assets/rpo-views.js",
+          "function": "inertialPoints",
+          "lines": [
+            1438,
+            1449
+          ],
+          "sha256": "2417a49cd3d2f86ca1897743b2c30358b9137d1180714f1985540fe57d8666bf"
+        },
+        {
+          "path": "assets/rpo-views.js",
+          "function": "carriedPoints",
+          "lines": [
+            1451,
+            1460
+          ],
+          "sha256": "2417a49cd3d2f86ca1897743b2c30358b9137d1180714f1985540fe57d8666bf"
+        }
+      ],
+      "verification": {
+        "tests": [],
+        "status": "Confirmed Correct",
+        "remaining": "Source-inspected composition of frame basis and translation. The carried drawing is not an independent orbit propagation."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-032",
+      "title": "Perturbations display thresholds",
+      "equationNumber": 240,
+      "equationLabel": "APP-032",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "dragPhase",
+          "lines": [
+            105,
+            105
+          ],
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "j2Rates",
+          "lines": [
+            113,
+            118
+          ],
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "perigeeDirection",
+          "lines": [
+            120,
+            123
+          ],
+          "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7"
+        }
+      ],
+      "verification": {
+        "tests": [],
+        "status": "Optional Improvement",
+        "remaining": "Source-inspected display labels. These empirical thresholds must not be interpreted as exact zeros of the underlying secular laws."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-033",
+      "title": "Fixed nominal GEO reference in the equation sheet",
+      "equationNumber": 241,
+      "equationLabel": "APP-033",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations.js",
+          "function": "equations",
+          "lines": [
+            1165,
+            1180
+          ],
+          "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
+        }
+      ],
+      "verification": {
+        "tests": [],
+        "status": "Potential Concern",
+        "remaining": "Source-inspected. The explanatory sheet should explicitly distinguish its fixed nominal reference from the propagated active-profile model."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
     }
   ],
   "draftManuscript": "MATHEMATICS.md",
-  "draftEquationCount": 234,
+  "draftEquationCount": 241,
   "educationalManuscript": "docs/EDUCATIONAL_MATHEMATICS.md",
-  "educationalEquationCount": 6
+  "educationalEquationCount": 6,
+  "numbering": {
+    "engineeringPrefix": "",
+    "educationalPrefix": "E",
+    "scope": "per-manuscript",
+    "crosswalk": "docs/m12-evidence/equation-number-crosswalk.csv"
+  }
 }

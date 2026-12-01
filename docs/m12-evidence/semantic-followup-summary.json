@@ -1,0 +1,51 @@
+{
+  "baseline": "3507e0af3ca044bb04961d4a697fd858775e46d8",
+  "engineeringGroups": 241,
+  "engineeringRequirements": 252,
+  "registeredLocations": 573,
+  "originalNamedFunctions": 1660,
+  "namedFunctionDispositionCounts": {
+    "Validation/data": 19,
+    "API crosswalk": 185,
+    "Reviewed composition/domain": 99,
+    "Reviewed relationship": 230,
+    "Application configuration/representation": 37,
+    "Reviewed limitation": 1,
+    "Template": 20,
+    "Delegated API call(s)": 40,
+    "Representation helper": 9,
+    "Unclassified function": 754,
+    "Unreviewed candidate": 226,
+    "Confirmed Error / model inconsistency": 6,
+    "Registered-range candidate": 34
+  },
+  "astFunctions": 2497,
+  "astFunctionDispositions": {
+    "Validation/data": 19,
+    "API crosswalk": 185,
+    "Reviewed composition/domain": 99,
+    "Body review still required": 835,
+    "Reviewed relationship": 232,
+    "Application configuration/representation": 37,
+    "Reviewed limitation": 1,
+    "Template": 20,
+    "Delegated API call(s)": 40,
+    "Representation helper": 9,
+    "Unclassified function": 754,
+    "Unreviewed candidate": 226,
+    "Confirmed Error / model inconsistency": 6,
+    "Registered-range candidate": 34
+  },
+  "expressionGroups": 4551,
+  "expressionDispositions": {
+    "Inherited function context": 299,
+    "Registered source association": 1467,
+    "Expression review required": 2684,
+    "Reviewed function context": 101
+  },
+  "exhaustiveSemanticCoverage": "Not established: the ledger is a review aid and records remaining expression-level uncertainties, not a proof of absence.",
+  "confirmedApplicationErrors": [
+    "SEM-01",
+    "SEM-02"
+  ]
+}

@@ -364,7 +364,7 @@ import * as math from '../../math/index.mjs';
             const nu = math.ellipticTrueFromEccentric(E,m.e) * R2D;
             const u = (nu + m.argp) * D2R;
             const inc = m.i * D2R;
-            // Equation (204): uniform 15 deg/h rotation is a deliberate course model.
+            // Equation (E4): uniform 15 deg/h rotation is a deliberate course model.
             // Retain the course longitude at the exact pole (conventional, not physical).
             const r=math.circularOrbitGeometry(1,inc,0,u).r;
             const theta=math.uniformEarthAngle(-m.lambda1*D2R,EARTH_DEG_PER_HOUR*D2R/3600,t);

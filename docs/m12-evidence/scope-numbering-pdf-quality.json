@@ -1,0 +1,11 @@
+{
+  "pages": 115,
+  "expectedNumberedEngineeringEquations": 241,
+  "found": 241,
+  "missing": [],
+  "outsidePageTextBlocks": [],
+  "overfullWarnings": 31,
+  "largestOverfullPt": 49.32112,
+  "missingCharacterWarnings": 0,
+  "visualInspection": "Revised pages 111 and 112 rendered and inspected; not every page visually inspected."
+}

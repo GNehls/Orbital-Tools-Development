@@ -22,7 +22,7 @@ PAGES = {
     'inertial-frame/mechanical-energy': ('two-body', True),
     'inertial-frame/orbit-equation': ('two-body', True),
     'inertial-frame/orbital-elements': ('two-body', True),
-    'inertial-frame/orbital-maneuvers': ('both', True),
+    'inertial-frame/orbital-maneuvers': ('two-body', True),
     'inertial-frame/inertial-rendezvous': ('both', True),
     'inertial-frame/perturbations': ('none', True),
     'inertial-frame/sun-synchronous': ('none', True),

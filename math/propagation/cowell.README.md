@@ -18,7 +18,7 @@ Use the explicit function signatures in the source for the required input fields
 
 ## Assumptions and limitations
 
-RK4 must resolve periapsis/local dynamics and may reject inadequate fixed steps. PD78 controls local error. For a positive `minRadius`, stages and endpoints are guarded and the accepted quintic interpolant must pass Equation (212); uncertain steps are halved (213). This is not exact physical event location. `surfaceTolerance` defaults to 1e-6 km; protected RK4 may shorten its nominal fixed step. Actual derivative evaluations include endpoint checks and reuse identical accepted endpoint derivatives.
+RK4 must resolve periapsis/local dynamics and may reject inadequate fixed steps. PD78 controls local error. For a positive `minRadius`, stages and endpoints are guarded and the accepted quintic interpolant must pass Equation (206); uncertain steps are halved (213). This is not exact physical event location. `surfaceTolerance` defaults to 1e-6 km; protected RK4 may shorten its nominal fixed step. Actual derivative evaluations include endpoint checks and reuse identical accepted endpoint derivatives.
 
 ## Dependencies
 
@@ -39,7 +39,7 @@ See root `MATHEMATICS.md` for derivations, variable definitions, and exact sourc
 - Equation (85) — `INT-010`: Fixed RK4 step selection
 - Equation (86) — `INT-011`: Local step safeguards
 
-- Equation (213) — `EVT-002`: Conservative spherical surface refinement
+- Equation (207) — `EVT-002`: Conservative spherical surface refinement
 
 ## Verification
 

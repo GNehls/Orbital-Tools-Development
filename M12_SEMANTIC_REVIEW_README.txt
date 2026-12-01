@@ -1,0 +1,3 @@
+CUMULATIVE M12 UPDATE — revision 1.4
+
+Base: development commit 3507e0af3ca044bb04961d4a697fd858775e46d8 (M12 revision 1.2 already pushed). This overlay includes the previously unpushed semantic review and the owner-approved Orbital Maneuvers Kepler-only scope restriction, deferred Burn Sandbox finding, and continuous engineering equation numbering. Extract into the repository root on development, retaining paths and allowing replacement. Do not apply the previous semantic review ZIP afterward. MATHEMATICS.pdf is supplied even if ignored by Git. Historical audit evidence is preserved. See docs/M12_AUDIT.md and docs/m12-evidence/equation-number-crosswalk.csv. No GitHub push or merge has been performed. Exhaustive semantic closure remains open.

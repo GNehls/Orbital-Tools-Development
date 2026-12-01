@@ -425,8 +425,8 @@
       "path": "study/test-1-practice/test-1-practice-math.js",
       "destination": "study/test-1-practice/test-1-practice-math.js",
       "originalSha256": "8c000fec0d17d211ffde996a6a3714384be9ba615587b39fb7f1f112564fe78f",
-      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. M11C.1 canonical delegation or verification-comment correction. M11C scientific correction and canonical delegation; no visual redesign. OTC profile naming update; values and layout unchanged.",
-      "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+      "reason": "Native module migration documentation and integration instructions. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. M11C.1 canonical delegation or verification-comment correction. M11C scientific correction and canonical delegation; no visual redesign. OTC profile naming update; values and layout unchanged. M12 owner-approved ideal maneuver scope or equation-label reconciliation (comment-only where applicable).",
+      "sha256": "0db40cd4628fc5416a8b9dfdd258a1d0220ceeeffaa4e9d75f59f267512115b0"
     },
     {
       "path": "study/test-2-practice/index.html",
@@ -656,15 +656,15 @@
       "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
       "destination": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js",
       "originalSha256": "78ed38ffce59692f7a094aa530e53848db1944af6d329bced09dbd76122693a5",
-      "sha256": "d92bfbf871d12d70ae43711ff1db6d494daa3bb99ad9276dc056f449accf616e",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1 canonical delegation or verification-comment correction."
+      "sha256": "e3be5e4e80c3030cb7348146139f666101abeb26eaa43c486375ec6c04452c19",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1 canonical delegation or verification-comment correction. M12 owner-approved ideal maneuver scope or equation-label reconciliation (comment-only where applicable)."
     },
     {
       "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers.js",
       "destination": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers.js",
       "originalSha256": "c787ade0486750e9af2f3c670d58c4df5812b6f4c0cd50fbd446242aafad91b2",
-      "sha256": "477f0f8d67d253a2f58fd87dcf51e2c510a3eea5005440d2b293a208f33cb602",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "fbda09418848f61cf020ca16e88d02c2bdb01933c2d7082f8edc8845b4cfc5a0",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M12 owner-approved ideal maneuver scope or equation-label reconciliation (comment-only where applicable)."
     },
     {
       "path": "tools/inertial-frame/perturbations/index.html",
@@ -677,8 +677,8 @@
       "path": "tools/inertial-frame/perturbations/perturbations-math.js",
       "destination": "tools/inertial-frame/perturbations/perturbations-math.js",
       "originalSha256": "eca9ccb8047e52b84073b5b753f5401a8d3c33ad3c6ce295cbcdef7e487ac9b8",
-      "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M12 authorized correction: active-profile tesseral equilibrium markers, amplitude and synchronized scene geometry."
+      "sha256": "269384ee3d66cbeaafec014de021160301e892c571aff1978e7f07932c13f5f7",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M12 authorized correction: active-profile tesseral equilibrium markers, amplitude and synchronized scene geometry. M12 owner-approved ideal maneuver scope or equation-label reconciliation (comment-only where applicable)."
     },
     {
       "path": "tools/inertial-frame/perturbations/perturbations.js",

@@ -129,7 +129,7 @@ export function createPerturbationModel(C, OC, K, FO){
 
     /* 5. J2,2 longitude drift at GEO. Longitude is east-positive. */
     const geoModel=API.geoLongitudeModel({mu:MU,re:RE,J22,phase:LON22*D2R,rGeo:R_GEO});
-    // @eq APP-011 — Equation (225)
+    // @eq APP-011 — Equation (219)
     const STABLE_LON = Object.freeze(geoModel.stable.map(lon => wrap180(lon * R2D)));
     const UNSTABLE_LON = Object.freeze(geoModel.unstable.map(lon => wrap180(lon * R2D)));
     const K22=geoModel.K; // rad/s^2

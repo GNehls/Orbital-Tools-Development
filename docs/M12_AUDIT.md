@@ -1,5 +1,59 @@
 # M12 — integrated mathematical audit and engineering documentation
 
+## Owner-authorized scope and numbering reconciliation — 1 December 2026
+
+**Current disposition:** SEM-01 corrected by restricting Orbital Maneuvers to ideal Keplerian two-body motion. SEM-02 remains a confirmed, deliberately deferred Burn Sandbox defect; no Burn Sandbox implementation was changed. M12 exhaustive bidirectional semantic coverage and final release acceptance remain open. M11E remains closed. This is a cumulative update to verified development commit `3507e0af3ca044bb04961d4a697fd858775e46d8`, incorporating the unpushed revision 1.3 semantic-review overlay and the present owner-approved corrections. No remote push or merge performed.
+
+| Finding | Current disposition | Implementation and evidence |
+|---|---|---|
+| SEM-01 / APP-027, Equation (235) | Confirmed Correct for the supported ideal model; former perturbed replay mode is no longer supported. | `app/tool-capabilities.mjs` lines 14, 35–61 rejects Cowell, integrators and forces on this route and preserves unrelated site preferences. `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js::transferPropagated` lines 861–873 explicitly calls Kepler; `satelliteTransfer` 875–887 and `satellitePlane` 889–896 retain ideal geometry. Both physical profiles remain selectable. `tests/ideal-maneuver-replay.test.js` verifies 32 raising/lowering transfer cases over four plane inclinations, position continuity at the opposite apsis and arrival speed, including attempted persisted/shared Cowell settings. `tests/tool-capabilities.test.js` verifies route restrictions and analytical scene dispatch. `tests/browser-acceptance.py` expects the restricted controls. Actual browser playback has not been rechecked. |
+| SEM-02 / APP-028, Equation (236) | Confirmed Error — deferred by owner for future Burn Sandbox redevelopment. | `tools/relative-frame/burn-sandbox/burn-sandbox.js::burnNow` 376–395, `exactChain` 96–115, `updateBeforeAfter` 297–324. The physical RIC impulse must be applied to inertial velocity; then transform actual pre/post states to the chosen relative coordinates. Existing numerical diagnostic and limitations retained. Not a passing correctness assertion. |
+
+### Continuous display numbering (revision 1.4)
+
+The engineering master, LaTeX/PDF and HTML/chapter copies use equations (1)–(241) in uninterrupted manuscript order. The six educational-only relationships use a separate sequence (E1)–(E6). Permanent IDs are unchanged; the old labels are mapped in `m12-evidence/equation-number-crosswalk.csv`. The former gaps (199), (200), (201), (204), (206), (207) have been eliminated without importing course-only equations into the engineering report. `docs/traceability.json`, current engineering and public-API crosswalks, source comments, active module guides and the traceability test use the reconciled labels. Equation number fields are scoped by manuscript; E-prefixed display labels are generated for the educational scope. `tests/traceability.test.js` now checks manuscript order and continuity separately instead of treating the two documents as one numbered series. Historical milestone reports, diagnostic records and source/function/expression review inventories below retain their original snapshot labels/hashes and classifications; use the crosswalk for historical labels. They are not current source-hash or acceptance certifications. Current primary references and source hashes were rechecked. The active engineering coverage matrix contains 241 numbered groups, 252 engineering requirements and 576 implementation/caller locations. Canonical and educational runtime equations are unchanged; comment-only renumbering is recorded with before/after digests in `m12-evidence/numbering-scope-source-changes.json`. The owner-approved scope correction changes only the maneuvers capability/scene/controller and relevant tests, not the general Cowell engine or Inertial Rendezvous.
+
+### Executed verification
+
+| Check | Result | Evidence |
+|---|---|---|
+| OTC full serial suite, initial | 763/764; one existing hardware-sensitive timing-budget failure (55.8 ms median, limit 50 ms) | `m12-evidence/scope-numbering-regression-otc.log` |
+| OTC full serial suite, isolated rerun | 764/764, 38.3 ms median | `m12-evidence/scope-numbering-regression-otc-rerun.log` |
+| WGS-84 full serial suite | 764/764, 45.5 ms median | `m12-evidence/scope-numbering-regression-wgs84.log` |
+| Strict scientific suite | 74/74 | `m12-evidence/scope-numbering-strict-science.log` |
+| MathJax / static HTML | 961/961 expressions; 241 numbered anchors | `m12-evidence/scope-numbering-math-render.log`, `scope-numbering-html.log` |
+| PDF | 115 pages; all 241 engineering labels; no out-of-page text blocks; selected revised pages visually inspected | `m12-evidence/scope-numbering-pdf-quality.json`, `scope-numbering-latex.log` |
+
+No numerical tolerances or performance thresholds were relaxed. The isolated rerun does not establish a universal runtime guarantee. XeLaTeX succeeded twice; 31 overfull-box warnings remain (maximum 49.32 pt); the revised pages were visually inspected and page bounds checked for all pages. Full browser and hosted visual acceptance remain deferred. The previous 15/15 M11E result is historical, not a fresh run of this revision. The original semantic review identified remaining unreviewed expressions; neither renumbering nor the scope change closes that gate. The historical findings and evidence below are retained for provenance, with SEM-01 and equation numbering superseded by this section.
+
+---
+
+## Source-first follow-up — audited development commit `3507e0af3ca044bb04961d4a697fd858775e46d8`
+
+**Disposition: two further application defects confirmed; exhaustive semantic closure not established.** The prior numerical verification on this commit remains valid within its existing scope. Neither defect was tested by the prior passing suites. No application, canonical, educational or existing test source has been modified in this follow-up. A new standalone diagnostic confirms the discrepancies rather than treating them as passing correctness requirements. The owner has not explicitly authorized these newly identified source fixes.
+
+| Finding | Classification | Source and consequence | Recommended action |
+|---|---|---|---|
+| SEM-01 | Confirmed Error | `tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-scene.js::transferPropagated`, 861–873; `satelliteTransfer`, 875–887. At planned arrival the scene copies ideal P2 rather than achieved propagated position. `satellitePlane`, 889–896, is entirely ideal geometry. Equation (241). | Preserve the achieved position/velocity through every timed physical impulse, or restrict the tool to Kepler and clearly describe ideal planning. Test both profiles with J2 and combined burns. |
+| SEM-02 | Confirmed Error | `tools/relative-frame/burn-sandbox/burn-sandbox.js::burnNow`, 376–395; `exactChain`, 96–115; `updateBeforeAfter`, 297–324. Exact curvilinear coordinate rates receive a physical rectilinear impulse directly; stored inertial states are also reconstructed as if the chosen coordinates were rectilinear. Equation (242). | Use actual pre-/post-impulse inertial states and target basis at the same accepted epoch; convert both back to selected coordinates; distinguish CW-derived modal diagnostics from exact coordinates. Test separated targets and both axis conventions. |
+| SEM-03 | Potential Concern | `tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js::stateAt`, 97–105, returns r/v but drops accepted time and stopped status for arbitrary Cowell query; `flown` 65–89 checks burn/arrival states. | Propagate accepted-time status through all scene query results; add stopped-state scenario. Not dynamically reproduced in this follow-up. |
+| SEM-04 | Optional Improvement | Frame morph uses nominal mean motion and current RIC axis, not exact historical rotation in transition. Equation (243). | Clearly label transition illustrative; exact end frame retained. |
+| SEM-05 | Potential Concern | Fixed GEO sheet angular frequency 0.0000729212 rad/s may differ from selected profile's nominal model. Equation (247). | Distinguish nominal explanatory sheet from active simulation. |
+
+For SEM-01, PD78 with only J2 enabled, 7000/14000 km equatorial transfer and UTC epoch 2026-01-01, yielded an 87.14281481285565 km ideal-to-achieved endpoint discrepancy (OTC) and 87.142547258111 km (WGS-84). The controller source switches to ideal P2. These are numerical diagnostics of source-defined behavior, not browser observations. For SEM-02, a 10 m/s in-track physical impulse at a curvilinear (0,100,50) km relative position and 7000 km target radius yields a true radial rate increment of 0.1428486396 m/s instead of the recorded zero; at a -10 km in-track perch it yields -0.0142857094 m/s. `tests/semantic-audit-probes.mjs` and `m12-evidence/semantic-audit-probes.jsonl` reproduce both cases. The diagnostic assertions reproduce known discrepancies, not release acceptance.
+
+### Documentation and remaining review
+
+Revision 1.3 appends equations (241)–(247), preserving previous IDs and educational exclusions. The corrected source-first crosswalk also removes incorrect earlier descriptions of `dragPhase`, `nodeDirection` and `perigeeDirection`: they are classification labels, not anomaly or basis calculations. Registered-range and function-context associations are separated from actual correctness classifications.
+
+The registered engineering crosswalk now contains 241 numbered groups, 252 requirements and 573 source locations. All 38 previously unresolved canonical private named functions have source-context associations. The previous named-function ledger now has 34 range candidates, 226 unreviewed candidates, and 754 unclassified functions. The new AST inventory includes 2497 function/callback bodies and 4551 expression-bearing statement groups; 2684 groups still require expression-level review. These counts overlap and do not constitute missing-equation or error counts.
+
+Final targeted Markdown and traceability tests passed 2/2. MathJax rendered 961 expressions and 241 equation anchors. XeLaTeX compiled 114 pages; all 241 engineering equation labels are present and no text blocks were outside the page boundary. The compilation retained 36 overfull-box warnings (largest 49.32 pt); selected revised page 112 was inspected, not every page. No new full numerical regression run is claimed: the original implementation and existing tests remain byte-identical to the verified development snapshot.
+
+The added machine-readable ledgers explicitly account for screened anonymous callbacks and arithmetic expressions, with exact source path, range and SHA-256; they do not certify exhaustive semantic review. `expression-review.csv` labels a registered-range intersection as an association only. Source expressions are screened by the TypeScript parser, not a complete dataflow proof; no claim is made that a lack of a screen hit establishes absence of scientific logic. New source inventory generator is in the evidence directory. The bidirectional semantic gate and final M12 acceptance remain open. The earlier M11E closeout remains unchanged. Manual browser inspection is still deferred.
+
+---
+
 ## Authorized follow-up — current disposition (30 November 2026)
 
 **WGS-84 equilibrium application error corrected; numerical and registered traceability checks pass. Exhaustive semantic closure remains open.** This addendum supersedes the historical initial audit below where it refers to the unresolved equilibrium error, counts, or source-preservation status. M11E remains closed. The owner authorized the two application-source corrections and requested completion of semantic coverage; manual browser inspection remains deferred.

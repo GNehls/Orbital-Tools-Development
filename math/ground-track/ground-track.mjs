@@ -53,7 +53,7 @@ export function sampleGroundTrack(initial,times,options,{uniformRotation}={}){
  * Restrict to a stated elliptic bracket, preserving the exercise's 60 bisections. */
 export function eccentricityFromQuarterAnomalyTime(elapsed,period,maxE=.95){
     finite(elapsed);finite(period);finite(maxE);if(!(elapsed>0&&period>0&&maxE>0&&maxE<1))throw new RangeError('Invalid quarter-anomaly time or eccentricity bracket');
-    // @eq EDU-006 — Equation (203)
+    // @eq EDU-006 — Equation (200)
     const f=e=>ellipticMeanFromTrue(Math.PI/2,e)/TWO_PI*period;
     const lowTime=f(maxE),highTime=f(0),tol=1e-10*period; // tolerate independently rounded endpoint times
     if(elapsed<lowTime-tol||elapsed>highTime+tol)throw new RangeError('Quarter-anomaly time outside eccentricity bracket');

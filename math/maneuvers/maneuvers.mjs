@@ -195,7 +195,7 @@ export function rendezvousPhaseTiming(nc,nt,tof,phase,{rateTolerance=32*Number.E
 export function circularRendezvousTiming(rChase,rTarget,phase,mu){
     const h=hohmannTransfer(rChase,rTarget,mu),nc=h.v1/rChase,nt=h.v2/rTarget;
     // @eq MAN-010 — Equation (140)
-    // @eq MAN-021 — Equation (214)
+    // @eq MAN-021 — Equation (208)
     const rate=-nc*Math.expm1(-1.5*Math.log1p((rTarget-rChase)/rChase));
     const desired=Math.PI*Math.expm1(1.5*Math.log1p((rChase-rTarget)/(2*rTarget)));
     return rendezvousPhaseTiming(nc,nt,h.time,phase,{rateTolerance:0,rateOverride:rate,desiredOverride:desired});
