@@ -145,9 +145,20 @@ def main():
                         require(page.locator('#problem-prompt').inner_text().strip(), 'New practice problem')
                         row['checks'].append('practice generation')
                     elif mode != 'site':
-                        control=page.locator('#play, #btn-next').first
-                        require(control.is_visible(), 'Animation or step control')
-                        control.click(); page.wait_for_timeout(350)
+                        # The Relative Motion Explorer has separate simple and Advanced
+                        # playback buttons; select a visible control, not a hidden match.
+                        control = page.locator('#play:visible, #sp-play:visible, #btn-next:visible').first
+                        control.wait_for(state='visible')
+                        if 'relative-motion-explorer' in filename:
+                            playing = lambda: page.evaluate('window.relativeMotionExplorer.state.playing')
+                            before = playing()
+                            control.click()
+                            require(playing() != before, 'Playback state toggled')
+                            control.click()
+                            require(playing() == before, 'Playback state restored')
+                        else:
+                            control.click()
+                        page.wait_for_timeout(350)
                         row['checks'].append('animation/step interaction')
                         page.wait_for_function("Array.from(document.querySelectorAll('canvas')).some(c=>c.width>0&&c.height>0&&c.getBoundingClientRect().width>0)")
                         row['checks'].append('nonempty visible canvas')
