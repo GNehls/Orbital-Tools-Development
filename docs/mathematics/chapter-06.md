@@ -69,7 +69,7 @@ Earth-centered Earth-fixed (ECEF) coordinates rotate with Earth: x points along 
 Q_{F\leftarrow I}=R_z(-\theta),\qquad \vec{\varpi}_F=(0,0,\dot\theta)^T \tag{33}
 ```
 
-**Implementation Reference — FRM-008, Equation (33).** `math/frames/frames.mjs::earthFrame` (lines 46–50); `math/frames/frames.mjs::eciToEcef` (lines 51–53); `math/frames/frames.mjs::ecefToEci` (lines 54–56). Wrappers delegate to Equations (31) and (32); independent SciPy rotation and Decimal time-model checks. **Status:** Confirmed Correct (stated test domain; mathematical API).
+**Implementation Reference — FRM-008, Equation (33).** `math/frames/frames.mjs::earthFrame` (lines 46–50); `math/frames/frames.mjs::eciToEcef` (lines 51–53); `math/frames/frames.mjs::ecefToEci` (lines 54–56). Wrappers delegate to Equations (31) and (32); independent SciPy rotation and Decimal time-model checks. **Status:** Confirmed Correct (stated test domain; mathematical API). Additional audited callers: `tools/frames-and-time/frame-observatory/frame-observatory-math.js::coordinates` (lines 81–90); `tools/frames-and-time/frame-observatory/frame-observatory-math.js::displayTransform` (lines 99–108).
 
 ### 6.4 Radial, in-track and cross-track (RIC)
 
@@ -82,7 +82,7 @@ The radial/in-track/cross-track (RIC) frame follows a target spacecraft. Its ori
 \hat{\mathbf C}^T\end{bmatrix} \tag{34}
 ```
 
-**Implementation Reference — FRM-009, Equation (34).** `math/frames/frames.mjs::ricBasis` (lines 58–66). Normalized cross product and reorthogonalization are equivalent in exact arithmetic; rejects unresolved plane. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/relative-trajectory.mjs::basisFromRv` (lines 82–87).
+**Implementation Reference — FRM-009, Equation (34).** `math/frames/frames.mjs::ricBasis` (lines 58–66). Normalized cross product and reorthogonalization are equivalent in exact arithmetic; rejects unresolved plane. **Status:** Confirmed Correct (stated test domain; mathematical API). Application calls: `app/relative-trajectory.mjs::basisFromRv` (lines 82–87). Additional audited callers: `assets/rpo-views.js::framePath` (lines 1120–1139).
 
 As the target moves, the RIC frame rotates. It can also tilt when an acceleration acts out of the orbital plane. Differentiate the radial unit vector to obtain $`\dot{\hat{\mathbf R}}=(H_T/R_T^2)\hat{\mathbf I}`$. Angular momentum changes at the rate $`\dot{\mathbf h}_T=\mathbf r_T\times\mathbf a_T`$. The cross-track acceleration is $`a_C=\hat{\mathbf C}\cdot\mathbf a_T`$. Differentiating the direction of angular momentum gives $`\dot{\hat{\mathbf C}}=-(R_Ta_C/H_T)\hat{\mathbf I}`$. A rotating unit vector changes at the rate given by the cross product of angular velocity and that vector. Comparing these derivatives gives the two components in Equation (35). The in-track speed is $`v_I=H_T/R_T`$, in km/s.
 

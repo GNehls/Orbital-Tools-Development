@@ -21,3 +21,5 @@
 - [17. Shared engineering relationships](chapter-17.md)
 - [18. Bound-orbit geometry and ideal mean Sun](chapter-18.md)
 - [19. Spherical surface protection and stable circular rendezvous timing](chapter-19.md)
+- [20. Engineering application composition and final audit qualifications](chapter-20.md)
+- [21. Supplementary semantic reconciliation](chapter-21.md)

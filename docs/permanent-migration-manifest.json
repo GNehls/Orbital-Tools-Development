@@ -411,8 +411,8 @@
       "path": "study/test-1-practice/index.html",
       "destination": "study/test-1-practice/index.html",
       "originalSha256": "6dff0b95d679fd3b058c9ebbf3380d8cdd66f6708c0b92f0f2a03495d3e23b17",
-      "sha256": "6aa874788cbc1f98f37aac4d4487aa74a511085a3d9988d1090bccb485b15c29",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. OTC profile naming update; values and layout unchanged."
+      "sha256": "c0ad69b0ca30427c63a20d60d0b7d5f315ad867b7fcf7526a1e5bf8945b26b1c",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11C.1: canonical mathematical delegation or required module loader change; visual design unchanged. OTC profile naming update; values and layout unchanged. M11E owner-approved native ES module entry-point correction; exact reverse edit reproduces prior digest."
     },
     {
       "path": "study/test-1-practice/maneuvers-problems.js",
@@ -432,8 +432,8 @@
       "path": "study/test-2-practice/index.html",
       "destination": "study/test-2-practice/index.html",
       "originalSha256": "b5f6e88478d50cdee03dbb05ac72271cdf87207d937727d3bc4d885100fbf242",
-      "sha256": "16ee65d51df8a21429c94fb28bf02cd5d8fad6667593d8eacf47f3576e801adf",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "cf149355020739a832c30b4e1db74579b6439beef9b3879ad9794062bb56c83b",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11E owner-approved native ES module entry-point correction; exact reverse edit reproduces prior digest."
     },
     {
       "path": "study/test-2-practice/test-2-practice-math.js",
@@ -635,8 +635,8 @@
       "path": "tools/inertial-frame/orbital-elements/orbital-elements.js",
       "destination": "tools/inertial-frame/orbital-elements/orbital-elements.js",
       "originalSha256": "bfdac05c15e9fbe0600894b7c16b897a49b952e1b5389c4fa5c266f53d790d1d",
-      "sha256": "3910d06ccf1d48c73641f5af3c0093aff5ddde530004b2f56e6799064d9c7877",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "96624c8c70c5f957058bfa6938ce998032eb1175fcff825209679249ed8f7d84",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M11E owner-approved Kepler-only model note; exact reverse edit reproduces prior digest."
     },
     {
       "path": "tools/inertial-frame/orbital-maneuvers/index.html",
@@ -677,15 +677,15 @@
       "path": "tools/inertial-frame/perturbations/perturbations-math.js",
       "destination": "tools/inertial-frame/perturbations/perturbations-math.js",
       "originalSha256": "eca9ccb8047e52b84073b5b753f5401a8d3c33ad3c6ce295cbcdef7e487ac9b8",
-      "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M12 authorized correction: active-profile tesseral equilibrium markers, amplitude and synchronized scene geometry."
     },
     {
       "path": "tools/inertial-frame/perturbations/perturbations.js",
       "destination": "tools/inertial-frame/perturbations/perturbations.js",
       "originalSha256": "0f88ee7003d49c2cdfd9940ee0afc4b72d6a2d1df2d215dd3ed96f19585938e9",
-      "sha256": "d0ff3bb1441caa3d65859fe1e562c842cb6e6179fa004842b35aa23e5778648d",
-      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes."
+      "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068",
+      "reason": "Native module migration: imports, mathematical interfaces, loader or verification/documentation changes. M12 authorized correction: active-profile tesseral equilibrium markers, amplitude and synchronized scene geometry."
     },
     {
       "path": "tools/inertial-frame/sun-synchronous/index.html",

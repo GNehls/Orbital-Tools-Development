@@ -1,0 +1,23 @@
+{
+  "archive_sha256": "99e1e97b10495e8dd79ab16cf9be230488e900394c553fcf77439fac4d282179",
+  "unchanged_original_source_files": 337,
+  "modified_authorized": [
+    {
+      "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+      "before": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a",
+      "after": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+    },
+    {
+      "path": "tools/inertial-frame/perturbations/perturbations.js",
+      "before": "d0ff3bb1441caa3d65859fe1e562c842cb6e6179fa004842b35aa23e5778648d",
+      "after": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
+    }
+  ],
+  "added": [
+    {
+      "path": "tests/geo-equilibria.test.js",
+      "sha256": "763919e323609ef9138ca0736e7245c4d7d82df1270cfa2ceb49f0374efefcec"
+    }
+  ],
+  "missing": []
+}

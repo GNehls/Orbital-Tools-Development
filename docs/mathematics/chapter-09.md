@@ -191,7 +191,7 @@ Both the spacecraft and the Earth are attracted by another body. In an Earth-cen
 \begin{aligned}\mathbf a_b&=\mu_b\left(\frac{\mathbf s-\mathbf r}{D^3}-\frac{\mathbf s}{S^3}\right)\\\Delta&=\frac{q(1+k+k^2)}{1+k},\qquad \mathbf a_b=-\frac{\mu_b}{D^2k}(\mathbf u+\Delta\mathbf w)\end{aligned}\tag{77}
 ```
 
-**Implementation Reference — FOR-007, Equation (77).** `math/propagation/forces.mjs::thirdBodyAcceleration` (lines 43–51). Uses the stable form when R/S is at most 0.1; otherwise uses the direct form. Both are algebraically equivalent. Singular distances are rejected. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::thirdBodyAccel` (lines 38–38). Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::thirdBodyAccel` (lines 164–166).
+**Implementation Reference — FOR-007, Equation (77).** `math/propagation/forces.mjs::thirdBodyAcceleration` (lines 43–51). Uses the stable form when R/S is at most 0.1; otherwise uses the direct form. Both are algebraically equivalent. Singular distances are rejected. **Status:** Confirmed Correct (stated scope). Application calls: `app/force-inputs.mjs::thirdBodyAccel` (lines 38–38). Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::thirdBodyAccel` (lines 167–169).
 
 
 #### Solar radiation pressure and Earth's shadow

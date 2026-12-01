@@ -24,7 +24,7 @@ A constant-rate Earth model is useful when teaching the effect of rotation separ
 \theta(t)=\theta_0+\omega t\pmod{2\pi} \tag{171}
 ```
 
-**Implementation Reference — GND-002, Equation (171).** `math/time/time.mjs::advanceUniformAngle` (lines 39–42). Shared mathematical operation. `math/ground-track/ground-track.mjs::uniformEarthAngle` (lines 20–23). The input θ₀ is the angle at t = 0. Related application or study implementation: `tools/inertial-frame/ground-track/ground-track-math.js::earthTurn` (lines 61–61).
+**Implementation Reference — GND-002, Equation (171).** `math/time/time.mjs::advanceUniformAngle` (lines 39–42). Shared mathematical operation. `math/ground-track/ground-track.mjs::uniformEarthAngle` (lines 20–23). The input θ₀ is the angle at t = 0. Related application or study implementation: `tools/inertial-frame/ground-track/ground-track-math.js::earthTurn` (lines 61–61). Additional audited callers: `tools/inertial-frame/perturbations/perturbations.js::raanNow / argpNow` (lines 739–740).
 
 An ascending node is the crossing from south to north; a descending node is the opposite crossing. In an inclined ellipse the argument of latitude u equals argument of periapsis ω plus true anomaly ν. Thus u is zero at the ascending node and π at the descending node. Convert each node anomaly to eccentric anomaly E and then mean anomaly M. Mean anomaly advances uniformly at rate n. The modulo operation gives the elapsed angle since the most recent ascending node. The quantities a, e, p and P are semimajor axis, eccentricity, semilatus rectum and period. An equatorial orbit has no distinct ascending node.
 
@@ -162,7 +162,7 @@ A geostationary spacecraft would remain above one longitude in an ideal equatori
 \begin{aligned}K&=18\mu R^2J_{22}/r_g^5,\quad\ddot\lambda=K\sin 2(\lambda-\lambda_0),\quad a_t=-Kr_g\sin 2(\lambda-\lambda_0)/3\\E_\lambda&=\dot\lambda^2/2+(K/2)\cos 2(\lambda-\lambda_0),\quad \Delta a=-2r_g\dot\lambda/(3n)\end{aligned} \tag{185}
 ```
 
-**Implementation Reference — SEC-007, Equation (185).** `math/secular/secular.mjs::geoLongitudeModel` (lines 70–77). Stable longitudes λ₀ ± π/2; unstable λ₀ and λ₀+π. Derived from active phase, not hard-coded longitudes. The related legacy driftPotential returns only the cosine factor, rather than E_λ. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::K22` (lines 132–132); `tools/inertial-frame/perturbations/perturbations-math.js::longitudeAccel` (lines 134–134); `tools/inertial-frame/perturbations/perturbations-math.js::tangentialAccel` (lines 133–133); `tools/inertial-frame/perturbations/perturbations-math.js::driftPotential` (lines 135–135); `tools/inertial-frame/perturbations/perturbations-math.js::semiMajorOffsetKm` (lines 159–159).
+**Implementation Reference — SEC-007, Equation (185).** `math/secular/secular.mjs::geoLongitudeModel` (lines 70–77). Stable longitudes λ₀ ± π/2; unstable λ₀ and λ₀+π. The canonical equilibria are derived from the active phase, not hard-coded longitudes. The Perturbations Explorer now derives its markers from this active model; see Equation (225). The related legacy driftPotential returns only the cosine factor, rather than E_λ. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::K22` (lines 135–135); `tools/inertial-frame/perturbations/perturbations-math.js::longitudeAccel` (lines 137–137); `tools/inertial-frame/perturbations/perturbations-math.js::tangentialAccel` (lines 136–136); `tools/inertial-frame/perturbations/perturbations-math.js::driftPotential` (lines 138–138); `tools/inertial-frame/perturbations/perturbations-math.js::semiMajorOffsetKm` (lines 162–162).
 
 For this scalar teaching equation, a velocity Verlet step advances longitude using the initial acceleration, then averages the endpoint accelerations to update its rate. This second-order method is specific to this conservative scalar model; the spacecraft Cowell integrators remain RK4 and PD78.
 
@@ -171,7 +171,7 @@ For this scalar teaching equation, a velocity Verlet step advances longitude usi
 \lambda_1=\lambda_0+\dot\lambda_0\Delta t+\ddot\lambda_0\Delta t^2/2,\qquad\dot\lambda_1=\dot\lambda_0+(\ddot\lambda_0+\ddot\lambda_1)\Delta t/2 \tag{186}
 ```
 
-**Implementation Reference — SEC-008, Equation (186).** `math/secular/secular.mjs::advanceGeoLongitude` (lines 79–86). Here subscripts 0 and 1 denote start and end of the step; the symbol λ₀ here is the starting longitude, not the gravity phase. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::stepLongitude` (lines 138–141).
+**Implementation Reference — SEC-008, Equation (186).** `math/secular/secular.mjs::advanceGeoLongitude` (lines 79–86). Here subscripts 0 and 1 denote start and end of the step; the symbol λ₀ here is the starting longitude, not the gravity phase. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::stepLongitude` (lines 141–144).
 
 The nonlinear longitude oscillation has a longer period at larger amplitudes. Its period can be written using the complete elliptic integral of the first kind K_e(m), where m is a dimensionless parameter between zero and one. The arithmetic–geometric mean algorithm starts with a₀=1 and b₀ equal to the square root of 1−m. Repeatedly average the two numbers arithmetically and geometrically until they agree; the integral equals π divided by twice their common limit.
 
@@ -180,7 +180,7 @@ The nonlinear longitude oscillation has a longer period at larger amplitudes. It
 K_e(m)=\int_0^{\pi/2}\frac{du}{\sqrt{1-m\sin^2u}}=\frac{\pi}{2\,\mathrm{AGM}(1,\sqrt{1-m})},\quad a_{j+1}=(a_j+b_j)/2,\quad b_{j+1}=\sqrt{a_jb_j} \tag{187}
 ```
 
-**Implementation Reference — SEC-009, Equation (187).** `math/secular/secular.mjs::completeEllipticK` (lines 88–91). At m=1 the integral diverges. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::ellipticK` (lines 150–152).
+**Implementation Reference — SEC-009, Equation (187).** `math/secular/secular.mjs::completeEllipticK` (lines 88–91). At m=1 the integral diverges. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::ellipticK` (lines 153–155).
 
 Let A be the longitude amplitude measured from a stable point. Write λ−λ_stable as displacement δ; the restoring equation is $`\ddot\delta=-K\sin2\delta`$. Conservation of E_λ gives $`\dot\delta^2=2K(\sin^2 A-\sin^2\delta)`$. Substituting sin δ = sin A sin u in the quarter-period integral gives the period below. At 90 degrees the boundary between oscillation and circulation is reached and the period diverges.
 
@@ -189,7 +189,7 @@ Let A be the longitude amplitude measured from a stable point. Write λ−λ_sta
 P_{lib}=4K_e(\sin^2 A)/\sqrt{2K} \tag{188}
 ```
 
-**Implementation Reference — SEC-010, Equation (188).** `math/secular/secular.mjs::geoLibrationPeriod` (lines 92–95). Seconds. Valid within the libration region. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::librationPeriodDays` (lines 154–157).
+**Implementation Reference — SEC-010, Equation (188).** `math/secular/secular.mjs::geoLibrationPeriod` (lines 92–95). Seconds. Valid within the libration region. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::librationPeriodDays` (lines 157–160).
 
 An inclined circular geosynchronous orbit produces a north–south oscillation and an east–west oscillation in the ground track. Let u be argument of latitude and i inclination. Project the orbital direction onto the equatorial plane, and subtract the uniform Earth rotation angle u, assuming the orbital and Earth rates match. This gives the familiar figure-eight track for moderate inclination.
 
@@ -198,7 +198,7 @@ An inclined circular geosynchronous orbit produces a north–south oscillation a
 \phi=\mathrm{atan2}(\sin i\sin u,\sqrt{\cos^2u+\cos^2i\sin^2u}),\quad\Delta\lambda=\mathrm{wrap}_\pi(\mathrm{atan2}(\cos i\sin u,\cos u)-u) \tag{189}
 ```
 
-**Implementation Reference — SEC-011, Equation (189).** `math/secular/secular.mjs::inclinedGeoPoint` (lines 97–100). Longitude undefined at the poles. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::figureEight` (lines 171–173).
+**Implementation Reference — SEC-011, Equation (189).** `math/secular/secular.mjs::inclinedGeoPoint` (lines 97–100). Longitude undefined at the poles. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::figureEight` (lines 174–176).
 
 Solar radiation pressure (SRP) can slowly change the eccentricity vector. The simplified circular GEO lesson assumes constant pressure acceleration magnitude a_s, constant orbital speed v, full sunlight, and a uniformly moving Sun at angular rate n_s. Orbit averaging the in-plane eccentricity-vector response to a constant inertial acceleration gives a perpendicular rate of magnitude 3a_s/(2v). With the lesson axes chosen so that the initial rate points along +y, integrate $`\dot e_x=-3a_s\sin(n_s t)/(2v)`$ and $`\dot e_y=3a_s\cos(n_s t)/(2v)`$ from zero initial eccentricity. The eccentricity magnitude is the norm of the two components.
 
@@ -207,7 +207,7 @@ Solar radiation pressure (SRP) can slowly change the eccentricity vector. The si
 A_e=3a_s/(2vn_s),\quad e_x=A_e(\cos(n_st)-1),\quad e_y=A_e\sin(n_st) \tag{190}
 ```
 
-**Implementation Reference — SEC-012, Equation (190).** `math/secular/secular.mjs::solarPressureEccentricity` (lines 102–107). Dimensionless eccentricity components. Not a general SRP trajectory; eclipses and the changing osculating orbit are neglected. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::srpEccVector` (lines 181–184).
+**Implementation Reference — SEC-012, Equation (190).** `math/secular/secular.mjs::solarPressureEccentricity` (lines 102–107). Dimensionless eccentricity components. Not a general SRP trajectory; eclipses and the changing osculating orbit are neglected. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::srpEccVector` (lines 184–187).
 
 For a distant body of gravitational parameter μ₃ and distance d, the radial differential gravity between two points separated by r along the body direction is the derivative of μ₃/d² times r. This gives the leading tidal scale when r is much smaller than d. The actual vector acceleration depends on orientation and is computed by the third-body force equations.
 
@@ -216,7 +216,7 @@ For a distant body of gravitational parameter μ₃ and distance d, the radial d
 a_{tidal}=2\mu_3r/d^3 \tag{191}
 ```
 
-**Implementation Reference — SEC-013, Equation (191).** `math/secular/secular.mjs::tidalAccelerationScale` (lines 109–112). Characteristic radial magnitude in km/s², not a full force vector. The full legacy vector formula is not this scalar approximation. Related source: `tools/inertial-frame/perturbations/perturbations-math.js::accelerationsAt` (lines 188–191). **Status:** Confirmed Correct (stated scope).
+**Implementation Reference — SEC-013, Equation (191).** `math/secular/secular.mjs::tidalAccelerationScale` (lines 109–112). Characteristic radial magnitude in km/s², not a full force vector. The full legacy vector formula is not this scalar approximation. Related source: `tools/inertial-frame/perturbations/perturbations-math.js::accelerationsAt` (lines 191–194). **Status:** Confirmed Correct (stated scope).
 
 The GEO inclination lesson also uses a prescribed sinusoidal tilt. Its maximum inclination I and time scale T determine the signed tilt, its derivative, and a prescribed node angle. These are parameters of an illustrative curve, not results of integrating solar and lunar gravity. The signed value is not always a physical classical inclination.
 
@@ -225,7 +225,7 @@ The GEO inclination lesson also uses a prescribed sinusoidal tilt. Its maximum i
 q=\pi t/T,\quad i_{signed}=I\sin q,\quad \dot i_{signed}=I\pi\cos q/T,\quad \Omega=\mathrm{wrap}_\pi(\pi/2-q) \tag{192}
 ```
 
-**Implementation Reference — SEC-014, Equation (192).** `math/secular/secular.mjs::geoTiltLesson` (lines 114–117). Empirical teaching curve only. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::geoTilt` (lines 169–169); `tools/inertial-frame/perturbations/perturbations-math.js::geoTiltRate` (lines 170–170).
+**Implementation Reference — SEC-014, Equation (192).** `math/secular/secular.mjs::geoTiltLesson` (lines 114–117). Empirical teaching curve only. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::geoTilt` (lines 172–172); `tools/inertial-frame/perturbations/perturbations-math.js::geoTiltRate` (lines 173–173).
 
 Matching the angular rate of a circular orbit with a specified Earth rotation rate ω gives the geosynchronous radius r_g in km. To remain geostationary, the orbit must additionally be equatorial and prograde.
 
@@ -252,7 +252,7 @@ The perturbation-magnitude lesson compares characteristic accelerations at altit
 \begin{aligned}a_{J2}&=1.5|J_2|g(R/r)^2,\quad a_{J22}=6|J_{22}|g(R/r)^2\\a_{drag}&=500\rho B\mu/r,\quad a_{SRP}=P_sC_RA/(1000m),\quad a_{3}=a_{tidal,Sun}+a_{tidal,Moon}\end{aligned} \tag{195}
 ```
 
-**Implementation Reference — SEC-017, Equation (195).** `math/secular/secular.mjs::perturbationMagnitudeEstimates` (lines 129–136). All outputs km/s². Legacy lesson displays m/s². Drag beyond the tabulated altitude range is reported unavailable. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::accelerationsAt` (lines 188–191).
+**Implementation Reference — SEC-017, Equation (195).** `math/secular/secular.mjs::perturbationMagnitudeEstimates` (lines 129–136). All outputs km/s². Legacy lesson displays m/s². Drag beyond the tabulated altitude range is reported unavailable. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::accelerationsAt` (lines 191–194).
 
 The drag heating visualization uses a logarithmic index of density and speed squared, not a physical heat-flux equation. The index is the logarithm of numerical density measured in kg/m³ and speed measured in km/s, or equivalently of their ratios to those unit reference values. No heat transfer coefficient or thermal response is included.
 
@@ -270,6 +270,6 @@ The stationkeeping lesson assigns an empirical maximum annual east–west budget
 \Delta V_{EW}=V_{EW}|\sin 2(\lambda-\lambda_0)|,\qquad\Delta V_{NS}=V_M+V_S \tag{197}
 ```
 
-**Implementation Reference — SEC-019, Equation (197).** `math/secular/secular.mjs::geoStationkeepingLesson` (lines 143–147). Empirical lesson only. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::eastWestDvPerYear` (lines 160–160).
+**Implementation Reference — SEC-019, Equation (197).** `math/secular/secular.mjs::geoStationkeepingLesson` (lines 143–147). Empirical lesson only. Related application or study implementation: `tools/inertial-frame/perturbations/perturbations-math.js::eastWestDvPerYear` (lines 163–163).
 
 [Previous chapter](chapter-15.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-17.md)

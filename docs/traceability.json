@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceArchiveSha256": "b7ba0d15a1dbbaadd2adabef19be73bb8a185cdb367cb3535cd3ce365517bd43",
-  "scope": "Engineering equations and separately scoped OTC educational relationships. Permanent IDs and numbers are preserved; each record identifies its authoritative manuscript. Related caller locations remain in legacyImplementation for schema compatibility.",
+  "scope": "Engineering equations and separately scoped OTC educational relationships. Permanent IDs and numbers are preserved; each record identifies its authoritative manuscript. Related caller locations remain in legacyImplementation for schema compatibility. M12 application policies and known marker discrepancy appended without changing existing IDs; uploaded snapshot SHA-256 recorded in docs/M12_AUDIT.md.",
   "testFile": "tests/scientific-regression.test.js",
   "records": [
     {
@@ -53,8 +53,8 @@
           "tests/tool-baseline.js",
           "tests/m11e-acceptance.test.js"
         ],
-        "status": "Unverified",
-        "remaining": "Canonical PQW reconstruction passes independent conics and randomized checks; this application wrapper still requires direct UI acceptance and its narrower bound-orbit input scope."
+        "status": "Confirmed Correct",
+        "remaining": "M12 independent rotation and conic reconstruction: 300 cases per profile (elliptic, parabolic explicit p, hyperbolic); maximum errors 2.23e-12 km and 7.50e-15 km/s. Ten exact singular display-reference reconstructions. UI and near-singular display behavior not exhaustively verified."
       },
       "manuscript": "MATHEMATICS.md"
     },
@@ -1563,7 +1563,27 @@
         "remaining": "GMST-only realization; no precession, nutation, polar motion or GCRF/ITRF certification."
       },
       "commentStatus": "Draft equation annotation in portable code.",
-      "manuscript": "MATHEMATICS.md"
+      "manuscript": "MATHEMATICS.md",
+      "legacyImplementation": [
+        {
+          "path": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
+          "function": "coordinates",
+          "lines": [
+            81,
+            90
+          ],
+          "sha256": "01df5795eea1f55ff8f5a671e9566c6a434891973e5e55976d83f05b842326d7"
+        },
+        {
+          "path": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
+          "function": "displayTransform",
+          "lines": [
+            99,
+            108
+          ],
+          "sha256": "01df5795eea1f55ff8f5a671e9566c6a434891973e5e55976d83f05b842326d7"
+        }
+      ]
     },
     {
       "id": "FRM-009",
@@ -1601,6 +1621,15 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "assets/rpo-views.js",
+          "function": "framePath",
+          "lines": [
+            1120,
+            1139
+          ],
+          "sha256": "2417a49cd3d2f86ca1897743b2c30358b9137d1180714f1985540fe57d8666bf"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -2114,6 +2143,42 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "tools/inertial-frame/ground-track/ground-track-math.js",
+          "function": "positionAt",
+          "lines": [
+            40,
+            44
+          ],
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
+        },
+        {
+          "path": "tools/inertial-frame/orbital-elements/orbital-elements-math.js",
+          "function": "positionAt",
+          "lines": [
+            36,
+            39
+          ],
+          "sha256": "26096e484d2b18101750d290f2bc9503d2f0b678719c153fd0f429a6389d2f44"
+        },
+        {
+          "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
+          "function": "transferPoint",
+          "lines": [
+            416,
+            421
+          ],
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
+        },
+        {
+          "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
+          "function": "phasingPoint",
+          "lines": [
+            425,
+            428
+          ],
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -2175,6 +2240,15 @@
           ],
           "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41",
           "role": "Classic compatibility caller; mathematical definition in canonical implementation."
+        },
+        {
+          "path": "tools/inertial-frame/orbital-elements/orbital-elements-math.js",
+          "function": "velocityAt",
+          "lines": [
+            42,
+            45
+          ],
+          "sha256": "26096e484d2b18101750d290f2bc9503d2f0b678719c153fd0f429a6389d2f44"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -3453,10 +3527,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "thirdBodyAccel",
           "lines": [
-            164,
-            166
+            167,
+            169
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "verification": {
@@ -3882,7 +3956,7 @@
           "tests/propagation-services.test.js"
         ],
         "status": "Confirmed Correct",
-        "remaining": "Resolution heuristic verified for circular and high-speed cases; no global error bound. Production activation pending."
+        "remaining": "Portable timescale only; the website uses the distinct radius-only Equation (215). Both are resolution policies, not global error bounds."
       },
       "commentStatus": "Draft equation annotation in portable code.",
       "manuscript": "MATHEMATICS.md"
@@ -4956,6 +5030,15 @@
             54
           ],
           "sha256": "3f74ec7eed5ea3c07f871a10123f9cde0ef832eb18193cadbaaa5888b368629a"
+        },
+        {
+          "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+          "function": "updatePv",
+          "lines": [
+            780,
+            837
+          ],
+          "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -6284,6 +6367,15 @@
             608
           ],
           "sha256": "dfb5105249b54a509393ab6172ea5b202109ffbfc63293930b9f59995bde5781"
+        },
+        {
+          "path": "tools/inertial-frame/inertial-rendezvous/inertial-rendezvous-math.js",
+          "function": "departureAngle / targetAngleAtDeparture",
+          "lines": [
+            411,
+            412
+          ],
+          "sha256": "8f6d85133beeeb5b02583cefc50e2ca3af052f9074b8fb16cfcdf86538ddd461"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7269,6 +7361,15 @@
             61
           ],
           "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations.js",
+          "function": "raanNow / argpNow",
+          "lines": [
+            739,
+            740
+          ],
+          "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7529,7 +7630,7 @@
             113,
             118
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         },
         {
           "path": "tools/inertial-frame/sun-synchronous/sun-synchronous-math.js",
@@ -7594,7 +7695,7 @@
             124,
             127
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7670,7 +7771,7 @@
             34,
             36
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7708,7 +7809,7 @@
             62,
             66
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7746,7 +7847,7 @@
             70,
             90
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7773,7 +7874,7 @@
           "tests/remaining-integration.test.js"
         ],
         "status": "Confirmed Correct",
-        "remaining": "Physical model fidelity and untested domains are not established by formula comparisons."
+        "remaining": "Canonical model correct within its approximation. Active-profile display correction verified in APP-011."
       },
       "commentStatus": "Draft equation annotation in portable code.",
       "legacyImplementation": [
@@ -7781,46 +7882,46 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "K22",
           "lines": [
-            132,
-            132
+            135,
+            135
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "longitudeAccel",
           "lines": [
-            134,
-            134
+            137,
+            137
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "tangentialAccel",
           "lines": [
-            133,
-            133
+            136,
+            136
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "driftPotential",
           "lines": [
-            135,
-            135
+            138,
+            138
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "semiMajorOffsetKm",
           "lines": [
-            159,
-            159
+            162,
+            162
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7855,10 +7956,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "stepLongitude",
           "lines": [
-            138,
-            141
+            141,
+            144
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7893,10 +7994,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "ellipticK",
           "lines": [
-            150,
-            152
+            153,
+            155
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7931,10 +8032,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "librationPeriodDays",
           "lines": [
-            154,
-            157
+            157,
+            160
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -7968,10 +8069,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "figureEight",
           "lines": [
-            171,
-            173
+            174,
+            176
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8006,10 +8107,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "srpEccVector",
           "lines": [
-            181,
-            184
+            184,
+            187
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8044,10 +8145,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "accelerationsAt",
           "lines": [
-            188,
-            191
+            191,
+            194
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8081,19 +8182,19 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "geoTilt",
           "lines": [
-            169,
-            169
+            172,
+            172
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         },
         {
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "geoTiltRate",
           "lines": [
-            170,
-            170
+            173,
+            173
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8168,7 +8269,7 @@
             128,
             128
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8203,10 +8304,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "accelerationsAt",
           "lines": [
-            188,
-            191
+            191,
+            194
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8244,7 +8345,7 @@
             106,
             110
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8279,10 +8380,10 @@
           "path": "tools/inertial-frame/perturbations/perturbations-math.js",
           "function": "eastWestDvPerYear",
           "lines": [
-            160,
-            160
+            163,
+            163
           ],
-          "sha256": "6462602b5779121d5d99558f0049b39b8f877683a0df347cd7a0a516b0f4eb0a"
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
         }
       ],
       "manuscript": "MATHEMATICS.md"
@@ -8969,10 +9070,1013 @@
       },
       "commentStatus": "Draft equation annotation in canonical code.",
       "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-001",
+      "title": "Website trajectory cache interval",
+      "equationNumber": 215,
+      "equationLabel": "APP-001",
+      "implementation": [
+        {
+          "path": "app/trajectory.mjs",
+          "function": "sampleStep",
+          "lines": [
+            38,
+            41
+          ],
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/propagation-services.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Exact radius-only rule inspected; circular case independently calculated. This is not an interpolation-error guarantee, particularly on high-speed open conics."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-002",
+      "title": "Reference-angle substitutes",
+      "equationNumber": 216,
+      "equationLabel": "APP-002",
+      "implementation": [
+        {
+          "path": "app/orbit-display.mjs",
+          "function": "keepReferenceAngles",
+          "lines": [
+            32,
+            52
+          ],
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2"
+        },
+        {
+          "path": "app/orbit-display.mjs",
+          "function": "elementsFromRv",
+          "lines": [
+            18,
+            26
+          ],
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/frames-elements.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Explicit branch inspection and five exact singular geometries per profile reconstructed. Near-singular display substitutions may approximate the original state; the canonical reconstruction is distinct."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-003",
+      "title": "Projected angle of a displayed orbit",
+      "equationNumber": 217,
+      "equationLabel": "APP-003",
+      "implementation": [
+        {
+          "path": "app/orbit-display.mjs",
+          "function": "angleOnOrbit",
+          "lines": [
+            58,
+            62
+          ],
+          "sha256": "3e82d30cb7facdba0669a7873866067fd2a7cb69f0be59fbc309b65c1a62a2c2"
+        },
+        {
+          "path": "app/trajectory.mjs",
+          "function": "tracker",
+          "lines": [
+            135,
+            155
+          ],
+          "sha256": "d3de2b63ea7d525e672c1083e904ab608f6cc9c944b63944c2b9404f579d1be8"
+        }
+      ],
+      "verification": {
+        "tests": [],
+        "status": "Confirmed Correct",
+        "remaining": "Projection and degree conversion inspected; the tracker uses the projected angle for a drawn orbit. Undefined when projection vanishes; no general osculating-angle claim."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-004",
+      "title": "Ground-track signed time and node window",
+      "equationNumber": 218,
+      "equationLabel": "APP-004",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/ground-track/ground-track-math.js",
+          "function": "shortestTimeBetween",
+          "lines": [
+            53,
+            58
+          ],
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
+        },
+        {
+          "path": "tools/inertial-frame/ground-track/ground-track-math.js",
+          "function": "lastAscendingNode",
+          "lines": [
+            65,
+            72
+          ],
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/lesson-models.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Source inspected; signed circular example independently reproduced. Nodes require a defined orbital plane and meaningful node longitude."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-005",
+      "title": "Ground-track rendering grid",
+      "equationNumber": 219,
+      "equationLabel": "APP-005",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/ground-track/ground-track-math.js",
+          "function": "computeGroundTrack",
+          "lines": [
+            90,
+            132
+          ],
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
+        },
+        {
+          "path": "tools/inertial-frame/ground-track/ground-track-math.js",
+          "function": "subSatellitePoint",
+          "lines": [
+            76,
+            83
+          ],
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
+        }
+      ],
+      "verification": {
+        "tests": [],
+        "status": "Confirmed Correct",
+        "remaining": "Source inspected, endpoint policy explicit; E at k=0 and k=k_f is overridden by window boundaries. This is rendering resolution, not a propagation tolerance."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-006",
+      "title": "Circular node and pole burn timing",
+      "equationNumber": 220,
+      "equationLabel": "APP-006",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
+          "function": "solveInclinationChange",
+          "lines": [
+            21,
+            49
+          ],
+          "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a"
+        },
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
+          "function": "solvePolarRaanChange",
+          "lines": [
+            75,
+            105
+          ],
+          "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/lesson-models.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Circular-only timing policy inspected and example branches tested; not general plane-intersection targeting."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-007",
+      "title": "Signed transfer ellipse and animation time",
+      "equationNumber": 221,
+      "equationLabel": "APP-007",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
+          "function": "transferEllipse",
+          "lines": [
+            240,
+            245
+          ],
+          "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a"
+        },
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
+          "function": "transferU",
+          "lines": [
+            249,
+            256
+          ],
+          "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/lesson-models.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Signed geometry and endpoint radii verified. Angle converted from canonical true anomaly to departure-relative degrees; f clamped to endpoints."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-008",
+      "title": "Separate plane-change comparison",
+      "equationNumber": 222,
+      "equationLabel": "APP-008",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
+          "function": "solveCombined",
+          "lines": [
+            130,
+            157
+          ],
+          "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a"
+        },
+        {
+          "path": "tools/inertial-frame/orbital-maneuvers/orbital-maneuvers-math.js",
+          "function": "solveCombinedOptions",
+          "lines": [
+            167,
+            199
+          ],
+          "sha256": "dd2af35b0291d82c7e8f167c1ee7e3ab8bd65085fb30d7fe67d86a73ed93b64a"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/lesson-models.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Independent 7000-to-14000 km, 20-degree change example reproduced under both profiles. Angles in this equation are radians."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-009",
+      "title": "Averaged decay display policy",
+      "equationNumber": 223,
+      "equationLabel": "APP-009",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "dragRates",
+          "lines": [
+            62,
+            66
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "decayHistory",
+          "lines": [
+            70,
+            90
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "sampleHistory",
+          "lines": [
+            92,
+            103
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/perturbations.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Source policy and synthetic interpolation checked; accepted-node reentry threshold, 20000-step limit, no continuous impact event or adaptive error guarantee. Not identical to portable decay history."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-010",
+      "title": "CW coast stopping policy",
+      "equationNumber": 224,
+      "equationLabel": "APP-010",
+      "implementation": [
+        {
+          "path": "tools/relative-frame/burn-sandbox/burn-sandbox-math.js",
+          "function": "timeToCoastStop",
+          "lines": [
+            30,
+            35
+          ],
+          "sha256": "94b7a0460057c69347d7466f7fbdaa8697146925e1999dbef562fdcd9c757115"
+        },
+        {
+          "path": "tools/relative-frame/burn-sandbox/burn-sandbox-math.js",
+          "function": "chaseStateAt",
+          "lines": [
+            22,
+            26
+          ],
+          "sha256": "94b7a0460057c69347d7466f7fbdaa8697146925e1999dbef562fdcd9c757115"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-dynamics.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Source policy checked; undefined phase returns null. Crossing at current phase excluded by UI sliver rule. CW assumptions apply."
+      },
+      "commentStatus": "Deferred: application composition; source unchanged by audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-011",
+      "title": "Active-profile tesseral equilibrium display and amplitude",
+      "equationNumber": 225,
+      "equationLabel": "APP-011",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "STABLE_LON / UNSTABLE_LON",
+          "lines": [
+            131,
+            138
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "nearestStable",
+          "lines": [
+            146,
+            152
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "librationPeriodDays",
+          "lines": [
+            156,
+            160
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations.js",
+          "function": "refreshEquilibria",
+          "lines": [
+            1015,
+            1025
+          ],
+          "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations.js",
+          "function": "startLon",
+          "lines": [
+            1059,
+            1065
+          ],
+          "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations.js",
+          "function": "stats",
+          "lines": [
+            1149,
+            1164
+          ],
+          "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/geo-equilibria.test.js",
+          "tests/perturbations.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Model, equilibrium signs, period and profile switch independently tested; final scene review deferred."
+      },
+      "commentStatus": "Draft equation annotation in application model.",
+      "manuscript": "MATHEMATICS.md",
+      "legacyImplementation": [
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations.js",
+          "function": "buildJ22",
+          "lines": [
+            966,
+            1013
+          ],
+          "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
+        }
+      ]
+    },
+    {
+      "id": "APP-012",
+      "title": "Explicit Runge–Kutta tableau consistency",
+      "equationNumber": 226,
+      "equationLabel": "APP-012",
+      "implementation": [
+        {
+          "path": "math/propagation/integrators.mjs",
+          "function": "validateTableau",
+          "lines": [
+            90,
+            108
+          ],
+          "sha256": "f1ea64eb91c721b6eed5aec133753e182a186425aad689a7721231e6e3eb29fa"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/cowell.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Absolute comparison tolerance; embedded weights checked when present. Existing tableau tests cover the supported methods."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-013",
+      "title": "Julian-date inverse in application adapters",
+      "equationNumber": 227,
+      "equationLabel": "APP-013",
+      "implementation": [
+        {
+          "path": "app/time-display.mjs",
+          "function": "fromJD",
+          "lines": [
+            19,
+            24
+          ],
+          "sha256": "49f29e2ff4cbe1e3e40abe16973dd7d68619156cd87ce564ed70fda251ab879b"
+        },
+        {
+          "path": "app/force-inputs.mjs",
+          "function": "fromJD",
+          "lines": [
+            31,
+            36
+          ],
+          "sha256": "549671483db36ce9313ec8680383a934b481cb7aeb6f882b0408601a23097886"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/foundations.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Direct inverse of the documented Julian date convention; wrapper roundoff remains finite."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-014",
+      "title": "Application RK4 step cap",
+      "equationNumber": 228,
+      "equationLabel": "APP-014",
+      "implementation": [
+        {
+          "path": "app/cowell-service.mjs",
+          "function": "canonicalOptions",
+          "lines": [
+            39,
+            45
+          ],
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714"
+        },
+        {
+          "path": "app/cowell-service.mjs",
+          "function": "makeStepper",
+          "lines": [
+            46,
+            54
+          ],
+          "sha256": "1de48b26c52472342623fece9cdc7c229969aac6b9015e1da60e92e12b6ca714"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/cowell.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Source-inspected refinement of Equation (85); no independent accuracy guarantee follows solely from the cap."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-015",
+      "title": "RIC frame radial-rate suppression",
+      "equationNumber": 229,
+      "equationLabel": "APP-015",
+      "implementation": [
+        {
+          "path": "app/relative-trajectory.mjs",
+          "function": "basisFromRv",
+          "lines": [
+            82,
+            87
+          ],
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-dynamics.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Source-inspected policy. Tiny real radial rates below the threshold are discarded."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-016",
+      "title": "Near-circular display conic basis",
+      "equationNumber": 230,
+      "equationLabel": "APP-016",
+      "implementation": [
+        {
+          "path": "app/relative-trajectory.mjs",
+          "function": "conicFromRv",
+          "lines": [
+            50,
+            56
+          ],
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-dynamics.test.js"
+        ],
+        "status": "Potential Concern",
+        "remaining": "Source-inspected singular display convention; canonical state-element conversion is not modified."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-017",
+      "title": "Frame Observatory initial scenario",
+      "equationNumber": 231,
+      "equationLabel": "APP-017",
+      "implementation": [
+        {
+          "path": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
+          "function": "makeScenario",
+          "lines": [
+            57,
+            71
+          ],
+          "sha256": "01df5795eea1f55ff8f5a671e9566c6a434891973e5e55976d83f05b842326d7"
+        },
+        {
+          "path": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
+          "function": "sitePositionEci",
+          "lines": [
+            73,
+            73
+          ],
+          "sha256": "01df5795eea1f55ff8f5a671e9566c6a434891973e5e55976d83f05b842326d7"
+        },
+        {
+          "path": "tools/frames-and-time/frame-observatory/frame-observatory-math.js",
+          "function": "speedInFrame",
+          "lines": [
+            113,
+            127
+          ],
+          "sha256": "01df5795eea1f55ff8f5a671e9566c6a434891973e5e55976d83f05b842326d7"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/remaining-integration.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Source composition of Equations (30), (31), (35), (36), (48), (95). Equal unperturbed periods do not imply equal perturbed periods."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-018",
+      "title": "Relative-motion sample epochs",
+      "equationNumber": 232,
+      "equationLabel": "APP-018",
+      "implementation": [
+        {
+          "path": "app/relative-trajectory.mjs",
+          "function": "coeAt",
+          "lines": [
+            31,
+            34
+          ],
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
+        },
+        {
+          "path": "app/relative-trajectory.mjs",
+          "function": "sampleRelativeSats",
+          "lines": [
+            127,
+            135
+          ],
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-dynamics.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Canonical anomaly solve and simultaneous state request; sampling policy source-inspected."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md",
+      "legacyImplementation": [
+        {
+          "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+          "function": "rebuild",
+          "lines": [
+            189,
+            199
+          ],
+          "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61"
+        }
+      ]
+    },
+    {
+      "id": "APP-019",
+      "title": "Secular mean-angle display and node time",
+      "equationNumber": 233,
+      "equationLabel": "APP-019",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/sun-synchronous/sun-synchronous-math.js",
+          "function": "sunRightAscension / raanAfter",
+          "lines": [
+            34,
+            35
+          ],
+          "sha256": "18b7242e577bd70966917ff998523a351ab27840bf47981d1f4451acc70b88f4"
+        },
+        {
+          "path": "tools/inertial-frame/sun-synchronous/sun-synchronous-math.js",
+          "function": "raanForNodeTime",
+          "lines": [
+            39,
+            39
+          ],
+          "sha256": "18b7242e577bd70966917ff998523a351ab27840bf47981d1f4451acc70b88f4"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "geoTilt",
+          "lines": [
+            172,
+            172
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/supplementary.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Mean angles and inverse mean local time; no apparent-Sun accuracy claim."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-020",
+      "title": "CW applicability display diagnostics",
+      "equationNumber": 234,
+      "equationLabel": "APP-020",
+      "implementation": [
+        {
+          "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+          "function": "updateCwChecks",
+          "lines": [
+            503,
+            538
+          ],
+          "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61"
+        },
+        {
+          "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+          "function": "updateModelLabels",
+          "lines": [
+            936,
+            953
+          ],
+          "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-dynamics.test.js"
+        ],
+        "status": "Potential Concern",
+        "remaining": "Thresholds are heuristics, not certified applicability or physical-distance bounds. Proximity bands are 0.002 and 0.01; drift or bend bands 0.1 and 1 km; height-ratio bands 0.0001 and 0.001."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md",
+      "legacyImplementation": [
+        {
+          "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+          "function": "rebuild",
+          "lines": [
+            189,
+            228
+          ],
+          "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61"
+        },
+        {
+          "path": "tools/relative-frame/burn-sandbox/burn-sandbox.js",
+          "function": "updateLive",
+          "lines": [
+            261,
+            273
+          ],
+          "sha256": "740eba8a00ece41d1d3161bae7df4b5d0e3c1a06359ce68d23457db0d23b05cb"
+        }
+      ]
+    },
+    {
+      "id": "APP-021",
+      "title": "Perturbation display SRP scale",
+      "equationNumber": 235,
+      "equationLabel": "APP-021",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "srpAccel / srpRadius",
+          "lines": [
+            181,
+            183
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "srpPerigeeDipKm",
+          "lines": [
+            188,
+            188
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/perturbations.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Source-inspected specialization of Equations (78) and (190); nominal GEO and simplified mean solar model."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-022",
+      "title": "Relative-motion editor domain and inclination clamp",
+      "equationNumber": 236,
+      "equationLabel": "APP-022",
+      "implementation": [
+        {
+          "path": "app/relative-display.mjs",
+          "function": "coeFromDifference",
+          "lines": [
+            43,
+            50
+          ],
+          "sha256": "f65ca7c8231901cd93801045e5fa00702631837519b7c2213974f5411528396d"
+        },
+        {
+          "path": "app/relative-trajectory.mjs",
+          "function": "orbitProblem",
+          "lines": [
+            36,
+            41
+          ],
+          "sha256": "445ea5e3d10d63d08aa2e28110d93e6d7cd805004d9bf1dd9fca842b62fb7e41"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-dynamics.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "UI-specific bound-orbit and altitude policy; other physically valid conics are supported by the canonical library."
+      },
+      "commentStatus": "Deferred: supplementary application/source audit.",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-023",
+      "title": "Scalar drag magnitude and stationkeeping budget",
+      "equationNumber": 237,
+      "equationLabel": "APP-023",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations-math.js",
+          "function": "dragAccel",
+          "lines": [
+            56,
+            58
+          ],
+          "sha256": "357a015b016d06a15a7b043625e95f127d69d8fe4c334648d6f211d565561b89"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations.js",
+          "function": "advance",
+          "lines": [
+            1082,
+            1094
+          ],
+          "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
+        },
+        {
+          "path": "tools/inertial-frame/perturbations/perturbations.js",
+          "function": "stats",
+          "lines": [
+            1326,
+            1335
+          ],
+          "sha256": "f9a786740a014d55c27551c8ceeb261ca44a76d9d53817a2d78f4b62b52af068"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/perturbations.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Source-inspected scalar and rate-times-duration calculations; budget and nominal GEO remain empirical lesson assumptions."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-024",
+      "title": "Relative-motion scene frame convention",
+      "equationNumber": 238,
+      "equationLabel": "APP-024",
+      "implementation": [
+        {
+          "path": "assets/rpo-views.js",
+          "function": "isGeo / theta",
+          "lines": [
+            1311,
+            1315
+          ],
+          "sha256": "2417a49cd3d2f86ca1897743b2c30358b9137d1180714f1985540fe57d8666bf"
+        },
+        {
+          "path": "assets/rpo-views.js",
+          "function": "put",
+          "lines": [
+            1332,
+            1337
+          ],
+          "sha256": "2417a49cd3d2f86ca1897743b2c30358b9137d1180714f1985540fe57d8666bf"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-motion-explorer.test.js"
+        ],
+        "status": "Potential Concern",
+        "remaining": "Potential label/fidelity concern: the special GEO view is co-rotating, not strictly Earth-fixed when n differs from Earth spin. Source inspected; manual scene behavior not retested."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-025",
+      "title": "RIC guide arc and coordinate magnification",
+      "equationNumber": 239,
+      "equationLabel": "APP-025",
+      "implementation": [
+        {
+          "path": "assets/rpo-views.js",
+          "function": "guideRic",
+          "lines": [
+            1234,
+            1243
+          ],
+          "sha256": "2417a49cd3d2f86ca1897743b2c30358b9137d1180714f1985540fe57d8666bf"
+        },
+        {
+          "path": "assets/rpo-views.js",
+          "function": "autoMagnification",
+          "lines": [
+            1320,
+            1330
+          ],
+          "sha256": "2417a49cd3d2f86ca1897743b2c30358b9137d1180714f1985540fe57d8666bf"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-motion-explorer.test.js"
+        ],
+        "status": "Confirmed Correct",
+        "remaining": "Magnification uses downward extent d=−min(x) only when d>10⁻⁹ km; unity when path absent or tiny. Scene construction only, not a propagation equation or guaranteed clearance."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
+    },
+    {
+      "id": "APP-026",
+      "title": "Orbital-element display classification thresholds",
+      "equationNumber": 240,
+      "equationLabel": "APP-026",
+      "implementation": [
+        {
+          "path": "tools/inertial-frame/orbital-elements/orbital-elements-math.js",
+          "function": "isEquatorial / isCircular",
+          "lines": [
+            19,
+            20
+          ],
+          "sha256": "26096e484d2b18101750d290f2bc9503d2f0b678719c153fd0f429a6389d2f44"
+        },
+        {
+          "path": "tools/inertial-frame/orbital-elements/orbital-elements-math.js",
+          "function": "orbitState",
+          "lines": [
+            48,
+            63
+          ],
+          "sha256": "26096e484d2b18101750d290f2bc9503d2f0b678719c153fd0f429a6389d2f44"
+        },
+        {
+          "path": "tools/inertial-frame/ground-track/ground-track-math.js",
+          "function": "isCircular / isEquatorial",
+          "lines": [
+            27,
+            28
+          ],
+          "sha256": "554dd4bebc4687f6bc119f2de8d7d1ba2eef383120828e03cdd48b7f28cc3526"
+        },
+        {
+          "path": "tools/relative-frame/relative-motion-explorer/relative-motion-explorer.js",
+          "function": "isCircular",
+          "lines": [
+            149,
+            149
+          ],
+          "sha256": "7e8d16c5dfa13094736e769dbb86549a6d4d835d5aaa66e9da08ebccc44adb61"
+        }
+      ],
+      "verification": {
+        "tests": [
+          "tests/relative-motion-explorer.test.js"
+        ],
+        "status": "Optional Improvement",
+        "remaining": "Tool-specific approximate classification only. Canonical state-to-elements mathematical singularity handling is separate."
+      },
+      "commentStatus": "Deferred: supplemental application semantics",
+      "manuscript": "MATHEMATICS.md"
     }
   ],
   "draftManuscript": "MATHEMATICS.md",
-  "draftEquationCount": 208,
+  "draftEquationCount": 234,
   "educationalManuscript": "docs/EDUCATIONAL_MATHEMATICS.md",
   "educationalEquationCount": 6
 }

@@ -1,0 +1,5601 @@
+TAP version 13
+# ok    docs/mathematics/index.html has Cache-Control meta tag in head
+# ok    docs/mathematics/index.html does not contain static un-busted local script tags
+# ok    index.html has Cache-Control meta tag in head
+# ok    index.html does not contain static un-busted local script tags
+# ok    study/test-1-practice/index.html has Cache-Control meta tag in head
+# ok    study/test-1-practice/index.html does not contain static un-busted local script tags
+# ok    study/test-2-practice/index.html has Cache-Control meta tag in head
+# ok    study/test-2-practice/index.html does not contain static un-busted local script tags
+# ok    study-guides.html has Cache-Control meta tag in head
+# ok    study-guides.html does not contain static un-busted local script tags
+# ok    tests/views-check.html has Cache-Control meta tag in head
+# ok    tests/views-check.html does not contain static un-busted local script tags
+# ok    tools/_template/tool-template/index.html has Cache-Control meta tag in head
+# ok    tools/_template/tool-template/index.html does not contain static un-busted local script tags
+# ok    tools/frames-and-time/frame-observatory/index.html has Cache-Control meta tag in head
+# ok    tools/frames-and-time/frame-observatory/index.html does not contain static un-busted local script tags
+# ok    tools/frames-and-time/solar-sidereal-day/index.html has Cache-Control meta tag in head
+# ok    tools/frames-and-time/solar-sidereal-day/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/ground-track/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/ground-track/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/inertial-rendezvous/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/inertial-rendezvous/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/mechanical-energy/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/mechanical-energy/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbit-equation/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbit-equation/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbital-elements/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbital-elements/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/orbital-maneuvers/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/orbital-maneuvers/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/perturbations/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/perturbations/index.html does not contain static un-busted local script tags
+# ok    tools/inertial-frame/sun-synchronous/index.html has Cache-Control meta tag in head
+# ok    tools/inertial-frame/sun-synchronous/index.html does not contain static un-busted local script tags
+# ok    tools/relative-frame/burn-sandbox/index.html has Cache-Control meta tag in head
+# ok    tools/relative-frame/burn-sandbox/index.html does not contain static un-busted local script tags
+# ok    tools/relative-frame/relative-motion-explorer/index.html has Cache-Control meta tag in head
+# ok    tools/relative-frame/relative-motion-explorer/index.html does not contain static un-busted local script tags
+# ok    tools/_template/tool-template/index.html sets up cache-busting for all new pages
+# ok    tools/_template/README.md documents the cache-busting rule for new tools
+# ok    study/test-1-practice/index.html has native dependency loader and no legacy math scripts
+# ok    study/test-2-practice/index.html has native dependency loader and no legacy math scripts
+# ok    tools/_template/tool-template/index.html has native dependency loader and no legacy math scripts
+# ok    tools/frames-and-time/frame-observatory/index.html has native dependency loader and no legacy math scripts
+# ok    tools/frames-and-time/solar-sidereal-day/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/ground-track/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/inertial-rendezvous/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/mechanical-energy/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/orbit-equation/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/orbital-elements/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/orbital-maneuvers/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/perturbations/index.html has native dependency loader and no legacy math scripts
+# ok    tools/inertial-frame/sun-synchronous/index.html has native dependency loader and no legacy math scripts
+# ok    tools/relative-frame/burn-sandbox/index.html has native dependency loader and no legacy math scripts
+# ok    tools/relative-frame/relative-motion-explorer/index.html has native dependency loader and no legacy math scripts
+# Cache busting verification: 55 passed, 0 failed
+# Subtest: tests/cache-busting.test.js
+ok 1 - tests/cache-busting.test.js
+  ---
+  duration_ms: 164.382517
+  type: 'test'
+  ...
+# Subtest: ESM vs generated classic pilot vs existing elements energy
+ok 2 - ESM vs generated classic pilot vs existing elements energy
+  ---
+  duration_ms: 8.20334
+  type: 'test'
+  ...
+# Subtest: equation comment synchronization demonstration (fixture only)
+ok 3 - equation comment synchronization demonstration (fixture only)
+  ---
+  duration_ms: 0.438922
+  type: 'test'
+  ...
+# Subtest: Ideal rocket inverse relationships, independent scalar reference and SI conversion
+ok 4 - Ideal rocket inverse relationships, independent scalar reference and SI conversion
+  ---
+  duration_ms: 1.039748
+  type: 'test'
+  ...
+# Subtest: Ignition-mass approximation remains distinct from exact ideal constant thrust mass flow
+ok 5 - Ignition-mass approximation remains distinct from exact ideal constant thrust mass flow
+  ---
+  duration_ms: 0.289827
+  type: 'test'
+  ...
+# Subtest: Practice canonical CW and universal solvers, fixed OTC profile despite application preferences
+ok 6 - Practice canonical CW and universal solvers, fixed OTC profile despite application preferences
+  ---
+  duration_ms: 22.626766
+  type: 'test'
+  ...
+# Subtest: Bound apsis speed and signed reciprocal semimajor axis (Equation 202)
+ok 7 - Bound apsis speed and signed reciprocal semimajor axis (Equation 202)
+  ---
+  duration_ms: 0.235605
+  type: 'test'
+  ...
+# {
+#   rk: { count: 8, worst: 1.1102230246251565e-16 },
+#   pd: { count: 200, worst: 1.8318679906315083e-15 },
+#   low: { count: 85, worst: 2.7755575615628914e-16 }
+# }
+# {
+#   profile: 'otc',
+#   solver: 'RK4',
+#   steps: 872,
+#   rejected: 0,
+#   drKm: 2.698476595770284e-7,
+#   dvKmS: 9.24536421616565e-11
+# }
+# {
+#   profile: 'otc',
+#   solver: 'PD78',
+#   steps: 31,
+#   rejected: 1,
+#   drKm: 6.657625463728525e-10,
+#   dvKmS: 2.7004275761355933e-13
+# }
+# {
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   steps: 872,
+#   rejected: 0,
+#   drKm: 2.6988719852491774e-7,
+#   dvKmS: 9.250000374409245e-11
+# }
+# {
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   steps: 31,
+#   rejected: 1,
+#   drKm: 6.36139370950417e-10,
+#   dvKmS: 2.589040093425865e-13
+# }
+# Subtest: RK4 and PD78 tableau consistency and all rooted-tree conditions through advertised orders
+ok 8 - RK4 and PD78 tableau consistency and all rooted-tree conditions through advertised orders
+  ---
+  duration_ms: 34.65378
+  type: 'test'
+  ...
+# Subtest: RK4 fourth-order convergence and PD78 local error scaling on nonlinear nonautonomous exact solution
+ok 9 - RK4 fourth-order convergence and PD78 local error scaling on nonlinear nonautonomous exact solution
+  ---
+  duration_ms: 1.424047
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-circular-0
+ok 10 - RK4 two-body independent otc-circular-0
+  ---
+  duration_ms: 0.871494
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-circular-0
+ok 11 - PD78 two-body independent otc-circular-0
+  ---
+  duration_ms: 0.151138
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-circular-1
+ok 12 - RK4 two-body independent otc-circular-1
+  ---
+  duration_ms: 1.757189
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-circular-1
+ok 13 - PD78 two-body independent otc-circular-1
+  ---
+  duration_ms: 0.498481
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-circular-2
+ok 14 - RK4 two-body independent otc-circular-2
+  ---
+  duration_ms: 2.013426
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-circular-2
+ok 15 - PD78 two-body independent otc-circular-2
+  ---
+  duration_ms: 0.4179
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-circular-3
+ok 16 - RK4 two-body independent otc-circular-3
+  ---
+  duration_ms: 7.174398
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-circular-3
+ok 17 - PD78 two-body independent otc-circular-3
+  ---
+  duration_ms: 0.998105
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-example-4
+ok 18 - RK4 two-body independent otc-example-4
+  ---
+  duration_ms: 0.617752
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-example-4
+ok 19 - PD78 two-body independent otc-example-4
+  ---
+  duration_ms: 0.161333
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-example-5
+ok 20 - RK4 two-body independent otc-example-5
+  ---
+  duration_ms: 0.677412
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-example-5
+ok 21 - PD78 two-body independent otc-example-5
+  ---
+  duration_ms: 0.240382
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-example-6
+ok 22 - RK4 two-body independent otc-example-6
+  ---
+  duration_ms: 1.029953
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-example-6
+ok 23 - PD78 two-body independent otc-example-6
+  ---
+  duration_ms: 0.190767
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-high-e-7
+ok 24 - RK4 two-body independent otc-high-e-7
+  ---
+  duration_ms: 2.577185
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-high-e-7
+ok 25 - PD78 two-body independent otc-high-e-7
+  ---
+  duration_ms: 0.403348
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-parabolic-8
+ok 26 - RK4 two-body independent otc-parabolic-8
+  ---
+  duration_ms: 1.059047
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-parabolic-8
+ok 27 - PD78 two-body independent otc-parabolic-8
+  ---
+  duration_ms: 0.240953
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-parabolic-9
+ok 28 - RK4 two-body independent otc-parabolic-9
+  ---
+  duration_ms: 0.886907
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-parabolic-9
+ok 29 - PD78 two-body independent otc-parabolic-9
+  ---
+  duration_ms: 0.190287
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-hyperbolic-10
+ok 30 - RK4 two-body independent otc-hyperbolic-10
+  ---
+  duration_ms: 1.079818
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-hyperbolic-10
+ok 31 - PD78 two-body independent otc-hyperbolic-10
+  ---
+  duration_ms: 0.25844
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-hyperbolic-11
+ok 32 - RK4 two-body independent otc-hyperbolic-11
+  ---
+  duration_ms: 0.925134
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-hyperbolic-11
+ok 33 - PD78 two-body independent otc-hyperbolic-11
+  ---
+  duration_ms: 0.200772
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent otc-radial-out-12
+ok 34 - RK4 two-body independent otc-radial-out-12
+  ---
+  duration_ms: 0.101213
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent otc-radial-out-12
+ok 35 - PD78 two-body independent otc-radial-out-12
+  ---
+  duration_ms: 0.093941
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-13
+ok 36 - RK4 two-body independent wgs84-circular-13
+  ---
+  duration_ms: 0.06006
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-13
+ok 37 - PD78 two-body independent wgs84-circular-13
+  ---
+  duration_ms: 0.107382
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-14
+ok 38 - RK4 two-body independent wgs84-circular-14
+  ---
+  duration_ms: 0.357919
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-14
+ok 39 - PD78 two-body independent wgs84-circular-14
+  ---
+  duration_ms: 0.127952
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-15
+ok 40 - RK4 two-body independent wgs84-circular-15
+  ---
+  duration_ms: 0.51718
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-15
+ok 41 - PD78 two-body independent wgs84-circular-15
+  ---
+  duration_ms: 0.110667
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-circular-16
+ok 42 - RK4 two-body independent wgs84-circular-16
+  ---
+  duration_ms: 2.537065
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-circular-16
+ok 43 - PD78 two-body independent wgs84-circular-16
+  ---
+  duration_ms: 0.571882
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-17
+ok 44 - RK4 two-body independent wgs84-example-17
+  ---
+  duration_ms: 0.295024
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-17
+ok 45 - PD78 two-body independent wgs84-example-17
+  ---
+  duration_ms: 0.229105
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-18
+ok 46 - RK4 two-body independent wgs84-example-18
+  ---
+  duration_ms: 0.780156
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-18
+ok 47 - PD78 two-body independent wgs84-example-18
+  ---
+  duration_ms: 0.198058
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-example-19
+ok 48 - RK4 two-body independent wgs84-example-19
+  ---
+  duration_ms: 0.577351
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-example-19
+ok 49 - PD78 two-body independent wgs84-example-19
+  ---
+  duration_ms: 0.142705
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-high-e-20
+ok 50 - RK4 two-body independent wgs84-high-e-20
+  ---
+  duration_ms: 2.306578
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-high-e-20
+ok 51 - PD78 two-body independent wgs84-high-e-20
+  ---
+  duration_ms: 0.680716
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-parabolic-21
+ok 52 - RK4 two-body independent wgs84-parabolic-21
+  ---
+  duration_ms: 1.24633
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-parabolic-21
+ok 53 - PD78 two-body independent wgs84-parabolic-21
+  ---
+  duration_ms: 0.257278
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-parabolic-22
+ok 54 - RK4 two-body independent wgs84-parabolic-22
+  ---
+  duration_ms: 1.019808
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-parabolic-22
+ok 55 - PD78 two-body independent wgs84-parabolic-22
+  ---
+  duration_ms: 0.235716
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-hyperbolic-23
+ok 56 - RK4 two-body independent wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.994119
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-hyperbolic-23
+ok 57 - PD78 two-body independent wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.177928
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-hyperbolic-24
+ok 58 - RK4 two-body independent wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.771573
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-hyperbolic-24
+ok 59 - PD78 two-body independent wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.229857
+  type: 'test'
+  ...
+# Subtest: RK4 two-body independent wgs84-radial-out-25
+ok 60 - RK4 two-body independent wgs84-radial-out-25
+  ---
+  duration_ms: 0.086541
+  type: 'test'
+  ...
+# Subtest: PD78 two-body independent wgs84-radial-out-25
+ok 61 - PD78 two-body independent wgs84-radial-out-25
+  ---
+  duration_ms: 0.054892
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms otc 6700,1200,900
+ok 62 - Independent acceleration terms otc 6700,1200,900
+  ---
+  duration_ms: 1.081381
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms otc -7000,0,0
+ok 63 - Independent acceleration terms otc -7000,0,0
+  ---
+  duration_ms: 0.308034
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms otc 0,0,7200
+ok 64 - Independent acceleration terms otc 0,0,7200
+  ---
+  duration_ms: 0.256096
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 6700,1200,900
+ok 65 - Independent acceleration terms wgs84 6700,1200,900
+  ---
+  duration_ms: 0.1724
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 -7000,0,0
+ok 66 - Independent acceleration terms wgs84 -7000,0,0
+  ---
+  duration_ms: 0.227423
+  type: 'test'
+  ...
+# Subtest: Independent acceleration terms wgs84 0,0,7200
+ok 67 - Independent acceleration terms wgs84 0,0,7200
+  ---
+  duration_ms: 0.109856
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 1767225600000
+ok 68 - Specified low-precision ephemeris arithmetic 1767225600000
+  ---
+  duration_ms: 0.084708
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 1767349056789
+ok 69 - Specified low-precision ephemeris arithmetic 1767349056789
+  ---
+  duration_ms: 0.048123
+  type: 'test'
+  ...
+# Subtest: Specified low-precision ephemeris arithmetic 946728000000
+ok 70 - Specified low-precision ephemeris arithmetic 946728000000
+  ---
+  duration_ms: 0.028963
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 otc j2 1800
+ok 71 - RK4 perturbed DOP853 otc j2 1800
+  ---
+  duration_ms: 2.218575
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 otc j2 1800
+ok 72 - PD78 perturbed DOP853 otc j2 1800
+  ---
+  duration_ms: 0.428245
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 otc j34 600
+ok 73 - RK4 perturbed DOP853 otc j34 600
+  ---
+  duration_ms: 1.192468
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 otc j34 600
+ok 74 - PD78 perturbed DOP853 otc j34 600
+  ---
+  duration_ms: 0.23225
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 otc j22 600
+ok 75 - RK4 perturbed DOP853 otc j22 600
+  ---
+  duration_ms: 0.894388
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 otc j22 600
+ok 76 - PD78 perturbed DOP853 otc j22 600
+  ---
+  duration_ms: 0.229265
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 otc drag 600
+ok 77 - RK4 perturbed DOP853 otc drag 600
+  ---
+  duration_ms: 0.852866
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 otc drag 600
+ok 78 - PD78 perturbed DOP853 otc drag 600
+  ---
+  duration_ms: 0.276347
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 otc sun,moon 600
+ok 79 - RK4 perturbed DOP853 otc sun,moon 600
+  ---
+  duration_ms: 2.361821
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 otc sun,moon 600
+ok 80 - PD78 perturbed DOP853 otc sun,moon 600
+  ---
+  duration_ms: 0.428386
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 otc srp 600
+ok 81 - RK4 perturbed DOP853 otc srp 600
+  ---
+  duration_ms: 1.422164
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 otc srp 600
+ok 82 - PD78 perturbed DOP853 otc srp 600
+  ---
+  duration_ms: 0.834808
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 otc j2,j34,j22,drag,sun,moon,srp 600
+ok 83 - RK4 perturbed DOP853 otc j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 7.232736
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 otc j2,j34,j22,drag,sun,moon,srp 600
+ok 84 - PD78 perturbed DOP853 otc j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 4.760468
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 otc j2,j22 -600
+ok 85 - RK4 perturbed DOP853 otc j2,j22 -600
+  ---
+  duration_ms: 1.746073
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 otc j2,j22 -600
+ok 86 - PD78 perturbed DOP853 otc j2,j22 -600
+  ---
+  duration_ms: 0.385201
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2 1800
+ok 87 - RK4 perturbed DOP853 wgs84 j2 1800
+  ---
+  duration_ms: 2.975155
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2 1800
+ok 88 - PD78 perturbed DOP853 wgs84 j2 1800
+  ---
+  duration_ms: 0.935371
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j34 600
+ok 89 - RK4 perturbed DOP853 wgs84 j34 600
+  ---
+  duration_ms: 1.906765
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j34 600
+ok 90 - PD78 perturbed DOP853 wgs84 j34 600
+  ---
+  duration_ms: 0.776431
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j22 600
+ok 91 - RK4 perturbed DOP853 wgs84 j22 600
+  ---
+  duration_ms: 1.142893
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j22 600
+ok 92 - PD78 perturbed DOP853 wgs84 j22 600
+  ---
+  duration_ms: 0.20529
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 drag 600
+ok 93 - RK4 perturbed DOP853 wgs84 drag 600
+  ---
+  duration_ms: 0.864233
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 drag 600
+ok 94 - PD78 perturbed DOP853 wgs84 drag 600
+  ---
+  duration_ms: 0.143627
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 sun,moon 600
+ok 95 - RK4 perturbed DOP853 wgs84 sun,moon 600
+  ---
+  duration_ms: 1.794956
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 sun,moon 600
+ok 96 - PD78 perturbed DOP853 wgs84 sun,moon 600
+  ---
+  duration_ms: 0.757743
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 srp 600
+ok 97 - RK4 perturbed DOP853 wgs84 srp 600
+  ---
+  duration_ms: 1.356585
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 srp 600
+ok 98 - PD78 perturbed DOP853 wgs84 srp 600
+  ---
+  duration_ms: 1.175693
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+ok 99 - RK4 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 3.897307
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+ok 100 - PD78 perturbed DOP853 wgs84 j2,j34,j22,drag,sun,moon,srp 600
+  ---
+  duration_ms: 2.641303
+  type: 'test'
+  ...
+# Subtest: RK4 perturbed DOP853 wgs84 j2,j22 -600
+ok 101 - RK4 perturbed DOP853 wgs84 j2,j22 -600
+  ---
+  duration_ms: 1.666673
+  type: 'test'
+  ...
+# Subtest: PD78 perturbed DOP853 wgs84 j2,j22 -600
+ok 102 - PD78 perturbed DOP853 wgs84 j2,j22 -600
+  ---
+  duration_ms: 0.280443
+  type: 'test'
+  ...
+# Subtest: Tidal cancellation, direct near-body branch and drag/radiation directions
+ok 103 - Tidal cancellation, direct near-body branch and drag/radiation directions
+  ---
+  duration_ms: 0.382797
+  type: 'test'
+  ...
+# Subtest: Integrator safeguards, rejections, stage count, epoch validation and immutability
+ok 104 - Integrator safeguards, rejections, stage count, epoch validation and immutability
+  ---
+  duration_ms: 1.959514
+  type: 'test'
+  ...
+# ok    every table is consistent, and a planted typo is caught
+# ok    solver setting: default PD78, follows the site settings, unknown ids fall back
+# ok    observed order matches each method (fixed step, 5 orbits, e = 0.1)
+# ok    each solver matches Kepler over 5 orbits (e = 0.1) with its stated cost
+# ok    retired methods rejected and canonical PD78 stage evaluations counted
+# ok    PD78 agrees with the site's universal-variable Kepler on 200 random orbits
+# ok    PD78 agrees with universal-variable Kepler on hyperbolic arcs
+# ok    forward then backward returns to the start
+# ok    with J2: energy and polar angular momentum are conserved
+# ok    with J2: node turns at the secular rate (ISS-like orbit, 15 orbits, within 1%)
+# ok    trajectory returns the same states as single propagations, in any time order
+# ok    missing constants are refused instead of guessed
+# 12 passed, 0 failed
+# Subtest: tests/cowell.test.js
+ok 5 - tests/cowell.test.js
+  ---
+  duration_ms: 382.843896
+  type: 'test'
+  ...
+# Subtest: Practice CW and modal state vs independent matrix exponential: otc
+ok 106 - Practice CW and modal state vs independent matrix exponential: otc
+  ---
+  duration_ms: 2.226056
+  type: 'test'
+  ...
+# Subtest: Practice apsis and element inversion: otc
+ok 107 - Practice apsis and element inversion: otc
+  ---
+  duration_ms: 0.774087
+  type: 'test'
+  ...
+# Subtest: Practice eccentricity inversion: otc
+ok 108 - Practice eccentricity inversion: otc
+  ---
+  duration_ms: 10.991793
+  type: 'test'
+  ...
+# Subtest: Practice ground track uniform Earth rotation: otc
+ok 109 - Practice ground track uniform Earth rotation: otc
+  ---
+  duration_ms: 0.934499
+  type: 'test'
+  ...
+# Subtest: Practice CW and modal state vs independent matrix exponential: wgs84
+ok 110 - Practice CW and modal state vs independent matrix exponential: wgs84
+  ---
+  duration_ms: 0.476939
+  type: 'test'
+  ...
+# Subtest: Practice apsis and element inversion: wgs84
+ok 111 - Practice apsis and element inversion: wgs84
+  ---
+  duration_ms: 0.21839
+  type: 'test'
+  ...
+# Subtest: Practice eccentricity inversion: wgs84
+ok 112 - Practice eccentricity inversion: wgs84
+  ---
+  duration_ms: 7.100176
+  type: 'test'
+  ...
+# Subtest: Practice ground track uniform Earth rotation: wgs84
+ok 113 - Practice ground track uniform Earth rotation: wgs84
+  ---
+  duration_ms: 0.266122
+  type: 'test'
+  ...
+# Subtest: All 17 propulsion practice templates generate and grade reproducibly
+ok 114 - All 17 propulsion practice templates generate and grade reproducibly
+  ---
+  duration_ms: 114.867475
+  type: 'test'
+  ...
+# Subtest: Course grading uses circular differences, explicit tolerances and rejects invalid numbers
+ok 115 - Course grading uses circular differences, explicit tolerances and rejects invalid numbers
+  ---
+  duration_ms: 0.47076
+  type: 'test'
+  ...
+# ok    elements to r, v and back round-trip on 10,000 random orbits of every kind
+# ok    the stand-in angles follow the usual conventions
+# ok    a worked case: Vallado example 2-6 style orbit gives the textbook r and v magnitudes
+# ok    Kepler propagation matches the universal-variable solver and keeps energy and h
+# ok    Kepler propagation moves the mean anomaly by n t, exactly, across many periods
+# ok    open orbits and zero time steps
+# ok    a page tracker and the rpo states rebuild r and v when the elements change
+# 7 passed, 0 failed
+# Subtest: tests/elements-propagate.test.js
+ok 7 - tests/elements-propagate.test.js
+  ---
+  duration_ms: 268.155201
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 0
+ok 117 - VEC-001..006 NumPy fixture 0
+  ---
+  duration_ms: 25.932145
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 1
+ok 118 - VEC-001..006 NumPy fixture 1
+  ---
+  duration_ms: 0.215605
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 2
+ok 119 - VEC-001..006 NumPy fixture 2
+  ---
+  duration_ms: 0.146151
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 3
+ok 120 - VEC-001..006 NumPy fixture 3
+  ---
+  duration_ms: 0.138108
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 4
+ok 121 - VEC-001..006 NumPy fixture 4
+  ---
+  duration_ms: 0.918505
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 5
+ok 122 - VEC-001..006 NumPy fixture 5
+  ---
+  duration_ms: 0.123145
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 6
+ok 123 - VEC-001..006 NumPy fixture 6
+  ---
+  duration_ms: 0.137166
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 7
+ok 124 - VEC-001..006 NumPy fixture 7
+  ---
+  duration_ms: 0.075383
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 8
+ok 125 - VEC-001..006 NumPy fixture 8
+  ---
+  duration_ms: 0.302576
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 9
+ok 126 - VEC-001..006 NumPy fixture 9
+  ---
+  duration_ms: 0.326793
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 10
+ok 127 - VEC-001..006 NumPy fixture 10
+  ---
+  duration_ms: 0.173932
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 11
+ok 128 - VEC-001..006 NumPy fixture 11
+  ---
+  duration_ms: 0.080952
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 12
+ok 129 - VEC-001..006 NumPy fixture 12
+  ---
+  duration_ms: 0.058308
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 13
+ok 130 - VEC-001..006 NumPy fixture 13
+  ---
+  duration_ms: 0.05307
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 14
+ok 131 - VEC-001..006 NumPy fixture 14
+  ---
+  duration_ms: 0.051798
+  type: 'test'
+  ...
+# Subtest: VEC-001..006 NumPy fixture 15
+ok 132 - VEC-001..006 NumPy fixture 15
+  ---
+  duration_ms: 0.052679
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 0
+ok 133 - MAT-001..004 NumPy fixture 0
+  ---
+  duration_ms: 0.237438
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 1
+ok 134 - MAT-001..004 NumPy fixture 1
+  ---
+  duration_ms: 0.077647
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 2
+ok 135 - MAT-001..004 NumPy fixture 2
+  ---
+  duration_ms: 0.260163
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 3
+ok 136 - MAT-001..004 NumPy fixture 3
+  ---
+  duration_ms: 0.078378
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 4
+ok 137 - MAT-001..004 NumPy fixture 4
+  ---
+  duration_ms: 0.060301
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 5
+ok 138 - MAT-001..004 NumPy fixture 5
+  ---
+  duration_ms: 0.053871
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 6
+ok 139 - MAT-001..004 NumPy fixture 6
+  ---
+  duration_ms: 0.055123
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 7
+ok 140 - MAT-001..004 NumPy fixture 7
+  ---
+  duration_ms: 0.049244
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 8
+ok 141 - MAT-001..004 NumPy fixture 8
+  ---
+  duration_ms: 0.105158
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 9
+ok 142 - MAT-001..004 NumPy fixture 9
+  ---
+  duration_ms: 0.064928
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 10
+ok 143 - MAT-001..004 NumPy fixture 10
+  ---
+  duration_ms: 0.078388
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 11
+ok 144 - MAT-001..004 NumPy fixture 11
+  ---
+  duration_ms: 0.063746
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 12
+ok 145 - MAT-001..004 NumPy fixture 12
+  ---
+  duration_ms: 0.047892
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 13
+ok 146 - MAT-001..004 NumPy fixture 13
+  ---
+  duration_ms: 0.048333
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 14
+ok 147 - MAT-001..004 NumPy fixture 14
+  ---
+  duration_ms: 0.049345
+  type: 'test'
+  ...
+# Subtest: MAT-001..004 NumPy fixture 15
+ok 148 - MAT-001..004 NumPy fixture 15
+  ---
+  duration_ms: 0.04667
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 0
+ok 149 - NUM-006..008 NumPy solve 0
+  ---
+  duration_ms: 0.37762
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 1
+ok 150 - NUM-006..008 NumPy solve 1
+  ---
+  duration_ms: 0.184398
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 2
+ok 151 - NUM-006..008 NumPy solve 2
+  ---
+  duration_ms: 0.185039
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 3
+ok 152 - NUM-006..008 NumPy solve 3
+  ---
+  duration_ms: 0.075564
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 4
+ok 153 - NUM-006..008 NumPy solve 4
+  ---
+  duration_ms: 0.048543
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 5
+ok 154 - NUM-006..008 NumPy solve 5
+  ---
+  duration_ms: 0.048904
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 6
+ok 155 - NUM-006..008 NumPy solve 6
+  ---
+  duration_ms: 0.049375
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 7
+ok 156 - NUM-006..008 NumPy solve 7
+  ---
+  duration_ms: 0.049064
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 8
+ok 157 - NUM-006..008 NumPy solve 8
+  ---
+  duration_ms: 0.051708
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 9
+ok 158 - NUM-006..008 NumPy solve 9
+  ---
+  duration_ms: 0.049214
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 10
+ok 159 - NUM-006..008 NumPy solve 10
+  ---
+  duration_ms: 0.047381
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 11
+ok 160 - NUM-006..008 NumPy solve 11
+  ---
+  duration_ms: 0.053281
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 12
+ok 161 - NUM-006..008 NumPy solve 12
+  ---
+  duration_ms: 0.05294
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 13
+ok 162 - NUM-006..008 NumPy solve 13
+  ---
+  duration_ms: 0.047762
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 14
+ok 163 - NUM-006..008 NumPy solve 14
+  ---
+  duration_ms: 0.051307
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 15
+ok 164 - NUM-006..008 NumPy solve 15
+  ---
+  duration_ms: 0.049275
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 16
+ok 165 - NUM-006..008 NumPy solve 16
+  ---
+  duration_ms: 0.097687
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 NumPy solve 17
+ok 166 - NUM-006..008 NumPy solve 17
+  ---
+  duration_ms: 0.05282
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 0
+ok 167 - NUM-003..005 SciPy Hermite 0
+  ---
+  duration_ms: 1.470317
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 1
+ok 168 - NUM-003..005 SciPy Hermite 1
+  ---
+  duration_ms: 0.189886
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 2
+ok 169 - NUM-003..005 SciPy Hermite 2
+  ---
+  duration_ms: 0.108223
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 3
+ok 170 - NUM-003..005 SciPy Hermite 3
+  ---
+  duration_ms: 0.174313
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 4
+ok 171 - NUM-003..005 SciPy Hermite 4
+  ---
+  duration_ms: 0.074151
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 5
+ok 172 - NUM-003..005 SciPy Hermite 5
+  ---
+  duration_ms: 0.069685
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 6
+ok 173 - NUM-003..005 SciPy Hermite 6
+  ---
+  duration_ms: 0.066871
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 7
+ok 174 - NUM-003..005 SciPy Hermite 7
+  ---
+  duration_ms: 0.064798
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 8
+ok 175 - NUM-003..005 SciPy Hermite 8
+  ---
+  duration_ms: 0.06641
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 9
+ok 176 - NUM-003..005 SciPy Hermite 9
+  ---
+  duration_ms: 0.062073
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 10
+ok 177 - NUM-003..005 SciPy Hermite 10
+  ---
+  duration_ms: 0.061783
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 11
+ok 178 - NUM-003..005 SciPy Hermite 11
+  ---
+  duration_ms: 0.071197
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 12
+ok 179 - NUM-003..005 SciPy Hermite 12
+  ---
+  duration_ms: 0.062684
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 13
+ok 180 - NUM-003..005 SciPy Hermite 13
+  ---
+  duration_ms: 0.064206
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 14
+ok 181 - NUM-003..005 SciPy Hermite 14
+  ---
+  duration_ms: 0.125909
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 SciPy Hermite 15
+ok 182 - NUM-003..005 SciPy Hermite 15
+  ---
+  duration_ms: 0.075504
+  type: 'test'
+  ...
+# Subtest: NUM-001..002 Brent oracle sqrt2
+ok 183 - NUM-001..002 Brent oracle sqrt2
+  ---
+  duration_ms: 0.322196
+  type: 'test'
+  ...
+# Subtest: NUM-001..002 Brent oracle cos
+ok 184 - NUM-001..002 Brent oracle cos
+  ---
+  duration_ms: 0.09979
+  type: 'test'
+  ...
+# Subtest: VEC-003/004 extreme normalization, invalid inputs and no silent NaN
+ok 185 - VEC-003/004 extreme normalization, invalid inputs and no silent NaN
+  ---
+  duration_ms: 0.519103
+  type: 'test'
+  ...
+# Subtest: ANG-001..003 exact boundaries, tiny angles, negative zero, conversions
+ok 186 - ANG-001..003 exact boundaries, tiny angles, negative zero, conversions
+  ---
+  duration_ms: 0.328896
+  type: 'test'
+  ...
+# Subtest: NUM-001..002 root endpoint, bad bracket, iteration cap and stagnation
+ok 187 - NUM-001..002 root endpoint, bad bracket, iteration cap and stagnation
+  ---
+  duration_ms: 0.252851
+  type: 'test'
+  ...
+# Subtest: NUM-003..005 invalid interpolation and exactly reproducible polynomial
+ok 188 - NUM-003..005 invalid interpolation and exactly reproducible polynomial
+  ---
+  duration_ms: 0.18565
+  type: 'test'
+  ...
+# Subtest: NUM-006..008 invalid, singular and small scaled pivot
+ok 189 - NUM-006..008 invalid, singular and small scaled pivot
+  ---
+  duration_ms: 0.321154
+  type: 'test'
+  ...
+# Subtest: CON-001 profiles reproducible, deeply frozen, explicit mu, no ambient settings
+ok 190 - CON-001 profiles reproducible, deeply frozen, explicit mu, no ambient settings
+  ---
+  duration_ms: 43.396127
+  type: 'test'
+  ...
+# Subtest: CON-002..004 derived constants independently reconstructed
+ok 191 - CON-002..004 derived constants independently reconstructed
+  ---
+  duration_ms: 0.203968
+  type: 'test'
+  ...
+# Subtest: Compatibility: legacy vectors and angles on representative valid inputs, canonical safeguards active
+ok 192 - Compatibility: legacy vectors and angles on representative valid inputs, canonical safeguards active
+  ---
+  duration_ms: 22.327845
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc circular case 0
+ok 193 - COE-001..011 FRM-005 otc circular case 0
+  ---
+  duration_ms: 24.561454
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc circular case 1
+ok 194 - COE-001..011 FRM-005 otc circular case 1
+  ---
+  duration_ms: 0.407204
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc circular case 2
+ok 195 - COE-001..011 FRM-005 otc circular case 2
+  ---
+  duration_ms: 0.301455
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc elliptical case 3
+ok 196 - COE-001..011 FRM-005 otc elliptical case 3
+  ---
+  duration_ms: 0.225319
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc elliptical case 4
+ok 197 - COE-001..011 FRM-005 otc elliptical case 4
+  ---
+  duration_ms: 0.261113
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc elliptical case 5
+ok 198 - COE-001..011 FRM-005 otc elliptical case 5
+  ---
+  duration_ms: 0.20537
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc elliptical case 6
+ok 199 - COE-001..011 FRM-005 otc elliptical case 6
+  ---
+  duration_ms: 0.288365
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc parabolic case 7
+ok 200 - COE-001..011 FRM-005 otc parabolic case 7
+  ---
+  duration_ms: 0.260293
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc parabolic case 8
+ok 201 - COE-001..011 FRM-005 otc parabolic case 8
+  ---
+  duration_ms: 0.407214
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc hyperbolic case 9
+ok 202 - COE-001..011 FRM-005 otc hyperbolic case 9
+  ---
+  duration_ms: 0.448296
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc hyperbolic case 10
+ok 203 - COE-001..011 FRM-005 otc hyperbolic case 10
+  ---
+  duration_ms: 0.821689
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc elliptical case 11
+ok 204 - COE-001..011 FRM-005 otc elliptical case 11
+  ---
+  duration_ms: 0.159391
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 otc hyperbolic case 12
+ok 205 - COE-001..011 FRM-005 otc hyperbolic case 12
+  ---
+  duration_ms: 0.19224
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 circular case 13
+ok 206 - COE-001..011 FRM-005 wgs84 circular case 13
+  ---
+  duration_ms: 0.244518
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 circular case 14
+ok 207 - COE-001..011 FRM-005 wgs84 circular case 14
+  ---
+  duration_ms: 0.20592
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 circular case 15
+ok 208 - COE-001..011 FRM-005 wgs84 circular case 15
+  ---
+  duration_ms: 0.191098
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 16
+ok 209 - COE-001..011 FRM-005 wgs84 elliptical case 16
+  ---
+  duration_ms: 0.157217
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 17
+ok 210 - COE-001..011 FRM-005 wgs84 elliptical case 17
+  ---
+  duration_ms: 0.151599
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 18
+ok 211 - COE-001..011 FRM-005 wgs84 elliptical case 18
+  ---
+  duration_ms: 0.149175
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 19
+ok 212 - COE-001..011 FRM-005 wgs84 elliptical case 19
+  ---
+  duration_ms: 0.209095
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 parabolic case 20
+ok 213 - COE-001..011 FRM-005 wgs84 parabolic case 20
+  ---
+  duration_ms: 0.161414
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 parabolic case 21
+ok 214 - COE-001..011 FRM-005 wgs84 parabolic case 21
+  ---
+  duration_ms: 0.218559
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 hyperbolic case 22
+ok 215 - COE-001..011 FRM-005 wgs84 hyperbolic case 22
+  ---
+  duration_ms: 0.218249
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 hyperbolic case 23
+ok 216 - COE-001..011 FRM-005 wgs84 hyperbolic case 23
+  ---
+  duration_ms: 0.244469
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 elliptical case 24
+ok 217 - COE-001..011 FRM-005 wgs84 elliptical case 24
+  ---
+  duration_ms: 0.11248
+  type: 'test'
+  ...
+# Subtest: COE-001..011 FRM-005 wgs84 hyperbolic case 25
+ok 218 - COE-001..011 FRM-005 wgs84 hyperbolic case 25
+  ---
+  duration_ms: 0.101643
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 1970-01-01T00:00:00Z
+ok 219 - TIM-001..004 FRM-006..008 1970-01-01T00:00:00Z
+  ---
+  duration_ms: 0.80919
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 2000-01-01T12:00:00Z
+ok 220 - TIM-001..004 FRM-006..008 2000-01-01T12:00:00Z
+  ---
+  duration_ms: 0.210187
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 2026-11-27T12:34:56.123Z
+ok 221 - TIM-001..004 FRM-006..008 2026-11-27T12:34:56.123Z
+  ---
+  duration_ms: 0.117387
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 1960-01-01T00:00:00Z
+ok 222 - TIM-001..004 FRM-006..008 1960-01-01T00:00:00Z
+  ---
+  duration_ms: 0.169535
+  type: 'test'
+  ...
+# Subtest: TIM-001..004 FRM-006..008 2050-06-01T00:00:00Z
+ok 223 - TIM-001..004 FRM-006..008 2050-06-01T00:00:00Z
+  ---
+  duration_ms: 0.116426
+  type: 'test'
+  ...
+# Subtest: FRM-009..012 otc J2=false differentiated basis
+ok 224 - FRM-009..012 otc J2=false differentiated basis
+  ---
+  duration_ms: 0.293953
+  type: 'test'
+  ...
+# Subtest: FRM-009..012 otc J2=true differentiated basis
+ok 225 - FRM-009..012 otc J2=true differentiated basis
+  ---
+  duration_ms: 0.721488
+  type: 'test'
+  ...
+# Subtest: FRM-009..012 wgs84 J2=false differentiated basis
+ok 226 - FRM-009..012 wgs84 J2=false differentiated basis
+  ---
+  duration_ms: 0.112369
+  type: 'test'
+  ...
+# Subtest: FRM-009..012 wgs84 J2=true differentiated basis
+ok 227 - FRM-009..012 wgs84 J2=true differentiated basis
+  ---
+  duration_ms: 0.153151
+  type: 'test'
+  ...
+# Subtest: FRM-004 right-handed axis rotations and matrix invariants
+ok 228 - FRM-004 right-handed axis rotations and matrix invariants
+  ---
+  duration_ms: 0.37785
+  type: 'test'
+  ...
+# Subtest: COE radial regimes, invalid and physical conic branch
+ok 229 - COE radial regimes, invalid and physical conic branch
+  ---
+  duration_ms: 0.539503
+  type: 'test'
+  ...
+# Subtest: TIM explicit epochs, invalid calendar and leap second rejection
+ok 230 - TIM explicit epochs, invalid calendar and leap second rejection
+  ---
+  duration_ms: 0.168704
+  type: 'test'
+  ...
+# Subtest: FRM-013 proper rotation contract and COE near-singular plane
+ok 231 - FRM-013 proper rotation contract and COE near-singular plane
+  ---
+  duration_ms: 0.297889
+  type: 'test'
+  ...
+# Subtest: GEO equilibrium markers and libration use otc phase
+ok 232 - GEO equilibrium markers and libration use otc phase
+  ---
+  duration_ms: 4.76855
+  type: 'test'
+  ...
+# Subtest: GEO equilibrium markers and libration use wgs84 phase
+ok 233 - GEO equilibrium markers and libration use wgs84 phase
+  ---
+  duration_ms: 1.845412
+  type: 'test'
+  ...
+# Subtest: Profile selection switches and restores both equilibrium arrays
+ok 234 - Profile selection switches and restores both equilibrium arrays
+  ---
+  duration_ms: 2.095439
+  type: 'test'
+  ...
+# pend  Two-body LEO, 1 day
+#       site: x 38.83432022, y -4565.858135, z -5013.392958, vx 7.052125021, vy 2.249220226, vz -1.991168436
+# pend  Two-body Molniya, 2 orbits
+#       site: x -703.0863404, y -3483.253130, z -6056.197047, vx 9.451226293, vy 2.716649509, vz -1.357318102
+# pend  Two-body GEO, 1 day
+#       site: x 42157.93127, y 725.3016061, z 0.000000000, vx -0.05288983261, vy 3.074205144, vz 0.000000000
+# pend  J2 only: node change of a LEO orbit over 30 days
+#       site: dRaan_deg -33.55093908
+# pend  J2 to J4 zonal: LEO state after 1 day
+#       site: x -1500.757478, y 3315.029945, z -5970.879272, vx -0.7202729167, vy 6.489506929, vz 3.784514605
+# pend  Sun and Moon: GEO state after 7 days (loose: ephemeris models differ)
+#       site: x 41854.87582, y 5107.039685, z -16.26686888, vx -0.3723020270, vy 3.051870703, vz 0.0009723061134
+# pend  Drag: 300 km LEO after 1 day (loose: atmosphere models differ)
+#       site: x 5683.240335, y -2174.983372, z -2744.121711, vx 4.053224177, vy 4.086822444, vz 5.156241159
+# pend  Exact two-body relative motion: GEO, chase on a 1 km NMC
+#       site: x@0.25 -0.00001185853034, y@0.25 1.000002112, z@0.25 0.000000000, x@0.5 0.4999881411, y@0.5 0.00002794111033, z@0.5 0.000000000, x@1 -0.5000000005, y@1 0.00005588658841, z@1 0.000000000, x@2 -0.5000000003, y@2 0.0001117696271, z@2 0.000000000
+# pend  Exact two-body relative motion: LEO, chase on a 10 km NMC and 2 km cross-track
+#       site: x@0.25 -0.006791043647, y@0.25 10.00051221, z@0.25 -0.002952992746, x@0.5 4.993204315, y@0.5 0.01460862719, z@0.5 -2.002950835, x@1 -5.000000063, y@1 0.02926036208, z@1 2.000000000, x@2 -5.000000253, y@2 0.05852072427, z@2 2.000000000
+# 0 passed, 0 failed, 9 pending a GMAT run
+# Subtest: tests/gmat-cases.test.js
+ok 11 - tests/gmat-cases.test.js
+  ---
+  duration_ms: 452.611486
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc circular 0
+ok 236 - Kepler independent otc circular 0
+  ---
+  duration_ms: 28.153159
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc circular 600
+ok 237 - Kepler independent otc circular 600
+  ---
+  duration_ms: 1.069022
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc circular -600
+ok 238 - Kepler independent otc circular -600
+  ---
+  duration_ms: 0.427725
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc circular 5828.5166508462235
+ok 239 - Kepler independent otc circular 5828.5166508462235
+  ---
+  duration_ms: 0.196557
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc example 600
+ok 240 - Kepler independent otc example 600
+  ---
+  duration_ms: 0.485332
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc example 1200
+ok 241 - Kepler independent otc example 1200
+  ---
+  duration_ms: 0.361755
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc example 1800
+ok 242 - Kepler independent otc example 1800
+  ---
+  duration_ms: 0.227663
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc high-e 3600
+ok 243 - Kepler independent otc high-e 3600
+  ---
+  duration_ms: 0.267834
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc parabolic 1200
+ok 244 - Kepler independent otc parabolic 1200
+  ---
+  duration_ms: 0.578753
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc parabolic -1200
+ok 245 - Kepler independent otc parabolic -1200
+  ---
+  duration_ms: 1.703188
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc hyperbolic 1200
+ok 246 - Kepler independent otc hyperbolic 1200
+  ---
+  duration_ms: 0.246281
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc hyperbolic -1200
+ok 247 - Kepler independent otc hyperbolic -1200
+  ---
+  duration_ms: 0.090066
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc radial-out 100
+ok 248 - Kepler independent otc radial-out 100
+  ---
+  duration_ms: 0.201895
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 circular 0
+ok 249 - Kepler independent wgs84 circular 0
+  ---
+  duration_ms: 0.071067
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 circular 600
+ok 250 - Kepler independent wgs84 circular 600
+  ---
+  duration_ms: 0.129335
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 circular -600
+ok 251 - Kepler independent wgs84 circular -600
+  ---
+  duration_ms: 0.081613
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 circular 5828.516637686015
+ok 252 - Kepler independent wgs84 circular 5828.516637686015
+  ---
+  duration_ms: 0.067222
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 example 600
+ok 253 - Kepler independent wgs84 example 600
+  ---
+  duration_ms: 0.072299
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 example 1200
+ok 254 - Kepler independent wgs84 example 1200
+  ---
+  duration_ms: 0.064046
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 example 1800
+ok 255 - Kepler independent wgs84 example 1800
+  ---
+  duration_ms: 0.064297
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 high-e 3600
+ok 256 - Kepler independent wgs84 high-e 3600
+  ---
+  duration_ms: 0.079459
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 parabolic 1200
+ok 257 - Kepler independent wgs84 parabolic 1200
+  ---
+  duration_ms: 0.096506
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 parabolic -1200
+ok 258 - Kepler independent wgs84 parabolic -1200
+  ---
+  duration_ms: 0.068613
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 hyperbolic 1200
+ok 259 - Kepler independent wgs84 hyperbolic 1200
+  ---
+  duration_ms: 0.057707
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 hyperbolic -1200
+ok 260 - Kepler independent wgs84 hyperbolic -1200
+  ---
+  duration_ms: 0.056455
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-out 100
+ok 261 - Kepler independent wgs84 radial-out 100
+  ---
+  duration_ms: 0.097878
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc near-parabolic-bound 1800
+ok 262 - Kepler independent otc near-parabolic-bound 1800
+  ---
+  duration_ms: 0.111277
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc near-parabolic-open -1800
+ok 263 - Kepler independent otc near-parabolic-open -1800
+  ---
+  duration_ms: 0.073481
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc inclined -2400
+ok 264 - Kepler independent otc inclined -2400
+  ---
+  duration_ms: 0.06693
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc radial-in 100
+ok 265 - Kepler independent otc radial-in 100
+  ---
+  duration_ms: 0.070015
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc radial-rest 100
+ok 266 - Kepler independent otc radial-rest 100
+  ---
+  duration_ms: 0.072209
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc radial-escape 1000
+ok 267 - Kepler independent otc radial-escape 1000
+  ---
+  duration_ms: 0.651572
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc radial-escape-back -100
+ok 268 - Kepler independent otc radial-escape-back -100
+  ---
+  duration_ms: 0.09997
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc radial-bound-back -100
+ok 269 - Kepler independent otc radial-bound-back -100
+  ---
+  duration_ms: 0.074442
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc radial-parabolic 100
+ok 270 - Kepler independent otc radial-parabolic 100
+  ---
+  duration_ms: 0.070396
+  type: 'test'
+  ...
+# Subtest: Kepler independent otc tiny-time 1e-9
+ok 271 - Kepler independent otc tiny-time 1e-9
+  ---
+  duration_ms: 0.064627
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 near-parabolic-bound 1800
+ok 272 - Kepler independent wgs84 near-parabolic-bound 1800
+  ---
+  duration_ms: 0.168954
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 near-parabolic-open -1800
+ok 273 - Kepler independent wgs84 near-parabolic-open -1800
+  ---
+  duration_ms: 0.077747
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 inclined -2400
+ok 274 - Kepler independent wgs84 inclined -2400
+  ---
+  duration_ms: 0.070727
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-in 100
+ok 275 - Kepler independent wgs84 radial-in 100
+  ---
+  duration_ms: 0.071067
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-rest 100
+ok 276 - Kepler independent wgs84 radial-rest 100
+  ---
+  duration_ms: 0.113401
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-escape 1000
+ok 277 - Kepler independent wgs84 radial-escape 1000
+  ---
+  duration_ms: 0.095794
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-escape-back -100
+ok 278 - Kepler independent wgs84 radial-escape-back -100
+  ---
+  duration_ms: 0.068023
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-bound-back -100
+ok 279 - Kepler independent wgs84 radial-bound-back -100
+  ---
+  duration_ms: 0.184969
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 radial-parabolic 100
+ok 280 - Kepler independent wgs84 radial-parabolic 100
+  ---
+  duration_ms: 0.078048
+  type: 'test'
+  ...
+# Subtest: Kepler independent wgs84 tiny-time 1e-9
+ok 281 - Kepler independent wgs84 tiny-time 1e-9
+  ---
+  duration_ms: 0.06641
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-100
+ok 282 - Stumpff high precision z=-100
+  ---
+  duration_ms: 0.143587
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-10
+ok 283 - Stumpff high precision z=-10
+  ---
+  duration_ms: 0.038909
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-0.5000001
+ok 284 - Stumpff high precision z=-0.5000001
+  ---
+  duration_ms: 0.029344
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-0.5
+ok 285 - Stumpff high precision z=-0.5
+  ---
+  duration_ms: 0.031087
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-0.000001
+ok 286 - Stumpff high precision z=-0.000001
+  ---
+  duration_ms: 0.141524
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=-1e-12
+ok 287 - Stumpff high precision z=-1e-12
+  ---
+  duration_ms: 0.050226
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=0
+ok 288 - Stumpff high precision z=0
+  ---
+  duration_ms: 0.032289
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=1e-12
+ok 289 - Stumpff high precision z=1e-12
+  ---
+  duration_ms: 0.027351
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=0.000001
+ok 290 - Stumpff high precision z=0.000001
+  ---
+  duration_ms: 0.031387
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=0.5
+ok 291 - Stumpff high precision z=0.5
+  ---
+  duration_ms: 0.028143
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=0.5000001
+ok 292 - Stumpff high precision z=0.5000001
+  ---
+  duration_ms: 0.026029
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=10
+ok 293 - Stumpff high precision z=10
+  ---
+  duration_ms: 0.027151
+  type: 'test'
+  ...
+# Subtest: Stumpff high precision z=100
+ok 294 - Stumpff high precision z=100
+  ---
+  duration_ms: 0.026079
+  type: 'test'
+  ...
+# Subtest: Radial collision otc -1
+ok 295 - Radial collision otc -1
+  ---
+  duration_ms: 0.429087
+  type: 'test'
+  ...
+# Subtest: Radial collision otc 0
+ok 296 - Radial collision otc 0
+  ---
+  duration_ms: 0.101243
+  type: 'test'
+  ...
+# Subtest: Radial collision otc -12
+ok 297 - Radial collision otc -12
+  ---
+  duration_ms: 0.063125
+  type: 'test'
+  ...
+# Subtest: Radial collision otc -10.6717308811645
+ok 298 - Radial collision otc -10.6717308811645
+  ---
+  duration_ms: 0.04598
+  type: 'test'
+  ...
+# Subtest: Radial collision wgs84 -1
+ok 299 - Radial collision wgs84 -1
+  ---
+  duration_ms: 0.041803
+  type: 'test'
+  ...
+# Subtest: Radial collision wgs84 0
+ok 300 - Radial collision wgs84 0
+  ---
+  duration_ms: 0.039209
+  type: 'test'
+  ...
+# Subtest: Radial collision wgs84 -12
+ok 301 - Radial collision wgs84 -12
+  ---
+  duration_ms: 0.035614
+  type: 'test'
+  ...
+# Subtest: Radial collision wgs84 -10.671730905260201
+ok 302 - Radial collision wgs84 -10.671730905260201
+  ---
+  duration_ms: 0.037917
+  type: 'test'
+  ...
+# Subtest: Kepler invariants, signed periods and reverse otc
+ok 303 - Kepler invariants, signed periods and reverse otc
+  ---
+  duration_ms: 0.485842
+  type: 'test'
+  ...
+# Subtest: Kepler invariants, signed periods and reverse wgs84
+ok 304 - Kepler invariants, signed periods and reverse wgs84
+  ---
+  duration_ms: 0.723611
+  type: 'test'
+  ...
+# Subtest: Kepler invalid inputs, exact zero, open/radial dispatch and iteration limit
+ok 305 - Kepler invalid inputs, exact zero, open/radial dispatch and iteration limit
+  ---
+  duration_ms: 1.090173
+  type: 'test'
+  ...
+# Subtest: Bound ellipse geometry, focal position and energy satisfy independent conic identities
+ok 306 - Bound ellipse geometry, focal position and energy satisfy independent conic identities
+  ---
+  duration_ms: 39.4383
+  type: 'test'
+  ...
+# Subtest: Ideal mean Sun and solar/sidereal lesson agree with independent angular geometry
+ok 307 - Ideal mean Sun and solar/sidereal lesson agree with independent angular geometry
+  ---
+  duration_ms: 0.852535
+  type: 'test'
+  ...
+# Subtest: Lesson energy, orbit and template use explicit constant inputs
+ok 308 - Lesson energy, orbit and template use explicit constant inputs
+  ---
+  duration_ms: 0.827808
+  type: 'test'
+  ...
+# Subtest: Perifocal circular geometry and uniform angular advance preserve orthogonal state
+ok 309 - Perifocal circular geometry and uniform angular advance preserve orthogonal state
+  ---
+  duration_ms: 0.743391
+  type: 'test'
+  ...
+# Subtest: Shared rendezvous timing closes phase for ordinary signed rate differences and reports equal rates
+ok 310 - Shared rendezvous timing closes phase for ordinary signed rate differences and reports equal rates
+  ---
+  duration_ms: 0.67652
+  type: 'test'
+  ...
+# Subtest: Dedicated tool math files import the canonical API and expose tool-local models
+ok 311 - Dedicated tool math files import the canonical API and expose tool-local models
+  ---
+  duration_ms: 9.801589
+  type: 'test'
+  ...
+# M11E {"name":"randomized","profile":"otc","cases":10000,"analyticComparisons":5556,"coePositionKm":1.5270500004227398e-9,"coeVelocityKmS":1.8935080708118197e-14,"reversePositionKm":1.1999816708318134e-10,"reverseVelocityKmS":1.8288713016877621e-13,"normalizedEnergyError":2.5161077557743886e-15,"relativeAngularMomentumError":1.3105254980613239e-15,"eccentricityVectorError":7.401949409306178e-15,"analyticalAgreementPositionKm":2.8136516220057024e-11,"analyticalAgreementVelocityKmS":2.3092638912203256e-14,"ecefPositionKm":1.3015628661377063e-10,"ecefVelocityKmS":3.972054645195637e-15,"ricPositionKm":1.3322676295501878e-15,"ricVelocityKmS":8.673617379884035e-19}
+# M11E {"name":"independentConics","profile":"otc","conics":72,"radial":12,"elliptical":48,"constructionPositionKm":1.8990806909479126e-11,"constructionVelocityKmS":5.3671705175249236e-15,"reconstructionPositionKm":4.323688453588952e-11,"reconstructionVelocityKmS":7.713158557354148e-15,"referencePositionDifferenceKm":5.832123694519905e-11,"referenceVelocityDifferenceKmS":1.5203165631859585e-14,"analyticPositionKm":4.3655745685100555e-11,"analyticVelocityKmS":1.2625339863196583e-14,"PD78PositionKm":2.1290725109283131e-10,"PD78VelocityKmS":8.499176024244235e-14,"RK4PositionKm":1.7193387097578828e-9,"RK4VelocityKmS":2.5054045997966594e-12,"radialPositionKm":7.275957614183426e-12,"radialVelocityKmS":5.329070518200751e-15}
+# M11E {"name":"cw","profile":"otc","cases":160,"positionKm":2.741629399136571e-12,"velocityKmS":2.323380243070708e-16}
+# M11E {"name":"geometry","profile":"otc","cases":96,"uniformAngleRad":3.8902214782865485e-13,"gmstRad":3.552713678800501e-15,"groundLatitudeRad":2.220446049250313e-16,"groundLongitudeRad":3.8902214782865485e-13,"geoLatitudeRad":2.220446049250313e-16,"geoLongitudeRad":7.216449660063518e-16,"secularRateRadS":1.1054104490600949e-21,"ellipticIntegralError":8.881784197001252e-16}
+# M11E {"name":"forcesAndManeuvers","profile":"otc","forceCases":[{"solver":"RK4","forces":["j2"],"t":1800,"drKm":2.1805077040983706e-7,"dvKmS":3.4823308181965395e-10,"referenceDifference":[1.9859356213094428e-10,2.598973292782236e-13]},{"solver":"PD78","forces":["j2"],"t":1800,"drKm":1.1490982591388613e-9,"dvKmS":5.210442605780211e-13,"referenceDifference":[1.9859356213094428e-10,2.598973292782236e-13]},{"solver":"RK4","forces":["j34"],"t":600,"drKm":4.0023055664601884e-8,"dvKmS":5.2556720847849094e-11,"referenceDifference":[1.4589171030855418e-11,4.213994781035062e-14]},{"solver":"PD78","forces":["j34"],"t":600,"drKm":1.87662639537638e-10,"dvKmS":2.3056752960174285e-13,"referenceDifference":[1.4589171030855418e-11,4.213994781035062e-14]},{"solver":"RK4","forces":["j22"],"t":600,"drKm":4.0016010359729674e-8,"dvKmS":5.254178505169123e-11,"referenceDifference":[1.7829634016484618e-11,5.03414835084255e-14]},{"solver":"PD78","forces":["j22"],"t":600,"drKm":1.920068038400616e-10,"dvKmS":2.394213392283253e-13,"referenceDifference":[1.7829634016484618e-11,5.03414835084255e-14]},{"solver":"RK4","forces":["drag"],"t":600,"drKm":4.001061659607078e-8,"dvKmS":5.26655891816165e-11,"referenceDifference":[1.54497024408185e-11,1.70090225580647e-13]},{"solver":"PD78","forces":["drag"],"t":600,"drKm":1.9587275480543403e-10,"dvKmS":3.7586537781115453e-13,"referenceDifference":[1.54497024408185e-11,1.70090225580647e-13]},{"solver":"RK4","forces":["sun","moon"],"t":600,"drKm":4.002461339025381e-8,"dvKmS":5.25529540291278e-11,"referenceDifference":[1.8236729559726485e-11,5.490207208156616e-14]},{"solver":"PD78","forces":["sun","moon"],"t":600,"drKm":1.9441340109297667e-10,"dvKmS":2.3495173287268397e-13,"referenceDifference":[1.8236729559726485e-11,5.490207208156616e-14]},{"solver":"RK4","forces":["srp"],"t":600,"drKm":3.701101434410695e-8,"dvKmS":1.1069553668207323e-10,"referenceDifference":[1.2154281120465938e-8,3.7951603180053313e-10]},{"solver":"PD78","forces":["srp"],"t":600,"drKm":5.187660419692657e-9,"dvKmS":1.6060333546000187e-10,"referenceDifference":[1.2154281120465938e-8,3.7951603180053313e-10]},{"solver":"RK4","forces":["j2","j34","j22","drag","sun","moon","srp"],"t":600,"drKm":4.797155719296936e-8,"dvKmS":2.4627084845354617e-10,"referenceDifference":[7.00688480356929e-9,2.2403507613370848e-10]},{"solver":"PD78","forces":["j2","j34","j22","drag","sun","moon","srp"],"t":600,"drKm":7.104126937663835e-9,"dvKmS":2.1272505381568837e-10,"referenceDifference":[7.00688480356929e-9,2.2403507613370848e-10]},{"solver":"RK4","forces":["j2","j22"],"t":-600,"drKm":4.0095255383278684e-8,"dvKmS":5.269662311613767e-11,"referenceDifference":[1.562770219374177e-11,4.0253202348682253e-14]},{"solver":"PD78","forces":["j2","j22"],"t":-600,"drKm":1.9072369000981712e-10,"dvKmS":2.3484552652248205e-13,"referenceDifference":[1.562770219374177e-11,4.0253202348682253e-14]}],"maneuverPropulsionCases":1000,"RK4PositionKm":2.1805077040983706e-7,"RK4VelocityKmS":3.4823308181965395e-10,"PD78PositionKm":7.104126937663835e-9,"PD78VelocityKmS":2.1272505381568837e-10,"hohmannDvKmS":4.440892098500626e-15,"combinedDvKmS":3.552713678800501e-15,"rocketDvKmS":7.105427357601002e-15,"rocketMassKg":2.2737367544323206e-12,"thrustDurationS":9.313225746154785e-10}
+# M11E {"name":"randomized","profile":"wgs84","cases":10000,"analyticComparisons":5556,"coePositionKm":1.4728378654550754e-9,"coeVelocityKmS":1.5987211554602254e-14,"reversePositionKm":1.1999816708318134e-10,"reverseVelocityKmS":1.4789704249905814e-13,"normalizedEnergyError":1.8741190031644303e-15,"relativeAngularMomentumError":1.6293725434219538e-15,"eccentricityVectorError":1.644479793342193e-14,"analyticalAgreementPositionKm":3.324635458999954e-11,"analyticalAgreementVelocityKmS":2.6649053077458788e-14,"ecefPositionKm":1.3015628661377063e-10,"ecefVelocityKmS":3.66205343881779e-15,"ricPositionKm":1.3322676295501878e-15,"ricVelocityKmS":8.673617379884035e-19}
+# M11E {"name":"independentConics","profile":"wgs84","conics":72,"radial":12,"elliptical":48,"constructionPositionKm":1.0913936421275139e-11,"constructionVelocityKmS":3.8968670012594065e-15,"reconstructionPositionKm":3.2414906649495124e-11,"reconstructionVelocityKmS":7.160723346098895e-15,"referencePositionDifferenceKm":3.7500116534864686e-11,"referenceVelocityDifferenceKmS":1.2466672542430213e-14,"analyticPositionKm":3.0000403418053876e-11,"analyticVelocityKmS":1.244242551312338e-14,"PD78PositionKm":2.0939720607068972e-10,"PD78VelocityKmS":1.155185323231299e-13,"RK4PositionKm":3.0511614676470084e-9,"RK4VelocityKmS":5.8192907822758516e-12,"radialPositionKm":5.4569682106375694e-12,"radialVelocityKmS":5.329070518200751e-15}
+# M11E {"name":"cw","profile":"wgs84","cases":160,"positionKm":4.4701431549521385e-12,"velocityKmS":3.9808362317186257e-16}
+# M11E {"name":"geometry","profile":"wgs84","cases":96,"uniformAngleRad":4.2366110619695974e-13,"gmstRad":4.440892098500626e-15,"groundLatitudeRad":3.3306690738754696e-16,"groundLongitudeRad":4.2366110619695974e-13,"geoLatitudeRad":2.220446049250313e-16,"geoLongitudeRad":8.326672684688674e-16,"secularRateRadS":9.04631584218511e-22,"ellipticIntegralError":8.881784197001252e-16}
+# M11E {"name":"forcesAndManeuvers","profile":"wgs84","forceCases":[{"solver":"RK4","forces":["j2"],"t":1800,"drKm":2.1810438562968858e-7,"dvKmS":3.482914202824118e-10,"referenceDifference":[1.6576414231335145e-10,2.3664332801968754e-13]},{"solver":"PD78","forces":["j2"],"t":1800,"drKm":1.1370572635743434e-9,"dvKmS":5.147066862894806e-13,"referenceDifference":[1.6576414231335145e-10,2.3664332801968754e-13]},{"solver":"RK4","forces":["j34"],"t":600,"drKm":4.002433035228343e-8,"dvKmS":5.25532032173592e-11,"referenceDifference":[1.19625350980331e-11,4.343966607946287e-14]},{"solver":"PD78","forces":["j34"],"t":600,"drKm":1.8831812021679158e-10,"dvKmS":2.286710168855686e-13,"referenceDifference":[1.19625350980331e-11,4.343966607946287e-14]},{"solver":"RK4","forces":["j22"],"t":600,"drKm":4.001589775104542e-8,"dvKmS":5.254223171546851e-11,"referenceDifference":[1.83539996856876e-11,5.86887035759118e-14]},{"solver":"PD78","forces":["j22"],"t":600,"drKm":1.913730085877798e-10,"dvKmS":2.351745891223193e-13,"referenceDifference":[1.83539996856876e-11,5.86887035759118e-14]},{"solver":"RK4","forces":["drag"],"t":600,"drKm":3.9865582332198666e-8,"dvKmS":5.389201873655165e-11,"referenceDifference":[2.0486923335357618e-10,2.994246296027471e-12]},{"solver":"PD78","forces":["drag"],"t":600,"drKm":1.1904939109091957e-10,"dvKmS":2.2718258474251572e-12,"referenceDifference":[2.0486923335357618e-10,2.994246296027471e-12]},{"solver":"RK4","forces":["sun","moon"],"t":600,"drKm":4.001750227683279e-8,"dvKmS":5.2553050449386455e-11,"referenceDifference":[1.516430711538584e-11,4.260074901063964e-14]},{"solver":"PD78","forces":["sun","moon"],"t":600,"drKm":1.9679792544726e-10,"dvKmS":2.346476783521031e-13,"referenceDifference":[1.516430711538584e-11,4.260074901063964e-14]},{"solver":"RK4","forces":["srp"],"t":600,"drKm":4.20995721657374e-8,"dvKmS":7.128668812741326e-11,"referenceDifference":[9.116502195162231e-9,2.6002735617029734e-10]},{"solver":"PD78","forces":["srp"],"t":600,"drKm":1.6955140787473005e-10,"dvKmS":1.5805952610624813e-11,"referenceDifference":[9.116502195162231e-9,2.6002735617029734e-10]},{"solver":"RK4","forces":["j2","j34","j22","drag","sun","moon","srp"],"t":600,"drKm":3.98714474605101e-8,"dvKmS":5.4185776250459485e-11,"referenceDifference":[6.790148828134392e-9,2.104500245144892e-10]},{"solver":"PD78","forces":["j2","j34","j22","drag","sun","moon","srp"],"t":600,"drKm":1.184349382034636e-9,"dvKmS":4.0327986661393e-11,"referenceDifference":[6.790148828134392e-9,2.104500245144892e-10]},{"solver":"RK4","forces":["j2","j22"],"t":-600,"drKm":4.0092155240990005e-8,"dvKmS":5.268949591756426e-11,"referenceDifference":[1.5041073682860976e-11,4.57611251688128e-14]},{"solver":"PD78","forces":["j2","j22"],"t":-600,"drKm":1.9291326507788004e-10,"dvKmS":2.421166063742834e-13,"referenceDifference":[1.5041073682860976e-11,4.57611251688128e-14]}],"maneuverPropulsionCases":1000,"RK4PositionKm":2.1810438562968858e-7,"RK4VelocityKmS":3.482914202824118e-10,"PD78PositionKm":1.184349382034636e-9,"PD78VelocityKmS":4.0327986661393e-11,"hohmannDvKmS":2.6645352591003757e-15,"combinedDvKmS":5.329070518200751e-15,"rocketDvKmS":7.105427357601002e-15,"rocketMassKg":1.8189894035458565e-12,"thrustDurationS":2.3283064365386963e-10}
+# M11E {"name":"convergence","RK4":[{"n":16,"high":0.01564727813158894,"low":null},{"n":32,"high":0.0006383723657941857,"low":null,"highOrder":4.615369708953008},{"n":64,"high":0.000029457528294543395,"low":null,"highOrder":4.437689913020832},{"n":128,"high":0.000001512760683685878,"low":null,"highOrder":4.2833807039441805},{"n":256,"high":8.42373519432662e-8,"low":null,"highOrder":4.1665798783326204}],"PD78":[{"n":16,"high":3.5506382984357856e-8,"low":7.051391517540845e-7},{"n":32,"high":7.57074563511017e-11,"low":3.6142868207433027e-9,"highOrder":8.873427289168754,"lowOrder":7.608053176581616},{"n":64,"high":1.483606505959313e-13,"low":2.213636490156515e-11,"highOrder":8.995183087043937,"lowOrder":7.351148858167979},{"n":128,"high":4.7745387225875044e-14,"low":1.3738780612492148e-13,"highOrder":1.635675236082733,"lowOrder":7.332020557563417},{"n":256,"high":8.766454263893727e-15,"low":9.382848197032907e-15,"highOrder":2.445296014221383,"lowOrder":3.872084228553445}]}
+# M11E {"name":"adaptive","rows":[{"profile":"otc","tol":1e-9,"drKm":0.00008676572938368125,"dvKmS":9.346681151562486e-8,"steps":127,"rejected":0},{"profile":"otc","tol":1e-11,"drKm":0.0000023485083990263335,"dvKmS":2.529851291789817e-9,"steps":192,"rejected":4},{"profile":"otc","tol":1e-13,"drKm":1.9995453012150443e-8,"dvKmS":2.1541145164746634e-11,"steps":326,"rejected":6},{"profile":"wgs84","tol":1e-9,"drKm":0.0000867667346201316,"dvKmS":9.346789213286857e-8,"steps":127,"rejected":0},{"profile":"wgs84","tol":1e-11,"drKm":0.000002349062950893534,"dvKmS":2.530450027697468e-9,"steps":192,"rejected":4},{"profile":"wgs84","tol":1e-13,"drKm":2.1310255954016807e-8,"dvKmS":2.2980045171838657e-11,"steps":326,"rejected":6}]}
+# Subtest: M11E otc 10000 randomized conics, round trips, frames and propagation invariants
+ok 312 - M11E otc 10000 randomized conics, round trips, frames and propagation invariants
+  ---
+  duration_ms: 397.391807
+  type: 'test'
+  ...
+# Subtest: M11E otc independent SciPy conic construction and signed-time propagation
+ok 313 - M11E otc independent SciPy conic construction and signed-time propagation
+  ---
+  duration_ms: 254.152437
+  type: 'test'
+  ...
+# Subtest: M11E otc independent matrix exponential of CW dynamics
+ok 314 - M11E otc independent matrix exponential of CW dynamics
+  ---
+  duration_ms: 2.06981
+  type: 'test'
+  ...
+# Subtest: M11E otc ground-track, time, secular rates and elliptic integral
+ok 315 - M11E otc ground-track, time, secular rates and elliptic integral
+  ---
+  duration_ms: 1.556117
+  type: 'test'
+  ...
+# Subtest: M11E otc matched-force accuracy and independent ideal maneuvers/propulsion
+ok 316 - M11E otc matched-force accuracy and independent ideal maneuvers/propulsion
+  ---
+  duration_ms: 26.650544
+  type: 'test'
+  ...
+# Subtest: M11E wgs84 10000 randomized conics, round trips, frames and propagation invariants
+ok 317 - M11E wgs84 10000 randomized conics, round trips, frames and propagation invariants
+  ---
+  duration_ms: 368.920112
+  type: 'test'
+  ...
+# Subtest: M11E wgs84 independent SciPy conic construction and signed-time propagation
+ok 318 - M11E wgs84 independent SciPy conic construction and signed-time propagation
+  ---
+  duration_ms: 284.685625
+  type: 'test'
+  ...
+# Subtest: M11E wgs84 independent matrix exponential of CW dynamics
+ok 319 - M11E wgs84 independent matrix exponential of CW dynamics
+  ---
+  duration_ms: 1.636928
+  type: 'test'
+  ...
+# Subtest: M11E wgs84 ground-track, time, secular rates and elliptic integral
+ok 320 - M11E wgs84 ground-track, time, secular rates and elliptic integral
+  ---
+  duration_ms: 1.156924
+  type: 'test'
+  ...
+# Subtest: M11E wgs84 matched-force accuracy and independent ideal maneuvers/propulsion
+ok 321 - M11E wgs84 matched-force accuracy and independent ideal maneuvers/propulsion
+  ---
+  duration_ms: 18.478913
+  type: 'test'
+  ...
+# Subtest: M11E RK4 and embedded PD78 observed global convergence on independent nondimensional circular orbit
+ok 322 - M11E RK4 and embedded PD78 observed global convergence on independent nondimensional circular orbit
+  ---
+  duration_ms: 22.785155
+  type: 'test'
+  ...
+# Subtest: M11E PD78 tolerance sensitivity and accepted/rejected trial semantics
+ok 323 - M11E PD78 tolerance sensitivity and accepted/rejected trial semantics
+  ---
+  duration_ms: 12.639016
+  type: 'test'
+  ...
+# Subtest: M11E input boundary checks and stable near-equal synodic periods
+ok 324 - M11E input boundary checks and stable near-equal synodic periods
+  ---
+  duration_ms: 0.944514
+  type: 'test'
+  ...
+# {
+#   profile: 'otc',
+#   perturbedMissKm: 76.41208580656418,
+#   perturbedRateKmS: 0.03460834882048672
+# }
+# {
+#   profile: 'wgs84',
+#   perturbedMissKm: 76.41185124514081,
+#   perturbedRateKmS: 0.03460824241018995
+# }
+# Subtest: Arbitrary RIC impulse and Gauss finite difference otc
+ok 325 - Arbitrary RIC impulse and Gauss finite difference otc
+  ---
+  duration_ms: 30.918028
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference otc
+ok 326 - Arbitrary RIC impulse and Gauss finite difference otc
+  ---
+  duration_ms: 0.692263
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference otc
+ok 327 - Arbitrary RIC impulse and Gauss finite difference otc
+  ---
+  duration_ms: 0.619464
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference otc
+ok 328 - Arbitrary RIC impulse and Gauss finite difference otc
+  ---
+  duration_ms: 0.679865
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference otc
+ok 329 - Arbitrary RIC impulse and Gauss finite difference otc
+  ---
+  duration_ms: 0.486804
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference otc
+ok 330 - Arbitrary RIC impulse and Gauss finite difference otc
+  ---
+  duration_ms: 1.355614
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference wgs84
+ok 331 - Arbitrary RIC impulse and Gauss finite difference wgs84
+  ---
+  duration_ms: 0.339432
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference wgs84
+ok 332 - Arbitrary RIC impulse and Gauss finite difference wgs84
+  ---
+  duration_ms: 0.241174
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference wgs84
+ok 333 - Arbitrary RIC impulse and Gauss finite difference wgs84
+  ---
+  duration_ms: 0.501346
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference wgs84
+ok 334 - Arbitrary RIC impulse and Gauss finite difference wgs84
+  ---
+  duration_ms: 0.438261
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference wgs84
+ok 335 - Arbitrary RIC impulse and Gauss finite difference wgs84
+  ---
+  duration_ms: 0.289587
+  type: 'test'
+  ...
+# Subtest: Arbitrary RIC impulse and Gauss finite difference wgs84
+ok 336 - Arbitrary RIC impulse and Gauss finite difference wgs84
+  ---
+  duration_ms: 0.177768
+  type: 'test'
+  ...
+# Subtest: Hohmann combined otc 7000 14000 arrival
+ok 337 - Hohmann combined otc 7000 14000 arrival
+  ---
+  duration_ms: 6.023031
+  type: 'test'
+  ...
+# Subtest: Hohmann combined otc 14000 7000 departure
+ok 338 - Hohmann combined otc 14000 7000 departure
+  ---
+  duration_ms: 2.62633
+  type: 'test'
+  ...
+# Subtest: Hohmann combined otc 7000 42000 arrival
+ok 339 - Hohmann combined otc 7000 42000 arrival
+  ---
+  duration_ms: 5.829019
+  type: 'test'
+  ...
+# Subtest: Hohmann combined otc 12000 7000 arrival
+ok 340 - Hohmann combined otc 12000 7000 arrival
+  ---
+  duration_ms: 3.17686
+  type: 'test'
+  ...
+# Subtest: Hohmann combined otc 7000 7000 departure
+ok 341 - Hohmann combined otc 7000 7000 departure
+  ---
+  duration_ms: 1.867095
+  type: 'test'
+  ...
+# Subtest: Hohmann combined wgs84 7000 14000 arrival
+ok 342 - Hohmann combined wgs84 7000 14000 arrival
+  ---
+  duration_ms: 1.746443
+  type: 'test'
+  ...
+# Subtest: Hohmann combined wgs84 14000 7000 departure
+ok 343 - Hohmann combined wgs84 14000 7000 departure
+  ---
+  duration_ms: 1.411558
+  type: 'test'
+  ...
+# Subtest: Hohmann combined wgs84 7000 42000 arrival
+ok 344 - Hohmann combined wgs84 7000 42000 arrival
+  ---
+  duration_ms: 1.44563
+  type: 'test'
+  ...
+# Subtest: Hohmann combined wgs84 12000 7000 arrival
+ok 345 - Hohmann combined wgs84 12000 7000 arrival
+  ---
+  duration_ms: 0.832476
+  type: 'test'
+  ...
+# Subtest: Hohmann combined wgs84 7000 7000 departure
+ok 346 - Hohmann combined wgs84 7000 7000 departure
+  ---
+  duration_ms: 1.415554
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential otc 300
+ok 347 - CW maneuver independent matrix exponential otc 300
+  ---
+  duration_ms: 0.744031
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential otc 500
+ok 348 - CW maneuver independent matrix exponential otc 500
+  ---
+  duration_ms: 0.242766
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential otc 700
+ok 349 - CW maneuver independent matrix exponential otc 700
+  ---
+  duration_ms: 0.120462
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential otc 900
+ok 350 - CW maneuver independent matrix exponential otc 900
+  ---
+  duration_ms: 0.08019
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential otc 1100
+ok 351 - CW maneuver independent matrix exponential otc 1100
+  ---
+  duration_ms: 0.078598
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential otc 1300
+ok 352 - CW maneuver independent matrix exponential otc 1300
+  ---
+  duration_ms: 0.093041
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential wgs84 300
+ok 353 - CW maneuver independent matrix exponential wgs84 300
+  ---
+  duration_ms: 0.086741
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential wgs84 500
+ok 354 - CW maneuver independent matrix exponential wgs84 500
+  ---
+  duration_ms: 0.122104
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential wgs84 700
+ok 355 - CW maneuver independent matrix exponential wgs84 700
+  ---
+  duration_ms: 0.191309
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential wgs84 900
+ok 356 - CW maneuver independent matrix exponential wgs84 900
+  ---
+  duration_ms: 0.104918
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential wgs84 1100
+ok 357 - CW maneuver independent matrix exponential wgs84 1100
+  ---
+  duration_ms: 0.065048
+  type: 'test'
+  ...
+# Subtest: CW maneuver independent matrix exponential wgs84 1300
+ok 358 - CW maneuver independent matrix exponential wgs84 1300
+  ---
+  duration_ms: 0.05946
+  type: 'test'
+  ...
+# Subtest: Circular rendezvous and phasing arrival otc
+ok 359 - Circular rendezvous and phasing arrival otc
+  ---
+  duration_ms: 1.773414
+  type: 'test'
+  ...
+# Subtest: Gauss singularities and conic changes otc
+ok 360 - Gauss singularities and conic changes otc
+  ---
+  duration_ms: 0.635749
+  type: 'test'
+  ...
+# Subtest: Propellant, chronological sequence and failures otc
+ok 361 - Propellant, chronological sequence and failures otc
+  ---
+  duration_ms: 4.493776
+  type: 'test'
+  ...
+# Subtest: Relative sequences, RMOE entry, periodic and singular cases otc
+ok 362 - Relative sequences, RMOE entry, periodic and singular cases otc
+  ---
+  duration_ms: 1.085607
+  type: 'test'
+  ...
+# Subtest: Rendezvous residual must not snap under J2 otc
+ok 363 - Rendezvous residual must not snap under J2 otc
+  ---
+  duration_ms: 3.835564
+  type: 'test'
+  ...
+# Subtest: Circular rendezvous and phasing arrival wgs84
+ok 364 - Circular rendezvous and phasing arrival wgs84
+  ---
+  duration_ms: 1.299119
+  type: 'test'
+  ...
+# Subtest: Gauss singularities and conic changes wgs84
+ok 365 - Gauss singularities and conic changes wgs84
+  ---
+  duration_ms: 0.223227
+  type: 'test'
+  ...
+# Subtest: Propellant, chronological sequence and failures wgs84
+ok 366 - Propellant, chronological sequence and failures wgs84
+  ---
+  duration_ms: 1.470768
+  type: 'test'
+  ...
+# Subtest: Relative sequences, RMOE entry, periodic and singular cases wgs84
+ok 367 - Relative sequences, RMOE entry, periodic and singular cases wgs84
+  ---
+  duration_ms: 0.420534
+  type: 'test'
+  ...
+# Subtest: Rendezvous residual must not snap under J2 wgs84
+ok 368 - Rendezvous residual must not snap under J2 wgs84
+  ---
+  duration_ms: 5.83678
+  type: 'test'
+  ...
+# Subtest: Gauss inverse targeting and true residual otc
+ok 369 - Gauss inverse targeting and true residual otc
+  ---
+  duration_ms: 1.308353
+  type: 'test'
+  ...
+# Subtest: Target RIC burn and nonlinear replay otc
+ok 370 - Target RIC burn and nonlinear replay otc
+  ---
+  duration_ms: 0.866616
+  type: 'test'
+  ...
+# Subtest: Mass-dependent acceleration after burn otc
+ok 371 - Mass-dependent acceleration after burn otc
+  ---
+  duration_ms: 0.850382
+  type: 'test'
+  ...
+# Subtest: Gauss inverse targeting and true residual wgs84
+ok 372 - Gauss inverse targeting and true residual wgs84
+  ---
+  duration_ms: 0.90853
+  type: 'test'
+  ...
+# Subtest: Target RIC burn and nonlinear replay wgs84
+ok 373 - Target RIC burn and nonlinear replay wgs84
+  ---
+  duration_ms: 0.488677
+  type: 'test'
+  ...
+# Subtest: Mass-dependent acceleration after burn wgs84
+ok 374 - Mass-dependent acceleration after burn wgs84
+  ---
+  duration_ms: 0.456218
+  type: 'test'
+  ...
+# Subtest: Combined speed and arbitrary eccentric plane change otc
+ok 375 - Combined speed and arbitrary eccentric plane change otc
+  ---
+  duration_ms: 0.413283
+  type: 'test'
+  ...
+# Subtest: Maneuver boundary and physical constraints otc
+ok 376 - Maneuver boundary and physical constraints otc
+  ---
+  duration_ms: 0.281976
+  type: 'test'
+  ...
+# Subtest: Combined speed and arbitrary eccentric plane change wgs84
+ok 377 - Combined speed and arbitrary eccentric plane change wgs84
+  ---
+  duration_ms: 0.372852
+  type: 'test'
+  ...
+# Subtest: Maneuver boundary and physical constraints wgs84
+ok 378 - Maneuver boundary and physical constraints wgs84
+  ---
+  duration_ms: 0.154943
+  type: 'test'
+  ...
+# Subtest: Manuscript: balanced math delimiters, safe multiline fences and prohibited macros
+not ok 379 - Manuscript: balanced math delimiters, safe multiline fences and prohibited macros
+  ---
+  duration_ms: 15.056462
+  type: 'test'
+  location: '/mnt/data/m12_work/Orbital-Tools-Development-development/tests/markdown-math.test.js:4:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(!doc.includes('\\operatorname'))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (/mnt/data/m12_work/Orbital-Tools-Development-development/tests/markdown-math.test.js:4:163)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# 23 registered portable modules, acyclic dependency graph and complete entry point
+# Subtest: Portable module registry covers every module and test; dependencies are acyclic
+ok 380 - Portable module registry covers every module and test; dependencies are acyclic
+  ---
+  duration_ms: 7.594892
+  type: 'test'
+  ...
+# 214 unambiguous public exports
+# Subtest: Public API exports every registered symbol without ambiguity
+ok 381 - Public API exports every registered symbol without ambiguity
+  ---
+  duration_ms: 24.622906
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 0
+ok 382 - Timed axis burn independent exponential otc 0
+  ---
+  duration_ms: 29.206046
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 1
+ok 383 - Timed axis burn independent exponential otc 1
+  ---
+  duration_ms: 0.351951
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 2
+ok 384 - Timed axis burn independent exponential otc 2
+  ---
+  duration_ms: 0.420954
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 3
+ok 385 - Timed axis burn independent exponential otc 3
+  ---
+  duration_ms: 0.275155
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 4
+ok 386 - Timed axis burn independent exponential otc 4
+  ---
+  duration_ms: 0.202295
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 5
+ok 387 - Timed axis burn independent exponential otc 5
+  ---
+  duration_ms: 0.199261
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 6
+ok 388 - Timed axis burn independent exponential otc 6
+  ---
+  duration_ms: 0.185099
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 7
+ok 389 - Timed axis burn independent exponential otc 7
+  ---
+  duration_ms: 0.272281
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 8
+ok 390 - Timed axis burn independent exponential otc 8
+  ---
+  duration_ms: 0.438812
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 9
+ok 391 - Timed axis burn independent exponential otc 9
+  ---
+  duration_ms: 0.419702
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 10
+ok 392 - Timed axis burn independent exponential otc 10
+  ---
+  duration_ms: 0.541206
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential otc 11
+ok 393 - Timed axis burn independent exponential otc 11
+  ---
+  duration_ms: 0.27167
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 12
+ok 394 - Timed axis burn independent exponential wgs84 12
+  ---
+  duration_ms: 3.973852
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 13
+ok 395 - Timed axis burn independent exponential wgs84 13
+  ---
+  duration_ms: 0.140431
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 14
+ok 396 - Timed axis burn independent exponential wgs84 14
+  ---
+  duration_ms: 0.161143
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 15
+ok 397 - Timed axis burn independent exponential wgs84 15
+  ---
+  duration_ms: 0.092179
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 16
+ok 398 - Timed axis burn independent exponential wgs84 16
+  ---
+  duration_ms: 0.084697
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 17
+ok 399 - Timed axis burn independent exponential wgs84 17
+  ---
+  duration_ms: 0.085569
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 18
+ok 400 - Timed axis burn independent exponential wgs84 18
+  ---
+  duration_ms: 0.081022
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 19
+ok 401 - Timed axis burn independent exponential wgs84 19
+  ---
+  duration_ms: 0.08582
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 20
+ok 402 - Timed axis burn independent exponential wgs84 20
+  ---
+  duration_ms: 0.078929
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 21
+ok 403 - Timed axis burn independent exponential wgs84 21
+  ---
+  duration_ms: 0.078549
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 22
+ok 404 - Timed axis burn independent exponential wgs84 22
+  ---
+  duration_ms: 0.074883
+  type: 'test'
+  ...
+# Subtest: Timed axis burn independent exponential wgs84 23
+ok 405 - Timed axis burn independent exponential wgs84 23
+  ---
+  duration_ms: 0.107712
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 0
+ok 406 - Bar hop independent planar solve otc 0
+  ---
+  duration_ms: 0.551371
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 1
+ok 407 - Bar hop independent planar solve otc 1
+  ---
+  duration_ms: 0.147612
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 2
+ok 408 - Bar hop independent planar solve otc 2
+  ---
+  duration_ms: 0.118819
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 3
+ok 409 - Bar hop independent planar solve otc 3
+  ---
+  duration_ms: 0.296517
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 4
+ok 410 - Bar hop independent planar solve otc 4
+  ---
+  duration_ms: 0.266131
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 5
+ok 411 - Bar hop independent planar solve otc 5
+  ---
+  duration_ms: 0.108794
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 6
+ok 412 - Bar hop independent planar solve otc 6
+  ---
+  duration_ms: 0.127562
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 7
+ok 413 - Bar hop independent planar solve otc 7
+  ---
+  duration_ms: 0.096215
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 8
+ok 414 - Bar hop independent planar solve otc 8
+  ---
+  duration_ms: 0.221073
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 9
+ok 415 - Bar hop independent planar solve otc 9
+  ---
+  duration_ms: 0.148985
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 10
+ok 416 - Bar hop independent planar solve otc 10
+  ---
+  duration_ms: 0.093431
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve otc 11
+ok 417 - Bar hop independent planar solve otc 11
+  ---
+  duration_ms: 0.083215
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 12
+ok 418 - Bar hop independent planar solve wgs84 12
+  ---
+  duration_ms: 0.128363
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 13
+ok 419 - Bar hop independent planar solve wgs84 13
+  ---
+  duration_ms: 0.123747
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 14
+ok 420 - Bar hop independent planar solve wgs84 14
+  ---
+  duration_ms: 0.144848
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 15
+ok 421 - Bar hop independent planar solve wgs84 15
+  ---
+  duration_ms: 0.083486
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 16
+ok 422 - Bar hop independent planar solve wgs84 16
+  ---
+  duration_ms: 0.080281
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 17
+ok 423 - Bar hop independent planar solve wgs84 17
+  ---
+  duration_ms: 0.074732
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 18
+ok 424 - Bar hop independent planar solve wgs84 18
+  ---
+  duration_ms: 0.097296
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 19
+ok 425 - Bar hop independent planar solve wgs84 19
+  ---
+  duration_ms: 0.097477
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 20
+ok 426 - Bar hop independent planar solve wgs84 20
+  ---
+  duration_ms: 0.123376
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 21
+ok 427 - Bar hop independent planar solve wgs84 21
+  ---
+  duration_ms: 0.069524
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 22
+ok 428 - Bar hop independent planar solve wgs84 22
+  ---
+  duration_ms: 0.070346
+  type: 'test'
+  ...
+# Subtest: Bar hop independent planar solve wgs84 23
+ok 429 - Bar hop independent planar solve wgs84 23
+  ---
+  duration_ms: 0.063766
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention otc 0
+ok 430 - Chase plane-angle convention otc 0
+  ---
+  duration_ms: 0.472392
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention otc 0.7
+ok 431 - Chase plane-angle convention otc 0.7
+  ---
+  duration_ms: 0.091678
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention otc 3.141592653589793
+ok 432 - Chase plane-angle convention otc 3.141592653589793
+  ---
+  duration_ms: 0.1189
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention wgs84 0
+ok 433 - Chase plane-angle convention wgs84 0
+  ---
+  duration_ms: 0.061123
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention wgs84 0.7
+ok 434 - Chase plane-angle convention wgs84 0.7
+  ---
+  duration_ms: 0.126831
+  type: 'test'
+  ...
+# Subtest: Chase plane-angle convention wgs84 3.141592653589793
+ok 435 - Chase plane-angle convention wgs84 3.141592653589793
+  ---
+  duration_ms: 0.137217
+  type: 'test'
+  ...
+# Subtest: Four NMC phase boundaries and strict next passage otc
+ok 436 - Four NMC phase boundaries and strict next passage otc
+  ---
+  duration_ms: 0.680436
+  type: 'test'
+  ...
+# Subtest: Forward/inverse modal changes and rule signs otc
+ok 437 - Forward/inverse modal changes and rule signs otc
+  ---
+  duration_ms: 0.87582
+  type: 'test'
+  ...
+# Subtest: Inverse future timing and phase otc
+ok 438 - Inverse future timing and phase otc
+  ---
+  duration_ms: 0.408106
+  type: 'test'
+  ...
+# Subtest: Hop constrained boundaries otc
+ok 439 - Hop constrained boundaries otc
+  ---
+  duration_ms: 0.337559
+  type: 'test'
+  ...
+# Subtest: Exact inertial orbit after timed RIC burn otc
+ok 440 - Exact inertial orbit after timed RIC burn otc
+  ---
+  duration_ms: 3.252414
+  type: 'test'
+  ...
+# Subtest: Four NMC phase boundaries and strict next passage wgs84
+ok 441 - Four NMC phase boundaries and strict next passage wgs84
+  ---
+  duration_ms: 0.744953
+  type: 'test'
+  ...
+# Subtest: Forward/inverse modal changes and rule signs wgs84
+ok 442 - Forward/inverse modal changes and rule signs wgs84
+  ---
+  duration_ms: 0.253632
+  type: 'test'
+  ...
+# Subtest: Inverse future timing and phase wgs84
+ok 443 - Inverse future timing and phase wgs84
+  ---
+  duration_ms: 0.161704
+  type: 'test'
+  ...
+# Subtest: Hop constrained boundaries wgs84
+ok 444 - Hop constrained boundaries wgs84
+  ---
+  duration_ms: 0.104337
+  type: 'test'
+  ...
+# Subtest: Exact inertial orbit after timed RIC burn wgs84
+ok 445 - Exact inertial orbit after timed RIC burn wgs84
+  ---
+  duration_ms: 0.737492
+  type: 'test'
+  ...
+# Subtest: Nonlinear trajectory preview and independent replay otc
+ok 446 - Nonlinear trajectory preview and independent replay otc
+  ---
+  duration_ms: 11.402282
+  type: 'test'
+  ...
+# Subtest: Nonlinear trajectory preview and independent replay wgs84
+ok 447 - Nonlinear trajectory preview and independent replay wgs84
+  ---
+  duration_ms: 7.146436
+  type: 'test'
+  ...
+# Subtest: Nonlinear timed burn independent DOP853 otc
+ok 448 - Nonlinear timed burn independent DOP853 otc
+  ---
+  duration_ms: 5.043549
+  type: 'test'
+  ...
+# Subtest: Nonlinear timed burn independent DOP853 wgs84
+ok 449 - Nonlinear timed burn independent DOP853 wgs84
+  ---
+  duration_ms: 2.84529
+  type: 'test'
+  ...
+# {"profile":"otc","name":"circular LEO","periodSeconds":5828.516650846224,"results":[{"solver":"elliptical","direction":1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"elliptical","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"universal","direction":1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"universal","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"classic Kepler","direction":1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"classic Kepler","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":6.702241671047655e-15},{"solver":"RK4","direction":1,"drKm":1.0009368817378493e-7,"dvKmS":1.0788625815662727e-10},{"solver":"RK4","direction":-1,"drKm":1.0009368817378493e-7,"dvKmS":1.0788625815662727e-10},{"solver":"PD78","direction":1,"drKm":8.16005561406749e-9,"dvKmS":8.631311592510965e-12},{"solver":"PD78","direction":-1,"drKm":8.16005561406749e-9,"dvKmS":8.631311592510965e-12},{"solver":"classic RK4","direction":1,"drKm":6.574737438027497e-8,"dvKmS":7.091262910358881e-11},{"solver":"classic RK4","direction":-1,"drKm":6.574737438027497e-8,"dvKmS":7.091262910358881e-11},{"solver":"classic PD78","direction":1,"drKm":8.16005561406749e-9,"dvKmS":8.631311592510965e-12},{"solver":"classic PD78","direction":-1,"drKm":8.16005561406749e-9,"dvKmS":8.631311592510965e-12}]}
+# {"profile":"otc","name":"eccentric inclined","periodSeconds":9952.014072961843,"results":[{"solver":"elliptical","direction":1,"drKm":1.4895204919483634e-11,"dvKmS":1.294996121322158e-14},{"solver":"elliptical","direction":-1,"drKm":1.4895204919483634e-11,"dvKmS":1.294996121322158e-14},{"solver":"universal","direction":1,"drKm":1.4895204919483634e-11,"dvKmS":1.2949961213221579e-14},{"solver":"universal","direction":-1,"drKm":1.4895204919483634e-11,"dvKmS":1.2949961213221579e-14},{"solver":"classic Kepler","direction":1,"drKm":1.4895204919483634e-11,"dvKmS":1.294996121322158e-14},{"solver":"classic Kepler","direction":-1,"drKm":1.4895204919483634e-11,"dvKmS":1.294996121322158e-14},{"solver":"RK4","direction":1,"drKm":6.276834040706316e-8,"dvKmS":6.814666894948446e-11},{"solver":"RK4","direction":-1,"drKm":6.276834040706316e-8,"dvKmS":6.814666894948446e-11},{"solver":"PD78","direction":1,"drKm":2.0049059094491963e-8,"dvKmS":1.6666043614505565e-11},{"solver":"PD78","direction":-1,"drKm":2.0049059094491963e-8,"dvKmS":1.6666043614505565e-11},{"solver":"classic RK4","direction":1,"drKm":3.9547295693517346e-8,"dvKmS":4.338100933941693e-11},{"solver":"classic RK4","direction":-1,"drKm":3.9547295693517346e-8,"dvKmS":4.338100933941693e-11},{"solver":"classic PD78","direction":1,"drKm":2.0049059094491963e-8,"dvKmS":1.6666043614505565e-11},{"solver":"classic PD78","direction":-1,"drKm":2.0049059094491963e-8,"dvKmS":1.6666043614505565e-11}]}
+# {"profile":"otc","name":"Molniya","periodSeconds":43175.10837963057,"results":[{"solver":"elliptical","direction":1,"drKm":1.5557186362812363e-9,"dvKmS":1.312798838683541e-12},{"solver":"elliptical","direction":-1,"drKm":1.5557186362812363e-9,"dvKmS":1.312798838683541e-12},{"solver":"universal","direction":1,"drKm":1.4908970264361847e-9,"dvKmS":1.3293972878255463e-12},{"solver":"universal","direction":-1,"drKm":1.4908970264361847e-9,"dvKmS":1.3293972878255463e-12},{"solver":"classic Kepler","direction":1,"drKm":1.5557186362812363e-9,"dvKmS":1.312798838683541e-12},{"solver":"classic Kepler","direction":-1,"drKm":1.5557186362812363e-9,"dvKmS":1.312798838683541e-12},{"solver":"RK4","direction":1,"drKm":0.000001029828795364373,"dvKmS":8.656234120657098e-10},{"solver":"RK4","direction":-1,"drKm":0.000001029828795364373,"dvKmS":8.656234120657098e-10},{"solver":"PD78","direction":1,"drKm":1.548508701639845e-7,"dvKmS":1.2944602597828059e-10},{"solver":"PD78","direction":-1,"drKm":1.548508701639845e-7,"dvKmS":1.2944602597828059e-10},{"solver":"classic RK4","direction":1,"drKm":6.45622147026492e-7,"dvKmS":5.430570334483337e-10},{"solver":"classic RK4","direction":-1,"drKm":6.45622147026492e-7,"dvKmS":5.430570334483337e-10},{"solver":"classic PD78","direction":1,"drKm":1.548508701639845e-7,"dvKmS":1.2944602597828059e-10},{"solver":"classic PD78","direction":-1,"drKm":1.548508701639845e-7,"dvKmS":1.2944602597828059e-10}]}
+# {"profile":"otc","name":"GEO","periodSeconds":86164.09184684143,"results":[{"solver":"elliptical","direction":1,"drKm":7.489861175713486e-11,"dvKmS":5.4616934599285655e-15},{"solver":"elliptical","direction":-1,"drKm":7.489861175713486e-11,"dvKmS":5.4616934599285655e-15},{"solver":"universal","direction":1,"drKm":7.489861175713486e-11,"dvKmS":5.461693459928564e-15},{"solver":"universal","direction":-1,"drKm":7.489861175713486e-11,"dvKmS":5.461693459928564e-15},{"solver":"classic Kepler","direction":1,"drKm":7.489861175713486e-11,"dvKmS":5.4616934599285655e-15},{"solver":"classic Kepler","direction":-1,"drKm":7.489861175713486e-11,"dvKmS":5.4616934599285655e-15},{"solver":"RK4","direction":1,"drKm":6.022989581654709e-7,"dvKmS":4.394254438285655e-11},{"solver":"RK4","direction":-1,"drKm":6.022989581654709e-7,"dvKmS":4.394254438285655e-11},{"solver":"PD78","direction":1,"drKm":5.681647080529505e-8,"dvKmS":4.0586453347986e-12},{"solver":"PD78","direction":-1,"drKm":5.681647080529505e-8,"dvKmS":4.0586453347986e-12},{"solver":"classic RK4","direction":1,"drKm":3.945662995677867e-7,"dvKmS":2.876235808441232e-11},{"solver":"classic RK4","direction":-1,"drKm":3.945662995677867e-7,"dvKmS":2.876235808441232e-11},{"solver":"classic PD78","direction":1,"drKm":5.681647080529505e-8,"dvKmS":4.0586453347986e-12},{"solver":"classic PD78","direction":-1,"drKm":5.681647080529505e-8,"dvKmS":4.0586453347986e-12}]}
+# {"profile":"wgs84","name":"circular LEO","periodSeconds":5828.516637686015,"results":[{"solver":"elliptical","direction":1,"drKm":6.217248937900877e-12,"dvKmS":8.550491687765758e-15},{"solver":"elliptical","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":8.550491687765758e-15},{"solver":"universal","direction":1,"drKm":6.217248937900877e-12,"dvKmS":1.0527856621944192e-14},{"solver":"universal","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":1.0527856621944192e-14},{"solver":"classic Kepler","direction":1,"drKm":6.217248937900877e-12,"dvKmS":8.550491687765758e-15},{"solver":"classic Kepler","direction":-1,"drKm":6.217248937900877e-12,"dvKmS":8.550491687765758e-15},{"solver":"RK4","direction":1,"drKm":9.999864001833544e-8,"dvKmS":1.0781457671514947e-10},{"solver":"RK4","direction":-1,"drKm":9.999864001833544e-8,"dvKmS":1.0781457671514947e-10},{"solver":"PD78","direction":1,"drKm":8.01056067286767e-9,"dvKmS":8.461993198523673e-12},{"solver":"PD78","direction":-1,"drKm":8.01056067286767e-9,"dvKmS":8.461993198523673e-12},{"solver":"classic RK4","direction":1,"drKm":6.525529460820577e-8,"dvKmS":7.039704158625408e-11},{"solver":"classic RK4","direction":-1,"drKm":6.525529460820577e-8,"dvKmS":7.039704158625408e-11},{"solver":"classic PD78","direction":1,"drKm":8.01056067286767e-9,"dvKmS":8.461993198523673e-12},{"solver":"classic PD78","direction":-1,"drKm":8.01056067286767e-9,"dvKmS":8.461993198523673e-12}]}
+# {"profile":"wgs84","name":"eccentric inclined","periodSeconds":9952.014050491189,"results":[{"solver":"elliptical","direction":1,"drKm":7.447602459741821e-11,"dvKmS":4.692179084980525e-14},{"solver":"elliptical","direction":-1,"drKm":7.447602459741821e-11,"dvKmS":4.692179084980525e-14},{"solver":"universal","direction":1,"drKm":8.937122951690185e-11,"dvKmS":7.046589440530211e-14},{"solver":"universal","direction":-1,"drKm":8.937122951690185e-11,"dvKmS":7.046589440530211e-14},{"solver":"classic Kepler","direction":1,"drKm":7.447602459741821e-11,"dvKmS":4.692179084980525e-14},{"solver":"classic Kepler","direction":-1,"drKm":7.447602459741821e-11,"dvKmS":4.692179084980525e-14},{"solver":"RK4","direction":1,"drKm":6.082311547114338e-8,"dvKmS":6.658015598960947e-11},{"solver":"RK4","direction":-1,"drKm":6.082311547114338e-8,"dvKmS":6.658015598960947e-11},{"solver":"PD78","direction":1,"drKm":1.944964058891998e-8,"dvKmS":1.6162913382595248e-11},{"solver":"PD78","direction":-1,"drKm":1.944964058891998e-8,"dvKmS":1.6162913382595248e-11},{"solver":"classic RK4","direction":1,"drKm":3.803789274347424e-8,"dvKmS":4.210282308393461e-11},{"solver":"classic RK4","direction":-1,"drKm":3.803789274347424e-8,"dvKmS":4.210282308393461e-11},{"solver":"classic PD78","direction":1,"drKm":1.944964058891998e-8,"dvKmS":1.6162913382595248e-11},{"solver":"classic PD78","direction":-1,"drKm":1.944964058891998e-8,"dvKmS":1.6162913382595248e-11}]}
+# {"profile":"wgs84","name":"Molniya","periodSeconds":43175.10828214549,"results":[{"solver":"elliptical","direction":1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"elliptical","direction":-1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"universal","direction":1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"universal","direction":-1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"classic Kepler","direction":1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"classic Kepler","direction":-1,"drKm":6.482160984505151e-11,"dvKmS":5.3942565719807916e-14},{"solver":"RK4","direction":1,"drKm":0.0000010073751579671215,"dvKmS":8.470263821267656e-10},{"solver":"RK4","direction":-1,"drKm":0.0000010073751579671215,"dvKmS":8.470263821267656e-10},{"solver":"PD78","direction":1,"drKm":1.547069836878577e-7,"dvKmS":1.2935002380079944e-10},{"solver":"PD78","direction":-1,"drKm":1.547069836878577e-7,"dvKmS":1.2935002380079944e-10},{"solver":"classic RK4","direction":1,"drKm":6.528231492910324e-7,"dvKmS":5.491531564748996e-10},{"solver":"classic RK4","direction":-1,"drKm":6.528231492910324e-7,"dvKmS":5.491531564748996e-10},{"solver":"classic PD78","direction":1,"drKm":1.547069836878577e-7,"dvKmS":1.2935002380079944e-10},{"solver":"classic PD78","direction":-1,"drKm":1.547069836878577e-7,"dvKmS":1.2935002380079944e-10}]}
+# {"profile":"wgs84","name":"GEO","periodSeconds":86164.09165229152,"results":[{"solver":"elliptical","direction":1,"drKm":3.744930587856742e-11,"dvKmS":3.4839212626410643e-15},{"solver":"elliptical","direction":-1,"drKm":3.744930587856742e-11,"dvKmS":3.4839212626410643e-15},{"solver":"universal","direction":1,"drKm":3.744930587856742e-11,"dvKmS":0},{"solver":"universal","direction":-1,"drKm":3.744930587856742e-11,"dvKmS":0},{"solver":"classic Kepler","direction":1,"drKm":3.744930587856742e-11,"dvKmS":3.4839212626410643e-15},{"solver":"classic Kepler","direction":-1,"drKm":3.744930587856742e-11,"dvKmS":3.4839212626410643e-15},{"solver":"RK4","direction":1,"drKm":6.005739563419252e-7,"dvKmS":4.3819822797640375e-11},{"solver":"RK4","direction":-1,"drKm":6.005739563419252e-7,"dvKmS":4.3819822797640375e-11},{"solver":"PD78","direction":1,"drKm":5.706322194061122e-8,"dvKmS":4.07571863904116e-12},{"solver":"PD78","direction":-1,"drKm":5.706322194061122e-8,"dvKmS":4.07571863904116e-12},{"solver":"classic RK4","direction":1,"drKm":3.9653583535406243e-7,"dvKmS":2.8908161780616088e-11},{"solver":"classic RK4","direction":-1,"drKm":3.9653583535406243e-7,"dvKmS":2.8908161780616088e-11},{"solver":"classic PD78","direction":1,"drKm":5.706322194061122e-8,"dvKmS":4.07571863904116e-12},{"solver":"classic PD78","direction":-1,"drKm":5.706322194061122e-8,"dvKmS":4.07571863904116e-12}]}
+# Subtest: One full two-body orbit otc circular LEO
+ok 450 - One full two-body orbit otc circular LEO
+  ---
+  duration_ms: 56.119356
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit otc eccentric inclined
+ok 451 - One full two-body orbit otc eccentric inclined
+  ---
+  duration_ms: 22.540326
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit otc Molniya
+ok 452 - One full two-body orbit otc Molniya
+  ---
+  duration_ms: 106.227008
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit otc GEO
+ok 453 - One full two-body orbit otc GEO
+  ---
+  duration_ms: 12.620088
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit wgs84 circular LEO
+ok 454 - One full two-body orbit wgs84 circular LEO
+  ---
+  duration_ms: 12.97273
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit wgs84 eccentric inclined
+ok 455 - One full two-body orbit wgs84 eccentric inclined
+  ---
+  duration_ms: 19.871962
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit wgs84 Molniya
+ok 456 - One full two-body orbit wgs84 Molniya
+  ---
+  duration_ms: 104.388355
+  type: 'test'
+  ...
+# Subtest: One full two-body orbit wgs84 GEO
+ok 457 - One full two-body orbit wgs84 GEO
+  ---
+  duration_ms: 12.324473
+  type: 'test'
+  ...
+# ok    constants: no orbital constant is written anywhere but math/constants
+# ok    Kepler's equation: every solver agrees with bisection for e up to 0.9
+# ok    universal-variable propagation (Inertial Rendezvous) matches Kepler propagation, 300 orbits
+# ok    Hohmann transfer, 300 km LEO to GEO: the published values
+# ok    plane changes and combined maneuvers equal the velocity-vector difference, 200 each
+# ok    coplanar rendezvous: in the animation the chase reaches the target, 200 cases
+# ok    co-orbital rendezvous: in the animation the chase reaches the target, 200 cases
+# ok    drag: the atmosphere table has no typing errors (each band meets the next within 0.5%)
+# ok    drag: circular decay rate is -rho B sqrt(mu a), and the lifetime integration agrees with an independent one
+# ok    J2: node and perigee rates, sun-synchronous inclination, critical inclination
+# ok    J2,2 at GEO: acceleration, stable points, libration period, east-west budget
+# ok    third-body gravity at GEO: exact on the body line and at right angles, and the far-body limit
+# ok    Sun-Synchronous page: 98.6 deg at 800 km, and its node keeps pace with the mean sun
+# ok    Solar vs. Sidereal Day page: the sidereal day is 86,164.09 s
+# ok    Ground Track page: equal-time motion along the orbit, and Earth turning at 15.04 deg/h
+# ok    Reference Frame Observatory: GEO radius, sidereal day, RIC axes, ECEF, sun direction
+# 16 passed, 0 failed
+# Subtest: tests/orbits-math.test.js
+ok 20 - tests/orbits-math.test.js
+  ---
+  duration_ms: 324.839148
+  type: 'test'
+  ...
+# ok    toggles: all off is two-body, unknown names refused, time needed only where it matters
+# ok    start time: Date, ms and ISO text agree; default is the clock when the file loaded
+# ok    J2, J3+J4 and J2,2 accelerations equal the gradient of their potentials
+# ok    sidereal time matches Meeus examples 12.a and 12.b
+# ok    Sun position matches Meeus example 25.a (1992-10-13)
+# ok    Moon position matches Meeus example 47.a (1992-04-12)
+# ok    third-body acceleration matches closed forms on the body line and at right angles
+# ok    J2,2 along-track acceleration at GEO matches the Perturbations Explorer
+# ok    solar radiation pressure: size at 1 AU, points away from the Sun, zero in Earth's shadow
+# ok    drag: turning atmosphere, decay rate of a 400 km polar orbit matches -rho B sqrt(mu a)
+# ok    with J2 and J3+J4 on, energy (including those potentials) is conserved over 15 orbits
+# ok    Sun and Moon tilt a GEO orbit by 0.75 to 0.95 deg in a year
+# ok    trajectory carries the start time forward between samples
+# ok    every force on at once runs with each solver and the solvers agree
+# 14 passed, 0 failed
+# Subtest: tests/perturbations.test.js
+ok 21 - tests/perturbations.test.js
+  ---
+  duration_ms: 705.201002
+  type: 'test'
+  ...
+# Subtest: No generated classic mathematics or production math globals remain
+ok 460 - No generated classic mathematics or production math globals remain
+  ---
+  duration_ms: 0.973358
+  type: 'test'
+  ...
+# Subtest: Native services expose canonical API and only supported tableaux
+ok 461 - Native services expose canonical API and only supported tableaux
+  ---
+  duration_ms: 11.326397
+  type: 'test'
+  ...
+# {
+#   profile: 'otc',
+#   label: 'elliptical',
+#   solver: 'RK4',
+#   maxDrKm: 1.2160884436392567e-8,
+#   maxDvKmS: 5.029971216585562e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'otc',
+#   label: 'elliptical',
+#   solver: 'PD78',
+#   maxDrKm: 6.892085800094019e-10,
+#   maxDvKmS: 5.6114137379446466e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'otc',
+#   label: 'inclined-j2',
+#   solver: 'RK4',
+#   maxDrKm: 1.5423550295450924e-8,
+#   maxDvKmS: 2.308087896450426e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'otc',
+#   label: 'inclined-j2',
+#   solver: 'PD78',
+#   maxDrKm: 1.8594774318346229e-10,
+#   maxDvKmS: 2.396384158186532e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'otc',
+#   label: 'hyperbolic',
+#   solver: 'RK4',
+#   maxDrKm: 1.2956363770529056e-8,
+#   maxDvKmS: 2.798787014381969e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'otc',
+#   label: 'hyperbolic',
+#   solver: 'PD78',
+#   maxDrKm: 9.275099855286685e-9,
+#   maxDvKmS: 2.7926176127856574e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'otc',
+#   label: 'high-e',
+#   solver: 'RK4',
+#   maxDrKm: 6.99089577841717e-9,
+#   maxDvKmS: 4.141847295957574e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'otc',
+#   label: 'high-e',
+#   solver: 'PD78',
+#   maxDrKm: 1.8497914935747087e-9,
+#   maxDvKmS: 4.1153108346777034e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   solver: 'RK4',
+#   maxDrKm: 1.217276791704205e-8,
+#   maxDvKmS: 5.0214747785583716e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   solver: 'PD78',
+#   maxDrKm: 6.857283964589114e-10,
+#   maxDvKmS: 5.611015733413772e-11,
+#   nodes: [ 58, 58 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'inclined-j2',
+#   solver: 'RK4',
+#   maxDrKm: 1.5475824406350553e-8,
+#   maxDvKmS: 2.3070018304525087e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'inclined-j2',
+#   solver: 'PD78',
+#   maxDrKm: 1.990884733148973e-10,
+#   maxDvKmS: 2.3868513391674213e-11,
+#   nodes: [ 62, 63 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'hyperbolic',
+#   solver: 'RK4',
+#   maxDrKm: 1.2960012324629136e-8,
+#   maxDvKmS: 2.79844601527144e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'hyperbolic',
+#   solver: 'PD78',
+#   maxDrKm: 9.300164639127832e-9,
+#   maxDvKmS: 2.793367352539854e-10,
+#   nodes: [ 59, 59 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'high-e',
+#   solver: 'RK4',
+#   maxDrKm: 6.9530519801726845e-9,
+#   maxDvKmS: 4.1416456942711894e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'high-e',
+#   solver: 'PD78',
+#   maxDrKm: 1.8580936769585607e-9,
+#   maxDvKmS: 4.115321016087017e-10,
+#   nodes: [ 57, 57 ]
+# }
+# {
+#   profile: 'otc',
+#   label: 'elliptical',
+#   direction: 1,
+#   eventTime: 577.4096050539713,
+#   lastValid: 577.4096044794697,
+#   clearanceKm: 9.965542631107382e-7
+# }
+# {
+#   profile: 'otc',
+#   label: 'elliptical',
+#   direction: -1,
+#   eventTime: -577.4096050539713,
+#   lastValid: -577.4096044794697,
+#   clearanceKm: 9.965542631107382e-7
+# }
+# {
+#   profile: 'otc',
+#   label: 'radial',
+#   direction: 1,
+#   eventTime: 245.59309942825402,
+#   lastValid: 245.59309913044626,
+#   clearanceKm: 9.304039849666879e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   direction: 1,
+#   eventTime: 577.4096014303111,
+#   lastValid: 577.4096008558028,
+#   clearanceKm: 9.965533536160365e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'elliptical',
+#   direction: -1,
+#   eventTime: -577.4096014303111,
+#   lastValid: -577.4096008558028,
+#   clearanceKm: 9.965533536160365e-7
+# }
+# {
+#   profile: 'wgs84',
+#   label: 'radial',
+#   direction: 1,
+#   eventTime: 245.59309905578672,
+#   lastValid: 245.59309875798084,
+#   clearanceKm: 9.304039849666879e-7
+# }
+# {
+#   cowellStopTime: 250.5930989450232,
+#   cowellDirectStopTime: 250.59309896485362
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'otc',
+#   solver: 'RK4',
+#   maxDrKm: 4.209848490049928e-7,
+#   maxDvKmS: 4.911657490836899e-10,
+#   nodes: 962
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'otc',
+#   solver: 'PD78',
+#   maxDrKm: 1.6363923403128232e-9,
+#   maxDvKmS: 2.1642892537419258e-11,
+#   nodes: 962
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'otc',
+#   solver: 'RK4',
+#   maxDrKm: 6.330523042956841e-7,
+#   maxDvKmS: 8.681850197838934e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'otc',
+#   solver: 'PD78',
+#   maxDrKm: 6.8299014135466085e-9,
+#   maxDvKmS: 1.1070846693382278e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'otc',
+#   solver: 'RK4',
+#   maxDrKm: 0.000001980258921174784,
+#   maxDvKmS: 1.5085068619692915e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'otc',
+#   solver: 'PD78',
+#   maxDrKm: 8.570411139971129e-8,
+#   maxDvKmS: 1.0880296267138735e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'otc',
+#   solver: 'RK4',
+#   maxDrKm: 0.0000015128355792059522,
+#   maxDvKmS: 1.0981265621194293e-10,
+#   nodes: 578
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'otc',
+#   solver: 'PD78',
+#   maxDrKm: 1.659098565289082e-8,
+#   maxDvKmS: 8.766225835028926e-12,
+#   nodes: 578
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'otc',
+#   solver: 'RK4',
+#   maxDrKm: 8.531100142729262e-7,
+#   maxDvKmS: 1.0115196870650018e-9,
+#   nodes: 253
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'otc',
+#   solver: 'PD78',
+#   maxDrKm: 7.402673852091693e-8,
+#   maxDvKmS: 9.82809559022132e-10,
+#   nodes: 253
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 4.2117171952925164e-7,
+#   maxDvKmS: 4.912146132940103e-10,
+#   nodes: 962
+# }
+# {
+#   longArc: 'LEO',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 4.752841582722902e-9,
+#   maxDvKmS: 2.3880435072104964e-11,
+#   nodes: 962
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 6.37538774890258e-7,
+#   maxDvKmS: 8.723533464274855e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'GPS',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 1.3724633659612757e-9,
+#   maxDvKmS: 1.1822624167618608e-11,
+#   nodes: 386
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 0.0000018560269431188539,
+#   maxDvKmS: 1.4054351380741934e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'Molniya',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 8.784280845234057e-8,
+#   maxDvKmS: 1.0874197478334809e-9,
+#   nodes: 509
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 0.000001526053251459121,
+#   maxDvKmS: 1.1083667500324256e-10,
+#   nodes: 578
+# }
+# {
+#   longArc: 'GEO',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 2.7378588360772247e-9,
+#   maxDvKmS: 8.602843321118657e-12,
+#   nodes: 578
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'wgs84',
+#   solver: 'RK4',
+#   maxDrKm: 8.20834041052251e-7,
+#   maxDvKmS: 1.0104617961440488e-9,
+#   nodes: 253
+# }
+# {
+#   longArc: 'transfer',
+#   profile: 'wgs84',
+#   solver: 'PD78',
+#   maxDrKm: 7.36463250241357e-8,
+#   maxDvKmS: 9.819608782534315e-10,
+#   nodes: 253
+# }
+# Subtest: Sampled RK4 independent trajectory otc elliptical
+ok 462 - Sampled RK4 independent trajectory otc elliptical
+  ---
+  duration_ms: 60.583787
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory otc elliptical
+ok 463 - Sampled PD78 independent trajectory otc elliptical
+  ---
+  duration_ms: 11.444436
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory otc inclined-j2
+ok 464 - Sampled RK4 independent trajectory otc inclined-j2
+  ---
+  duration_ms: 29.826893
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory otc inclined-j2
+ok 465 - Sampled PD78 independent trajectory otc inclined-j2
+  ---
+  duration_ms: 3.602662
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory otc hyperbolic
+ok 466 - Sampled RK4 independent trajectory otc hyperbolic
+  ---
+  duration_ms: 16.254168
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory otc hyperbolic
+ok 467 - Sampled PD78 independent trajectory otc hyperbolic
+  ---
+  duration_ms: 3.448941
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory otc high-e
+ok 468 - Sampled RK4 independent trajectory otc high-e
+  ---
+  duration_ms: 14.742888
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory otc high-e
+ok 469 - Sampled PD78 independent trajectory otc high-e
+  ---
+  duration_ms: 2.141009
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 elliptical
+ok 470 - Sampled RK4 independent trajectory wgs84 elliptical
+  ---
+  duration_ms: 6.342934
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 elliptical
+ok 471 - Sampled PD78 independent trajectory wgs84 elliptical
+  ---
+  duration_ms: 2.239386
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 inclined-j2
+ok 472 - Sampled RK4 independent trajectory wgs84 inclined-j2
+  ---
+  duration_ms: 13.288686
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 inclined-j2
+ok 473 - Sampled PD78 independent trajectory wgs84 inclined-j2
+  ---
+  duration_ms: 2.175641
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 hyperbolic
+ok 474 - Sampled RK4 independent trajectory wgs84 hyperbolic
+  ---
+  duration_ms: 12.957317
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 hyperbolic
+ok 475 - Sampled PD78 independent trajectory wgs84 hyperbolic
+  ---
+  duration_ms: 1.986695
+  type: 'test'
+  ...
+# Subtest: Sampled RK4 independent trajectory wgs84 high-e
+ok 476 - Sampled RK4 independent trajectory wgs84 high-e
+  ---
+  duration_ms: 10.205728
+  type: 'test'
+  ...
+# Subtest: Sampled PD78 independent trajectory wgs84 high-e
+ok 477 - Sampled PD78 independent trajectory wgs84 high-e
+  ---
+  duration_ms: 2.078694
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop otc elliptical 1
+ok 478 - Conservative Kepler surface stop otc elliptical 1
+  ---
+  duration_ms: 4.725525
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop otc elliptical -1
+ok 479 - Conservative Kepler surface stop otc elliptical -1
+  ---
+  duration_ms: 2.529043
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop otc radial 1
+ok 480 - Conservative Kepler surface stop otc radial 1
+  ---
+  duration_ms: 2.600892
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 elliptical 1
+ok 481 - Conservative Kepler surface stop wgs84 elliptical 1
+  ---
+  duration_ms: 2.071863
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 elliptical -1
+ok 482 - Conservative Kepler surface stop wgs84 elliptical -1
+  ---
+  duration_ms: 1.939865
+  type: 'test'
+  ...
+# Subtest: Conservative Kepler surface stop wgs84 radial 1
+ok 483 - Conservative Kepler surface stop wgs84 radial 1
+  ---
+  duration_ms: 1.473192
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity otc 600 j22
+ok 484 - Epoch offset with rotating gravity otc 600 j22
+  ---
+  duration_ms: 1.606612
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity otc 600 j2,j34,j22,drag,sun,moon,srp
+ok 485 - Epoch offset with rotating gravity otc 600 j2,j34,j22,drag,sun,moon,srp
+  ---
+  duration_ms: 5.312261
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity otc -600 j2,j22
+ok 486 - Epoch offset with rotating gravity otc -600 j2,j22
+  ---
+  duration_ms: 0.955571
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 600 j22
+ok 487 - Epoch offset with rotating gravity wgs84 600 j22
+  ---
+  duration_ms: 0.741598
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 600 j2,j34,j22,drag,sun,moon,srp
+ok 488 - Epoch offset with rotating gravity wgs84 600 j2,j34,j22,drag,sun,moon,srp
+  ---
+  duration_ms: 4.351151
+  type: 'test'
+  ...
+# Subtest: Epoch offset with rotating gravity wgs84 -600 j2,j22
+ok 489 - Epoch offset with rotating gravity wgs84 -600 j2,j22
+  ---
+  duration_ms: 0.889681
+  type: 'test'
+  ...
+# Subtest: Method selection, zero time, caller order, and explicit force policy
+ok 490 - Method selection, zero time, caller order, and explicit force policy
+  ---
+  duration_ms: 0.867788
+  type: 'test'
+  ...
+# Subtest: Cache independence, copied configuration and copied outputs
+ok 491 - Cache independence, copied configuration and copied outputs
+  ---
+  duration_ms: 0.572584
+  type: 'test'
+  ...
+# Subtest: No extrapolation; signed binary search and sample interval limits
+ok 492 - No extrapolation; signed binary search and sample interval limits
+  ---
+  duration_ms: 0.253241
+  type: 'test'
+  ...
+# Subtest: Interpolation velocity is the derivative of the same position curve; force acceleration is separate
+ok 493 - Interpolation velocity is the derivative of the same position curve; force acceleration is separate
+  ---
+  duration_ms: 0.587987
+  type: 'test'
+  ...
+# Subtest: Cowell radius termination retains accepted state and actual time; opposite cache independent
+ok 494 - Cowell radius termination retains accepted state and actual time; opposite cache independent
+  ---
+  duration_ms: 5.217396
+  type: 'test'
+  ...
+# Subtest: Speculative cache interval failing after the requested time retries only to the requested time
+ok 495 - Speculative cache interval failing after the requested time retries only to the requested time
+  ---
+  duration_ms: 1.687434
+  type: 'test'
+  ...
+# Subtest: Sample budget, failure metadata, and invalid inputs
+ok 496 - Sample budget, failure metadata, and invalid inputs
+  ---
+  duration_ms: 0.596239
+  type: 'test'
+  ...
+# Subtest: Kepler full revolution cannot skip a protected periapsis; safe exterior orbits remain direct
+ok 497 - Kepler full revolution cannot skip a protected periapsis; safe exterior orbits remain direct
+  ---
+  duration_ms: 2.103051
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc LEO RK4
+ok 498 - Multi-orbit cache otc LEO RK4
+  ---
+  duration_ms: 60.898443
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc LEO PD78
+ok 499 - Multi-orbit cache otc LEO PD78
+  ---
+  duration_ms: 13.239692
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc GPS RK4
+ok 500 - Multi-orbit cache otc GPS RK4
+  ---
+  duration_ms: 14.920067
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc GPS PD78
+ok 501 - Multi-orbit cache otc GPS PD78
+  ---
+  duration_ms: 4.54369
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc Molniya RK4
+ok 502 - Multi-orbit cache otc Molniya RK4
+  ---
+  duration_ms: 123.407182
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc Molniya PD78
+ok 503 - Multi-orbit cache otc Molniya PD78
+  ---
+  duration_ms: 5.288133
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc GEO RK4
+ok 504 - Multi-orbit cache otc GEO RK4
+  ---
+  duration_ms: 15.886664
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc GEO PD78
+ok 505 - Multi-orbit cache otc GEO PD78
+  ---
+  duration_ms: 5.368505
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc transfer RK4
+ok 506 - Multi-orbit cache otc transfer RK4
+  ---
+  duration_ms: 41.154673
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache otc transfer PD78
+ok 507 - Multi-orbit cache otc transfer PD78
+  ---
+  duration_ms: 2.627351
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 LEO RK4
+ok 508 - Multi-orbit cache wgs84 LEO RK4
+  ---
+  duration_ms: 24.733342
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 LEO PD78
+ok 509 - Multi-orbit cache wgs84 LEO PD78
+  ---
+  duration_ms: 8.076028
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GPS RK4
+ok 510 - Multi-orbit cache wgs84 GPS RK4
+  ---
+  duration_ms: 10.526641
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GPS PD78
+ok 511 - Multi-orbit cache wgs84 GPS PD78
+  ---
+  duration_ms: 3.478215
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 Molniya RK4
+ok 512 - Multi-orbit cache wgs84 Molniya RK4
+  ---
+  duration_ms: 86.33152
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 Molniya PD78
+ok 513 - Multi-orbit cache wgs84 Molniya PD78
+  ---
+  duration_ms: 4.991816
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GEO RK4
+ok 514 - Multi-orbit cache wgs84 GEO RK4
+  ---
+  duration_ms: 16.578136
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 GEO PD78
+ok 515 - Multi-orbit cache wgs84 GEO PD78
+  ---
+  duration_ms: 5.160852
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 transfer RK4
+ok 516 - Multi-orbit cache wgs84 transfer RK4
+  ---
+  duration_ms: 40.062455
+  type: 'test'
+  ...
+# Subtest: Multi-orbit cache wgs84 transfer PD78
+ok 517 - Multi-orbit cache wgs84 transfer PD78
+  ---
+  duration_ms: 2.128689
+  type: 'test'
+  ...
+# ok    the default is Kepler, and stateAt matches the Kepler solver exactly
+# ok    Cowell with every force off matches Kepler to under 1 mm on each page orbit (cached samples)
+# ok    Cowell short steps (an animation frame) match Kepler too, and so does going backward
+# ok    every solver stays within 1 mm of Kepler over one LEO orbit with forces off
+# ok    J2 on: the node of a prograde LEO orbit moves west at the secular rate
+# ok    drag on: a low orbit loses energy; Kepler does not
+# ok    changing a setting starts the samples again
+# ok    date-dependent forces use each satellite's own time: restarting from a later state changes nothing
+# ok    Inertial Rendezvous: a plan flown with Cowell and no forces arrives within 1 mm; with J2 it misses
+#       median 39.1 ms (runs: 38.0, 38.2, 39.1, 41.4, 55.1)
+# ok    budget: 5 LEO orbits sampled with every force on in under 50 ms per satellite (median of 5)
+# ok    Frame Observatory: the RIC axes follow the drawn target with Cowell and J2 on
+# 11 passed, 0 failed
+# Subtest: tests/propagator-setting.test.js
+ok 24 - tests/propagator-setting.test.js
+  ---
+  duration_ms: 613.566597
+  type: 'test'
+  ...
+# {
+#   profile: 'otc',
+#   j2: false,
+#   t: -600,
+#   drKm: 2.9436800233264257e-12,
+#   dvKmS: 2.593203827698111e-12,
+#   curvDrKm: 2.884225914627533e-12,
+#   curvDvKmS: 5.2474665013260594e-12
+# }
+# {
+#   profile: 'otc',
+#   j2: false,
+#   t: 0,
+#   drKm: 1.4217791915866692e-14,
+#   dvKmS: 1.4441049934684627e-12,
+#   curvDrKm: 9.481153825972066e-13,
+#   curvDvKmS: 1.5237827513661932e-12
+# }
+# {
+#   profile: 'otc',
+#   j2: false,
+#   t: 37.5,
+#   drKm: 1.0214843433163127e-12,
+#   dvKmS: 1.839246963738187e-12,
+#   curvDrKm: 1.9217162025710965e-12,
+#   curvDvKmS: 2.3637910746196518e-12
+# }
+# {
+#   profile: 'otc',
+#   j2: false,
+#   t: 800,
+#   drKm: 1.0169452856879869e-12,
+#   dvKmS: 1.5451818026222103e-12,
+#   curvDrKm: 9.34573054533836e-13,
+#   curvDvKmS: 3.4161238532152187e-12
+# }
+# {
+#   profile: 'otc',
+#   j2: true,
+#   t: -600,
+#   drKm: 1.813103748604816e-11,
+#   dvKmS: 4.178175749522648e-12,
+#   curvDrKm: 1.8570129214910568e-11,
+#   curvDvKmS: 7.193896927166788e-12
+# }
+# {
+#   profile: 'otc',
+#   j2: true,
+#   t: 0,
+#   drKm: 1.4217791915866692e-14,
+#   dvKmS: 1.669331432170325e-12,
+#   curvDrKm: 9.481153825972066e-13,
+#   curvDvKmS: 7.935876361291648e-12
+# }
+# {
+#   profile: 'otc',
+#   j2: true,
+#   t: 37.5,
+#   drKm: 1.831252675705588e-12,
+#   dvKmS: 1.175821163953026e-12,
+#   curvDrKm: 3.656336280377556e-12,
+#   curvDvKmS: 3.1720734757327635e-12
+# }
+# {
+#   profile: 'otc',
+#   j2: true,
+#   t: 800,
+#   drKm: 2.455734482089364e-11,
+#   dvKmS: 1.7370664834000031e-12,
+#   curvDrKm: 2.5741299184657005e-11,
+#   curvDvKmS: 5.386519222470083e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: false,
+#   t: -600,
+#   drKm: 2.2776857191721993e-12,
+#   dvKmS: 9.393726049378455e-13,
+#   curvDrKm: 2.10498210517151e-12,
+#   curvDvKmS: 6.435887443814408e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: false,
+#   t: 0,
+#   drKm: 1.4217791915866692e-14,
+#   dvKmS: 1.3197695267640944e-12,
+#   curvDrKm: 9.481153825972066e-13,
+#   curvDvKmS: 9.210943103025983e-13
+# }
+# {
+#   profile: 'wgs84',
+#   j2: false,
+#   t: 37.5,
+#   drKm: 2.7369838769756774e-12,
+#   dvKmS: 1.1982778584102912e-12,
+#   curvDrKm: 1.922193963004678e-12,
+#   curvDvKmS: 2.276875338127012e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: false,
+#   t: 800,
+#   drKm: 2.1509268219516963e-12,
+#   dvKmS: 1.7989707703627597e-12,
+#   curvDrKm: 1.5727891945144322e-12,
+#   curvDvKmS: 2.8057022976981993e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: true,
+#   t: -600,
+#   drKm: 1.5755478875105534e-11,
+#   dvKmS: 1.2982629464284676e-12,
+#   curvDrKm: 1.5611406549309114e-11,
+#   curvDvKmS: 7.88196745017096e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: true,
+#   t: 0,
+#   drKm: 1.4217791915866692e-14,
+#   dvKmS: 4.102457487354312e-13,
+#   curvDrKm: 9.481153825972066e-13,
+#   curvDvKmS: 1.471916846283773e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: true,
+#   t: 37.5,
+#   drKm: 1.9106831811434437e-12,
+#   dvKmS: 1.0177546661387421e-12,
+#   curvDrKm: 1.9180494190160716e-12,
+#   curvDvKmS: 3.526459855634685e-12
+# }
+# {
+#   profile: 'wgs84',
+#   j2: true,
+#   t: 800,
+#   drKm: 1.9378386755117572e-11,
+#   dvKmS: 8.500958764439088e-13,
+#   curvDrKm: 1.885561408758893e-11,
+#   curvDvKmS: 8.332159088945907e-12
+# }
+# {
+#   profile: 'otc',
+#   i: 0,
+#   f: 1,
+#   mapErrorKm: 0.0013052588329077626,
+#   mapRateErrorKmS: 8.285249852793925e-7
+# }
+# {
+#   profile: 'otc',
+#   i: 0,
+#   f: 0.1,
+#   mapErrorKm: 0.000013052753111510918,
+#   mapRateErrorKmS: 8.285212898679396e-9
+# }
+# {
+#   profile: 'otc',
+#   i: 0,
+#   f: 0.01,
+#   mapErrorKm: 1.3052701538909807e-7,
+#   mapRateErrorKmS: 8.285227330036291e-11
+# }
+# {
+#   profile: 'otc',
+#   i: 0.8,
+#   f: 1,
+#   mapErrorKm: 0.0011582969183925565,
+#   mapRateErrorKmS: 4.6414942784499654e-7
+# }
+# {
+#   profile: 'otc',
+#   i: 0.8,
+#   f: 0.1,
+#   mapErrorKm: 0.000011583298422704327,
+#   mapRateErrorKmS: 4.6402028755864845e-9
+# }
+# {
+#   profile: 'otc',
+#   i: 0.8,
+#   f: 0.01,
+#   mapErrorKm: 1.1583438579967086e-7,
+#   mapRateErrorKmS: 4.6400845447016965e-11
+# }
+# {
+#   profile: 'otc',
+#   i: 3.141592653589793,
+#   f: 1,
+#   mapErrorKm: 0.00004701652539511557,
+#   mapRateErrorKmS: 2.3927266812415686e-7
+# }
+# {
+#   profile: 'otc',
+#   i: 3.141592653589793,
+#   f: 0.1,
+#   mapErrorKm: 4.700833316531692e-7,
+#   mapRateErrorKmS: 2.392515647867793e-9
+# }
+# {
+#   profile: 'otc',
+#   i: 3.141592653589793,
+#   f: 0.01,
+#   mapErrorKm: 4.701339470063269e-9,
+#   mapRateErrorKmS: 2.3925002660370312e-11
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0,
+#   f: 1,
+#   mapErrorKm: 0.0013052588329077626,
+#   mapRateErrorKmS: 8.285249868825987e-7
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0,
+#   f: 0.1,
+#   mapErrorKm: 0.000013052753111510918,
+#   mapRateErrorKmS: 8.28521365759276e-9
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0,
+#   f: 0.01,
+#   mapErrorKm: 1.3052701538909807e-7,
+#   mapRateErrorKmS: 8.285266901472334e-11
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0.8,
+#   f: 1,
+#   mapErrorKm: 0.0011582969183926803,
+#   mapRateErrorKmS: 4.64149428591273e-7
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0.8,
+#   f: 0.1,
+#   mapErrorKm: 0.000011583298422719813,
+#   mapRateErrorKmS: 4.640203541498631e-9
+# }
+# {
+#   profile: 'wgs84',
+#   i: 0.8,
+#   f: 0.01,
+#   mapErrorKm: 1.1583438580063871e-7,
+#   mapRateErrorKmS: 4.640097692005918e-11
+# }
+# {
+#   profile: 'wgs84',
+#   i: 3.141592653589793,
+#   f: 1,
+#   mapErrorKm: 0.00004701652539511557,
+#   mapRateErrorKmS: 2.392726687899951e-7
+# }
+# {
+#   profile: 'wgs84',
+#   i: 3.141592653589793,
+#   f: 0.1,
+#   mapErrorKm: 4.700833316531692e-7,
+#   mapRateErrorKmS: 2.392514455521408e-9
+# }
+# {
+#   profile: 'wgs84',
+#   i: 3.141592653589793,
+#   f: 0.01,
+#   mapErrorKm: 4.701339470063269e-9,
+#   mapRateErrorKmS: 2.392429661500121e-11
+# }
+# {
+#   profile: 'otc',
+#   positionLinearizationErrorsKm: [
+#     0.047516551506678044,
+#     0.0004762423319426212,
+#     0.000004763501966917412
+#   ]
+# }
+# {
+#   profile: 'wgs84',
+#   positionLinearizationErrorsKm: [
+#     0.04751655182190461,
+#     0.00047624233682546236,
+#     0.000004763503860095876
+#   ]
+# }
+# Subtest: CW independent matrix exponential otc a=7000 nt=0
+ok 519 - CW independent matrix exponential otc a=7000 nt=0
+  ---
+  duration_ms: 29.438687
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=7000 nt=1e-8
+ok 520 - CW independent matrix exponential otc a=7000 nt=1e-8
+  ---
+  duration_ms: 1.126979
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=7000 nt=-0.0003
+ok 521 - CW independent matrix exponential otc a=7000 nt=-0.0003
+  ---
+  duration_ms: 0.257238
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=7000 nt=0.45
+ok 522 - CW independent matrix exponential otc a=7000 nt=0.45
+  ---
+  duration_ms: 0.288274
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=7000 nt=-1.2
+ok 523 - CW independent matrix exponential otc a=7000 nt=-1.2
+  ---
+  duration_ms: 0.266071
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=7000 nt=3.141592653589793
+ok 524 - CW independent matrix exponential otc a=7000 nt=3.141592653589793
+  ---
+  duration_ms: 0.114002
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=7000 nt=6.283185307179586
+ok 525 - CW independent matrix exponential otc a=7000 nt=6.283185307179586
+  ---
+  duration_ms: 0.102073
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=7000 nt=13.7
+ok 526 - CW independent matrix exponential otc a=7000 nt=13.7
+  ---
+  duration_ms: 0.121643
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=42164 nt=0
+ok 527 - CW independent matrix exponential otc a=42164 nt=0
+  ---
+  duration_ms: 0.37827
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=42164 nt=1e-8
+ok 528 - CW independent matrix exponential otc a=42164 nt=1e-8
+  ---
+  duration_ms: 0.329006
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=42164 nt=-0.0003
+ok 529 - CW independent matrix exponential otc a=42164 nt=-0.0003
+  ---
+  duration_ms: 0.155254
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=42164 nt=0.45
+ok 530 - CW independent matrix exponential otc a=42164 nt=0.45
+  ---
+  duration_ms: 0.112159
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=42164 nt=-1.2
+ok 531 - CW independent matrix exponential otc a=42164 nt=-1.2
+  ---
+  duration_ms: 0.096125
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=42164 nt=3.1415926535897927
+ok 532 - CW independent matrix exponential otc a=42164 nt=3.1415926535897927
+  ---
+  duration_ms: 0.115805
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=42164 nt=6.283185307179585
+ok 533 - CW independent matrix exponential otc a=42164 nt=6.283185307179585
+  ---
+  duration_ms: 0.115665
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential otc a=42164 nt=13.7
+ok 534 - CW independent matrix exponential otc a=42164 nt=13.7
+  ---
+  duration_ms: 0.096255
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=0
+ok 535 - CW independent matrix exponential wgs84 a=7000 nt=0
+  ---
+  duration_ms: 0.088764
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=1e-8
+ok 536 - CW independent matrix exponential wgs84 a=7000 nt=1e-8
+  ---
+  duration_ms: 0.106029
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=-0.0003
+ok 537 - CW independent matrix exponential wgs84 a=7000 nt=-0.0003
+  ---
+  duration_ms: 0.096936
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=0.45
+ok 538 - CW independent matrix exponential wgs84 a=7000 nt=0.45
+  ---
+  duration_ms: 0.102124
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=-1.2
+ok 539 - CW independent matrix exponential wgs84 a=7000 nt=-1.2
+  ---
+  duration_ms: 0.102935
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=3.141592653589793
+ok 540 - CW independent matrix exponential wgs84 a=7000 nt=3.141592653589793
+  ---
+  duration_ms: 0.545633
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=6.283185307179586
+ok 541 - CW independent matrix exponential wgs84 a=7000 nt=6.283185307179586
+  ---
+  duration_ms: 0.100482
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=7000 nt=13.7
+ok 542 - CW independent matrix exponential wgs84 a=7000 nt=13.7
+  ---
+  duration_ms: 0.152119
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=0
+ok 543 - CW independent matrix exponential wgs84 a=42164 nt=0
+  ---
+  duration_ms: 0.121513
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=1e-8
+ok 544 - CW independent matrix exponential wgs84 a=42164 nt=1e-8
+  ---
+  duration_ms: 0.0797
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=-0.0003
+ok 545 - CW independent matrix exponential wgs84 a=42164 nt=-0.0003
+  ---
+  duration_ms: 0.116796
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=0.45
+ok 546 - CW independent matrix exponential wgs84 a=42164 nt=0.45
+  ---
+  duration_ms: 0.102835
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=-1.1999999999999997
+ok 547 - CW independent matrix exponential wgs84 a=42164 nt=-1.1999999999999997
+  ---
+  duration_ms: 0.108443
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=3.1415926535897936
+ok 548 - CW independent matrix exponential wgs84 a=42164 nt=3.1415926535897936
+  ---
+  duration_ms: 0.078108
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=6.283185307179587
+ok 549 - CW independent matrix exponential wgs84 a=42164 nt=6.283185307179587
+  ---
+  duration_ms: 0.074102
+  type: 'test'
+  ...
+# Subtest: CW independent matrix exponential wgs84 a=42164 nt=13.7
+ok 550 - CW independent matrix exponential wgs84 a=42164 nt=13.7
+  ---
+  duration_ms: 0.076034
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states otc J2=false t=-600
+ok 551 - Independent nonlinear relative states otc J2=false t=-600
+  ---
+  duration_ms: 2.959182
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states otc J2=false t=0
+ok 552 - Independent nonlinear relative states otc J2=false t=0
+  ---
+  duration_ms: 0.615418
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states otc J2=false t=37.5
+ok 553 - Independent nonlinear relative states otc J2=false t=37.5
+  ---
+  duration_ms: 0.621867
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states otc J2=false t=800
+ok 554 - Independent nonlinear relative states otc J2=false t=800
+  ---
+  duration_ms: 0.611903
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states otc J2=true t=-600
+ok 555 - Independent nonlinear relative states otc J2=true t=-600
+  ---
+  duration_ms: 9.944584
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states otc J2=true t=0
+ok 556 - Independent nonlinear relative states otc J2=true t=0
+  ---
+  duration_ms: 0.428025
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states otc J2=true t=37.5
+ok 557 - Independent nonlinear relative states otc J2=true t=37.5
+  ---
+  duration_ms: 1.490007
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states otc J2=true t=800
+ok 558 - Independent nonlinear relative states otc J2=true t=800
+  ---
+  duration_ms: 5.019628
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=false t=-600
+ok 559 - Independent nonlinear relative states wgs84 J2=false t=-600
+  ---
+  duration_ms: 0.568968
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=false t=0
+ok 560 - Independent nonlinear relative states wgs84 J2=false t=0
+  ---
+  duration_ms: 0.364219
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=false t=37.5
+ok 561 - Independent nonlinear relative states wgs84 J2=false t=37.5
+  ---
+  duration_ms: 0.321966
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=false t=800
+ok 562 - Independent nonlinear relative states wgs84 J2=false t=800
+  ---
+  duration_ms: 0.375055
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=true t=-600
+ok 563 - Independent nonlinear relative states wgs84 J2=true t=-600
+  ---
+  duration_ms: 3.225823
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=true t=0
+ok 564 - Independent nonlinear relative states wgs84 J2=true t=0
+  ---
+  duration_ms: 0.361295
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=true t=37.5
+ok 565 - Independent nonlinear relative states wgs84 J2=true t=37.5
+  ---
+  duration_ms: 0.673365
+  type: 'test'
+  ...
+# Subtest: Independent nonlinear relative states wgs84 J2=true t=800
+ok 566 - Independent nonlinear relative states wgs84 J2=true t=800
+  ---
+  duration_ms: 2.968005
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=0 f=1
+ok 567 - Course element mapping otc i=0 f=1
+  ---
+  duration_ms: 0.943332
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=0 f=0.1
+ok 568 - Course element mapping otc i=0 f=0.1
+  ---
+  duration_ms: 0.361696
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=0 f=0.01
+ok 569 - Course element mapping otc i=0 f=0.01
+  ---
+  duration_ms: 0.348376
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=0.8 f=1
+ok 570 - Course element mapping otc i=0.8 f=1
+  ---
+  duration_ms: 0.216326
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=0.8 f=0.1
+ok 571 - Course element mapping otc i=0.8 f=0.1
+  ---
+  duration_ms: 0.313432
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=0.8 f=0.01
+ok 572 - Course element mapping otc i=0.8 f=0.01
+  ---
+  duration_ms: 0.236496
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=3.141592653589793 f=1
+ok 573 - Course element mapping otc i=3.141592653589793 f=1
+  ---
+  duration_ms: 0.297168
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=3.141592653589793 f=0.1
+ok 574 - Course element mapping otc i=3.141592653589793 f=0.1
+  ---
+  duration_ms: 0.283457
+  type: 'test'
+  ...
+# Subtest: Course element mapping otc i=3.141592653589793 f=0.01
+ok 575 - Course element mapping otc i=3.141592653589793 f=0.01
+  ---
+  duration_ms: 0.396598
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0 f=1
+ok 576 - Course element mapping wgs84 i=0 f=1
+  ---
+  duration_ms: 0.375036
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0 f=0.1
+ok 577 - Course element mapping wgs84 i=0 f=0.1
+  ---
+  duration_ms: 0.265941
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0 f=0.01
+ok 578 - Course element mapping wgs84 i=0 f=0.01
+  ---
+  duration_ms: 0.349157
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0.8 f=1
+ok 579 - Course element mapping wgs84 i=0.8 f=1
+  ---
+  duration_ms: 0.17879
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0.8 f=0.1
+ok 580 - Course element mapping wgs84 i=0.8 f=0.1
+  ---
+  duration_ms: 0.199832
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=0.8 f=0.01
+ok 581 - Course element mapping wgs84 i=0.8 f=0.01
+  ---
+  duration_ms: 0.177327
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=3.141592653589793 f=1
+ok 582 - Course element mapping wgs84 i=3.141592653589793 f=1
+  ---
+  duration_ms: 0.362847
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=3.141592653589793 f=0.1
+ok 583 - Course element mapping wgs84 i=3.141592653589793 f=0.1
+  ---
+  duration_ms: 0.266502
+  type: 'test'
+  ...
+# Subtest: Course element mapping wgs84 i=3.141592653589793 f=0.01
+ok 584 - Course element mapping wgs84 i=3.141592653589793 f=0.01
+  ---
+  duration_ms: 0.22532
+  type: 'test'
+  ...
+# Subtest: CW linearization error reduces quadratically otc
+ok 585 - CW linearization error reduces quadratically otc
+  ---
+  duration_ms: 0.646364
+  type: 'test'
+  ...
+# Subtest: CW linearization error reduces quadratically wgs84
+ok 586 - CW linearization error reduces quadratically wgs84
+  ---
+  duration_ms: 0.556449
+  type: 'test'
+  ...
+# Subtest: CW zero time, singular targeting, derivative and burn
+ok 587 - CW zero time, singular targeting, derivative and burn
+  ---
+  duration_ms: 1.13422
+  type: 'test'
+  ...
+# Subtest: Curvilinear chart boundaries and variable radius rates
+ok 588 - Curvilinear chart boundaries and variable radius rates
+  ---
+  duration_ms: 0.243336
+  type: 'test'
+  ...
+# Subtest: Nonlinear relative states reject failed or mismatched epochs and radial target
+ok 589 - Nonlinear relative states reject failed or mismatched epochs and radial target
+  ---
+  duration_ms: 3.92619
+  type: 'test'
+  ...
+# Subtest: RMOE modal geometry, phase advance, drift and phase-specific burn rules
+ok 590 - RMOE modal geometry, phase advance, drift and phase-specific burn rules
+  ---
+  duration_ms: 0.664822
+  type: 'test'
+  ...
+# Subtest: CW service rotates/reconstructs inertial display without propagating an exact chase
+ok 591 - CW service rotates/reconstructs inertial display without propagating an exact chase
+  ---
+  duration_ms: 0.591823
+  type: 'test'
+  ...
+# Subtest: Element differences wrap angles; invalid inverse geometry rejected
+ok 592 - Element differences wrap angles; invalid inverse geometry rejected
+  ---
+  duration_ms: 0.208715
+  type: 'test'
+  ...
+# ok    initialization state
+# ok    RMOE mode: setTargetA updates n, P, drift rate, period, and boundary tables immediately
+# ok    PV mode: setTargetA preserves user typed velocities and recomputes RMOEs
+# ok    Orbital phase (revolution fraction) is preserved when a changes
+# ok    COE mode is open to everyone
+# ok    COE mode: changing a updates chase orbit, n, P, and DOM a-field
+# ok    Live typing in target-a input updates calculations immediately
+# ok    Switching COEs, RMOEs, and position and velocity keeps the RMOEs, across settings changes too
+# ok    Switching modes never changes the motion, with CW or the exact model
+# ok    The CW overlay starts from chase's exact relative state, so rectilinear CW drifts off a perch
+# ok    CW starts from position and velocity: RMOEs and orbits agree that way in every mode
+# ok    The CW checks rate the assumptions
+# ok    RMOEs picked with Exact difference: asks; Stay or Escape keep everything, Use CW switches
+# ok    Exact difference chosen in RMOEs: asks; Keep CW or Escape put CW back, Use COEs or P&V switch
+# ok    Position and Velocity with Exact difference works for an eccentric target, and keeps the typed state
+# ok    CW chosen with an eccentric target: asks; Keep or Escape put Exact back, Set e to 0 switches
+# ok    Advanced off or a preset with an eccentric target: asks; keeping changes nothing
+# ok    Randomized: switching between COEs, RMOEs, and position and velocity never changes a number
+# 18 passed, 0 failed
+# Subtest: tests/relative-motion-explorer.test.js
+ok 26 - tests/relative-motion-explorer.test.js
+  ---
+  duration_ms: 1974.050411
+  type: 'test'
+  ...
+# Subtest: Scalar Kepler: residual, revolution count, independent true-anomaly geometry
+ok 594 - Scalar Kepler: residual, revolution count, independent true-anomaly geometry
+  ---
+  duration_ms: 2.743367
+  type: 'test'
+  ...
+# Subtest: otc: valid COE/RMOE adapters and invalid editor candidate path
+ok 595 - otc: valid COE/RMOE adapters and invalid editor candidate path
+  ---
+  duration_ms: 2.494
+  type: 'test'
+  ...
+# Subtest: otc: page maneuver adapters preserve signed burn magnitudes and periodic paths
+ok 596 - otc: page maneuver adapters preserve signed burn magnitudes and periodic paths
+  ---
+  duration_ms: 4.395938
+  type: 'test'
+  ...
+# Subtest: otc: secular adapters and model domain
+ok 597 - otc: secular adapters and model domain
+  ---
+  duration_ms: 0.482879
+  type: 'test'
+  ...
+# Subtest: wgs84: valid COE/RMOE adapters and invalid editor candidate path
+ok 598 - wgs84: valid COE/RMOE adapters and invalid editor candidate path
+  ---
+  duration_ms: 1.084004
+  type: 'test'
+  ...
+# Subtest: wgs84: page maneuver adapters preserve signed burn magnitudes and periodic paths
+ok 599 - wgs84: page maneuver adapters preserve signed burn magnitudes and periodic paths
+  ---
+  duration_ms: 1.612652
+  type: 'test'
+  ...
+# Subtest: wgs84: secular adapters and model domain
+ok 600 - wgs84: secular adapters and model domain
+  ---
+  duration_ms: 0.180212
+  type: 'test'
+  ...
+# Subtest: otc: lesson phasing, averaged drag and GEO longitude adapters
+ok 601 - otc: lesson phasing, averaged drag and GEO longitude adapters
+  ---
+  duration_ms: 1.909819
+  type: 'test'
+  ...
+# Subtest: wgs84: lesson phasing, averaged drag and GEO longitude adapters
+ok 602 - wgs84: lesson phasing, averaged drag and GEO longitude adapters
+  ---
+  duration_ms: 1.0745
+  type: 'test'
+  ...
+# ok    [otc] kepler.solve
+# ok    [otc] groundTrack.solveKepler vs kepler.solve
+# ok    [otc] motion.trueFromMean vs energy.trueFromMean
+# ok    [otc] rpo.rmoeFromState
+# ok    [otc] rpo.cwPropagate
+# ok    [otc] rpo.stateFromRmoe
+# ok    [otc] rpo.transferVelocity
+# ok    [otc] rpo.coesToRv
+# ok    [otc] rpo.conicFromRv
+# ok    [otc] rpo.coeDifference
+# ok    [otc] rpo.relativeState
+# ok    [otc] rvCoe.solve vs rpo.conicFromRv
+# ok    [otc] rendezvous.propagate
+# ok    [otc] rendezvous.solveCoplanar
+# ok    [otc] rendezvous.solveCoOrbital
+# ok    [otc] maneuver.solveHohmann
+# ok    [otc] maneuver.solveInclinationChange
+# ok    [otc] maneuver.solvePolarRaanChange
+# ok    [otc] maneuver.solveCombined
+# ok    [otc] maneuverGeometry.transferU
+# ok    [wgs84] kepler.solve
+# ok    [wgs84] groundTrack.solveKepler vs kepler.solve
+# ok    [wgs84] motion.trueFromMean vs energy.trueFromMean
+# ok    [wgs84] rpo.rmoeFromState
+# ok    [wgs84] rpo.cwPropagate
+# ok    [wgs84] rpo.stateFromRmoe
+# ok    [wgs84] rpo.transferVelocity
+# ok    [wgs84] rpo.coesToRv
+# ok    [wgs84] rpo.conicFromRv
+# ok    [wgs84] rpo.coeDifference
+# ok    [wgs84] rpo.relativeState
+# ok    [wgs84] rvCoe.solve vs rpo.conicFromRv
+# ok    [wgs84] rendezvous.propagate
+# ok    [wgs84] rendezvous.solveCoplanar
+# ok    [wgs84] rendezvous.solveCoOrbital
+# ok    [wgs84] maneuver.solveHohmann
+# ok    [wgs84] maneuver.solveInclinationChange
+# ok    [wgs84] maneuver.solvePolarRaanChange
+# ok    [wgs84] maneuver.solveCombined
+# ok    [wgs84] maneuverGeometry.transferU
+# 40 passed, 0 failed
+# Subtest: tests/review-math-cross-check.test.js
+ok 28 - tests/review-math-cross-check.test.js
+  ---
+  duration_ms: 1410.810198
+  type: 'test'
+  ...
+# ok    a 1 km NMC at GEO: CW and exact agree to under 1 m over one orbit, both axis types
+# ok    the gap grows with the separation (about as its square), as the CW error table expects
+# ok    curvilinear keeps a co-orbital chase 50 km ahead fixed; rectilinear sees it drift
+# ok    curvilinear and rectilinear states convert both ways
+# ok    the exact state agrees with the elements-based relativeState in rectilinear axes
+# ok    the chase built from a RIC state reads back the same state at that moment
+# ok    an elliptical target (its radius changing): curvilinear rates read back, and match a finite difference
+# ok    sampled paths give the chosen axes and the rectilinear path for ECI
+# 8 passed, 0 failed
+# Subtest: tests/ric-model.test.js
+ok 29 - tests/ric-model.test.js
+  ---
+  duration_ms: 115.071316
+  type: 'test'
+  ...
+# ok    reference numbers
+# ok    state to RMOEs at GEO
+# ok    RMOEs to state at GEO
+# ok    round trip state -> RMOEs -> state, 500 states
+# ok    CW closed form = RMOE propagation = matrices
+# ok    basic burns from rest (a = 7000, 1 m/s)
+# ok    burn rules (n = 0.0012)
+# ok    two-burn transfer and its singular times (GEO)
+# ok    planner examples (burns with CW coasts)
+# ok    Kepler equation
+# ok    elements to RIC, exact and linear (a = 6900)
+# ok    general case: linear mapping and exact model
+# ok    exact model with an eccentric target
+# ok    exact model integrity
+# ok    same-orbit cases
+# ok    the rate in RIC needs the frame-rotation term
+# ok    element differences are inverses of each other, 200 pairs
+# ok    motion names, formats, orbit checks
+# 18 passed, 0 failed
+# Subtest: tests/rpo-math.test.js
+ok 30 - tests/rpo-math.test.js
+  ---
+  duration_ms: 89.247463
+  type: 'test'
+  ...
+# {"solver":"PD78","profile":"otc","label":"elliptical","direction":1,"sampled":true,"eventErrorS":-4.646896059057326e-7,"clearanceKm":8.060678737820126e-7}
+# {"solver":"PD78","profile":"otc","label":"elliptical","direction":1,"sampled":false,"eventErrorS":-1.302284999837866e-7,"clearanceKm":2.2553922462975606e-7}
+# {"solver":"RK4","profile":"otc","label":"elliptical","direction":1,"sampled":true,"eventErrorS":-3.2330876820196863e-7,"clearanceKm":5.608162609860301e-7}
+# {"solver":"RK4","profile":"otc","label":"elliptical","direction":1,"sampled":false,"eventErrorS":-2.496547040209407e-7,"clearanceKm":4.330577212385833e-7}
+# {"solver":"PD78","profile":"otc","label":"elliptical","direction":-1,"sampled":true,"eventErrorS":4.646896059057326e-7,"clearanceKm":8.060678737820126e-7}
+# {"solver":"PD78","profile":"otc","label":"elliptical","direction":-1,"sampled":false,"eventErrorS":1.302284999837866e-7,"clearanceKm":2.2553922462975606e-7}
+# {"solver":"RK4","profile":"otc","label":"elliptical","direction":-1,"sampled":true,"eventErrorS":3.2330876820196863e-7,"clearanceKm":5.608162609860301e-7}
+# {"solver":"RK4","profile":"otc","label":"elliptical","direction":-1,"sampled":false,"eventErrorS":2.496547040209407e-7,"clearanceKm":4.330577212385833e-7}
+# {"solver":"PD78","profile":"otc","label":"radial","direction":1,"sampled":true,"eventErrorS":-5.865379648639646e-8,"clearanceKm":1.8323862605029717e-7}
+# {"solver":"PD78","profile":"otc","label":"radial","direction":1,"sampled":false,"eventErrorS":-8.349900326720672e-9,"clearanceKm":2.6202542358078063e-8}
+# {"solver":"RK4","profile":"otc","label":"radial","direction":1,"sampled":true,"eventErrorS":-9.954467827810731e-8,"clearanceKm":3.1319723348133266e-7}
+# {"solver":"RK4","profile":"otc","label":"radial","direction":1,"sampled":false,"eventErrorS":-1.0154903407055826e-7,"clearanceKm":3.1984291126718745e-7}
+# {"solver":"PD78","profile":"wgs84","label":"elliptical","direction":1,"sampled":true,"eventErrorS":-1.5635714589734562e-7,"clearanceKm":2.712276909733191e-7}
+# {"solver":"PD78","profile":"wgs84","label":"elliptical","direction":1,"sampled":false,"eventErrorS":-3.998309239250375e-8,"clearanceKm":6.899244908709079e-8}
+# {"solver":"RK4","profile":"wgs84","label":"elliptical","direction":1,"sampled":true,"eventErrorS":-3.923257736460073e-7,"clearanceKm":6.805430530221201e-7}
+# {"solver":"RK4","profile":"wgs84","label":"elliptical","direction":1,"sampled":false,"eventErrorS":-6.145683073555119e-8,"clearanceKm":1.0662824934115633e-7}
+# {"solver":"PD78","profile":"wgs84","label":"elliptical","direction":-1,"sampled":true,"eventErrorS":1.5635714589734562e-7,"clearanceKm":2.712276909733191e-7}
+# {"solver":"PD78","profile":"wgs84","label":"elliptical","direction":-1,"sampled":false,"eventErrorS":3.998309239250375e-8,"clearanceKm":6.899244908709079e-8}
+# {"solver":"RK4","profile":"wgs84","label":"elliptical","direction":-1,"sampled":true,"eventErrorS":3.923257736460073e-7,"clearanceKm":6.805430530221201e-7}
+# {"solver":"RK4","profile":"wgs84","label":"elliptical","direction":-1,"sampled":false,"eventErrorS":6.145683073555119e-8,"clearanceKm":1.0662824934115633e-7}
+# {"solver":"PD78","profile":"wgs84","label":"radial","direction":1,"sampled":true,"eventErrorS":-1.1076352279815183e-7,"clearanceKm":3.460381776676513e-7}
+# {"solver":"PD78","profile":"wgs84","label":"radial","direction":1,"sampled":false,"eventErrorS":-9.093309927266091e-8,"clearanceKm":2.842098183464259e-7}
+# {"solver":"RK4","profile":"wgs84","label":"radial","direction":1,"sampled":true,"eventErrorS":-2.6849596679312526e-7,"clearanceKm":8.410142982029356e-7}
+# {"solver":"RK4","profile":"wgs84","label":"radial","direction":1,"sampled":false,"eventErrorS":-2.644509322635713e-7,"clearanceKm":8.287870514323004e-7}
+# Subtest: Cowell refined surface stop otc elliptical 1 PD78
+ok 606 - Cowell refined surface stop otc elliptical 1 PD78
+  ---
+  duration_ms: 11.650636
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop otc elliptical 1 RK4
+ok 607 - Cowell refined surface stop otc elliptical 1 RK4
+  ---
+  duration_ms: 21.762394
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop otc elliptical -1 PD78
+ok 608 - Cowell refined surface stop otc elliptical -1 PD78
+  ---
+  duration_ms: 2.347009
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop otc elliptical -1 RK4
+ok 609 - Cowell refined surface stop otc elliptical -1 RK4
+  ---
+  duration_ms: 9.528848
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop otc radial 1 PD78
+ok 610 - Cowell refined surface stop otc radial 1 PD78
+  ---
+  duration_ms: 2.531818
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop otc radial 1 RK4
+ok 611 - Cowell refined surface stop otc radial 1 RK4
+  ---
+  duration_ms: 4.047513
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop wgs84 elliptical 1 PD78
+ok 612 - Cowell refined surface stop wgs84 elliptical 1 PD78
+  ---
+  duration_ms: 2.003942
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop wgs84 elliptical 1 RK4
+ok 613 - Cowell refined surface stop wgs84 elliptical 1 RK4
+  ---
+  duration_ms: 9.299512
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop wgs84 elliptical -1 PD78
+ok 614 - Cowell refined surface stop wgs84 elliptical -1 PD78
+  ---
+  duration_ms: 2.523244
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop wgs84 elliptical -1 RK4
+ok 615 - Cowell refined surface stop wgs84 elliptical -1 RK4
+  ---
+  duration_ms: 7.82598
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop wgs84 radial 1 PD78
+ok 616 - Cowell refined surface stop wgs84 radial 1 PD78
+  ---
+  duration_ms: 2.199967
+  type: 'test'
+  ...
+# Subtest: Cowell refined surface stop wgs84 radial 1 RK4
+ok 617 - Cowell refined surface stop wgs84 radial 1 RK4
+  ---
+  duration_ms: 4.037787
+  type: 'test'
+  ...
+# Subtest: Hermite exterior criterion catches an interior excursion despite exterior endpoints
+ok 618 - Hermite exterior criterion catches an interior excursion despite exterior endpoints
+  ---
+  duration_ms: 0.197427
+  type: 'test'
+  ...
+# Subtest: Grazing ellipse with exterior endpoints cannot skip its interior periapsis
+ok 619 - Grazing ellipse with exterior endpoints cannot skip its interior periapsis
+  ---
+  duration_ms: 25.048268
+  type: 'test'
+  ...
+# Subtest: Stable differential mean motion and desired phase at nearly equal radii
+ok 620 - Stable differential mean motion and desired phase at nearly equal radii
+  ---
+  duration_ms: 0.526814
+  type: 'test'
+  ...
+# Subtest: Validated inverse period, ground-track eccentricity and near-parallel plane angle
+ok 621 - Validated inverse period, ground-track eccentricity and near-parallel plane angle
+  ---
+  duration_ms: 0.805575
+  type: 'test'
+  ...
+# Subtest: Practice arrival replays an imperfect final impulse rather than teleporting
+ok 622 - Practice arrival replays an imperfect final impulse rather than teleporting
+  ---
+  duration_ms: 19.071636
+  type: 'test'
+  ...
+# Subtest: Frame observatory exact speeds use the physical state and uniform rotation
+ok 623 - Frame observatory exact speeds use the physical state and uniform rotation
+  ---
+  duration_ms: 2.072165
+  type: 'test'
+  ...
+# {"id":"CE-01","profile":"otc","steps":969,"drKm":1.7691066017597533e-7,"dvKmS":6.063826706771312e-11}
+# {"id":"CE-01","profile":"wgs84","steps":969,"drKm":1.7701970080662262e-7,"dvKmS":6.069668531750981e-11}
+# {"id":"CE-02-forward","profile":"otc","rho":[5.3290705182007514e-14,5.684341886080802e-14,100.00000000000001],"rhoDot":[-2.905256951852451e-14,3.033899899970022e-14,-1.6816059518968313e-14]}
+# {"id":"CE-02-inverse","profile":"otc","drKm":0,"dvKmS":4.5262255476930977e-14}
+# {"id":"CE-02-forward","profile":"wgs84","rho":[5.3290705182007514e-14,5.684341886080802e-14,100.00000000000001],"rhoDot":[-8.486037879282675e-14,-5.048691770637853e-14,1.6030269715384794e-13]}
+# {"id":"CE-02-inverse","profile":"wgs84","drKm":0,"dvKmS":1.8822520907043023e-13}
+# {"id":"CE-03","profile":"otc","expected":"circular","actual":"circular equatorial","a":7000.000000000001,"e":2.220446049250313e-16}
+# {"id":"CE-03","profile":"otc","expected":"elliptical","actual":"elliptical equatorial","a":7990.252143694483,"e":0.12393252752054162}
+# {"id":"CE-03","profile":"otc","expected":"parabolic","actual":"parabolic equatorial","a":null,"e":1.0000000000000004}
+# {"id":"CE-03","profile":"otc","expected":"hyperbolic","actual":"hyperbolic equatorial","a":-13236.312751210728,"e":1.5288481869212185}
+# {"id":"CE-03","profile":"wgs84","expected":"circular","actual":"circular equatorial","a":6999.999999999999,"e":1.1102230246251565e-16}
+# {"id":"CE-03","profile":"wgs84","expected":"elliptical","actual":"elliptical equatorial","a":7990.252097403342,"e":0.1239325224450869}
+# {"id":"CE-03","profile":"wgs84","expected":"parabolic","actual":"parabolic equatorial","a":null,"e":1}
+# {"id":"CE-03","profile":"wgs84","expected":"hyperbolic","actual":"hyperbolic equatorial","a":-13236.313037031301,"e":1.5288481755014454}
+# {"id":"TEST-SVC-STOP","profile":"otc","actualTime":37,"returnedTime":37,"stopped":{"t":37,"through":30.35685755649075,"message":"Controlled forward integrator failure"}}
+# {"id":"TEST-SVC-STOP","profile":"otc","oppositeStopped":false}
+# {"id":"TEST-SVC-STOP","profile":"wgs84","actualTime":37,"returnedTime":37,"stopped":{"t":37,"through":30.356857487947995,"message":"Controlled forward integrator failure"}}
+# {"id":"TEST-SVC-STOP","profile":"wgs84","oppositeStopped":false}
+# {"id":"TEST-RENDEZVOUS-SNAP","profile":"otc","missKm":216.94180590788065,"returnedKm":216.94180590788065}
+# {"id":"TEST-RENDEZVOUS-SNAP","profile":"wgs84","missKm":216.94111476112326,"returnedKm":216.94111476112326}
+# Subtest: KEP-001/KEP-002 otc-circular-0
+ok 624 - KEP-001/KEP-002 otc-circular-0
+  ---
+  duration_ms: 1.482135
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-circular-0
+ok 625 - INT-002 otc-circular-0
+  ---
+  duration_ms: 0.886517
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-circular-1
+ok 626 - KEP-001/KEP-002 otc-circular-1
+  ---
+  duration_ms: 0.327925
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-circular-1
+ok 627 - INT-002 otc-circular-1
+  ---
+  duration_ms: 1.902329
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-circular-2
+ok 628 - KEP-001/KEP-002 otc-circular-2
+  ---
+  duration_ms: 0.237157
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-circular-2
+ok 629 - INT-002 otc-circular-2
+  ---
+  duration_ms: 0.569299
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-circular-3
+ok 630 - KEP-001/KEP-002 otc-circular-3
+  ---
+  duration_ms: 0.095154
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-circular-3
+ok 631 - INT-002 otc-circular-3
+  ---
+  duration_ms: 3.128317
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-example-4
+ok 632 - KEP-001/KEP-002 otc-example-4
+  ---
+  duration_ms: 0.343668
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-example-4
+ok 633 - INT-002 otc-example-4
+  ---
+  duration_ms: 0.737472
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-example-5
+ok 634 - KEP-001/KEP-002 otc-example-5
+  ---
+  duration_ms: 0.162105
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-example-5
+ok 635 - INT-002 otc-example-5
+  ---
+  duration_ms: 0.767898
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-example-6
+ok 636 - KEP-001/KEP-002 otc-example-6
+  ---
+  duration_ms: 0.174223
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-example-6
+ok 637 - INT-002 otc-example-6
+  ---
+  duration_ms: 1.153859
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-high-e-7
+ok 638 - KEP-001/KEP-002 otc-high-e-7
+  ---
+  duration_ms: 0.13886
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-high-e-7
+ok 639 - INT-002 otc-high-e-7
+  ---
+  duration_ms: 1.451088
+  type: 'test'
+  ...
+# Subtest: TEST-RK4-HIGH-E otc
+ok 640 - TEST-RK4-HIGH-E otc
+  ---
+  duration_ms: 8.635862
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-parabolic-8
+ok 641 - KEP-001/KEP-002 otc-parabolic-8
+  ---
+  duration_ms: 0.361134
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-parabolic-8
+ok 642 - INT-002 otc-parabolic-8
+  ---
+  duration_ms: 0.732715
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-parabolic-9
+ok 643 - KEP-001/KEP-002 otc-parabolic-9
+  ---
+  duration_ms: 0.093701
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-parabolic-9
+ok 644 - INT-002 otc-parabolic-9
+  ---
+  duration_ms: 0.587856
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-hyperbolic-10
+ok 645 - KEP-001/KEP-002 otc-hyperbolic-10
+  ---
+  duration_ms: 0.087652
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-hyperbolic-10
+ok 646 - INT-002 otc-hyperbolic-10
+  ---
+  duration_ms: 0.645043
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-hyperbolic-11
+ok 647 - KEP-001/KEP-002 otc-hyperbolic-11
+  ---
+  duration_ms: 0.070777
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-hyperbolic-11
+ok 648 - INT-002 otc-hyperbolic-11
+  ---
+  duration_ms: 1.02148
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 otc-radial-out-12
+ok 649 - KEP-001/KEP-002 otc-radial-out-12
+  ---
+  duration_ms: 0.268274
+  type: 'test'
+  ...
+# Subtest: INT-002 otc-radial-out-12
+ok 650 - INT-002 otc-radial-out-12
+  ---
+  duration_ms: 0.158098
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-13
+ok 651 - KEP-001/KEP-002 wgs84-circular-13
+  ---
+  duration_ms: 0.062544
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-13
+ok 652 - INT-002 wgs84-circular-13
+  ---
+  duration_ms: 0.06605
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-14
+ok 653 - KEP-001/KEP-002 wgs84-circular-14
+  ---
+  duration_ms: 0.136245
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-14
+ok 654 - INT-002 wgs84-circular-14
+  ---
+  duration_ms: 0.303858
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-15
+ok 655 - KEP-001/KEP-002 wgs84-circular-15
+  ---
+  duration_ms: 0.069235
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-15
+ok 656 - INT-002 wgs84-circular-15
+  ---
+  duration_ms: 0.2455
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-circular-16
+ok 657 - KEP-001/KEP-002 wgs84-circular-16
+  ---
+  duration_ms: 0.054883
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-circular-16
+ok 658 - INT-002 wgs84-circular-16
+  ---
+  duration_ms: 0.774388
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-17
+ok 659 - KEP-001/KEP-002 wgs84-example-17
+  ---
+  duration_ms: 0.078118
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-17
+ok 660 - INT-002 wgs84-example-17
+  ---
+  duration_ms: 0.116866
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-18
+ok 661 - KEP-001/KEP-002 wgs84-example-18
+  ---
+  duration_ms: 0.047481
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-18
+ok 662 - INT-002 wgs84-example-18
+  ---
+  duration_ms: 0.138429
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-example-19
+ok 663 - KEP-001/KEP-002 wgs84-example-19
+  ---
+  duration_ms: 0.092971
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-example-19
+ok 664 - INT-002 wgs84-example-19
+  ---
+  duration_ms: 0.227984
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-high-e-20
+ok 665 - KEP-001/KEP-002 wgs84-high-e-20
+  ---
+  duration_ms: 0.069474
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-high-e-20
+ok 666 - INT-002 wgs84-high-e-20
+  ---
+  duration_ms: 0.550781
+  type: 'test'
+  ...
+# Subtest: TEST-RK4-HIGH-E wgs84
+ok 667 - TEST-RK4-HIGH-E wgs84
+  ---
+  duration_ms: 2.641933
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-parabolic-21
+ok 668 - KEP-001/KEP-002 wgs84-parabolic-21
+  ---
+  duration_ms: 0.088143
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-parabolic-21
+ok 669 - INT-002 wgs84-parabolic-21
+  ---
+  duration_ms: 0.202976
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-parabolic-22
+ok 670 - KEP-001/KEP-002 wgs84-parabolic-22
+  ---
+  duration_ms: 0.065769
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-parabolic-22
+ok 671 - INT-002 wgs84-parabolic-22
+  ---
+  duration_ms: 0.217768
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-hyperbolic-23
+ok 672 - KEP-001/KEP-002 wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.156937
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-hyperbolic-23
+ok 673 - INT-002 wgs84-hyperbolic-23
+  ---
+  duration_ms: 0.209966
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-hyperbolic-24
+ok 674 - KEP-001/KEP-002 wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.074402
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-hyperbolic-24
+ok 675 - INT-002 wgs84-hyperbolic-24
+  ---
+  duration_ms: 0.243878
+  type: 'test'
+  ...
+# Subtest: KEP-001/KEP-002 wgs84-radial-out-25
+ok 676 - KEP-001/KEP-002 wgs84-radial-out-25
+  ---
+  duration_ms: 0.07321
+  type: 'test'
+  ...
+# Subtest: INT-002 wgs84-radial-out-25
+ok 677 - INT-002 wgs84-radial-out-25
+  ---
+  duration_ms: 0.101032
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE forward otc
+ok 678 - TEST-RIC-PERTURBED-RATE forward otc
+  ---
+  duration_ms: 1.027599
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE inverse otc
+ok 679 - TEST-RIC-PERTURBED-RATE inverse otc
+  ---
+  duration_ms: 0.374775
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE forward wgs84
+ok 680 - TEST-RIC-PERTURBED-RATE forward wgs84
+  ---
+  duration_ms: 0.143907
+  type: 'test'
+  ...
+# Subtest: TEST-RIC-PERTURBED-RATE inverse wgs84
+ok 681 - TEST-RIC-PERTURBED-RATE inverse wgs84
+  ---
+  duration_ms: 0.133511
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS otc circular
+ok 682 - ORB-CLASS otc circular
+  ---
+  duration_ms: 0.707066
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS otc elliptical
+ok 683 - ORB-CLASS otc elliptical
+  ---
+  duration_ms: 0.229446
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC otc parabolic
+ok 684 - TEST-COE-CONIC otc parabolic
+  ---
+  duration_ms: 0.304369
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC otc hyperbolic
+ok 685 - TEST-COE-CONIC otc hyperbolic
+  ---
+  duration_ms: 0.176215
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC otc radial
+ok 686 - TEST-COE-CONIC otc radial
+  ---
+  duration_ms: 0.261845
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS wgs84 circular
+ok 687 - ORB-CLASS wgs84 circular
+  ---
+  duration_ms: 0.142214
+  type: 'test'
+  ...
+# Subtest: ORB-CLASS wgs84 elliptical
+ok 688 - ORB-CLASS wgs84 elliptical
+  ---
+  duration_ms: 0.122985
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC wgs84 parabolic
+ok 689 - TEST-COE-CONIC wgs84 parabolic
+  ---
+  duration_ms: 0.256567
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC wgs84 hyperbolic
+ok 690 - TEST-COE-CONIC wgs84 hyperbolic
+  ---
+  duration_ms: 0.184208
+  type: 'test'
+  ...
+# Subtest: TEST-COE-CONIC wgs84 radial
+ok 691 - TEST-COE-CONIC wgs84 radial
+  ---
+  duration_ms: 0.124287
+  type: 'test'
+  ...
+# Subtest: TEST-SVC-STOP otc actual-time
+ok 692 - TEST-SVC-STOP otc actual-time
+  ---
+  duration_ms: 2.070092
+  type: 'test'
+  ...
+# Subtest: TEST-SVC-STOP otc opposite-direction
+ok 693 - TEST-SVC-STOP otc opposite-direction
+  ---
+  duration_ms: 1.557098
+  type: 'test'
+  ...
+# Subtest: TEST-SVC-STOP wgs84 actual-time
+ok 694 - TEST-SVC-STOP wgs84 actual-time
+  ---
+  duration_ms: 0.528848
+  type: 'test'
+  ...
+# Subtest: TEST-SVC-STOP wgs84 opposite-direction
+ok 695 - TEST-SVC-STOP wgs84 opposite-direction
+  ---
+  duration_ms: 0.945615
+  type: 'test'
+  ...
+# Subtest: TEST-RENDEZVOUS-SNAP otc
+ok 696 - TEST-RENDEZVOUS-SNAP otc
+  ---
+  duration_ms: 8.689543
+  type: 'test'
+  ...
+# Subtest: TEST-RENDEZVOUS-SNAP wgs84
+ok 697 - TEST-RENDEZVOUS-SNAP wgs84
+  ---
+  duration_ms: 5.724992
+  type: 'test'
+  ...
+# ok    starts on the defaults: OTC Constants, Kepler, PD78, no forces, CW, rectilinear, clock time
+# ok    unknown or damaged values fall back to the defaults
+# ok    set saves to storage, tells listeners which keys changed, and never saves the start time
+# ok    OrbitMath follows the constants setting
+# ok    forces merge one at a time
+# ok    a shared link applies for the visit only, until the reader keeps it
+# ok    share links round-trip settings and page options, including non-ASCII text
+# ok    damaged or old links are refused, so the page falls back to its own settings
+# ok    OTC profile naming and retired persisted identifier normalization
+# 9 passed, 0 failed
+# Subtest: tests/settings.test.js
+ok 33 - tests/settings.test.js
+  ---
+  duration_ms: 69.356752
+  type: 'test'
+  ...
+# 118 original files unchanged; 114 reviewed changes/moves/removals; 16 page-markup prefixes preserved.
+# Subtest: Original source integrity and explicitly reviewed integration changes
+ok 699 - Original source integrity and explicitly reviewed integration changes
+  ---
+  duration_ms: 12.108518
+  type: 'test'
+  ...
+# Subtest: Ground track DOP853 and independent rotation otc 0
+ok 700 - Ground track DOP853 and independent rotation otc 0
+  ---
+  duration_ms: 30.920882
+  type: 'test'
+  ...
+# Subtest: Ground track DOP853 and independent rotation otc 1
+ok 701 - Ground track DOP853 and independent rotation otc 1
+  ---
+  duration_ms: 0.771894
+  type: 'test'
+  ...
+# Subtest: Ground track DOP853 and independent rotation otc 2
+ok 702 - Ground track DOP853 and independent rotation otc 2
+  ---
+  duration_ms: 0.523059
+  type: 'test'
+  ...
+# Subtest: Ground track DOP853 and independent rotation wgs84 3
+ok 703 - Ground track DOP853 and independent rotation wgs84 3
+  ---
+  duration_ms: 0.625353
+  type: 'test'
+  ...
+# Subtest: Ground track DOP853 and independent rotation wgs84 4
+ok 704 - Ground track DOP853 and independent rotation wgs84 4
+  ---
+  duration_ms: 1.029593
+  type: 'test'
+  ...
+# Subtest: Ground track DOP853 and independent rotation wgs84 5
+ok 705 - Ground track DOP853 and independent rotation wgs84 5
+  ---
+  duration_ms: 0.8949
+  type: 'test'
+  ...
+# Subtest: J2 Gauss time average otc 0
+ok 706 - J2 Gauss time average otc 0
+  ---
+  duration_ms: 0.308004
+  type: 'test'
+  ...
+# Subtest: J2 Gauss time average otc 1
+ok 707 - J2 Gauss time average otc 1
+  ---
+  duration_ms: 0.124388
+  type: 'test'
+  ...
+# Subtest: J2 Gauss time average otc 2
+ok 708 - J2 Gauss time average otc 2
+  ---
+  duration_ms: 0.360954
+  type: 'test'
+  ...
+# Subtest: J2 Gauss time average wgs84 3
+ok 709 - J2 Gauss time average wgs84 3
+  ---
+  duration_ms: 0.432563
+  type: 'test'
+  ...
+# Subtest: J2 Gauss time average wgs84 4
+ok 710 - J2 Gauss time average wgs84 4
+  ---
+  duration_ms: 0.221244
+  type: 'test'
+  ...
+# Subtest: J2 Gauss time average wgs84 5
+ok 711 - J2 Gauss time average wgs84 5
+  ---
+  duration_ms: 0.115714
+  type: 'test'
+  ...
+# Subtest: Drag independent energy and eccentricity derivative average otc 0
+ok 712 - Drag independent energy and eccentricity derivative average otc 0
+  ---
+  duration_ms: 5.116766
+  type: 'test'
+  ...
+# Subtest: Drag independent energy and eccentricity derivative average otc 1
+ok 713 - Drag independent energy and eccentricity derivative average otc 1
+  ---
+  duration_ms: 2.085314
+  type: 'test'
+  ...
+# Subtest: Drag independent energy and eccentricity derivative average otc 2
+ok 714 - Drag independent energy and eccentricity derivative average otc 2
+  ---
+  duration_ms: 3.179674
+  type: 'test'
+  ...
+# Subtest: Drag independent energy and eccentricity derivative average wgs84 3
+ok 715 - Drag independent energy and eccentricity derivative average wgs84 3
+  ---
+  duration_ms: 3.019763
+  type: 'test'
+  ...
+# Subtest: Drag independent energy and eccentricity derivative average wgs84 4
+ok 716 - Drag independent energy and eccentricity derivative average wgs84 4
+  ---
+  duration_ms: 2.504486
+  type: 'test'
+  ...
+# Subtest: Drag independent energy and eccentricity derivative average wgs84 5
+ok 717 - Drag independent energy and eccentricity derivative average wgs84 5
+  ---
+  duration_ms: 0.969091
+  type: 'test'
+  ...
+# Subtest: Decay history independent averaged ODE otc
+ok 718 - Decay history independent averaged ODE otc
+  ---
+  duration_ms: 6.398258
+  type: 'test'
+  ...
+# Subtest: Decay history independent averaged ODE wgs84
+ok 719 - Decay history independent averaged ODE wgs84
+  ---
+  duration_ms: 5.357638
+  type: 'test'
+  ...
+# Subtest: GEO scalar libration DOP853 and elliptic integral otc
+ok 720 - GEO scalar libration DOP853 and elliptic integral otc
+  ---
+  duration_ms: 0.698243
+  type: 'test'
+  ...
+# Subtest: GEO scalar libration DOP853 and elliptic integral wgs84
+ok 721 - GEO scalar libration DOP853 and elliptic integral wgs84
+  ---
+  duration_ms: 0.290729
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry otc 0
+ok 722 - Sun Earth Moon model and translated geometry otc 0
+  ---
+  duration_ms: 0.530741
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry otc 1
+ok 723 - Sun Earth Moon model and translated geometry otc 1
+  ---
+  duration_ms: 0.129446
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry otc 2
+ok 724 - Sun Earth Moon model and translated geometry otc 2
+  ---
+  duration_ms: 0.108303
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry otc 3
+ok 725 - Sun Earth Moon model and translated geometry otc 3
+  ---
+  duration_ms: 0.138359
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry otc 4
+ok 726 - Sun Earth Moon model and translated geometry otc 4
+  ---
+  duration_ms: 0.104377
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry otc 5
+ok 727 - Sun Earth Moon model and translated geometry otc 5
+  ---
+  duration_ms: 0.091508
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry wgs84 6
+ok 728 - Sun Earth Moon model and translated geometry wgs84 6
+  ---
+  duration_ms: 0.082544
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry wgs84 7
+ok 729 - Sun Earth Moon model and translated geometry wgs84 7
+  ---
+  duration_ms: 0.133821
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry wgs84 8
+ok 730 - Sun Earth Moon model and translated geometry wgs84 8
+  ---
+  duration_ms: 0.204779
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry wgs84 9
+ok 731 - Sun Earth Moon model and translated geometry wgs84 9
+  ---
+  duration_ms: 0.39826
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry wgs84 10
+ok 732 - Sun Earth Moon model and translated geometry wgs84 10
+  ---
+  duration_ms: 0.131599
+  type: 'test'
+  ...
+# Subtest: Sun Earth Moon model and translated geometry wgs84 11
+ok 733 - Sun Earth Moon model and translated geometry wgs84 11
+  ---
+  duration_ms: 0.079169
+  type: 'test'
+  ...
+# Subtest: Lunar geometric phase 0
+ok 734 - Lunar geometric phase 0
+  ---
+  duration_ms: 0.104928
+  type: 'test'
+  ...
+# Subtest: Lunar geometric phase 1
+ok 735 - Lunar geometric phase 1
+  ---
+  duration_ms: 0.095023
+  type: 'test'
+  ...
+# Subtest: Lunar geometric phase 2
+ok 736 - Lunar geometric phase 2
+  ---
+  duration_ms: 0.045789
+  type: 'test'
+  ...
+# Subtest: Lunar geometric phase 3
+ok 737 - Lunar geometric phase 3
+  ---
+  duration_ms: 0.037036
+  type: 'test'
+  ...
+# Subtest: Lunar geometric phase 4
+ok 738 - Lunar geometric phase 4
+  ---
+  duration_ms: 0.035994
+  type: 'test'
+  ...
+# Subtest: SSO feasibility, local time and critical inclination otc
+ok 739 - SSO feasibility, local time and critical inclination otc
+  ---
+  duration_ms: 0.803932
+  type: 'test'
+  ...
+# Subtest: Apsis and decay boundaries otc
+ok 740 - Apsis and decay boundaries otc
+  ---
+  duration_ms: 1.362815
+  type: 'test'
+  ...
+# Subtest: Ground track poles, direction and stop behavior otc
+ok 741 - Ground track poles, direction and stop behavior otc
+  ---
+  duration_ms: 3.334948
+  type: 'test'
+  ...
+# Subtest: Sun Moon provider contract and sampling otc
+ok 742 - Sun Moon provider contract and sampling otc
+  ---
+  duration_ms: 0.421425
+  type: 'test'
+  ...
+# Subtest: SSO feasibility, local time and critical inclination wgs84
+ok 743 - SSO feasibility, local time and critical inclination wgs84
+  ---
+  duration_ms: 0.091368
+  type: 'test'
+  ...
+# Subtest: Apsis and decay boundaries wgs84
+ok 744 - Apsis and decay boundaries wgs84
+  ---
+  duration_ms: 1.138516
+  type: 'test'
+  ...
+# Subtest: Ground track poles, direction and stop behavior wgs84
+ok 745 - Ground track poles, direction and stop behavior wgs84
+  ---
+  duration_ms: 1.502275
+  type: 'test'
+  ...
+# Subtest: Sun Moon provider contract and sampling wgs84
+ok 746 - Sun Moon provider contract and sampling wgs84
+  ---
+  duration_ms: 0.214192
+  type: 'test'
+  ...
+# Subtest: Mean solar and sidereal period arithmetic and lunar alignment
+ok 747 - Mean solar and sidereal period arithmetic and lunar alignment
+  ---
+  duration_ms: 0.25221
+  type: 'test'
+  ...
+# Subtest: Inclined GEO geometry independent rotating Cartesian state
+ok 748 - Inclined GEO geometry independent rotating Cartesian state
+  ---
+  duration_ms: 0.381104
+  type: 'test'
+  ...
+# Subtest: SRP lesson integrated eccentricity derivative and tidal limit
+ok 749 - SRP lesson integrated eccentricity derivative and tidal limit
+  ---
+  duration_ms: 1.749248
+  type: 'test'
+  ...
+# Subtest: Empirical tilt derivative and elliptic-integral boundary
+ok 750 - Empirical tilt derivative and elliptic-integral boundary
+  ---
+  duration_ms: 0.196816
+  type: 'test'
+  ...
+# Subtest: Supplementary lesson magnitudes against original models otc
+ok 751 - Supplementary lesson magnitudes against original models otc
+  ---
+  duration_ms: 20.317424
+  type: 'test'
+  ...
+# Subtest: Supplementary lesson magnitudes against original models wgs84
+ok 752 - Supplementary lesson magnitudes against original models wgs84
+  ---
+  duration_ms: 0.554566
+  type: 'test'
+  ...
+# ok    R-V to COEs: 200 problems, by Vallado's route and back to the vectors
+# ok    COE boxes: 200 problems, every box worked from the position vector
+# ok    Maneuvers: 200 problems, burns from velocity vectors
+# ok    Rendezvous: 200 problems, each plan flown to see that the spacecraft meet
+# ok    Time of flight: 200 problems, D = RT on a circle
+# ok    Ground tracks: 200 problems, each answer read off a track drawn here
+# ok    Propulsion: 200 problems over all 17 templates, worked from the printed givens
+# ok    Laws: Kepler's three and Newton's four, each with its own statement and equation
+# 8 passed, 0 failed
+# Subtest: tests/test-1-problems.test.js
+ok 36 - tests/test-1-problems.test.js
+  ---
+  duration_ms: 3127.658875
+  type: 'test'
+  ...
+# ok    COE to RIC Signs: 200 problems, signs from the linear mapping by hand
+#       499 of 4800 values fall outside the numeric tolerance when worked exactly; worst 144.7 times the tolerance
+# ok    COE to RIC Signs: the exact answer departs beyond tolerance only where the solution says so
+# ok    Visualize from ρ̄, ρ̄̇: 200 problems
+# ok    Visualize from RMOEs: 200 problems
+# ok    ρ̄, ρ̄̇ to RMOEs: 200 problems
+# ok    RMOEs to ρ̄, ρ̄̇: 200 problems
+# ok    Burn Trajectories: 200 problems against CW from the start point
+# ok    Visualize from COEs: 200 problems
+# ok    RMOE Propagation: 200 problems against CW propagation
+# 9 passed, 0 failed
+# Subtest: tests/test-2-problems.test.js
+ok 37 - tests/test-2-problems.test.js
+  ---
+  duration_ms: 457.65696
+  type: 'test'
+  ...
+# 15 page numerical baselines × 2 profiles and eight propagation cases verified; native imports. Historical classic-loader pilot no longer applies.
+# Subtest: reproduce original page numerical baselines through native imports
+ok 755 - reproduce original page numerical baselines through native imports
+  ---
+  duration_ms: 105.368766
+  type: 'test'
+  ...
+# Subtest: Every standalone tool has an explicit engineering policy, with no education dependency
+ok 756 - Every standalone tool has an explicit engineering policy, with no education dependency
+  ---
+  duration_ms: 6.911231
+  type: 'test'
+  ...
+# Subtest: Orbital Elements always uses Kepler with no perturbations
+ok 757 - Orbital Elements always uses Kepler with no perturbations
+  ---
+  duration_ms: 0.445481
+  type: 'test'
+  ...
+# Subtest: Engineering capability policy restricts propagation and RIC choices for every tool
+ok 758 - Engineering capability policy restricts propagation and RIC choices for every tool
+  ---
+  duration_ms: 0.591952
+  type: 'test'
+  ...
+# Subtest: Real settings store scopes persisted/shared values and preserves unrelated site choices
+ok 759 - Real settings store scopes persisted/shared values and preserves unrelated site choices
+  ---
+  duration_ms: 422.65199
+  type: 'test'
+  ...
+# Subtest: Rendezvous presets cannot override selected engineering constants
+ok 760 - Rendezvous presets cannot override selected engineering constants
+  ---
+  duration_ms: 25.015689
+  type: 'test'
+  ...
+# Subtest: Practice math remains invariant under engineering settings changes
+ok 761 - Practice math remains invariant under engineering settings changes
+  ---
+  duration_ms: 44.515821
+  type: 'test'
+  ...
+# 247 requirement records and 236 equations checked across engineering and educational references; final release validation remains open.
+# Subtest: Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments
+ok 762 - Traceability: source hashes, exact ranges, tests, draft equation numbers and source comments
+  ---
+  duration_ms: 49.852368
+  type: 'test'
+  ...
+1..762
+# tests 762
+# suites 0
+# pass 761
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 16146.926964

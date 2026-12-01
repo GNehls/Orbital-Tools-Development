@@ -1,5 +1,24 @@
 # M11E — Scientific and website acceptance evidence
 
+## M11E closeout — 30 November 2026
+
+**Disposition: closed for the agreed M11E scope; final release acceptance is separate.** The owner reported 15/15 pages passing the representative offline browser acceptance suite after the final playback-control fix. The owner also manually confirmed that Test 1 and Test 2 generate problems and the Orbital Elements tool is Kepler-only. The raw local results.json and screenshots were not provided for independent inspection. Individual tool/module visual and hosted-browser inspection is intentionally deferred by the owner until after M12 and the architecture cleanup. It is not waived as a final release consideration.
+
+- Corrected browser acceptance revision: `cd72a06d63fba151c919d29e68ee02f2e04392f7` (development). This is the remote revision associated with the reported successful run; the owner's local Git SHA was not independently supplied.
+- `9f5bd00b7161b6074d80d9a314872999c1e3fee3`, `3579a1903c35a43750a4c79b4a826fc7dfed7704`: practice math entry points loaded as ES modules instead of classic scripts.
+- `afde7733bccd838a09f79425d565f6cba1e43c04`, `6b10a8a7dc1d3bed0ad0f79207a0479b27127645`: Orbital Elements restricted to Kepler two-body motion; both physical profiles retained.
+- `13b6e2cb8daa3dbda499a696ea3cc37b84b755c9`, `11e50580db83456f2d4db621febaaa658f703a23`: corresponding acceptance and capability regression expectations.
+- The owner implemented the RMOE compatibility-dialog interaction in the browser harness; the last commit selects visible playback controls and checks state toggling/restoration. Neither fix weakens a physical model restriction.
+- Both pinned Three.js files are present in the remote baseline. Git tree metadata matches `vendor/three-pin.json`: module 691648 bytes, blob SHA-1 `282d1087068fab752a7e59b65aaa61c8b0a4be8c`; MIT license 1081 bytes, blob SHA-1 `d33709fbf00f10b928bae20baf72a5c6da92d03a`.
+- Historical numerical results (758/758 OTC, 758/758 WGS84, 74/74 strict science) remain scoped to the original tested snapshot below. The owner explicitly declined a new local Node.js run. Fresh full-suite execution after the UI/capability changes is deferred; no new numerical pass count is claimed.
+- M12 is one integrated mathematical audit and formal documentation deliverable. The user's subsequent architecture cleanup and visual inspection remain separate; no release or merge to main is authorized by this closeout.
+
+The original sections below are preserved as historical evidence, including their original blocked-browser/dependency statements; the closeout supersedes those statements for the owner-reported representative offline acceptance and the remote pinned-file check.
+
+## M12 execution addendum — uploaded development snapshot
+
+M11E remains closed. The fresh local numerical run was performed by the assistant in the M12 execution environment; no user Node installation was needed. Both physical profiles passed 759/759 tests after reconciling the three already-approved UI file hashes in `docs/permanent-migration-manifest.json`; reversing the exact approved edits reproduced the prior hashes. No scientific source, test assertions, or numerical tolerances were modified. The strict scientific suite passed 74/74, the 90 long-arc records were rerun, independent fixtures reproduced, and pinned Three.js bytes verified. The prior owner-reported 15/15 automated browser acceptance is unchanged; the raw browser result and individual/hosted visual inspection remain deferred. See `docs/M12_AUDIT.md` and `docs/m12-evidence/` for the new snapshot and evidence. The following original milestone text remains historical.
+
 ## Scope and disposition
 
 Source baseline: GitHub `GNehls/Orbital-Tools-Development`, `development`, commit `dde18586b21aac58b01769323cd279fee369d82a`, Git tree `deb4ed67ebdd78711d1471c1d74f1d85fed7ccdc`. The supplied M11D snapshot was reconstructed to that exact tree. No remote changes were made. M11E's scientific tests pass on the documented scenarios. This is **not a completed release acceptance**: actual dependency installation, full browser interaction and visual acceptance remain blocked in the execution environment. The candidate retains the existing CDN recovery fallback. No additional architecture, educational equation changes, constant values, CSS or page-markup redesigns were introduced. M12 remains responsible for final semantic coverage reconciliation and formal engineering documents.

@@ -1,4 +1,4 @@
-[Previous chapter](chapter-18.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md)
+[Previous chapter](chapter-18.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-20.md)
 
 <!-- Generated from MATHEMATICS.md; edit the master, then regenerate. -->
 
@@ -43,4 +43,4 @@ In Equation (140), directly subtracting two nearly identical mean motions can lo
 
 The equal-radius limit has zero relative angular rate; a nonzero phase cannot be removed by waiting in identical circular orbits. For nearly equal but distinct radii a finite synodic wait may be extremely long. Finite arithmetic and epoch representation then limit the precision of the absolute maneuver time. The timing calculation assumes same-direction circular coplanar two-body motion and does not independently establish achieved arrival under perturbations.
 
-[Previous chapter](chapter-18.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md)
+[Previous chapter](chapter-18.md) · [Contents](README.md) · [Complete manuscript](../../MATHEMATICS.md) · [Next chapter](chapter-20.md)

@@ -23,7 +23,7 @@ export function createPerturbationModel(C, OC, K, FO){
     const GEO_TILT_PERIOD = L.geoTiltPeriodYears;
     const SUN_RATE = 2 * PI / (YEAR_DAYS * DAY_S); // rad/s
     const SSO_RATE = L.ssoRateDegPerDay;
-    const CRITICAL_INC = L.criticalInc, STABLE_LON = L.stableLon, UNSTABLE_LON = L.unstableLon;
+    const CRITICAL_INC = L.criticalInc;
 
     /* 2. General orbit helpers */
     const wrap180 = (deg) => ((deg % 360) + 540) % 360 - 180;
@@ -129,6 +129,9 @@ export function createPerturbationModel(C, OC, K, FO){
 
     /* 5. J2,2 longitude drift at GEO. Longitude is east-positive. */
     const geoModel=API.geoLongitudeModel({mu:MU,re:RE,J22,phase:LON22*D2R,rGeo:R_GEO});
+    // @eq APP-011 — Equation (225)
+    const STABLE_LON = Object.freeze(geoModel.stable.map(lon => wrap180(lon * R2D)));
+    const UNSTABLE_LON = Object.freeze(geoModel.unstable.map(lon => wrap180(lon * R2D)));
     const K22=geoModel.K; // rad/s^2
     const tangentialAccel=lonDeg=>geoModel.tangentialAcceleration(lonDeg*D2R)*1000; // m/s^2
     const longitudeAccel=lonDeg=>geoModel.longitudeAcceleration(lonDeg*D2R);
