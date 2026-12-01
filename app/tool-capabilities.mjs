@@ -10,7 +10,7 @@ export const TOOL_CAPABILITIES = Object.freeze({
     'inertial-frame/ground-track': engineering('two-body', false, true, 'The drawn ground track, repeat nodes and moving satellite use the same fixed two-body orbit.'),
     'inertial-frame/mechanical-energy': engineering('two-body', false, true, 'The energy curves and orbit describe central two-body motion.'),
     'inertial-frame/orbit-equation': engineering('two-body', false, true, 'The conic and vis-viva equations describe two-body motion.'),
-    'inertial-frame/orbital-elements': engineering('both'),
+    'inertial-frame/orbital-elements': engineering('two-body', false, true, 'Classical element geometry and propagation use a fixed Keplerian two-body orbit.'),
     'inertial-frame/orbital-maneuvers': engineering('both', false, true, 'Analytical two-body plan; Cowell is a separate propagated replay, not a perturbed transfer optimizer.'),
     'inertial-frame/inertial-rendezvous': engineering('both', false, true, 'Analytical two-body plan; Cowell replays the impulses and reports arrival residuals.'),
     'inertial-frame/perturbations': engineering('none', false, true, 'Uses explicit averaged and approximate engineering perturbation models; the global propagator does not apply.'),
