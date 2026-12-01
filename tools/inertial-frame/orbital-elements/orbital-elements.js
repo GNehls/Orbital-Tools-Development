@@ -1307,8 +1307,8 @@ import {getCoeModel} from "./orbital-elements-math.js";
 
     // The model settings panel (../../assets/orbit-settings-panel.js): redraw on a settings change.
     if (window.OrbitSettingsPanel) window.OrbitSettingsPanel.registerPage({
-        // Shown in the settings panel when Cowell is chosen.
-        modelNote: "The sliders set the orbit at the start. With Cowell, the satellite moves under the chosen forces, and the elements read back from r and v change as it does.",
+        // This visualizer is restricted to Keplerian two-body motion by its capability policy.
+        modelNote: "The sliders define the Keplerian orbit. During propagation, only true anomaly changes for a nonsingular orbit.",
         onSettingsChange() {
             rebindMath();
             dirty = true;
