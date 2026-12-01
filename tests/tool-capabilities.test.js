@@ -24,6 +24,14 @@ test('Every standalone tool has an explicit engineering policy, with no educatio
  assert.equal(capabilitiesForPath('/prefix/study/test-1-practice/index.html').kind,'educational');
  assert.equal(capabilitiesForPath('/prefix/index.html').kind,'site');
 });
+test('Orbital Elements always uses Kepler with no perturbations',()=>{
+ const cap=capabilitiesForPath('/tools/inertial-frame/orbital-elements/');
+ assert.equal(cap.propagation,'two-body');
+ const s=effectiveSettings(cap,raw);
+ assert.equal(s.propagator,'kepler');assert.equal(anyForce(s),false);
+ assert.equal(s.constants,'wgs84');
+ assert.deepEqual(permittedPatch(cap,raw,{propagator:'cowell',solver:'RK4',forces:{j2:true}}),{});
+});
 test('Engineering capability policy restricts propagation and RIC choices for every tool',()=>{
  for(const [id,cap] of Object.entries(TOOL_CAPABILITIES)){
   for(const ricModel of ['cw','exact']){
